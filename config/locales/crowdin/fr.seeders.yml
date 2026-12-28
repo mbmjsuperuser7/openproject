@@ -203,6 +203,8 @@ fr:
                     5. *Activez d'autres modules* : &rightarrow; Accédez à [Paramètres du projet &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Complétez vos tâches dans le projet* : &rightarrow; Accédez à [Lots de travaux &rightarrow; Tâches]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Vous trouverez ici nos Guides de l'utilisateur.
+
               item_5:
                 options:
                   name: Lots de travaux
@@ -259,6 +261,8 @@ fr:
             * Inclure des liens vers d'autres documents
             * Afficher l'historique des modifications
             * Afficher en tant que Markdown
+
+            Plus d'informations : 
         scrum-project:
           name: Projet Scrum
           status_explanation: Toutes les tâches sont en cours. Les personnes concernées connaissent leurs tâches. Le système est entièrement configuré.
@@ -328,6 +332,8 @@ fr:
                     6. *Créez et mettez à jour un plan de projet* : &rightarrow; accédez à [Plan de projet](##query:scrum_project__query__project_plan) dans la navigation du projet.
                     7. *Activez d'autres modules* : &rightarrow; accédez à [Paramètres du projet &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
+
+                    Vous trouverez ici nos guides utilisateur.
 
               item_5:
                 options:

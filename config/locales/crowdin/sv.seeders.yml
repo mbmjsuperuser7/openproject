@@ -203,6 +203,8 @@ sv:
                     5. *Aktivera fler moduler*: &rightarrow; Gå till [Projektinställningar &rightarrow; Moduler]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Slutför dina uppgifter i projektet*: &rightarrow; Gå till [Arbetspaket &rightarrow; Uppgifter]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Här hittar du våra användarguider.
+
               item_5:
                 options:
                   name: Arbetspaket
@@ -259,6 +261,8 @@ sv:
             * Lägga till länkar till andra dokument
             * Visa ändringshistoriken
             * Visa som Markdown
+
+            Mer information: 
         scrum-project:
           name: Scrum-projekt
           status_explanation: Alla arbetsuppgifter följer tidsplanen. De inblandade känner till sina uppgifter. Systemet är helt klart.
@@ -329,6 +333,7 @@ sv:
                     7. *Aktivera fler moduler*: &rightarrow; Gå till [Projektinställningar &rightarrow; Moduler]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Här hittar du våra användarguider.
                     Hör av dig om du har frågor eller behöver hjälp.
               item_5:
                 options:

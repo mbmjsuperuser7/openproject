@@ -137,6 +137,7 @@ ko:
                     6.  _타일 보기를 확인하고 BCF 이슈 개요 확인:_ → [작업 패키지]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)로 이동합니다.
                     7.  _애자일하게 작업하려면? 새로운 보드 확인:_ → [보드]({{opSetting:base_url}}/projects/demo-construction-project/boards)로 이동합니다.
 
+                    여기에서 사용자 가이드를 확인할 수 있습니다.
                     질문이 있거나 지원이 필요하면 알려주세요.
               item_4:
                 options:
@@ -191,6 +192,7 @@ ko:
                     5.  _추가 모듈 활성화:_ → [프로젝트 설정 → 모듈]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules)로 이동합니다.
                     6.  _애자일하게 작업하려면? 새로운 보드 만들기:_ → [보드]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)로 이동합니다.
 
+                    여기에서 사용자 가이드를 확인할 수 있습니다.
                     질문이 있거나 지원이 필요하면 알려주세요.
               item_4:
                 options:
@@ -447,6 +449,7 @@ ko:
                     8.  _타일 보기를 확인하고 BCF 이슈 개요 확인:_ → [작업 패키지]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)로 이동합니다.
                     9.  _애자일하게 작업하려면? 새로운 보드 만들기:_ → [보드]({{opSetting:base_url}}/projects/demo-bim-project/boards)로 이동합니다.
 
+                    여기에서 사용자 가이드를 확인할 수 있습니다.
                     질문이 있거나 지원이 필요하면 알려주세요.
               item_4:
                 options:
@@ -721,6 +724,7 @@ ko:
                     7.  _추가 모듈 활성화:_ → [프로젝트 설정 → 모듈]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)로 이동합니다.
                     8.  _애자일 접근 방식을 좋아하시나요? 보드 만들기:_ → [보드]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards)로 이동합니다.
 
+                    여기에서 사용자 가이드를 확인할 수 있습니다.
                     질문이 있거나 지원이 필요하면 알려주세요.
               item_4:
                 options:

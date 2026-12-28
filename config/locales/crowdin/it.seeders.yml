@@ -203,6 +203,7 @@ it:
                     5. *Attiva altri moduli*: &rightarrow; Vai in [Impostazioni del progetto &rightarrow; Moduli]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completa i tuoi incarichi nel progetto*: &rightarrow; Vai ai [Pacchetti di lavoro &rightarrow; Incarichi]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Qui troverai le nostre Guide per l'Utente.
                     Sei pregato di contattarci se hai domande o necessiti di supporto.
               item_5:
                 options:
@@ -260,6 +261,8 @@ it:
             * Includere link ad altri documenti
             * Visualizzare la cronologia delle modifiche
             * Visualizzare come Markdown
+
+            Maggiori informazioni: 
         scrum-project:
           name: Progetto Scrum
           status_explanation: Tutti gli incarichi sono in programma. Le persone coinvolte conoscono i propri compiti. Il sistema è completamente configurato.
@@ -329,6 +332,8 @@ it:
                     6. *Crea e aggiorna un piano di progetto*: &rightarrow; vai a [Piano di progetto](##query:scrum_project__query__project_plan) nella navigazione del progetto.
                     7. *Attiva altri moduli*: &rightarrow; vai a [Impostazioni del progetto &rightarrow; Moduli]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
+
+                    Qui trovi le nostre Guide utente.
 
               item_5:
                 options:

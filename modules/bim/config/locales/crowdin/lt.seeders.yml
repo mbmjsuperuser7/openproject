@@ -137,6 +137,7 @@ lt:
                     6.  _Pabandykite kaladėlių vaizdą, kad gautumėte BCF problemų apžvalgą:_ → Eikite į [Darbo paketai]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Dirbate pagal Agile? Pabandykite mūsų naujas lentas:_ → Eikite į [Lentos]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
+                    Čia rasite mūsų Naudotojų vadovus.
                     Praneškite mums, jei turite bet kokių klausimų ar jums reikia pagalbos.
               item_4:
                 options:
@@ -191,6 +192,7 @@ lt:
                     5.  _Aktyvuokite kitus modulius:_ → Eikite į [Projekto nustatymai → Moduliai]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6.  _Dirbate pagal Agile? Sukurkite naują lentą:_ → Eikite į [Lentos]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
+                    Čia rasite mūsų Naudotojų vadovus.
                     Praneškite mums, jei turite bet kokių klausimų ar jums reikia pagalbos.
               item_4:
                 options:
@@ -447,6 +449,7 @@ lt:
                     8.  _Pabandykite kaladėlių vaizdą jūsų BCF problemų apžvalgai:_ → Eikite į [Darbo paketai]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Naudojate Agile? Kurkite naują lentą:_ → Eikite į [Lentos]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
+                    Čia rastie mūsų Naudotojų vadovus.
                     Praneškite mums, jei turite kokių nors klausimų ar jums reikia pagalbos.
               item_4:
                 options:
@@ -721,6 +724,7 @@ lt:
                     7.  _Aktyvuokite kitus modulius:_ → Eikite į [Projekto nustatymai → Moduliai.]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)
                     8.  _Mėgstate Agile? Sukurkite lentą:_ → Eikite į [Lentos]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
 
+                    Čia rasite mūsų Naudotojo vadovus.
                     Praneškite mums, jei turite bet kokių klausimų ar jums reikia pagalbos.
               item_4:
                 options:

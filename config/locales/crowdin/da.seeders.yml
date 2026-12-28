@@ -203,6 +203,7 @@ da:
                     5. *Aktivér flere moduler*: &rightarrow; Gå til [Projektindstillinger &rightarrow; Moduler]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Udfør dine opgaver i projektet*: &rightarrow; Gå til [Arbejdspakker &rightarrow; Opgaver]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Her finder du vores brugervejledninger.
                     Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_5:
                 options:
@@ -260,6 +261,8 @@ da:
             * Indsætte links til andre dokumenter
             * Se ændringshistorikken
             * Vise siden som Markdown
+
+            Flere oplysninger: 
         scrum-project:
           name: Scrum-projekt
           status_explanation: Alle opgaver følger tidsplanen. De involverede kender deres opgaver. Systemet er sat helt op.
@@ -330,6 +333,7 @@ da:
                     7. *Aktivér flere moduler*: &rightarrow; Gå til [Projektindstillinger &rightarrow; Moduler]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Her finder du vores brugervejledninger.
                     Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_5:
                 options:

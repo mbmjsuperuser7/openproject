@@ -203,6 +203,8 @@ fa:
                     5. *ماژول‌های بیشتری فعال کنید*: &rightarrow; به [تنظیمات پروژه &rightarrow; ماژول‌ها]({{opSetting:base_url}}/projects/demo-project/settings/modules) بروید.
                     6. *وظایف پروژه را تکمیل کنید*: &rightarrow; به [بسته‌های کاری &rightarrow; وظایف]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks) بروید.
 
+                    راهنماهای کاربر را اینجا می‌توانید پیدا کنید.
+
               item_5:
                 options:
                   name: بسته‌های کاری
@@ -259,6 +261,8 @@ fa:
             * پیوند به اسناد دیگر اضافه کنید
             * تاریخچهٔ تغییرات را مشاهده کنید
             * محتوا را به‌شکل Markdown مشاهده کنید
+
+            اطلاعات بیشتر: 
         scrum-project:
           name: پروژهٔ اسکرام
           status_explanation: همهٔ وظایف طبق برنامه پیش می‌روند. افراد درگیر، وظایف خود را می‌دانند و سامانه به‌طور کامل راه‌اندازی شده است.
@@ -328,6 +332,8 @@ fa:
                     6. *برنامه پروژه را ایجاد و به‌روزرسانی کنید*: &rightarrow; در ناوبری پروژه به [برنامه پروژه](##query:scrum_project__query__project_plan) بروید.
                     7. *ماژول‌های بیشتری را فعال کنید*: &rightarrow; به [تنظیمات پروژه &rightarrow; ماژول‌ها]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules) بروید.
 
+
+                    در اینجا راهنماهای کاربری ما را پیدا می‌کنید.
 
               item_5:
                 options:

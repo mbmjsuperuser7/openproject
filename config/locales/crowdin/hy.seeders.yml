@@ -203,7 +203,8 @@ hy:
                     5. *Ակտիվացրեք լրացուցիչ մոդուլներ*՝ &rightarrow; անցեք [Նախագծի կարգավորումներ &rightarrow; Մոդուլներ]({{opSetting:base_url}}/projects/demo-project/settings/modules)։
                     6. *Ավարտեք Ձեր առաջադրանքները նախագծում*՝ &rightarrow; անցեք [Աշխատանքային փաթեթներ &rightarrow; Առաջադրանքներ]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks)։
 
-                    Այստեղ կգտնեք մեր Օգտատերի ուղեցույցները։։
+                    Այստեղ կգտնեք մեր Օգտատերի ուղեցույցները։
+                    Խնդրում ենք տեղեկացնել մեզ, եթե հարցեր ունեք կամ աջակցության կարիք։ Կապվեք մեզ հետ՝ ։
               item_5:
                 options:
                   name: Աշխատանքային փաթեթներ
@@ -261,7 +262,7 @@ hy:
             * Դիտել փոփոխությունների պատմությունը
             * Դիտել որպես Markdown
 
-            Լրացուցիչ տեղեկություններ՝ https://www.openproject.org/docs/user-guide/wiki/
+            Լրացուցիչ տեղեկություններ՝ 
         scrum-project:
           name: Scrum նախագիծ
           status_explanation: Բոլոր առաջադրանքները ընթանում են ըստ ժամանակացույցի։ Ներգրավված անձինք գիտեն իրենց առաջադրանքները։ Համակարգը լիովին կարգավորված է։
@@ -332,6 +333,7 @@ hy:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:

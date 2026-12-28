@@ -203,7 +203,8 @@ zh-TW:
                     5. *啟用更多模組*：&rightarrow; 前往[專案設定 &rightarrow; 模組]({{opSetting:base_url}}/projects/demo-project/settings/modules)。
                     6. *完成專案中的任務*：&rightarrow; 前往[任務 &rightarrow; 任務]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks)。
 
-                    您可以在此找到我們的使用手冊。。
+                    您可以在此找到我們的使用手冊。
+。
               item_5:
                 options:
                   name: 任務
@@ -268,7 +269,7 @@ zh-TW:
 
             以 Markdown 格式檢視
 
-            更多資訊請參閱：https://www.openproject.org/docs/user-guide/wiki/
+            更多資訊請參閱：
         scrum-project:
           name: Scrum 專案
           status_explanation: 所有任務皆依計劃進行，相關人員知道他們的任務，系統完成設定。
@@ -339,7 +340,8 @@ zh-TW:
                     7. *啟用更多模組*：&rightarrow; 前往[專案設定 &rightarrow; 模組]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules)。
 
 
-                    您可以在此找到我們的使用手冊。。
+                    您可以在此找到我們的使用手冊。
+。
               item_5:
                 options:
                   name: 任務

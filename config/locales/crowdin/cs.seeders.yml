@@ -246,6 +246,8 @@ cs:
             * Include links to other documents
             * View the change history
             * View as Markdown
+
+            More information: 
         scrum-project:
           name: Projekt Scrum
           status_explanation: Všechny úkoly a dílčí projekty probíhají podle harmonogramu. Zúčastněné osoby znají své úkoly. Systém je kompletně nastaven.
@@ -316,6 +318,7 @@ cs:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:

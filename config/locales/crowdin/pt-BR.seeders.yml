@@ -204,6 +204,7 @@ pt-BR:
                     6. *Conclua suas tarefas no projeto*: &rightarrow; Vá para [Pacotes de trabalho &rightarrow; Tarefas]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
                     Aqui você encontra nossos Guias do usuário.
+
               item_5:
                 options:
                   name: Pacotes de trabalho
@@ -260,6 +261,8 @@ pt-BR:
             * Incluir links para outros documentos
             * Visualizar o histórico de alterações
             * Visualizar como Markdown
+
+            Mais informações: 
         scrum-project:
           name: Projeto Scrum
           status_explanation: Todas as tarefas estão dentro do cronograma, e os envolvidos conhecem suas atribuições. O sistema está completamente configurado.
@@ -330,6 +333,7 @@ pt-BR:
                     7. *Ative outros módulos*: &rightarrow; Acesse [Configurações do projeto &rightarrow; Módulos]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Aqui você encontrará nossos Guias do usuário.
                     Se tiver alguma dúvida ou precisar de suporte, fale conosco.
               item_5:
                 options:

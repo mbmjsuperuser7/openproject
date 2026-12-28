@@ -203,6 +203,7 @@ tr:
                     5. *Diğer modülleri etkinleştirin*: &rightarrow; Proje ayarları &rightarrow; Modüller]({{opSetting:base_url}}/projects/demo-project/settings/modules) adresine gidin.
                     6. *Projedeki görevlerinizi tamamlayın*: &rightarrow; İş paketleri &rightarrow; Görevler]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks) bölümüne gidin.
 
+                    Burada Kullanıcı Rehberlerimizi bulacaksınız.
                     Herhangi bir sorunuz varsa veya desteğe ihtiyacınız varsa lütfen bize bildirin.
               item_5:
                 options:
@@ -260,6 +261,8 @@ tr:
             * Diğer belgelere bağlantılar ekleyin
             * Değişiklik geçmişini görüntüleyin
             * Markdown olarak görüntüleyin
+
+            Daha fazla bilgi: 
         scrum-project:
           name: Scrum projesi
           status_explanation: Tüm görevler programa uygundur. İlgili kişiler görevlerini biliyor. Sistem tamamen kurulmuştur.
@@ -330,6 +333,7 @@ tr:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:

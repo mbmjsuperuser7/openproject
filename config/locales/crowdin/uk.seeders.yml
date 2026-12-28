@@ -203,6 +203,8 @@ uk:
                     5. *Активуйте додаткові модулі*: &rightarrow; виберіть [Налаштування проєкту &rightarrow; Модулі]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Завершіть завдання в проєкті*: &rightarrow; виберіть [Пакети робіт &rightarrow; Завдання]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Тут ви знайдете наші Посібники користувача.
+
               item_5:
                 options:
                   name: Пакети робіт
@@ -259,6 +261,8 @@ uk:
             * Включати посилання на інші документи
             * Переглядати історію змін
             * Переглядати контент у режимі розмітки
+
+            Докладна інформація: 
         scrum-project:
           name: Проект Scrum
           status_explanation: Усі завдання заплановано. Виконавців повідомлено про їхні завдання. Систему повністю налаштовано.
@@ -328,6 +332,7 @@ uk:
                     6. *Створіть і оновіть план проєкту*: &rightarrow; виберіть [План проєкту](##query:scrum_project__query__project_plan) на панелі навігації проєктом.
                     7. *Активуйте додаткові модулі*: &rightarrow; виберіть [Налаштування проєкту &rightarrow; Модулі]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
+                    Тут ви знайдете наші Посібники користувача.
               item_5:
                 options:
                   name: Пакети робіт

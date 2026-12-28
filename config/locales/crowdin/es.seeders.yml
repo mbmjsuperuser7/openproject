@@ -203,6 +203,7 @@ es:
                     5. *Activar más módulos*: &rightarrow; Vaya a [Configuración del proyecto &rightarrow; Módulos]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completar sus tareas en el proyecto*: &rightarrow; Vaya a [Paquetes de trabajo &rightarrow; Tareas]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Aquí encontrará nuestras Guías del usuario.
                     Háganos saber si tiene alguna pregunta o necesita ayuda.
               item_5:
                 options:
@@ -260,6 +261,8 @@ es:
             * Incluir enlaces a otros documentos
             * Ver el historial de cambios
             * Ver como Markdown
+
+            Más información: 
         scrum-project:
           name: Proyecto Scrum
           status_explanation: Todas las tareas se ajustan al calendario. Las personas implicadas conocen sus tareas. El sistema está completamente configurado.
@@ -330,6 +333,7 @@ es:
                     7. *Active módulos adicionales*: &rightarrow; Vaya a [Configuración del proyecto &rightarrow; Módulos]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Aquí encontrará nuestras Guías de usuario.
                     No dude en ponerse en contacto con nosotros si tiene alguna pregunta o necesita ayuda.
               item_5:
                 options:

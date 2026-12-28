@@ -203,6 +203,7 @@ be:
                     5. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Complete your tasks in the project*: &rightarrow; Go to [Work packages &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:
@@ -260,6 +261,8 @@ be:
             * Include links to other documents
             * View the change history
             * View as Markdown
+
+            More information: 
         scrum-project:
           name: Scrum project
           status_explanation: All tasks are on schedule. The people involved know their tasks. The system is completely set up.
@@ -330,6 +333,7 @@ be:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:

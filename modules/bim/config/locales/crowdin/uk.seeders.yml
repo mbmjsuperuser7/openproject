@@ -137,6 +137,8 @@ uk:
                     6.  _Перейдіть до подання плиток, щоб переглянути проблеми BCF:_ → виберіть [Пакети робіт]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Застосовуєте підхід Agile? Ознайомтеся з нашими новими дошками:_ → виберіть [Дошки]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
+                    Тут ви знайдете наші Посібники користувача.
+
               item_4:
                 options:
                   name: Учасники
@@ -189,6 +191,8 @@ uk:
                     4.  _Створіть і оновіть діаграму Ґанта_: → виберіть [Діаграма Ґанта]({{opSetting:base_url}}/projects/demo-planning-constructing-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22assignee%22%2C%22responsible%22%5D%2C%22tv%22%3Atrue%2C%22tzl%22%3A%22weeks%22%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22startDate%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22list%22%7D) на панелі навігації проєктом.
                     5.  _Активуйте додаткові модулі_: → виберіть [Налаштування проєкту → Модулі]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6. _Застосовуєте підхід Agile? Ознайомтеся з нашими новими дошками:_ → виберіть [Дошки]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
+
+                    Тут ви знайдете наші Посібники користувача.
 
               item_4:
                 options:
@@ -445,6 +449,7 @@ uk:
                     8.  _Ознайомтеся з поданням плиток, щоб переглянути свої проблеми BCF:_ → виберіть [Пакети робіт]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Застосовуєте підхід Agile? Створіть нову дошку:_ → виберіть [Дошки]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
+                    Тут ви знайдете наші Посібники користувача.
               item_4:
                 options:
                   name: Учасники
@@ -717,6 +722,8 @@ uk:
                     6.  _Створіть і оновіть діаграму Ґанта:_ → виберіть [Діаграма Ґанта]({{opSetting:base_url}}/projects/demo-bcf-management-project/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22startDate%22%2C%22dueDate%22%5D%2C%22tv%22%3Atrue%2C%22tzl%22%3A%22days%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22startDate%3Aasc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%7D) in the project navigation.
                     7.  _Активуйте додаткові модулі:_ → виберіть [Налаштування проєкту → Модулі.]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)
                     8.  _Подобається підхід Agile? Створіть дошку:_ → Виберіть [Дошки]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
+
+                    Тут ви знайдете наші Посібники користувача.
 
               item_4:
                 options:

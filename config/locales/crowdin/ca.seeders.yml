@@ -203,6 +203,7 @@ ca:
                     5. *Activa altres mòduls*:  &rightarrow; Ves a [Configuració del projecte &rightarrow; Mòduls]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completa les teves tasques en el teu projecte*: &rightarrow; Ves a [Paquets de treball &rightarrow; Tasques]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Aquí pots trobar les nostres Guies d'usuari.
                     En cas de qualsevol dubte o requerir suport posa't en contacte amb nosaltres.
               item_5:
                 options:
@@ -260,6 +261,8 @@ ca:
             * Incloure enllaços a altres documents
             * Veure l'historial de canvis
             * Veure-la com a Markdown
+
+            Més informació: 
         scrum-project:
           name: Projecte Scrum
           status_explanation: Totes les tasques estan planificades. Les persones involucrades saben les seves tasques. El sistema s'ha configurat per complet.
@@ -330,6 +333,7 @@ ca:
                     7. *Activeu més mòduls*: &rightarrow; Aneu a [Configuració del projecte &rightarrow; Mòduls]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Aquí trobareu les nostres guies d'usuari.
                     Si teniu cap pregunta o necessiteu ajuda, feu-nos-ho saber.
               item_5:
                 options:

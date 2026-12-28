@@ -139,6 +139,8 @@ fa:
                     6.  _برای مرور Issueهای BCF نمای کاشی را ببینید_: → به [بسته‌های کاری]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D) بروید.
                     7.  _به‌صورت Agile کار می‌کنید؟ بردهای جدید را امتحان کنید_: → به [بردها]({{opSetting:base_url}}/projects/demo-construction-project/boards) بروید.
 
+                    راهنماهای کاربر را اینجا می‌توانید پیدا کنید.
+
               item_4:
                 options:
                   name: اعضا
@@ -191,6 +193,8 @@ fa:
                     4.  _نمودار گانت را ایجاد و به‌روزرسانی کنید:_ → در پیمایش پروژه به [نمودار گانت]({{opSetting:base_url}}/projects/demo-planning-constructing-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22assignee%22%2C%22responsible%22%5D%2C%22tv%22%3Atrue%2C%22tzl%22%3A%22weeks%22%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22startDate%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22list%22%7D) بروید.
                     5.  _ماژول‌های بیشتری فعال کنید:_ → به [تنظیمات پروژه → ماژول‌ها]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules) بروید.
                     6.  _به‌صورت Agile کار می‌کنید؟ یک برد جدید ایجاد کنید:_ → به [بردها]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards) بروید.
+
+                    راهنماهای کاربر را اینجا می‌توانید پیدا کنید.
 
               item_4:
                 options:
@@ -446,6 +450,8 @@ fa:
                     7.  _ماژول‌های بیشتری فعال کنید:_ → به [تنظیمات پروژه → ماژول‌ها]({{opSetting:base_url}}/projects/demo-bim-project/settings/modules) بروید.
                     8.  _برای مرور Issueهای BCF نمای کاشی را ببینید:_ → به [بسته‌های کاری]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D) بروید.
                     9.  _به‌صورت Agile کار می‌کنید؟ یک برد جدید ایجاد کنید:_ → به [بردها]({{opSetting:base_url}}/projects/demo-bim-project/boards) بروید.
+
+                    راهنماهای کاربر را اینجا می‌توانید پیدا کنید.
 
               item_4:
                 options:
@@ -733,6 +739,8 @@ fa:
                     6.  _نمودار گانت را ایجاد و به‌روزرسانی کنید:_ → در ناوبری پروژه به [نمودار گانت]({{opSetting:base_url}}/projects/demo-bcf-management-project/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22startDate%22%2C%22dueDate%22%5D%2C%22tv%22%3Atrue%2C%22tzl%22%3A%22days%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22startDate%3Aasc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%7D) بروید.
                     7.  _ماژول‌های بیشتری فعال کنید:_ → به [تنظیمات پروژه → ماژول‌ها.]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules) بروید.
                     8.  _روش Agile را دوست دارید؟ یک برد بسازید:_ → به [بردها]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards) بروید.
+
+                    راهنمای کاربران را اینجا خواهید یافت.
 
               item_4:
                 options:

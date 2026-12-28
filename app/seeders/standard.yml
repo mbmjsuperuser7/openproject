@@ -574,6 +574,7 @@ projects:
       * Include links to other documents
       * View the change history
       * View as Markdown
+
   scrum-project:
     t_name: Scrum project
     identifier: your-scrum-project

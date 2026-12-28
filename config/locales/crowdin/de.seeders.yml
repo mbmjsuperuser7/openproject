@@ -203,7 +203,8 @@ de:
                     5. *Weitere Module aktivieren*: &rightarrow; Gehen Sie zu [Projekteinstellungen &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Aufgaben im Projekt erledigen*: &rightarrow; Gehe zu [Arbeitspakete &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
+                    Hier finden Sie unsere User Guides.
+
               item_5:
                 options:
                   name: Arbeitspakete
@@ -260,6 +261,8 @@ de:
             * Links zu anderen Dokumenten einbinden
             * Änderungshistorie anzeigen
             * Als Markdown anzeigen
+
+            Weitere Informationen: 
         scrum-project:
           name: Scrum-Projekt
           status_explanation: Alle Aufgaben sind im Zeitplan. Die Beteiligten kennen ihre Aufgaben. Das System ist komplett eingerichtet.

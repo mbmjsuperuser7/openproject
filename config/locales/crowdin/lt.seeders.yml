@@ -203,6 +203,7 @@ lt:
                     5. *Įjunkite kitus modulius*: &rightarrow; Eikite į [Projekto nustatymai &rightarrow; Moduliai]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Vykdykite jūsų užduotis projekte*: &rightarrow; Eikite į [Darbo paketai &rightarrow; Užduotys]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Čia rasite mūsų Naudotojų vadovus.
                     Praneškite mums, jei turite kokių klausimų ar jums reikia pagalbos.
               item_5:
                 options:
@@ -260,6 +261,8 @@ lt:
             * Įtraukti nuorodas į kitus dokumentus
             * Peržiūrėti pokyčių istoriją
             * Žiūrėti kaip Markdown
+
+            Daugiau informacijos rasite: 
         scrum-project:
           name: Scrum projektas
           status_explanation: Visos užduotys vyksta pagal planą. Susiję žmonės žino savo užduotis. Sistema pilnai paruošta.
@@ -330,6 +333,7 @@ lt:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:

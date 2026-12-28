@@ -203,6 +203,7 @@
                     5. *Aktiver ytterligere moduler*: &rightarrow; Gå til [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/projects/settings/modules).
                     6. *Fullfør oppgavene i prosjektet: &rightarrow; Gå til [Arbeidspakker &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
+                    Her finner du våre brukerveiledninger]().
                     Vennligst gi oss beskjed om du har spørsmål eller trenger støtte.
               item_5:
                 options:
@@ -260,6 +261,8 @@
             * Inkluder lenker til andre dokumenter
             * Se endringshistorien
             * Vis som Markdown
+
+            Mer informasjon: 
         scrum-project:
           name: Scrum prosjekt
           status_explanation: Alle oppgaver er i rute. Personene som er involvert kjenner sine oppgaver. Systemet er ferdig satt opp.
@@ -330,6 +333,7 @@
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
+                    Here you will find our User Guides.
                     Please let us know if you have any questions or need support.
               item_5:
                 options:
@@ -517,7 +521,7 @@
           * Dynamiske tavler (Scrum og Kanban)
           * Håndtering av krav og Planlegging av utgivelser
           * Tid og kostnadssporing, Budsjetter
-          * [Samarbeid i team og  Dokumentasjon](https://www.openproject.org/samarbeidsprogramvare -funksjoner/team-samarbeid
+          * [Samarbeid i team og  Dokumentasjon]( -funksjoner/team-samarbeid
 
           Velkommen til fremtidig prosjektstyring.
 
