@@ -1318,11 +1318,11 @@ module Settings
       },
       software_name: {
         description: "Override software application name",
-        default: "OpenProject"
+        default: "PrvisProjects"
       },
       software_url: {
         description: "Override software application URL",
-        default: "https://www.openproject.org/"
+        default: "https://projects.prvis.com/"
       },
       sql_slow_query_threshold: {
         description: "Time limit in ms after which queries will be logged as slow queries",
