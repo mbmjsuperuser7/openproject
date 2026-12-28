@@ -345,6 +345,9 @@ module Redmine::MenuManager::MenuHelper
   # * Checking the conditions of the item
   # * Checking the url target (project only)
   def allowed_node?(node, user, project)
+    # PrvisProjects: licence-gated features are not offered at all
+    return false if node.respond_to?(:enterprise_feature_missing?) && node.enterprise_feature_missing?
+
     if node.condition && !node.condition.call(project)
       # Condition that doesn't pass
       return false

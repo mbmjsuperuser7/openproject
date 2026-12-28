@@ -783,12 +783,6 @@ Redmine::MenuManager.map :admin_menu do |menu|
             icon: "paintbrush",
             enterprise_feature: "define_custom_style"
 
-  menu.push :enterprise,
-            { controller: "/enterprise_tokens", action: :index },
-            caption: :label_enterprise_edition,
-            icon: "op-enterprise-addons",
-            if: proc { User.current.admin? && OpenProject::Configuration.ee_manager_visible? }
-
   menu.push :import,
             { controller: "/admin/import/jira", action: :index },
             if: ->(_) { User.current.admin? },

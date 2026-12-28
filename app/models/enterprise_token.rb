@@ -82,7 +82,7 @@ class EnterpriseToken < ApplicationRecord
     end
 
     def hide_banners?
-      OpenProject::Configuration.ee_hide_banners?
+      true # PrvisProjects: no Enterprise upsell anywhere
     end
 
     def user_limit

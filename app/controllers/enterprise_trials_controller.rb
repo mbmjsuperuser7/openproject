@@ -30,6 +30,7 @@
 class EnterpriseTrialsController < ApplicationController
   include OpTurbo::ComponentStream
 
+  before_action { render_404 } # PrvisProjects: no Enterprise licence management
   before_action :require_admin
   before_action :load_trial_key, only: %i[request_resend]
 

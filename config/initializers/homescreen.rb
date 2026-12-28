@@ -63,7 +63,7 @@ OpenProject::Static::Homescreen.manage :blocks do |blocks|
     },
     {
       name: "upsell",
-      if: Proc.new { !(EnterpriseToken.active? || EnterpriseToken.hide_banners?) || EnterpriseToken.trial_only? }
+      if: Proc.new { false } # PrvisProjects: no upsell block
     }
   )
 end

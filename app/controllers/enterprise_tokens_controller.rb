@@ -34,6 +34,7 @@ class EnterpriseTokensController < ApplicationController
   layout "admin"
   menu_item :enterprise
 
+  before_action { render_404 } # PrvisProjects: no Enterprise licence management
   before_action :require_admin
   before_action :check_user_limit, only: [:index]
   before_action :find_token, only: %i[destroy destroy_dialog]

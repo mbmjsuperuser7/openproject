@@ -39,6 +39,8 @@ module TabsHelper
   end
 
   def render_tab_header_nav(header, tabs, selected: params[:tab], test_selector: nil)
+    # PrvisProjects: licence-gated tabs are not offered
+    tabs = Array(tabs).reject { |tab| tab[:enterprise_feature] && !EnterpriseToken.allows_to?(tab[:enterprise_feature]) }
     return if tabs.blank?
 
     current_tab = selected_tab(tabs, selected)
