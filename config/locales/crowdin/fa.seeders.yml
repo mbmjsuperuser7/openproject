@@ -204,7 +204,6 @@ fa:
                     6. *وظایف پروژه را تکمیل کنید*: &rightarrow; به [بسته‌های کاری &rightarrow; وظایف]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks) بروید.
 
                     راهنماهای کاربر را اینجا می‌توانید پیدا کنید.
-
               item_5:
                 options:
                   name: بسته‌های کاری
@@ -334,7 +333,6 @@ fa:
 
 
                     در اینجا راهنماهای کاربری ما را پیدا می‌کنید.
-
               item_5:
                 options:
                   name: بسته‌های کاری

@@ -450,7 +450,6 @@ sv:
                     9.  _Arbetar du agilt? Skapa en ny tavla:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
                     Här hittar du våra användarguider.
-
               item_4:
                 options:
                   name: Medlemmar
@@ -725,7 +724,6 @@ sv:
                     8.  _Gillar du agila arbetssätt? Skapa en tavla:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
 
                     Här hittar du våra användarguider.
-
               item_4:
                 options:
                   name: Medlemmar

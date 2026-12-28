@@ -204,7 +204,6 @@ sv:
                     6. *Slutför dina uppgifter i projektet*: &rightarrow; Gå till [Arbetspaket &rightarrow; Uppgifter]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
                     Här hittar du våra användarguider.
-
               item_5:
                 options:
                   name: Arbetspaket

@@ -204,7 +204,6 @@ de:
                     6. *Aufgaben im Projekt erledigen*: &rightarrow; Gehe zu [Arbeitspakete &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
                     Hier finden Sie unsere User Guides.
-
               item_5:
                 options:
                   name: Arbeitspakete

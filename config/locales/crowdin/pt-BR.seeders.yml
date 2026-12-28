@@ -204,7 +204,6 @@ pt-BR:
                     6. *Conclua suas tarefas no projeto*: &rightarrow; Vá para [Pacotes de trabalho &rightarrow; Tarefas]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
                     Aqui você encontra nossos Guias do usuário.
-
               item_5:
                 options:
                   name: Pacotes de trabalho

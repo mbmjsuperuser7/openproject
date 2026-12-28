@@ -204,7 +204,6 @@ zh-TW:
                     6. *完成專案中的任務*：&rightarrow; 前往[任務 &rightarrow; 任務]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks)。
 
                     您可以在此找到我們的使用手冊。
-。
               item_5:
                 options:
                   name: 任務
@@ -341,7 +340,6 @@ zh-TW:
 
 
                     您可以在此找到我們的使用手冊。
-。
               item_5:
                 options:
                   name: 任務

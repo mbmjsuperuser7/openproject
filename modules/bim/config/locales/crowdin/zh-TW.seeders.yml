@@ -138,7 +138,6 @@ zh-TW:
                     7. 敏捷工作法？請查看我們全新的看板：前往 [Boards]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
                     在這裡您可以找到我們的使用者指南。
-。
               item_4:
                 options:
                   name: 成員
@@ -193,7 +192,6 @@ zh-TW:
                     6. 採用敏捷開發？建立新的看板：前往 [看板]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
                     在這裡您可以找到我們的使用者指南。
-。
               item_4:
                 options:
                   name: 成員
@@ -447,7 +445,6 @@ zh-TW:
                     9. 運用敏捷開發？建立新的看板：前往 [看板]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
                     在這裡您可以找到我們的使用者指南。
-。
               item_4:
                 options:
                   name: 成員

@@ -204,7 +204,6 @@ uk:
                     6. *Завершіть завдання в проєкті*: &rightarrow; виберіть [Пакети робіт &rightarrow; Завдання]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
                     Тут ви знайдете наші Посібники користувача.
-
               item_5:
                 options:
                   name: Пакети робіт
