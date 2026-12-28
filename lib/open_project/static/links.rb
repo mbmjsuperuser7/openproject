@@ -36,7 +36,8 @@ module OpenProject
         end
 
         def help_link
-          OpenProject::Configuration.force_help_link.presence || static_links[:user_guides][:href]
+          # PrvisProjects: no upstream help site; only an operator-configured help link.
+          OpenProject::Configuration.force_help_link.presence
         end
 
         def cache_key
@@ -53,6 +54,8 @@ module OpenProject
         def url_for(*path, localize_url: true, url_templates: {}, url_params: {})
           href = links.dig(*path, :href)
           return if href.nil?
+          # PrvisProjects: never send customers to upstream OpenProject sites.
+          return if upstream_link?(href)
 
           href = Addressable::Template.new(href).expand(url_templates).to_s unless url_templates.empty?
 
@@ -61,6 +64,12 @@ module OpenProject
           else
             url_with_query(href, **url_params)
           end
+        end
+
+        UPSTREAM_HOST = /\A(https?:)?\/\/([a-z0-9-]+\.)*openproject\.(org|com|de)(\/|\z|\?|#)/i
+
+        def upstream_link?(url)
+          url.to_s.match?(UPSTREAM_HOST)
         end
 
         def has?(name)

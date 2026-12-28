@@ -1239,7 +1239,7 @@ module Settings
       },
       show_community_links: {
         description: "Enable or disable links to OpenProject community instances",
-        default: true
+        default: false
       },
       show_product_version: {
         description: "Show product version information in the administration section",

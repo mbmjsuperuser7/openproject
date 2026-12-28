@@ -84,6 +84,7 @@ Redmine::MenuManager.map :top_menu do |menu|
 
   menu.push :help,
             OpenProject::Static::Links.help_link,
+            if: Proc.new { OpenProject::Static::Links.help_link_overridden? },
             last: true,
             caption: I18n.t("label_help"),
             icon: "question",

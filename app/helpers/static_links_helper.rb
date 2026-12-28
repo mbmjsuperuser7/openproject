@@ -35,9 +35,9 @@ module StaticLinksHelper
   # label: - optional override for the label if no static link label is found or given
   def static_link_to(*path, href: nil, label: nil, url_params: {}, **system_arguments)
     link = OpenProject::Static::Links.url_for(*path, url_params:) || href
-    raise ArgumentError, "No href found for static link #{path.inspect}" if link.nil?
-
     label_text = label || OpenProject::Static::Links.label_for(*path)
+    # PrvisProjects: upstream links are removed; show the label as plain text.
+    return ERB::Util.html_escape(label_text.to_s) if link.nil? || OpenProject::Static::Links.upstream_link?(link)
 
     render(
       Primer::Beta::Link.new(href: link,

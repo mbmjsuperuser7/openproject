@@ -29,6 +29,8 @@
 
 module Redmine::MenuManager::TopMenu::HelpMenu
   def render_help_top_menu_node(item = help_menu_item)
+    # PrvisProjects: the upstream help dropdown is not offered; show help only when an operator sets a help link.
+    return "".html_safe unless OpenProject::Static::Links.help_link_overridden? && item
     cache_key = ["help_top_menu_node",
                  OpenProject::Static::Links.cache_key,
                  I18n.locale,

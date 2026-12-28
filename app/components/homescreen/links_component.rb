@@ -41,7 +41,7 @@ module Homescreen
     end
 
     def render?
-      show_homescreen_links? && links.any?
+      show_homescreen_links? && links.any? { |l| l[:url] || OpenProject::Static::Links.url_for(l[:url_key]) }
     end
   end
 end
