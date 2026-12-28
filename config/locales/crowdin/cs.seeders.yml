@@ -246,8 +246,6 @@ cs:
             * Include links to other documents
             * View the change history
             * View as Markdown
-
-            More information: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Projekt Scrum
           status_explanation: Všechny úkoly a dílčí projekty probíhají podle harmonogramu. Zúčastněné osoby znají své úkoly. Systém je kompletně nastaven.
@@ -318,8 +316,7 @@ cs:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: Pracovní balíčky
@@ -456,13 +453,13 @@ cs:
 
           Základní funkce a použití případů:
 
-          * [Project Portfolio Management](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Plánování projektů a plánování](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Správa úloh a sledování problémů](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Agile Boards (Scrum and Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Requirements Management and Release Planning](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Time and Cost Tracking, Budgets](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Team Collaboration and Documentation](https://www.openproject.org/collaboration-software-features/tým-collaboration/)
+          * Project Portfolio Management
+          * Plánování projektů a plánování
+          * Správa úloh a sledování problémů
+          * Agile Boards (Scrum and Kanban)
+          * Requirements Management and Release Planning
+          * Time and Cost Tracking, Budgets
+          * Team Collaboration and Documentation
 
           Vítejte v budoucnosti řízení projektu.
 

@@ -137,8 +137,7 @@ ms:
                     6.  _Lihat paparan tile untuk dapatkan gambaran keseluruhan isu BCF anda:_ → Pergi ke [Pakej kerja]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Pemangkin kerja? Semak board kami yang baru:_ → Pergi ke [Board]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
-                    Disini anda akan jumpa [Panduan Pengguna] (https://www.openproject.org/docs/user-guide/) kami.
-                    Sila beritahu kami jika anda mempunyai sebarang soalan atau memerlukan sokongan. Hubungi kami: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sila beritahu kami jika anda mempunyai sebarang soalan atau memerlukan sokongan.
               item_4:
                 options:
                   name: Ahli-ahli
@@ -192,8 +191,7 @@ ms:
                     5.  _Aktifkan modul selanjutnya:_ → Pergi ke [Tetapan Projek → Modul]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6.  _Pemangkin kerja? Cipta satu board baharu:_ → Pergi ke [Board]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Di sini anda akan menemui [Panduan Pengguna](https://www.openproject.org/docs/user-guide/) kami.
-                    Sila beritahu kami untuk sebarang soalan atau bantuan. Hubungi kami: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sila beritahu kami untuk sebarang soalan atau bantuan.
               item_4:
                 options:
                   name: Ahli-ahli
@@ -413,7 +411,6 @@ ms:
                     8.  _Semak paparan tile untuk mendapatkan gambaran keseluruhan mengenai isu-isu BCF anda:_ → Pergi ke [Pakej kerja]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Pemangkin kerja? Cipta satu panel baharu:_ → Pergi ke [Board]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
-                    Di sini anda akan menemui [Panduan pengguna](https://www.openproject.org/docs/user-guide/) kami.
                     Sila beritahu kami untuk sebarang soalan atau bantuan. Hubungi kami: [support\[at\]openproject.com](mel ke:support@openproject.com).
               item_4:
                 options:
@@ -688,8 +685,7 @@ ms:
                     7.  _Aktifkan modul selanjutnya:_ → Pergi ke [Tetapan Projek → Modul.]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)
                     8.  _Anda suka pendekatan yang pantas ini? Cipta Board:_ → Pergi ke [Board]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
 
-                    Di sini anda akan menemui [Panduan pengguna](https://www.openproject.org/docs/user-guide/) kami.
-                    Sila beritahu kami untuk sebarang soalan atau bantuan. Hubungi kami: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sila beritahu kami untuk sebarang soalan atau bantuan.
               item_4:
                 options:
                   name: Ahli-ahli

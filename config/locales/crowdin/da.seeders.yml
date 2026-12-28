@@ -203,8 +203,7 @@ da:
                     5. *Aktivér flere moduler*: &rightarrow; Gå til [Projektindstillinger &rightarrow; Moduler]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Udfør dine opgaver i projektet*: &rightarrow; Gå til [Arbejdspakker &rightarrow; Opgaver]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support[at]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_5:
                 options:
                   name: Arbejdspakker
@@ -261,8 +260,6 @@ da:
             * Indsætte links til andre dokumenter
             * Se ændringshistorikken
             * Vise siden som Markdown
-
-            Flere oplysninger: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Scrum-projekt
           status_explanation: Alle opgaver følger tidsplanen. De involverede kender deres opgaver. Systemet er sat helt op.
@@ -333,8 +330,7 @@ da:
                     7. *Aktivér flere moduler*: &rightarrow; Gå til [Projektindstillinger &rightarrow; Moduler]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support[at]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_5:
                 options:
                   name: Arbejdspakker
@@ -516,13 +512,13 @@ da:
 
           Kernefunktioner og anvendelser:
 
-          * [Styring af projektporteføljer](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Projektplanlægning og tidsplaner](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Opgavestyring og sagsopfølgning](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Agile tavler (Scrum og Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Kravstyring og release-planlægning](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Tids- og omkostningsregistrering, budgetter](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Samarbejde og dokumentation i teams](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Styring af projektporteføljer
+          * Projektplanlægning og tidsplaner
+          * Opgavestyring og sagsopfølgning
+          * Agile tavler (Scrum og Kanban)
+          * Kravstyring og release-planlægning
+          * Tids- og omkostningsregistrering, budgetter
+          * Samarbejde og dokumentation i teams
 
           Velkommen til fremtidens projektstyring.
 

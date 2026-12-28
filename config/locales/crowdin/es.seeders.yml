@@ -203,8 +203,7 @@ es:
                     5. *Activar más módulos*: &rightarrow; Vaya a [Configuración del proyecto &rightarrow; Módulos]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completar sus tareas en el proyecto*: &rightarrow; Vaya a [Paquetes de trabajo &rightarrow; Tareas]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Aquí encontrará nuestras [Guías del usuario](https://www.openproject.org/docs/user-guide/).
-                    Háganos saber si tiene alguna pregunta o necesita ayuda. Póngase en contacto con nosotros: [support[at]openproject.com](mailto:support@openproject.com).
+                    Háganos saber si tiene alguna pregunta o necesita ayuda.
               item_5:
                 options:
                   name: Paquetes de trabajo
@@ -261,8 +260,6 @@ es:
             * Incluir enlaces a otros documentos
             * Ver el historial de cambios
             * Ver como Markdown
-
-            Más información: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Proyecto Scrum
           status_explanation: Todas las tareas se ajustan al calendario. Las personas implicadas conocen sus tareas. El sistema está completamente configurado.
@@ -333,8 +330,7 @@ es:
                     7. *Active módulos adicionales*: &rightarrow; Vaya a [Configuración del proyecto &rightarrow; Módulos]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Aquí encontrará nuestras [Guías de usuario](https://www.openproject.org/docs/user-guide/).
-                    No dude en ponerse en contacto con nosotros si tiene alguna pregunta o necesita ayuda. Contacto: [support[at]openproject.com](mailto:support@openproject.com).
+                    No dude en ponerse en contacto con nosotros si tiene alguna pregunta o necesita ayuda.
               item_5:
                 options:
                   name: Paquetes de trabajo
@@ -516,13 +512,13 @@ es:
 
           Funciones base y casos de uso:
 
-          * [Gestión de Portfolios de Proyectos](https://www.openproject.org/es/funcionalidades-software-colaboracion/gestion-portfolio-proyecto/)
-          * [Planificación y Organización de Proyectos](https://www.openproject.org/es/funcionalidades-software-colaboracion/programacion-proyecto-planificacion/)
-          * [Gestión de Tareas y Seguimiento de Problemas](https://www.openproject.org/es/funcionalidades-software-colaboracion/gestion-tareas/)
-          * [Tableros Agile (Scrum y Kanban)](https://www.openproject.org/es/funcionalidades-software-colaboracion/gestion-proyectos-agile/)
-          * [Gestión de Requisitos y Planificación de Lanzamientos](https://www.openproject.org/es/funcionalidades-software-colaboracion/desarrollo-producto/)
-          * [Seguimiento de Tiempo y Costos, Presupuestos](https://www.openproject.org/es/funcionalidades-software-colaboracion/seguimiento-tiempo/)
-          * [Colaboración de Equipos y Documentación](https://www.openproject.org/es/funcionalidades-software-colaboracion/colaboracion-equipo/)
+          * Gestión de Portfolios de Proyectos
+          * Planificación y Organización de Proyectos
+          * Gestión de Tareas y Seguimiento de Problemas
+          * Tableros Agile (Scrum y Kanban)
+          * Gestión de Requisitos y Planificación de Lanzamientos
+          * Seguimiento de Tiempo y Costos, Presupuestos
+          * Colaboración de Equipos y Documentación
 
           Bienvenido al futuro de la gestión de proyectos.
 

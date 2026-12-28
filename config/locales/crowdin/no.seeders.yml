@@ -203,8 +203,7 @@
                     5. *Aktiver ytterligere moduler*: &rightarrow; Gå til [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/projects/settings/modules).
                     6. *Fullfør oppgavene i prosjektet: &rightarrow; Gå til [Arbeidspakker &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Her finner du våre brukerveiledninger](https://www.openproject.org/docs/user-guide/).
-                    Vennligst gi oss beskjed om du har spørsmål eller trenger støtte. Kontakt oss: [support[at]openproject.com](mailto:support@openproject.com).
+                    Vennligst gi oss beskjed om du har spørsmål eller trenger støtte.
               item_5:
                 options:
                   name: Arbeidspakker
@@ -261,8 +260,6 @@
             * Inkluder lenker til andre dokumenter
             * Se endringshistorien
             * Vis som Markdown
-
-            Mer informasjon: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Scrum prosjekt
           status_explanation: Alle oppgaver er i rute. Personene som er involvert kjenner sine oppgaver. Systemet er ferdig satt opp.
@@ -333,8 +330,7 @@
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: Arbeidspakker
@@ -515,12 +511,12 @@
 
           Kjernefunksjoner og bruk kasser:
 
-          * [Prosjektportefølje Administrasjon](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Prosjektplanlegging og Tidsstyring](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
+          * Prosjektportefølje Administrasjon
+          * Prosjektplanlegging og Tidsstyring
           * [Oppgavestyring og sporing av utfordringer](https://www.open.org/collaboration-software-features/task-management/)
-          * [Dynamiske tavler (Scrum og Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Håndtering av krav og Planlegging av utgivelser](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Tid og kostnadssporing, Budsjetter](https://www.openproject.org/collaboration-software-funksjoner/tidsporing/)
+          * Dynamiske tavler (Scrum og Kanban)
+          * Håndtering av krav og Planlegging av utgivelser
+          * Tid og kostnadssporing, Budsjetter
           * [Samarbeid i team og  Dokumentasjon](https://www.openproject.org/samarbeidsprogramvare -funksjoner/team-samarbeid
 
           Velkommen til fremtidig prosjektstyring.

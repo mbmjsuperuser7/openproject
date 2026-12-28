@@ -139,7 +139,6 @@ de:
                     6.  _Check out the tile view to get an overview of your BCF issues:_ → Go to [Work packages]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Agile Arbeitsweisen? Testen Sie unsere agile Boards:_ → Go to [Boards]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
-                    Hier finden Sie unsere [User Guides](https://www.openproject.org/docs/user-guide/).
                     Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:
@@ -194,7 +193,6 @@ de:
                     5.  _Weitere Module aktivieren:_ → Gehen Sie zu [Projekteinstellungen → Module]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6.  _Agile Arbeitsweise? Testen Sie unsere agilen Boards:_ → Gehen Sie zu [Boards]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Hier finden Sie unsere [User Guides](https://www.openproject.org/docs/user-guide/).
                     Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:
@@ -451,7 +449,6 @@ de:
                     8.  _Erhalten Sie eine Übersicht der offenen BCF-Fälle mit der Kartenansicht:_ → Gehen Sie zu [Arbeitspakete]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Agile Arbeitsweise? Testen Sie unsere agilen Boards:_ → Gehen Sie zu [Boards]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Hier finden Sie unsere [User Guides](https://www.openproject.org/docs/user-guide/).
                     Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:
@@ -741,7 +738,6 @@ de:
                     8.  _Erhalten Sie eine Übersicht der offenen BCF-Fälle mit der Kartenansicht:_ → Gehen Sie zu [Arbeitspakete]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Agile Arbeitsweise? Testen Sie unsere agilen Boards:_ → Gehen Sie zu [Boards]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Hier finden Sie unsere [User Guides](https://www.openproject.org/docs/user-guide/).
                     Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:

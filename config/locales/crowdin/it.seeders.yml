@@ -203,8 +203,7 @@ it:
                     5. *Attiva altri moduli*: &rightarrow; Vai in [Impostazioni del progetto &rightarrow; Moduli]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completa i tuoi incarichi nel progetto*: &rightarrow; Vai ai [Pacchetti di lavoro &rightarrow; Incarichi]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Qui troverai le nostre [Guide per l'Utente](https://www.openproject.org/docs/user-guide/).
-                    Sei pregato di contattarci se hai domande o necessiti di supporto. Contattaci a: [support[at]openproject.com](mailto:support@openproject.com).
+                    Sei pregato di contattarci se hai domande o necessiti di supporto.
               item_5:
                 options:
                   name: Macro-attività
@@ -261,8 +260,6 @@ it:
             * Includere link ad altri documenti
             * Visualizzare la cronologia delle modifiche
             * Visualizzare come Markdown
-
-            Maggiori informazioni: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Progetto Scrum
           status_explanation: Tutti gli incarichi sono in programma. Le persone coinvolte conoscono i propri compiti. Il sistema è completamente configurato.
@@ -333,8 +330,6 @@ it:
                     7. *Attiva altri moduli*: &rightarrow; vai a [Impostazioni del progetto &rightarrow; Moduli]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Qui trovi le nostre [Guide utente](https://www.openproject.org/docs/user-guide/).
-                    Contattaci se hai domande o hai bisogno di assistenza: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Macro-attività
@@ -516,13 +511,13 @@ it:
 
           Funzionalità principali e casi d'uso:
 
-          * [Gestione del portfolio di progetti](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Pianificazione e programmazione del progetto](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Gestione delle attività e monitoraggio dei problemi](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Bacheche Agile (Scrum e Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Gestione dei requisiti e pianificazione del rilascio](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Monitoraggio di tempi e costi, budget](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Collaborazione e documentazione del team](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Gestione del portfolio di progetti
+          * Pianificazione e programmazione del progetto
+          * Gestione delle attività e monitoraggio dei problemi
+          * Bacheche Agile (Scrum e Kanban)
+          * Gestione dei requisiti e pianificazione del rilascio
+          * Monitoraggio di tempi e costi, budget
+          * Collaborazione e documentazione del team
 
           Benvenuti nel futuro della gestione dei progetti.
 

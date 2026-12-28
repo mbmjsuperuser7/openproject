@@ -203,8 +203,6 @@ sv:
                     5. *Aktivera fler moduler*: &rightarrow; Gå till [Projektinställningar &rightarrow; Moduler]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Slutför dina uppgifter i projektet*: &rightarrow; Gå till [Arbetspaket &rightarrow; Uppgifter]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Här hittar du våra [användarguider](https://www.openproject.org/docs/user-guide/).
-                    Kontakta oss om du har frågor eller behöver support: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Arbetspaket
@@ -261,8 +259,6 @@ sv:
             * Lägga till länkar till andra dokument
             * Visa ändringshistoriken
             * Visa som Markdown
-
-            Mer information: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Scrum-projekt
           status_explanation: Alla arbetsuppgifter följer tidsplanen. De inblandade känner till sina uppgifter. Systemet är helt klart.
@@ -333,8 +329,7 @@ sv:
                     7. *Aktivera fler moduler*: &rightarrow; Gå till [Projektinställningar &rightarrow; Moduler]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Här hittar du våra [användarguider](https://www.openproject.org/docs/user-guide/).
-                    Hör av dig om du har frågor eller behöver hjälp. Kontakta oss: [support[at]openproject.com](mailto:support@openproject.com).
+                    Hör av dig om du har frågor eller behöver hjälp.
               item_5:
                 options:
                   name: Arbetspaket
@@ -514,13 +509,13 @@ sv:
 
           Centrala funktioner och användningsområden:
 
-          * [Projektportföljhantering](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Projektplanering och schemaläggning](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Uppgiftshantering och ärendeuppföljning](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Agila tavlor (Scrum och Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Kravhantering och versionsplanering](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Tids- och kostnadsuppföljning, budgetar](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Teamsamarbete och dokumentation](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Projektportföljhantering
+          * Projektplanering och schemaläggning
+          * Uppgiftshantering och ärendeuppföljning
+          * Agila tavlor (Scrum och Kanban)
+          * Kravhantering och versionsplanering
+          * Tids- och kostnadsuppföljning, budgetar
+          * Teamsamarbete och dokumentation
 
           Välkommen till framtidens projektledning.
 

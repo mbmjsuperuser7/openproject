@@ -203,8 +203,7 @@ hy:
                     5. *Ակտիվացրեք լրացուցիչ մոդուլներ*՝ &rightarrow; անցեք [Նախագծի կարգավորումներ &rightarrow; Մոդուլներ]({{opSetting:base_url}}/projects/demo-project/settings/modules)։
                     6. *Ավարտեք Ձեր առաջադրանքները նախագծում*՝ &rightarrow; անցեք [Աշխատանքային փաթեթներ &rightarrow; Առաջադրանքներ]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks)։
 
-                    Այստեղ կգտնեք մեր [Օգտատերի ուղեցույցները](https://www.openproject.org/docs/user-guide/)։
-                    Խնդրում ենք տեղեկացնել մեզ, եթե հարցեր ունեք կամ աջակցության կարիք։ Կապվեք մեզ հետ՝ [support[at]openproject.com](mailto:support@openproject.com)։
+                    Այստեղ կգտնեք մեր Օգտատերի ուղեցույցները։։
               item_5:
                 options:
                   name: Աշխատանքային փաթեթներ
@@ -262,7 +261,7 @@ hy:
             * Դիտել փոփոխությունների պատմությունը
             * Դիտել որպես Markdown
 
-            Լրացուցիչ տեղեկություններ՝ [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
+            Լրացուցիչ տեղեկություններ՝ https://www.openproject.org/docs/user-guide/wiki/
         scrum-project:
           name: Scrum նախագիծ
           status_explanation: Բոլոր առաջադրանքները ընթանում են ըստ ժամանակացույցի։ Ներգրավված անձինք գիտեն իրենց առաջադրանքները։ Համակարգը լիովին կարգավորված է։
@@ -333,8 +332,7 @@ hy:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: Աշխատանքային փաթեթներ
@@ -516,13 +514,13 @@ hy:
 
           Հիմնական հնարավորությունները և կիրառման դեպքերը՝
 
-          * [Նախագծերի պորտֆոլիոյի կառավարում](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Նախագծերի պլանավորում և ժամանակացույցի կազմում](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Առաջադրանքների կառավարում և խնդիրների հետագծում](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Ճկուն տախտակներ (Scrum և Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Պահանջների կառավարում և թողարկումների պլանավորում](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Ժամանակի և ծախսերի հետագծում, բյուջեներ](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Թիմային համագործակցություն և փաստագրում](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Նախագծերի պորտֆոլիոյի կառավարում
+          * Նախագծերի պլանավորում և ժամանակացույցի կազմում
+          * Առաջադրանքների կառավարում և խնդիրների հետագծում
+          * Ճկուն տախտակներ (Scrum և Kanban)
+          * Պահանջների կառավարում և թողարկումների պլանավորում
+          * Ժամանակի և ծախսերի հետագծում, բյուջեներ
+          * Թիմային համագործակցություն և փաստագրում
 
           Բարի գալուստ նախագծերի կառավարման ապագա։
 

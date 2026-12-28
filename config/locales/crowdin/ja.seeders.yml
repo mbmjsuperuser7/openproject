@@ -203,8 +203,7 @@ ja:
                     5.*さらにモジュールをアクティブにする： &rightarrow; プロジェクト設定 &rightarrow; モジュール]({{opSetting:base_url}}/projects/demo-project/settings/modules)に移動します。
                     6.*プロジェクトのタスクを完了する： &rightarrow; ワークパッケージ &rightarrow; タスク]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks) に移動します。
 
-                    こちらには[ユーザーガイド](https://www.openproject.org/docs/user-guide/)があります。
-                    ご質問やサポートが必要な場合は、ご連絡ください。ご連絡ください：[support[at]openproject.com](mailto:support@openproject.com)。
+                    こちらにはユーザーガイドがあります。。
               item_5:
                 options:
                   name: ワークパッケージ
@@ -262,7 +261,7 @@ ja:
             * 変更履歴を表示
             * Markdownとして表示
 
-            詳細情報：[https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
+            詳細情報：https://www.openproject.org/docs/user-guide/wiki/
         scrum-project:
           name: スクラムプロジェクト
           status_explanation: すべてのタスクがスケジュール通りに進んでいる。関係者は自分のタスクを把握している。システムは完全にセットアップされている。
@@ -333,8 +332,7 @@ ja:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: ワークパッケージ
@@ -517,12 +515,12 @@ ja:
           コア機能とユースケース
 
           * プロジェクトポートフォリオ管理](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [プロジェクト計画とスケジューリング](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [タスク管理と課題追跡](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [アジャイルボード（スクラムとカンバン）](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [要件管理とリリース計画](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [時間とコスト追跡、予算](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [チームコラボレーションと文書化](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * プロジェクト計画とスケジューリング
+          * タスク管理と課題追跡
+          * アジャイルボード（スクラムとカンバン）
+          * 要件管理とリリース計画
+          * 時間とコスト追跡、予算
+          * チームコラボレーションと文書化
 
           プロジェクト管理の未来へようこそ。
 

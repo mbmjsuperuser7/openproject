@@ -1149,7 +1149,7 @@ module Settings
       },
       # Display update / security badge, enabled by default
       security_badge_displayed: {
-        default: true
+        default: false
       },
       security_badge_url: {
         description: "URL of the update check badge",

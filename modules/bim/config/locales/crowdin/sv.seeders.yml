@@ -137,8 +137,7 @@ sv:
                     6.  _Check out the tile view to get an overview of your BCF issues:_ → Gå till [Work packages]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Agilt arbetssätt? Kolla in våra helt nya tavlor:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
-                    Här hittar du våra [Användarguider](https://www.openproject.org/docs/user-guide/).
-                    Hör gärna av dig om du har några frågor eller behöver support. Kontakta oss gärna: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Hör gärna av dig om du har några frågor eller behöver support.
               item_4:
                 options:
                   name: Medlemmar
@@ -192,8 +191,7 @@ sv:
                     5.  _Aktivera ytterligare moduler:_ → Gå till [Projektinställningar → Moduler]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6.  _Arbetar du agilt? Skapa en ny tavla:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Här hittar du våra [Användarhandböcker](https://www.openproject.org/docs/user-guide/).
-                    Hör gärna av dig om du har några frågor eller behöver support. Kontakta oss gärna: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Hör gärna av dig om du har några frågor eller behöver support.
               item_4:
                 options:
                   name: Medlemmar
@@ -449,8 +447,6 @@ sv:
                     8.  _Se kortvyn för att få en översikt över dina BCF-ärenden:_ → Gå till [Arbetspaket]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Arbetar du agilt? Skapa en ny tavla:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
-                    Här hittar du våra [användarguider](https://www.openproject.org/docs/user-guide/).
-                    Kontakta oss om du har frågor eller behöver support: [support\[at\]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:
                   name: Medlemmar
@@ -724,8 +720,6 @@ sv:
                     7.  _Aktivera fler moduler:_ → Gå till [Projektinställningar → Moduler]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)
                     8.  _Gillar du agila arbetssätt? Skapa en tavla:_ → Gå till [Tavlor]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
 
-                    Här hittar du våra [användarguider](https://www.openproject.org/docs/user-guide/).
-                    Kontakta oss om du har frågor eller behöver support: [support\[at\]openproject.com](mailto:support@openproject.com).
               item_4:
                 options:
                   name: Medlemmar

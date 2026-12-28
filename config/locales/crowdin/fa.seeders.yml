@@ -203,8 +203,6 @@ fa:
                     5. *ماژول‌های بیشتری فعال کنید*: &rightarrow; به [تنظیمات پروژه &rightarrow; ماژول‌ها]({{opSetting:base_url}}/projects/demo-project/settings/modules) بروید.
                     6. *وظایف پروژه را تکمیل کنید*: &rightarrow; به [بسته‌های کاری &rightarrow; وظایف]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks) بروید.
 
-                    [راهنماهای کاربر](https://www.openproject.org/docs/user-guide/) را اینجا می‌توانید پیدا کنید.
-                    اگر سؤال دارید یا به پشتیبانی نیاز دارید، با ما تماس بگیرید: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: بسته‌های کاری
@@ -261,8 +259,6 @@ fa:
             * پیوند به اسناد دیگر اضافه کنید
             * تاریخچهٔ تغییرات را مشاهده کنید
             * محتوا را به‌شکل Markdown مشاهده کنید
-
-            اطلاعات بیشتر: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: پروژهٔ اسکرام
           status_explanation: همهٔ وظایف طبق برنامه پیش می‌روند. افراد درگیر، وظایف خود را می‌دانند و سامانه به‌طور کامل راه‌اندازی شده است.
@@ -333,8 +329,6 @@ fa:
                     7. *ماژول‌های بیشتری را فعال کنید*: &rightarrow; به [تنظیمات پروژه &rightarrow; ماژول‌ها]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules) بروید.
 
 
-                    در اینجا [راهنماهای کاربری](https://www.openproject.org/docs/user-guide/) ما را پیدا می‌کنید.
-                    اگر پرسشی دارید یا به پشتیبانی نیاز دارید، لطفاً با ما در تماس باشید: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: بسته‌های کاری
@@ -516,13 +510,13 @@ fa:
 
           قابلیت‌ها و کاربردهای اصلی:
 
-          * [مدیریت سبد پروژه](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [برنامه‌ریزی و زمان‌بندی پروژه](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [مدیریت وظایف و پیگیری Issue](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [بردهای Agile (Scrum و Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [مدیریت نیازمندی‌ها و برنامه‌ریزی انتشار](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [ثبت زمان و هزینه، بودجه‌ها](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [همکاری تیمی و مستندسازی](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * مدیریت سبد پروژه
+          * برنامه‌ریزی و زمان‌بندی پروژه
+          * مدیریت وظایف و پیگیری Issue
+          * بردهای Agile (Scrum و Kanban)
+          * مدیریت نیازمندی‌ها و برنامه‌ریزی انتشار
+          * ثبت زمان و هزینه، بودجه‌ها
+          * همکاری تیمی و مستندسازی
 
           به آیندهٔ مدیریت پروژه خوش آمدید.
 

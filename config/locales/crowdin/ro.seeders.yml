@@ -203,7 +203,6 @@ ro:
                     5. *Activați modulele suplimentare*: &rightarrow; Mergeți la [Setările proiectului &rightarrow; module]({{opSetting:base_url}}/proiect/demo-proiect/setări/module).
                     6. *Finalizează sarcinile în proiect*: &rightarrow; Mergeți la [Pachete de lucru &rightarrow; Sarcini]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Aici găsiți [Ghidurile de utilizatori](https://www.openproject.org/docs/user-guide/).
                     Vă rugăm să ne informați dacă aveți întrebări sau aveți nevoie de sprijin. Contactaţi-ne: [suport[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
@@ -261,8 +260,6 @@ ro:
             * Includeți linkuri către alte documente
             * Vizualizați istoricul modificărilor
             * Vizualizați ca Markdown
-
-            Mai multe informații: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Scrum project
           status_explanation: All tasks are on schedule. The people involved know their tasks. The system is completely set up.
@@ -333,8 +330,7 @@ ro:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: Pachete de lucru
@@ -516,13 +512,13 @@ ro:
 
           Funcționalități principale și cazuri de utilizare:
 
-          * [Gestionarea portofoliului de proiecte](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Planificarea și programarea proiectelor](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Gestionarea sarcinilor și urmărirea problemelor](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Tablouri agile (Scrum și Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Gestionarea cerințelor și planificarea lansărilor](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Urmărirea timpului și a costurilor, bugete](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Colaborarea în echipă și documentația](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Gestionarea portofoliului de proiecte
+          * Planificarea și programarea proiectelor
+          * Gestionarea sarcinilor și urmărirea problemelor
+          * Tablouri agile (Scrum și Kanban)
+          * Gestionarea cerințelor și planificarea lansărilor
+          * Urmărirea timpului și a costurilor, bugete
+          * Colaborarea în echipă și documentația
 
           Bine ați venit în viitorul managementului de proiect.
 

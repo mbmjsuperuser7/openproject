@@ -203,8 +203,6 @@ fr:
                     5. *Activez d'autres modules* : &rightarrow; Accédez à [Paramètres du projet &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Complétez vos tâches dans le projet* : &rightarrow; Accédez à [Lots de travaux &rightarrow; Tâches]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Vous trouverez ici nos [Guides de l'utilisateur](https://www.openproject.org/docs/user-guide/).
-                    Si vous avez des questions ou si avez besoin d'aide, n'hésitez pas à nous contacter : [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Lots de travaux
@@ -261,8 +259,6 @@ fr:
             * Inclure des liens vers d'autres documents
             * Afficher l'historique des modifications
             * Afficher en tant que Markdown
-
-            Plus d'informations : [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Projet Scrum
           status_explanation: Toutes les tâches sont en cours. Les personnes concernées connaissent leurs tâches. Le système est entièrement configuré.
@@ -333,8 +329,6 @@ fr:
                     7. *Activez d'autres modules* : &rightarrow; accédez à [Paramètres du projet &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Vous trouverez ici nos [guides utilisateur](https://www.openproject.org/docs/user-guide/).
-                    Si vous avez des questions ou avez besoin d'aide, contactez-nous : [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Lots de travaux
@@ -515,13 +509,13 @@ fr:
 
           Fonctionnalités principales et cas d'utilisation :
 
-          * [Gestion de portefeuille de projets](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/gestion-portefeuille-projets/)
-          * [Planification et organisation de projets](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/planification-ordonnancement-projet/)
-          * [Gestion des tâches et suivi des problèmes](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/gestion-des-taches/)
-          * [Tableaux agiles (Scrum et Kanban)](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/gestion-projet-agile/)
-          * [Gestion des exigences et planification des versions](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/developpement-de-produits/)
-          * [Suivi du temps et des coûts, budgets](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/suivi-du-temps/)
-          * [Collaboration d'équipe et documentation](https://www.openproject.org/fr/fonctionnalites-collaboration-logiciel/collaboration-equipe/)
+          * Gestion de portefeuille de projets
+          * Planification et organisation de projets
+          * Gestion des tâches et suivi des problèmes
+          * Tableaux agiles (Scrum et Kanban)
+          * Gestion des exigences et planification des versions
+          * Suivi du temps et des coûts, budgets
+          * Collaboration d'équipe et documentation
 
           Bienvenue dans l'avenir de la gestion de projet.
 

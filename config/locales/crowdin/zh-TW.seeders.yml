@@ -203,8 +203,7 @@ zh-TW:
                     5. *啟用更多模組*：&rightarrow; 前往[專案設定 &rightarrow; 模組]({{opSetting:base_url}}/projects/demo-project/settings/modules)。
                     6. *完成專案中的任務*：&rightarrow; 前往[任務 &rightarrow; 任務]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks)。
 
-                    您可以在此找到我們的[使用手冊](https://www.openproject.org/docs/user-guide/)。
-                    如有任何問題或需要支援，請與我們聯絡：[support[at]openproject.com](mailto:support@openproject.com)。
+                    您可以在此找到我們的使用手冊。。
               item_5:
                 options:
                   name: 任務
@@ -340,8 +339,7 @@ zh-TW:
                     7. *啟用更多模組*：&rightarrow; 前往[專案設定 &rightarrow; 模組]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules)。
 
 
-                    您可以在此找到我們的[使用手冊](https://www.openproject.org/docs/user-guide/)。
-                    如有任何問題或需要支援，請與我們聯絡：[support[at]openproject.com](mailto:support@openproject.com)。
+                    您可以在此找到我們的使用手冊。。
               item_5:
                 options:
                   name: 任務
@@ -523,13 +521,13 @@ zh-TW:
 
           核心功能與使用情境：
 
-          * [專案組合管理](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [專案規劃與排程](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [任務管理與問題追蹤](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [敏捷看板（Scrum 與 Kanban）](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [需求管理與發布規劃](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [時間與成本追蹤、預算](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [團隊協作與文件](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * 專案組合管理
+          * 專案規劃與排程
+          * 任務管理與問題追蹤
+          * 敏捷看板（Scrum 與 Kanban）
+          * 需求管理與發布規劃
+          * 時間與成本追蹤、預算
+          * 團隊協作與文件
 
           歡迎來到專案管理的未來。
 

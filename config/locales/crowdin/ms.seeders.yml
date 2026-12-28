@@ -189,7 +189,6 @@ ms:
               item_1:
                 options:
                   name: Permulaan
-                  text: "Kami gembira anda menyertai kami! Kami cadangkan beberapa perkara sebagai permulaan di PrvisProjects.\n\nTemui fitur paling penting dengan [Lawatan Berpandu ({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true) kami. \n\n_Cuba ikuti langkah-langkah berikut:_\n\n1. *Jemput ahli baru ke projek anda*: &rightarrow; Pergi ke [Ahli]({{opSetting:base_url}}/projects/demo-project/members) dalam navigasi projek.\n2. *Lihat kerja dalam projek anda*: &rightarrow; Pergi ke [Pakej kerja]({{opSetting:base_url}}/projects/demo-project/work_packages) dalam navigasi projek.\n3. *Cipta satu pakej kerja baharu*: &rightarrow; Pergi ke [Pakej kerja &rightarrow; Cipta]({{opSetting:base_url}}/projects/demo-project/work_packages/new).\n4. *Cipta dan kemas kini pelan projek*: &rightarrow; Pergi ke [Pelan projek]({{opSetting:base_url}}/projects/demo-project/work_packages?query_id=##query.id:demo_project__query__project_plan) dalam navigasi projek.\n5. *Aktifkan modul selanjutanya*: &rightarrow; Pergi ke [Tetapan projek &rightarrow; Modul]({{opSetting:base_url}}/projects/demo-project/settings/modules).\n6. *Lengkapkan tugasan anda dalam projek*: &rightarrow; Pergi ke [Pakej kerja &rightarrow; Tugasan]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).\n\nDi sini anda akan menemui [Panduan Pengguna] (https://www.openproject.org/docs/user-guide/) kami.\nSila beritahu kami jika anda mempunyai sebarang soalan atau memerlukan bantuan. Hubungi kami: [support[at]openproject.com](mel ke:support@openproject.com).\n"
               item_5:
                 options:
                   name: Pakej pekerjaan
@@ -246,8 +245,6 @@ ms:
             *Sertakan pautan ke dokumen-dokumen lain
             *Lihat sejarah perubahan
             *Lihat sebagai Markdown
-
-            Maklumat lanjut: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Projek Scrum
           status_explanation: Semua tugasan mengikut jadual. Orang yang terlibat tahu akan tugasan mereka. Sistem ini telah siap sepenuhnya.
@@ -318,8 +315,7 @@ ms:
                     7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                    Please let us know if you have any questions or need support.
               item_5:
                 options:
                   name: Pakej pekerjaan
@@ -501,13 +497,13 @@ ms:
 
           Fitur-fitur teras dan kes penggunaan:
 
-          * [Pengurusan Portfolio Projek](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Perancangan dan Penjadualan Projek](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Pengurusan Tugasan dan Penjejakan Isu](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Board Agile (Scrum dan Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Pengurusan Keperluan dan Perancangan Pelepasan](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Penjejakan Masa dan Kos, Anggaran](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Kolaborasi Pasukan dan Dokumentasi](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Pengurusan Portfolio Projek
+          * Perancangan dan Penjadualan Projek
+          * Pengurusan Tugasan dan Penjejakan Isu
+          * Board Agile (Scrum dan Kanban)
+          * Pengurusan Keperluan dan Perancangan Pelepasan
+          * Penjejakan Masa dan Kos, Anggaran
+          * Kolaborasi Pasukan dan Dokumentasi
 
           Selamat datang ke masa hadapan pengurusan projek.
 

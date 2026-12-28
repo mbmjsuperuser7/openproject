@@ -203,8 +203,6 @@ uk:
                     5. *Активуйте додаткові модулі*: &rightarrow; виберіть [Налаштування проєкту &rightarrow; Модулі]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Завершіть завдання в проєкті*: &rightarrow; виберіть [Пакети робіт &rightarrow; Завдання]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Тут ви знайдете наші [Посібники користувача](https://www.openproject.org/docs/user-guide/).
-                    Якщо маєте запитання або потребуєте допомоги, зв’яжіться з нами: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Пакети робіт
@@ -261,8 +259,6 @@ uk:
             * Включати посилання на інші документи
             * Переглядати історію змін
             * Переглядати контент у режимі розмітки
-
-            Докладна інформація: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Проект Scrum
           status_explanation: Усі завдання заплановано. Виконавців повідомлено про їхні завдання. Систему повністю налаштовано.
@@ -332,7 +328,6 @@ uk:
                     6. *Створіть і оновіть план проєкту*: &rightarrow; виберіть [План проєкту](##query:scrum_project__query__project_plan) на панелі навігації проєктом.
                     7. *Активуйте додаткові модулі*: &rightarrow; виберіть [Налаштування проєкту &rightarrow; Модулі]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
-                    Тут ви знайдете наші [Посібники користувача](https://www.openproject.org/docs/user-guide/). Якщо маєте запитання або потребуєте допомоги, зв’яжіться з нами: [support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
                   name: Пакети робіт
@@ -469,13 +464,13 @@ uk:
 
           Ключові функції і застосування:
 
-          * [Керування портфоліо проєктів](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Планування проєктів і їх виконання](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Керування завданнями й відстеження помилок](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Дошки Agile (Scrum і Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Керування вимогами й планування випуску](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Відстеження часу й витрат, бюджети](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Співпраця в командах і документація](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Керування портфоліо проєктів
+          * Планування проєктів і їх виконання
+          * Керування завданнями й відстеження помилок
+          * Дошки Agile (Scrum і Kanban)
+          * Керування вимогами й планування випуску
+          * Відстеження часу й витрат, бюджети
+          * Співпраця в командах і документація
 
           Представляємо новий рівень керування проєктами.
 

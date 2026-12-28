@@ -137,8 +137,7 @@ da:
                     6.  _Se flisevisningen for at få overblik over dine BCF-sager:_ → Gå til [Arbejdspakker]({{opSetting:base_url}}/projects/demo-construction-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     7.  _Arbejder du agilt? Prøv vores nye tavler:_ → Gå til [Tavler]({{opSetting:base_url}}/projects/demo-construction-project/boards)
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_4:
                 options:
                   name: Medlemmer
@@ -192,8 +191,7 @@ da:
                     5.  _Aktivér flere moduler:_ → Gå til [Projektindstillinger → Moduler]({{opSetting:base_url}}/projects/demo-planning-constructing-project/settings/modules).
                     6.  _Arbejder du agilt? Opret en ny tavle:_ → Gå til [Tavler]({{opSetting:base_url}}/projects/demo-planning-constructing-project/boards)
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_4:
                 options:
                   name: Medlemmer
@@ -449,8 +447,7 @@ da:
                     8.  _Se flisevisningen for at få overblik over dine BCF-sager:_ → Gå til [Arbejdspakker]({{opSetting:base_url}}/projects/demo-bim-project/work_packages?query_props=%7B%22c%22%3A%5B%22type%22%2C%22id%22%2C%22subject%22%2C%22status%22%2C%22assignee%22%2C%22priority%22%5D%2C%22hl%22%3A%22priority%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22id%3Aasc%22%2C%22f%22%3A%5B%5D%2C%22pa%22%3A1%2C%22pp%22%3A100%2C%22dr%22%3A%22card%22%7D)
                     9.  _Arbejder du agilt? Opret en ny tavle:_ → Gå til [Tavler]({{opSetting:base_url}}/projects/demo-bim-project/boards)
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_4:
                 options:
                   name: Medlemmer
@@ -724,8 +721,7 @@ da:
                     7.  _Aktivér flere moduler:_ → Gå til [Projektindstillinger → Moduler.]({{opSetting:base_url}}/projects/demo-bcf-management-project/settings/modules)
                     8.  _Er du glad for den agile tilgang? Opret en tavle:_ → Gå til [Tavler]({{opSetting:base_url}}/projects/demo-bcf-management-project/boards).
 
-                    Her finder du vores [brugervejledninger](https://www.openproject.org/docs/user-guide/).
-                    Sig til, hvis du har spørgsmål eller brug for hjælp. Kontakt os: [support\[at\]openproject.com](mailto:support@openproject.com).
+                    Sig til, hvis du har spørgsmål eller brug for hjælp.
               item_4:
                 options:
                   name: Medlemmer

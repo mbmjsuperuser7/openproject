@@ -203,8 +203,7 @@ ru:
                     5. *Активировать дополнительные модули*: &rightarrow; Перейдите к [настройкам проекта &rightarrow; Модулей]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Завершите ваши задачи в проекте*: &rightarrow; Перейдите в [Пакеты работ &rightarrow; Задачи]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Здесь вы найдете наши [руководства пользователя](https://www.openproject.org/docs/user-guide/).
-                    Пожалуйста, сообщите нам, если у вас есть какие-либо вопросы или нужна поддержка. Свяжитесь с нами: [support[at]openproject.com](mailto:support@openproject.com).
+                    Пожалуйста, сообщите нам, если у вас есть какие-либо вопросы или нужна поддержка.
               item_5:
                 options:
                   name: Пакеты работ
@@ -261,8 +260,6 @@ ru:
             * Включать ссылки на другие документы
             * Просмотр истории изменений
             * Просмотр в формате Markdown
-
-            Дополнительная информация: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Scrum-проект
           status_explanation: Все задачи выполнены по расписанию. Участвующие в них люди знают свои задачи. Система полностью настроена.
@@ -332,8 +329,7 @@ ru:
                     6. *Создайте и обновите план проекта*: &rightarrow; Перейдите в [План проекта](##query:scrum_project__query__project_plan) в навигации проекта.
                     7. *Активируйте дополнительные модули*: &rightarrow; Перейдите в [Параметры проекта → Модули]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
-                    Здесь вы найдёте наши [Руководства пользователя](https://www.openproject.org/docs/user-guide/).
-                    Дайте нам знать, если у вас есть вопросы или вам нужна поддержка. Свяжитесь с нами: [support[at]openproject.com](mailto:support@openproject.com).
+                    Дайте нам знать, если у вас есть вопросы или вам нужна поддержка.
               item_5:
                 options:
                   name: Пакеты работ
@@ -515,13 +511,13 @@ ru:
 
           Основные возможности и примеры использования:
 
-          * [Управление портфолио проекта](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Планирование и планирование проектов](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Отслеживание задач и задач](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Платы Agile (Scrum and Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Управление требованиями и Планирование релизов](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Отслеживание времени и затрат, бюджеты](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Team Collaboration and Documentation](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Управление портфолио проекта
+          * Планирование и планирование проектов
+          * Отслеживание задач и задач
+          * Платы Agile (Scrum and Kanban)
+          * Управление требованиями и Планирование релизов
+          * Отслеживание времени и затрат, бюджеты
+          * Team Collaboration and Documentation
 
           Добро пожаловать в будущее управления проектом.
 

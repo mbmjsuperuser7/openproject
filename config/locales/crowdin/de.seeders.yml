@@ -203,7 +203,6 @@ de:
                     5. *Weitere Module aktivieren*: &rightarrow; Gehen Sie zu [Projekteinstellungen &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Aufgaben im Projekt erledigen*: &rightarrow; Gehe zu [Arbeitspakete &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Hier finden Sie unsere [User Guides](https://www.openproject.org/docs/user-guide/).
                     Bitte kontaktieren Sie uns gerne bei offenen Fragen haben wenn Sie Unterstützung benötigen: [Support[at]openproject.com](mailto:support@openproject.com).
               item_5:
                 options:
@@ -261,8 +260,6 @@ de:
             * Links zu anderen Dokumenten einbinden
             * Änderungshistorie anzeigen
             * Als Markdown anzeigen
-
-            Weitere Informationen: [https://www.openproject.org/de/docs/nutzungshandbuch/wiki/](https://www.openproject.org/de/docs/nutzungshandbuch/wiki/)
         scrum-project:
           name: Scrum-Projekt
           status_explanation: Alle Aufgaben sind im Zeitplan. Die Beteiligten kennen ihre Aufgaben. Das System ist komplett eingerichtet.
@@ -332,8 +329,8 @@ de:
                     6. *Erstellen und aktualisieren Sie einen Projektplan*: &rightarrow; Gehen Sie zu [Projektplan](##query:scrum_project__query__project_plan) in der Projektnavigation.
                     7. *Aktivieren Sie zusätzliche Module*: &rightarrow; Wechseln Sie zu [Projektkonfiguration &rightarrow; Module]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
-                    Zusätzlich finden Sie hier unser [Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/).
-                    Lassen Sie uns gerne wissen, wenn Sie Fragen haben oder Unterstützung benötigen. Kontaktieren Sie uns: [support[at]openproject.com](mailto:support@openproject.com).
+                    Zusätzlich finden Sie hier unser Nutzungshandbuch.
+                    Lassen Sie uns gerne wissen, wenn Sie Fragen haben oder Unterstützung benötigen.
               item_5:
                 options:
                   name: Arbeitspakete
@@ -515,13 +512,13 @@ de:
 
           Kernfunktionen und Anwendungsfälle:
 
-          * [Projektportfolio Management](https://www.openproject.org/de/projektmanagement-funktionen/projektportfolio-management/)
-          * [Projektplanung](https://www.openproject.org/de/projektmanagement-funktionen/projektplanung/)
-          * [Aufgaben-Management und Problemverfolgung](https://www.openproject.org/de/projektmanagement-funktionen/aufgabenverwaltung/)
-          * [Agile Boards (Scrum und Kanban)](https://www.openproject.org/de/projektmanagement-funktionen/agiles-projektmanagement/)
-          * [Anforderungs-Management und Release-Planung](https://www.openproject.org/de/projektmanagement-funktionen/produktentwicklung/)
-          * [Zeit- und Kostenerfassung, Budgets](https://www.openproject.org/de/projektmanagement-funktionen/zeiterfassung/)
-          * [Team-Zusammenarbeit und Dokumentation](https://www.openproject.org/de/projektmanagement-funktionen/team-kollaboration/)
+          * Projektportfolio Management
+          * Projektplanung
+          * Aufgaben-Management und Problemverfolgung
+          * Agile Boards (Scrum und Kanban)
+          * Anforderungs-Management und Release-Planung
+          * Zeit- und Kostenerfassung, Budgets
+          * Team-Zusammenarbeit und Dokumentation
 
           Willkommen in der Zukunft des Projektmanagements.
 

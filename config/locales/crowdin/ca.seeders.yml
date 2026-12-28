@@ -203,8 +203,7 @@ ca:
                     5. *Activa altres mòduls*:  &rightarrow; Ves a [Configuració del projecte &rightarrow; Mòduls]({{opSetting:base_url}}/projects/demo-project/settings/modules).
                     6. *Completa les teves tasques en el teu projecte*: &rightarrow; Ves a [Paquets de treball &rightarrow; Tasques]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
 
-                    Aquí pots trobar les nostres [Guies d'usuari](https://www.openproject.org/docs/user-guide/).
-                    En cas de qualsevol dubte o requerir suport posa't en contacte amb nosaltres. Contacta amb nosaltres via: [support[at]openproject.com](mailto:support@openproject.com).
+                    En cas de qualsevol dubte o requerir suport posa't en contacte amb nosaltres.
               item_5:
                 options:
                   name: Paquets de treball
@@ -261,8 +260,6 @@ ca:
             * Incloure enllaços a altres documents
             * Veure l'historial de canvis
             * Veure-la com a Markdown
-
-            Més informació: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
         scrum-project:
           name: Projecte Scrum
           status_explanation: Totes les tasques estan planificades. Les persones involucrades saben les seves tasques. El sistema s'ha configurat per complet.
@@ -333,8 +330,7 @@ ca:
                     7. *Activeu més mòduls*: &rightarrow; Aneu a [Configuració del projecte &rightarrow; Mòduls]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
 
 
-                    Aquí trobareu les nostres [guies d'usuari](https://www.openproject.org/docs/user-guide/).
-                    Si teniu cap pregunta o necessiteu ajuda, feu-nos-ho saber. Contacteu-nos: [support[at]openproject.com](mailto:support@openproject.com).
+                    Si teniu cap pregunta o necessiteu ajuda, feu-nos-ho saber.
               item_5:
                 options:
                   name: Paquets de treball
@@ -514,13 +510,13 @@ ca:
 
           Funcionalitats principals i casos d'ús:
 
-          * [Gestió de carteres de projectes](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Planificació i programació de projectes](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Gestió de tasques i seguiment d'incidències](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Taulers àgils (Scrum i Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Gestió de requisits i planificació de llançaments](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Seguiment de temps i costs, pressupostos](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Col·laboració en equip i documentació](https://www.openproject.org/collaboration-software-features/team-collaboration/)
+          * Gestió de carteres de projectes
+          * Planificació i programació de projectes
+          * Gestió de tasques i seguiment d'incidències
+          * Taulers àgils (Scrum i Kanban)
+          * Gestió de requisits i planificació de llançaments
+          * Seguiment de temps i costs, pressupostos
+          * Col·laboració en equip i documentació
 
           Us donem la benvinguda al futur de la gestió de projectes.
 
