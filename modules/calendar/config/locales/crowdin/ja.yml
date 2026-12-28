@@ -8,5 +8,5 @@ ja:
   permission_view_calendar: カレンダーを表示
   plugin_openproject_calendar:
     description: カレンダー ビューを提供します。
-    name: OpenProject カレンダー
+    name: PrvisProjects カレンダー
   project_module_calendar_view: カレンダー

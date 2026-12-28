@@ -11,7 +11,7 @@ hy:
   permission_view_team_planner: Դիտել թիմային պլանավորիչը
   plugin_openproject_team_planner:
     description: Ապահովում է թիմային պլանավորչի տեսքեր։
-    name: OpenProject-ի թիմային պլանավորիչ
+    name: PrvisProjects-ի թիմային պլանավորիչ
   project_module_team_planner_view: Թիմային պլանավորիչներ
   team_planner:
     label_assignees: Պատասխանատուներ

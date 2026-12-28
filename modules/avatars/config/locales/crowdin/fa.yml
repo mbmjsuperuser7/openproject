@@ -43,7 +43,7 @@ fa:
   label_current_avatar: آواتار فعلی
   message_avatar_uploaded: آواتار مورد نظر با موفقيت تغيير كرد
   plugin_openproject_avatars:
-    description: این پلاگین به کاربران OpenProject اجازه می‌دهد تا تصویری را بارگذاری کنند که به عنوان یک آواتار یا از تصاویر ثبت‌شده از Gravatar استفاده شود.
+    description: این پلاگین به کاربران PrvisProjects اجازه می‌دهد تا تصویری را بارگذاری کنند که به عنوان یک آواتار یا از تصاویر ثبت‌شده از Gravatar استفاده شود.
     name: آواتارها
   unable_to_delete_avatar: حذف آواتار امکان‌پذیر نیست.
   wrong_file_format: 'چارچوب‌های jpg ، png ، gif رواست 

@@ -43,7 +43,7 @@ si:
   label_current_avatar: වත්මන් අවතාරය
   message_avatar_uploaded: අවතාර් සාර්ථකව වෙනස් විය.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: අවතාර්
   unable_to_delete_avatar: අවතාර් මකා දැමිය නොහැකි විය.
   wrong_file_format: අවසර ලත් ආකෘති jpg, png, gif වේ

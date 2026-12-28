@@ -51,8 +51,8 @@ de:
   notice_developer_strategy_otp: 'Die Entwicklungs-Strategie hat das folgende Einmalpasswort generiert: %{token} (Kanal: %{channel})'
   notice_phone_number_format: 'Bitte geben Sie die Nummer in folgendem Format ein: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Dieses OpenProject Plugin authentifiziert Benutzer mittels Zwei-Faktor-Authentifizierung über ein einmaliges Passwort (TOTP Standard - Google Authenticator) oder per SMS oder Sprachanruf an das Handy des Benutzers.
-    name: OpenProject Zwei-Faktor-Authentifizierung
+    description: Dieses PrvisProjects Plugin authentifiziert Benutzer mittels Zwei-Faktor-Authentifizierung über ein einmaliges Passwort (TOTP Standard - Google Authenticator) oder per SMS oder Sprachanruf an das Handy des Benutzers.
+    name: PrvisProjects Zwei-Faktor-Authentifizierung
   text_otp_not_receive: Andere Überprüfungsmethoden
   text_send_otp_again: 'Einmalpasswort neu senden über:'
   two_factor_authentication:

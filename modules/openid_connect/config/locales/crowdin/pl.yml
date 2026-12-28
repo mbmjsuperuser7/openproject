@@ -111,7 +111,7 @@ pl:
       tenant_html: W razie potrzeby zastąp dzierżawcę domyślnego własnym. Zobacz <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">to</a>.
     menu_title: Dostawcy OpenID
     providers:
-      client_details_description: Szczegóły konfiguracji OpenProject jako klienta OIDC
+      client_details_description: Szczegóły konfiguracji PrvisProjects jako klienta OIDC
       custom:
         name: Niestandardowy
       google:
@@ -135,12 +135,12 @@ pl:
       notice_created: Nowy dostawca OpenID został utworzony.
       plural: Dostawcy OpenID
       section_texts:
-        attribute_mapping: Skonfiguruj mapowanie atrybutów między OpenProject a dostawcą OpenID Connect.
+        attribute_mapping: Skonfiguruj mapowanie atrybutów między PrvisProjects a dostawcą OpenID Connect.
         claims: Zażądaj dodatkowych oświadczeń dla tokena ID lub odpowiedzi userinfo.
         configuration: Szczegóły konfiguracji dostawcy OpenID Connect
         configuration_metadata: Informacje zostały wstępnie wypełnione przy użyciu podanego punktu końcowego odkrywania. W większości przypadków nie wymagają one edycji.
         display_name: Nazwa wyświetlana widoczna dla użytkowników.
-        group_mapping: Mapuje dostarczone przez dostawcę tożsamości nazwy grup na grupy w OpenProject.
+        group_mapping: Mapuje dostarczone przez dostawcę tożsamości nazwy grup na grupy w PrvisProjects.
         metadata: Wstępnie wypełnij konfigurację używając adresu URL odkrywania punktu końcowego OpenID Connect
         metadata_form_banner: Wskutek edycji punktu końcowego odkrywania mogą zostać zastąpione wstępnie wypełnione wartości metadanych.
         metadata_form_description: Jeśli Twój dostawca tożsamości ma adres URL punktu końcowego odkrywania, użyj go poniżej, aby wstępnie wypełnić konfigurację.
@@ -150,7 +150,7 @@ pl:
           backchannel_logout_url: Adres URL wylogowania z kanału zwrotnego
       singular: Dostawca OpenID
       upsell:
-        description: Połącz OpenProject z dostawcą tożsamości OpenID Connect
+        description: Połącz PrvisProjects z dostawcą tożsamości OpenID Connect
         title: Logowanie jednokrotne (SSO) za pomocą OpenID Connect
     setting_instructions:
       limit_self_registration: 'Gdy ta opcja jest włączona, użytkownicy mogą rejestrować się przy użyciu tego dostawcy tylko wtedy, gdy pozwala na to ustawienie samodzielnej rejestracji.
@@ -161,8 +161,8 @@ pl:
       metadata_none: Nie mam tych informacji
       metadata_url: Mam adres URL punktu końcowego odkrywania
   plugin_openproject_openid_connect:
-    description: Dodaje dostawców strategii OmniAuth OpenID Connect do OpenProject.
-    name: OpenProject OpenID Connect
+    description: Dodaje dostawców strategii OmniAuth OpenID Connect do PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Usunięcie dostawcy z listy dostępnych dostawców.

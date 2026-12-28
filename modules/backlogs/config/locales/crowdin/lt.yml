@@ -564,8 +564,8 @@ lt:
   permission_start_complete_sprint: Start/complete sprint
   permission_view_sprints: View sprints
   plugin_openproject_backlogs:
-    description: Šis modulis prideda funkcionalumą, leidžianti agile komandoms dirbti su OpenProject Scrum projektuose.
-    name: OpenProject žurnalai
+    description: Šis modulis prideda funkcionalumą, leidžianti agile komandoms dirbti su PrvisProjects Scrum projektuose.
+    name: PrvisProjects žurnalai
   project_module_backlogs: Darbų sąrašai
   projects:
     copy:

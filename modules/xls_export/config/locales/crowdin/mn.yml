@@ -9,7 +9,7 @@ mn:
   export_to_excel: XLS экспортлох
   plugin_openproject_xls_export:
     description: Export issue lists as Excel spreadsheets (.xls).
-    name: OpenProject XLS Export
+    name: PrvisProjects XLS Export
   print_with_description: Тайлбартай урьдчилан үзэх
   sentence_separator_or: эсвэл
   xls_export:

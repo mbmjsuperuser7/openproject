@@ -190,7 +190,7 @@ lt:
                 options:
                   name: Darbo pradžia
                   text: |
-                    Mes džiaugiamės, kad jūs prisijungėte! Siūlome jums pabandyti kelis dalykus, kurie padės jums susipažinti su OpenProject.
+                    Mes džiaugiamės, kad jūs prisijungėte! Siūlome jums pabandyti kelis dalykus, kurie padės jums susipažinti su PrvisProjects.
 
                     Suraskite pačias svarbiausisa savybes, naudodami mūsų [Ekskursiją su vadovu]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ lt:
                 options:
                   name: Darbo pradžia
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ lt:
             item_0:
               group_name: Tasks
       welcome:
-        title: Jus sveikina OpenProject!
+        title: Jus sveikina PrvisProjects!
         text: |
-          OpenProject yra pirmaujanti atviro kodo projektų valdymo programinė įranga. Palaiko klasikinį, Agile bei hibridinius projekto valdymo metodus bei suteikia jums pilną jūsų duomenų kontrolę.
+          PrvisProjects yra pirmaujanti atviro kodo projektų valdymo programinė įranga. Palaiko klasikinį, Agile bei hibridinius projekto valdymo metodus bei suteikia jums pilną jūsų duomenų kontrolę.
 
           Pagrindinės savybės ir panaudos atvejai:
 

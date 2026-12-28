@@ -588,8 +588,8 @@ sv:
   placeholder_meeting_template_select_project_first: Välj först ett projekt
   placeholder_section_select_meeting_first: Val av möte krävs först
   plugin_openproject_meeting:
-    description: Modulen lägger till funktioner för att stödja projektmöten till OpenProject. Möten kan schemaläggas genom att välja inbjudna från samma projekt för att delta i mötet. En agenda kan skapas och skickas till inbjudna. Efter mötet kan deltagarna väljas ut och protokoll skapas utifrån agendan. Slutligen kan protokollet skickas till alla deltagare och inbjudna.
-    name: OpenProject möte
+    description: Modulen lägger till funktioner för att stödja projektmöten till PrvisProjects. Möten kan schemaläggas genom att välja inbjudna från samma projekt för att delta i mötet. En agenda kan skapas och skickas till inbjudna. Efter mötet kan deltagarna väljas ut och protokoll skapas utifrån agendan. Slutligen kan protokollet skickas till alla deltagare och inbjudna.
+    name: PrvisProjects möte
   project_module_meetings: Möten
   recurring_meeting:
     actual_first_occurrence_mismatch_html: Den första förekomsten i den här serien blir %{first_occurrence}

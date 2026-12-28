@@ -11,7 +11,7 @@ fr:
   permission_view_team_planner: Voir le planificateur d'équipe
   plugin_openproject_team_planner:
     description: Fournit des vues du planificateur d'équipe.
-    name: Planificateur d'équipe OpenProject
+    name: Planificateur d'équipe PrvisProjects
   project_module_team_planner_view: Planificateurs d'équipe
   team_planner:
     label_assignees: Responsables

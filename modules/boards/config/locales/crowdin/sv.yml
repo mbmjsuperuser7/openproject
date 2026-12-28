@@ -47,5 +47,5 @@ sv:
   permission_show_board_views: Visa tavlor
   plugin_openproject_boards:
     description: Tillhandahåller kalendervyer.
-    name: OpenProject Tavlor
+    name: PrvisProjects Tavlor
   project_module_board_view: Tavlor

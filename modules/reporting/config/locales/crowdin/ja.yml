@@ -107,8 +107,8 @@ ja:
   permission_save_cost_reports: 共有コストレポートを保存
   permission_save_private_cost_reports: マイコストレポートを保存
   plugin_openproject_reporting:
-    description: このプラグインは、OpenProject の時間とコストプラグインによって作成されたフィルタリングとグループ化でカスタムコストレポートを作成することができます。
-    name: OpenProject レポート
+    description: このプラグインは、PrvisProjects の時間とコストプラグインによって作成されたフィルタリングとグループ化でカスタムコストレポートを作成することができます。
+    name: PrvisProjects レポート
   reporting:
     group_by:
       selected_columns: 選択された列

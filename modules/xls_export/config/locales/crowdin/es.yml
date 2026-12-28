@@ -9,7 +9,7 @@ es:
   export_to_excel: Exportar a XLS
   plugin_openproject_xls_export:
     description: Exportar listas de incidencias como hojas de cálculo de Excel (.xls).
-    name: Exportar XLS de OpenProject
+    name: Exportar XLS de PrvisProjects
   print_with_description: Vista previa de impresión con descripción
   sentence_separator_or: o
   xls_export:

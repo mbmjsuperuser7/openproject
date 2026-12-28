@@ -87,7 +87,7 @@ zh-TW:
   permission_view_resource_planners_explanation: 允許使用者存取資源規劃器，可以建立與管理自己的資源規劃器，並檢視公開的資源規劃器。不允許檢視其他使用者建立且未公開分享的資源規劃器。
   plugin_openproject_resource_management:
     description: 提供資源管理與產能規劃。
-    name: OpenProject 資源管理
+    name: PrvisProjects 資源管理
   project_module_resource_management: 資源管理
   resource_management:
     action:

@@ -87,7 +87,7 @@ ko:
   permission_view_resource_planners_explanation: 사용자가 리소스 플래너에 액세스하도록 허용합니다. 사용자는 고유한 리소스 플래너를 만들고 관리하며 공개 리소스 플래너를 볼 수 있습니다. 다른 사용자가 만든 공개적으로 공유되지 않은 리소스 플래너는 볼 수 없습니다.
   plugin_openproject_resource_management:
     description: 리소스 관리 및 업무량 계획을 제공합니다.
-    name: OpenProject 리소스 관리
+    name: PrvisProjects 리소스 관리
   project_module_resource_management: 리소스 관리
   resource_management:
     action:

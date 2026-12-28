@@ -81,7 +81,7 @@ es:
         '
       options: Opciones
       request_backup: Solicitar copia de seguridad
-      title: Copia de seguridad de OpenProject
+      title: Copia de seguridad de PrvisProjects
     baseline:
       apply: Aplicar
       clear: Despejar
@@ -702,7 +702,7 @@ es:
           lists_basic: Aquí puede crear varias listas (columnas) en el tablero Agile.
           lists_kanban: Aquí puede crear varias listas (columnas) en el tablero. Por ejemplo, esta función le permite crear un <b>tablero Kanban</b>.
           overview: Seleccione los <b>tableros</b> para cambiar la vista y gestione su proyecto con la vista de tableros Agile.
-        help_menu: El menú Ayuda (?) proporciona <b>recursos de ayuda adicionales</b>. Aquí puedes encontrar una guía de usuario, vídeos explicativos y más. <br> ¡Disfruta de tu trabajo con OpenProject!
+        help_menu: El menú Ayuda (?) proporciona <b>recursos de ayuda adicionales</b>. Aquí puedes encontrar una guía de usuario, vídeos explicativos y más. <br> ¡Disfruta de tu trabajo con PrvisProjects!
         members: Invitar a nuevos <b>miembros</b> a unirse a tu proyecto.
         quick_add_button: Haga clic en el icono del signo más (+) en el menú de navegación del encabezado para <b>crear un proyecto</b> o <b>invitar a compañeros</b>.
         sidebar_arrow: Usa la flecha de retorno en la esquina superior izquierda para regresar al <b>menú principal</b> del proyecto.

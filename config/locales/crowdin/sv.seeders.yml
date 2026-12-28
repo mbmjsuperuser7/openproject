@@ -190,7 +190,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med OpenProject.
+                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med PrvisProjects.
 
                     Upptäck de viktigaste funktionerna med vår [guidade rundtur]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vad roligt att du är med! Vi föreslår att du provar några saker för att komma i gång med OpenProject.
+                    Vad roligt att du är med! Vi föreslår att du provar några saker för att komma i gång med PrvisProjects.
 
                     _Prova följande steg:_
 
@@ -508,9 +508,9 @@ sv:
             item_0:
               group_name: Uppgifter
       welcome:
-        title: Välkommen till OpenProject!
+        title: Välkommen till PrvisProjects!
         text: |
-          OpenProject är den ledande programvaran med öppen källkod för projektledning. Den stöder klassisk, agil och hybrid projektledning och ger dig full kontroll över dina data.
+          PrvisProjects är den ledande programvaran med öppen källkod för projektledning. Den stöder klassisk, agil och hybrid projektledning och ger dig full kontroll över dina data.
 
           Centrala funktioner och användningsområden:
 

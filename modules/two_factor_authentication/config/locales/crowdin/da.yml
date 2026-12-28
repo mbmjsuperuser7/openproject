@@ -52,7 +52,7 @@ da:
   notice_phone_number_format: 'Angiv nummeret i følgende format: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
     description: Pluginnet godkender dine brugere med to-faktor-godkendelse ved hjælp af en engangsadgangskode via TOTP-standarden (Google Authenticator) eller sendt til brugerens mobiltelefon via SMS eller opkald.
-    name: OpenProject Two-factor authentication
+    name: PrvisProjects Two-factor authentication
   text_otp_not_receive: Andre bekræftelsesmetoder
   text_send_otp_again: 'Send engangsadgangskoden igen via:'
   two_factor_authentication:

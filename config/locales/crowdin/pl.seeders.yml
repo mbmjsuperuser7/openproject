@@ -190,7 +190,7 @@ pl:
                 options:
                   name: Pierwsze kroki
                   text: |
-                    Cieszymy się, że dołączasz! Sugerujemy na początek spróbować kilku rzeczy w OpenProject.
+                    Cieszymy się, że dołączasz! Sugerujemy na początek spróbować kilku rzeczy w PrvisProjects.
 
                     Odkryj najważniejsze funkcje za pomocą naszej [Wycieczki z przewodnikiem]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ pl:
                 options:
                   name: Pierwsze kroki
                   text: |
-                    Cieszymy się, że do nas dołączasz! Proponujemy wypróbować kilka funkcji, aby rozpocząć pracę z OpenProject.
+                    Cieszymy się, że do nas dołączasz! Proponujemy wypróbować kilka funkcji, aby rozpocząć pracę z PrvisProjects.
 
                     _Wykonaj następujące kroki:_
 
@@ -510,9 +510,9 @@ pl:
             item_0:
               group_name: Zadania
       welcome:
-        title: Witamy w OpenProject!
+        title: Witamy w PrvisProjects!
         text: |
-          OpenProject jest czołowym oprogramowaniem open source do zarządzania projektami. Obsługuje klasyczne, zwinne oraz hybrydowe zarządzanie projektami i zapewnia pełną kontrolę nad danymi.
+          PrvisProjects jest czołowym oprogramowaniem open source do zarządzania projektami. Obsługuje klasyczne, zwinne oraz hybrydowe zarządzanie projektami i zapewnia pełną kontrolę nad danymi.
 
           Podstawowe funkcje i przypadki stosowania:
 

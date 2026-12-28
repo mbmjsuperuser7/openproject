@@ -23,4 +23,4 @@ fr:
   label_job_status_plural: Statuts de tâches
   plugin_openproject_job_status:
     description: Liste et statut des tâches d'arrière-plan.
-    name: Statut des tâches OpenProject
+    name: Statut des tâches PrvisProjects

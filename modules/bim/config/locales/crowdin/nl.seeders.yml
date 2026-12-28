@@ -71,7 +71,7 @@ nl:
         item_7:
           name: Structural Engineers
       welcome:
-        title: Welcome to OpenProject BIM edition!
+        title: Welcome to PrvisProjects BIM edition!
         text: |
           Checkout the demo projects to get started with some examples.
 
@@ -120,7 +120,7 @@ nl:
                 options:
                   name: Aan de slag
                   text: |
-                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met OpenProject.
+                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met PrvisProjects.
 
                     Maar voordat u er meteen mee aan de slag gaat, is het goed om te weten dat dit voorbeeldproject is opgesplitst in twee verschillende projecten:
 
@@ -179,7 +179,7 @@ nl:
                 options:
                   name: Aan de slag
                   text: |
-                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met OpenProject.
+                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met PrvisProjects.
 
                     Hier vindt u de klassieke rollen, enkele workflows en werkpakketten voor uw bouwproject.
 
@@ -433,7 +433,7 @@ nl:
                 options:
                   name: Aan de slag
                   text: |
-                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met OpenProject.
+                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met PrvisProjects.
 
                     Dit demoproject biedt rollen, workflows en werkpakketten die speciaal zijn afgestemd op BIM.
 
@@ -709,7 +709,7 @@ nl:
                 options:
                   name: Aan de slag
                   text: |
-                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met OpenProject.
+                    Wij zijn blij dat u zich bij ons hebt aangesloten! Wij raden u aan een aantal zaken uit te proberen om aan de slag te gaan met PrvisProjects.
 
                     Dit demoproject toont de BCF-beheerfuncties.
 

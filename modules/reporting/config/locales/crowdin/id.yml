@@ -107,8 +107,8 @@ id:
   permission_save_cost_reports: Simpan laporan biaya untuk umum
   permission_save_private_cost_reports: Simpan laporan biaya untuk diri sendiri
   plugin_openproject_reporting:
-    description: Plugin ini memungkinkan pembuatan laporan biaya kustom dengan fitur penyaringan dan pengelompokan yang dibuat oleh plugin Waktu dan Biaya OpenProject.
-    name: Laporan OpenProject
+    description: Plugin ini memungkinkan pembuatan laporan biaya kustom dengan fitur penyaringan dan pengelompokan yang dibuat oleh plugin Waktu dan Biaya PrvisProjects.
+    name: Laporan PrvisProjects
   reporting:
     group_by:
       selected_columns: Kolom terpilih

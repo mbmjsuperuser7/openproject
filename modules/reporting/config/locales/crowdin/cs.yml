@@ -116,8 +116,8 @@ cs:
   permission_save_cost_reports: Uložit veřejné výkazy nákladů
   permission_save_private_cost_reports: Uložit soukromé výkazy nákladů
   plugin_openproject_reporting:
-    description: Tento modul umožňuje vytvářet vlastní přehledy nákladů s filtrováním a seskupením vytvořených OpenProject plugin čas & náklady .
-    name: Reportování OpenProject
+    description: Tento modul umožňuje vytvářet vlastní přehledy nákladů s filtrováním a seskupením vytvořených PrvisProjects plugin čas & náklady .
+    name: Reportování PrvisProjects
   reporting:
     group_by:
       selected_columns: Vybrané sloupce

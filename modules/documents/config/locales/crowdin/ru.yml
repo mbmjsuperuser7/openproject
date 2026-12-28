@@ -169,6 +169,6 @@ ru:
   permission_manage_documents: Управление документами
   permission_view_documents: Просмотр документов
   plugin_openproject_documents:
-    description: Плагин OpenProject позволяет создавать документы в проектах.
-    name: Документы OpenProject
+    description: Плагин PrvisProjects позволяет создавать документы в проектах.
+    name: Документы PrvisProjects
   project_module_documents: Документы

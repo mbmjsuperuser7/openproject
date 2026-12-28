@@ -110,8 +110,8 @@ pt-PT:
   permission_save_cost_reports: Guardar relatórios de custos públicos
   permission_save_private_cost_reports: Guardar relatórios de custos privados
   plugin_openproject_reporting:
-    description: Este plugin permite criar relatórios de custos personalizados com filtragem e agrupamento criados pelo plugin OpenProject Time e custos.
-    name: Relatórios do OpenProject
+    description: Este plugin permite criar relatórios de custos personalizados com filtragem e agrupamento criados pelo plugin PrvisProjects Time e custos.
+    name: Relatórios do PrvisProjects
   reporting:
     group_by:
       selected_columns: Colunas selecionadas

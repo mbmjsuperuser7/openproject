@@ -51,8 +51,8 @@ tr:
   notice_developer_strategy_otp: 'Geliştirici stratejisi aşağıdaki tek seferlik parola oluşturdu: %{token} (Kanal: %{channel})'
   notice_phone_number_format: 'Lütfen numaranızı yandaki formatta giriniz: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Bu OpenProject eklentisi, TOTP standardı (Google Authenticator) kullanılarak tek kullanımlık parola aracılığıyla veya SMS veya sesli arama yoluyla kullanıcının cep telefonuna gönderilen iki faktörlü kimlik doğrulama kullanarak kullanıcılarınızın kimliğini doğrular.
-    name: OpenProject İki faktörlü kimlik doğrulama
+    description: Bu PrvisProjects eklentisi, TOTP standardı (Google Authenticator) kullanılarak tek kullanımlık parola aracılığıyla veya SMS veya sesli arama yoluyla kullanıcının cep telefonuna gönderilen iki faktörlü kimlik doğrulama kullanarak kullanıcılarınızın kimliğini doğrular.
+    name: PrvisProjects İki faktörlü kimlik doğrulama
   text_otp_not_receive: Diğer doğrulama yöntemleri
   text_send_otp_again: 'Tek kullanımlık parolayı yeniden gönder:'
   two_factor_authentication:

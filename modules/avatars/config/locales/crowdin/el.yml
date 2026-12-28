@@ -43,7 +43,7 @@ el:
   label_current_avatar: Τρέχον Άβαταρ
   message_avatar_uploaded: Το άβαταρ άλλαξε με επιτυχία.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Άβαταρ
   unable_to_delete_avatar: Δεν ήταν δυνατή η διαγραφή του άβαταρ.
   wrong_file_format: Οι επιτρεπόμενες μορφές είναι jpg, png, gif

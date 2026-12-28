@@ -44,13 +44,13 @@ zh-TW:
         llm_connection:
           attributes:
             api_format:
-              not_supported: 需要 OpenProject 無法儲存的憑證，例如獨立的密鑰或區域。
+              not_supported: 需要 PrvisProjects 無法儲存的憑證，例如獨立的密鑰或區域。
             api_key:
               invalid_api_key: 遭 LLM 伺服器拒絕。
             base:
               singleton: 只能有一個使用中的 LLM 連線。
             base_url:
-              cannot_be_connected_to: 無法連線。請確認 LLM 伺服器正在執行，且 OpenProject 可以連線到它。
+              cannot_be_connected_to: 無法連線。請確認 LLM 伺服器正在執行，且 PrvisProjects 可以連線到它。
               models_endpoint_missing: 此位址沒有模型清單，因此也無法驗證 API 金鑰。請檢查 URL，特別是是否包含 API 版本路徑（例如 https://example.com/v1）。
               not_openai_compatible: 未傳回有效的模型清單。請確認 URL 指向與 OpenAI API 相容的端點，並包含 API 版本路徑（例如 https://example.com/v1）。
               request_timed_out: 未在時限內回應。請確認 LLM 伺服器可以連線且未超載。
@@ -145,10 +145,10 @@ zh-TW:
         not_indexing: 此語意索引目前未在建立索引。
         stopped: 已停止為「%{title}」建立索引。
     llm_connections:
-      header_description: 將 OpenProject 連接到 LLM 伺服器，並檢視它提供的模型。
+      header_description: 將 PrvisProjects 連接到 LLM 伺服器，並檢視它提供的模型。
       delete_api_key:
         configured_from_env: 此連線是透過環境設定的，無法在此變更。
-        description: OpenProject 將停止在請求中傳送 API 金鑰。只有在伺服器不需要驗證時，功能才能繼續運作。您可以隨時輸入新的金鑰。
+        description: PrvisProjects 將停止在請求中傳送 API 金鑰。只有在伺服器不需要驗證時，功能才能繼續運作。您可以隨時輸入新的金鑰。
         heading: 要移除已儲存的 API 金鑰嗎？
         menu_label: 移除 API 金鑰
         success: 已移除 API 金鑰。
@@ -156,17 +156,17 @@ zh-TW:
       disabled_notice: 此實例的 LLM 功能已關閉。請先在此開啟。
       disconnect:
         configured_from_env: 此連線是透過環境設定的，無法在此變更。
-        description: OpenProject 將停止使用此 LLM 伺服器。在您重新連線之前，AI 功能將無法使用。
+        description: PrvisProjects 將停止使用此 LLM 伺服器。在您重新連線之前，AI 功能將無法使用。
         heading: 要中斷與 LLM 伺服器的連線嗎？
         keeps_bindings: 各功能所選的模型會保留：%{features}。
         keeps_models: 模型清單（包括您手動新增的模型）會保留。
         keeps_settings: 端點與 API 格式會保留，只會移除已儲存的 API 金鑰。
         menu_label: 中斷連線
-        success: OpenProject 已中斷與 LLM 伺服器的連線。
+        success: PrvisProjects 已中斷與 LLM 伺服器的連線。
         title: 中斷連線
       form:
         api_format_caption: 伺服器使用的 API。大多數閘道與自架伺服器請選擇 OpenAI。
-        api_key_caption: OpenProject 用來驗證的金鑰。若伺服器不需要驗證，請留空。
+        api_key_caption: PrvisProjects 用來驗證的金鑰。若伺服器不需要驗證，請留空。
         api_key_caption_discarded: 您輸入的金鑰未儲存，也不會再次顯示。請再輸入一次以儲存，或留空以保留已儲存的金鑰。
         api_key_caption_env: 此金鑰來自環境。
         api_key_remove: 移除金鑰
@@ -176,7 +176,7 @@ zh-TW:
         env_pending: 環境變數已設定此連線，但尚未套用。下次資料庫種子初始化時會取代下方的值，並鎖定此頁面。
         label_connecting: 正在連線至 LLM 伺服器…
         llm_features_enabled_caption: 關閉後，所有由 LLM 驅動的 AI 功能都將停止運作。連線設定會保留。
-        server_description: 將 OpenProject 連接到使用 %{api_format} API 的伺服器，讓 AI 功能可以使用它。下方的主機 URL 決定要連接哪一台伺服器。
+        server_description: 將 PrvisProjects 連接到使用 %{api_format} API 的伺服器，讓 AI 功能可以使用它。下方的主機 URL 決定要連接哪一台伺服器。
         server_group: 伺服器
       tabs:
         connection: 連線
@@ -202,7 +202,7 @@ zh-TW:
       create_health_status_report:
         success: 檢查已執行。
       show:
-        blankslate_description: 執行檢查以確認 OpenProject 能否連線到 LLM 伺服器、伺服器是否接受 API 金鑰，以及每個 AI 功能是否都有可用的模型。
+        blankslate_description: 執行檢查以確認 PrvisProjects 能否連線到 LLM 伺服器、伺服器是否接受 API 金鑰，以及每個 AI 功能是否都有可用的模型。
         blankslate_heading: 此連線尚未檢查
         download: 下載報告
         last_check: 上次檢查時間：%{datetime}。
@@ -229,7 +229,7 @@ zh-TW:
         success: 已移除 %{model}。
         title: 移除模型
       edit:
-        description: 編輯 OpenProject 使用此模型的方式。
+        description: 編輯 PrvisProjects 使用此模型的方式。
       form:
         context_window: 上下文視窗
         context_window_caption: 此模型可接受的 token 數。若不清楚請留空。
@@ -324,7 +324,7 @@ zh-TW:
         catalogue_stale_settings: 模型清單上次重新整理後，連線設定已有變更。請在「模型」分頁重新整理模型。
         chat_failed: 伺服器以狀態 %{status} 拒絕了 %{model} 的請求。
         connection_disabled: 連線已設定但已關閉，因此不會有任何功能使用它。
-        connection_error: 無法連線至伺服器。請確認伺服器正在執行，且 OpenProject 可以連線到它。
+        connection_error: 無法連線至伺服器。請確認伺服器正在執行，且 PrvisProjects 可以連線到它。
         default_model_missing: 伺服器已不再提供 %{model}。
         default_model_unset: 尚未在「模型」分頁選擇預設模型，因此各功能將改用自己的選擇。
         empty_completion: "%{model} 回應了空白訊息。"
@@ -344,7 +344,7 @@ zh-TW:
         semantic_index_model_missing: 使用中的語意索引「%{title}」是以 %{model} 建立的，但伺服器已不再提供此模型。請啟用另一個語意索引，讓依語意搜尋繼續運作。
         server_error: 伺服器回應狀態 %{status}。
         ssrf_filtered: 端點解析為被封鎖的位址。
-        unsupported_api_format: "%{api_format} 需要 OpenProject 無法儲存的憑證。"
+        unsupported_api_format: "%{api_format} 需要 PrvisProjects 無法儲存的憑證。"
       features:
         active_semantic_index_intact: 使用中的語意索引仍有其模型
         bindings_resolvable: 每個功能都有可用的模型

@@ -11,7 +11,7 @@ it:
   permission_view_team_planner: Visualizza il pianificatore di team
   plugin_openproject_team_planner:
     description: Fornisce visualizzazioni di pianificazione di team.
-    name: Pianificatore di team OpenProject
+    name: Pianificatore di team PrvisProjects
   project_module_team_planner_view: Organizzatori di gruppo
   team_planner:
     label_assignees: Assegnatari

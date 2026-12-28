@@ -44,13 +44,13 @@ ca:
         llm_connection:
           attributes:
             api_format:
-              not_supported: necessita credencials que OpenProject no pot emmagatzemar, com ara una clau secreta separada o una regió.
+              not_supported: necessita credencials que PrvisProjects no pot emmagatzemar, com ara una clau secreta separada o una regió.
             api_key:
               invalid_api_key: ha estat rebutjada pel servidor LLM.
             base:
               singleton: Només pot haver-hi una connexió LLM activa.
             base_url:
-              cannot_be_connected_to: no és accessible. Assegureu-vos que el servidor LLM s'està executant i que és accessible des d'OpenProject.
+              cannot_be_connected_to: no és accessible. Assegureu-vos que el servidor LLM s'està executant i que és accessible des d'PrvisProjects.
               models_endpoint_missing: no té cap llista de models en aquesta adreça, de manera que tampoc no s'ha pogut verificar la clau d'API. Comproveu l'URL, en particular que inclogui el segment de la versió de l'API (per exemple, https://example.com/v1).
               not_openai_compatible: no ha retornat una llista de models vàlida. Assegureu-vos que l'URL apunta a un punt final compatible amb l'API d'OpenAI, incloent-hi el segment de la versió de l'API (per exemple, https://example.com/v1).
               request_timed_out: no ha respost a temps. Assegureu-vos que el servidor LLM és accessible i que no està sobrecarregat.
@@ -146,10 +146,10 @@ ca:
         not_indexing: Aquest índex semàntic no s'està indexant.
         stopped: S'ha aturat la indexació de «%{title}».
     llm_connections:
-      header_description: Connecteu OpenProject a un servidor LLM i reviseu els models que ofereix.
+      header_description: Connecteu PrvisProjects a un servidor LLM i reviseu els models que ofereix.
       delete_api_key:
         configured_from_env: Aquesta connexió es configura mitjançant l'entorn i no es pot canviar aquí.
-        description: OpenProject deixarà d'enviar una clau d'API amb les seves sol·licituds. Les funcionalitats només continuaran funcionant si el servidor no requereix autenticació. Podeu introduir una clau nova en qualsevol moment.
+        description: PrvisProjects deixarà d'enviar una clau d'API amb les seves sol·licituds. Les funcionalitats només continuaran funcionant si el servidor no requereix autenticació. Podeu introduir una clau nova en qualsevol moment.
         heading: Voleu eliminar la clau d'API desada?
         menu_label: Elimina la clau d'API
         success: S'ha eliminat la clau d'API.
@@ -157,17 +157,17 @@ ca:
       disabled_notice: Les funcionalitats LLM estan desactivades per a aquesta instància. Primer activeu-les aquí.
       disconnect:
         configured_from_env: Aquesta connexió es configura mitjançant l'entorn i no es pot canviar aquí.
-        description: OpenProject deixarà de fer servir el servidor LLM. Les funcionalitats d'IA no estaran disponibles fins que us torneu a connectar.
+        description: PrvisProjects deixarà de fer servir el servidor LLM. Les funcionalitats d'IA no estaran disponibles fins que us torneu a connectar.
         heading: Voleu desconnectar-vos del servidor LLM?
         keeps_bindings: 'Es conserva el model triat per a cada funcionalitat: %{features}.'
         keeps_models: Es conserva la llista de models, inclosos els models que hàgiu afegit manualment.
         keeps_settings: Es conserven el punt final i el format de l'API. Només s'elimina la clau d'API desada.
         menu_label: Desconnecta
-        success: OpenProject s'ha desconnectat del servidor LLM.
+        success: PrvisProjects s'ha desconnectat del servidor LLM.
         title: Desconnecta
       form:
         api_format_caption: Quina API fa servir el servidor. Trieu OpenAI per a la majoria de passarel·les i servidors autoallotjats.
-        api_key_caption: La clau amb què s'autentica OpenProject. Deixeu-ho en blanc si el servidor no requereix autenticació.
+        api_key_caption: La clau amb què s'autentica PrvisProjects. Deixeu-ho en blanc si el servidor no requereix autenticació.
         api_key_caption_discarded: La clau que heu introduït no s'ha desat i no es torna a mostrar. Torneu-la a introduir per desar-la, o deixeu-ho en blanc per mantenir la clau desada.
         api_key_caption_env: La clau prové de l'entorn.
         api_key_remove: Elimina la clau
@@ -177,7 +177,7 @@ ca:
         env_pending: Hi ha variables d'entorn que configuren aquesta connexió, però encara no s'han aplicat. La propera càrrega de dades inicials de la base de dades substituirà els valors següents i bloquejarà aquesta pàgina.
         label_connecting: S'està contactant amb el servidor LLM…
         llm_features_enabled_caption: Si es desactiva, totes les funcionalitats d'IA basades en LLM deixen de funcionar. Es conserva la configuració de la connexió.
-        server_description: Connecteu OpenProject a un servidor que faci servir l'API %{api_format} perquè les funcionalitats d'IA el puguin utilitzar. L'URL del servidor que hi ha a continuació determina quin servidor és.
+        server_description: Connecteu PrvisProjects a un servidor que faci servir l'API %{api_format} perquè les funcionalitats d'IA el puguin utilitzar. L'URL del servidor que hi ha a continuació determina quin servidor és.
         server_group: Servidor
       tabs:
         connection: Connexió
@@ -203,7 +203,7 @@ ca:
       create_health_status_report:
         success: S'han executat les comprovacions.
       show:
-        blankslate_description: Executeu les comprovacions per saber si OpenProject pot accedir al servidor LLM, si aquest accepta la clau d'API i si totes les funcionalitats d'IA tenen un model utilitzable.
+        blankslate_description: Executeu les comprovacions per saber si PrvisProjects pot accedir al servidor LLM, si aquest accepta la clau d'API i si totes les funcionalitats d'IA tenen un model utilitzable.
         blankslate_heading: Aquesta connexió encara no s'ha comprovat
         download: Baixa l'informe
         last_check: 'Última comprovació: %{datetime}.'
@@ -230,7 +230,7 @@ ca:
         success: S'ha eliminat %{model}.
         title: Elimina el model
       edit:
-        description: Editeu com fa servir OpenProject aquest model.
+        description: Editeu com fa servir PrvisProjects aquest model.
       form:
         context_window: Finestra de context
         context_window_caption: Quants tokens accepta aquest model. Deixeu-ho en blanc si no ho sabeu.
@@ -325,7 +325,7 @@ ca:
         catalogue_stale_settings: La configuració de la connexió ha canviat des de l'última actualització de la llista de models. Actualitzeu els models a la pestanya Models.
         chat_failed: El servidor ha rebutjat una sol·licitud per a %{model} amb l'estat %{status}.
         connection_disabled: La connexió està configurada però desactivada, de manera que cap funcionalitat no la farà servir.
-        connection_error: No s'ha pogut accedir al servidor. Assegureu-vos que s'està executant i que és accessible des d'OpenProject.
+        connection_error: No s'ha pogut accedir al servidor. Assegureu-vos que s'està executant i que és accessible des d'PrvisProjects.
         default_model_missing: El servidor ja no ofereix %{model}.
         default_model_unset: No s'ha triat cap model per defecte a la pestanya Models, de manera que les funcionalitats recorren a la seva pròpia selecció.
         empty_completion: "%{model} ha respost amb un missatge buit."
@@ -345,7 +345,7 @@ ca:
         semantic_index_model_missing: L'índex semàntic actiu «%{title}» es va crear amb %{model}, que el servidor ja no ofereix. Activeu un altre índex semàntic perquè la cerca per significat continuï funcionant.
         server_error: El servidor ha respost amb l'estat %{status}.
         ssrf_filtered: El punt final es resol en una adreça bloquejada.
-        unsupported_api_format: "%{api_format} necessita credencials que OpenProject no pot emmagatzemar."
+        unsupported_api_format: "%{api_format} necessita credencials que PrvisProjects no pot emmagatzemar."
       features:
         active_semantic_index_intact: L'índex semàntic actiu encara té el seu model
         bindings_resolvable: Totes les funcionalitats tenen un model utilitzable

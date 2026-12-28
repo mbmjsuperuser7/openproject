@@ -526,8 +526,8 @@
   permission_start_complete_sprint: Start/complete sprint
   permission_view_sprints: View sprints
   plugin_openproject_backlogs:
-    description: Denne modulen legger til funksjoner som setter dynamiske team i stand til å arbeide med OpenProject i Scrum prosjekter.
-    name: OpenProject Backlogs
+    description: Denne modulen legger til funksjoner som setter dynamiske team i stand til å arbeide med PrvisProjects i Scrum prosjekter.
+    name: PrvisProjects Backlogs
   project_module_backlogs: Forsinkelser
   projects:
     copy:

@@ -107,7 +107,7 @@ nl:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID aanbieders
     providers:
-      client_details_description: Configuratie details van OpenProject als een OIDC client
+      client_details_description: Configuratie details van PrvisProjects als een OIDC client
       custom:
         name: Aangepast
       google:
@@ -131,12 +131,12 @@ nl:
       notice_created: A new OpenID provider was successfully created.
       plural: OpenID aanbieders
       section_texts:
-        attribute_mapping: Configureer de koppeling van attributen tussen OpenProject en de OpenID Connect-provider.
+        attribute_mapping: Configureer de koppeling van attributen tussen PrvisProjects en de OpenID Connect-provider.
         claims: Vraag extra claims aan voor de ID-token of gebruikersinfo reactie.
         configuration: Configuratiegegevens van de OpenID Connect provider
         configuration_metadata: De informatie is vooraf ingevuld met behulp van het meegeleverde discovery eindpunt. In de meeste gevallen hoeft deze niet bewerkt te worden.
         display_name: De weergavenaam die zichtbaar is voor gebruikers.
-        group_mapping: Map group names provided by the identity provider to groups in OpenProject.
+        group_mapping: Map group names provided by the identity provider to groups in PrvisProjects.
         metadata: Configuratie vooraf invullen met behulp van een OpenID Connect discovery eindpunt URL
         metadata_form_banner: Het bewerken van het zoekeindpunt kan bestaande, vooraf ingevulde metadatawaarden overschrijven.
         metadata_form_description: Als uw identity provider een discovery eindpunt URL heeft. Gebruik deze hieronder om de configuratie te vooraf in te vullen.
@@ -146,7 +146,7 @@ nl:
           backchannel_logout_url: Backchannel logout URL
       singular: OpenID aanbieders
       upsell:
-        description: OpenProject verbinden met een OpenID connect identity provider
+        description: PrvisProjects verbinden met een OpenID connect identity provider
         title: Single Sign-On (SSO) with OpenID connect
     setting_instructions:
       limit_self_registration: 'If enabled users can only register using this provider if the self registration setting allows for it.
@@ -157,8 +157,8 @@ nl:
       metadata_none: Ik heb deze informatie niet
       metadata_url: Ik heb een URL voor een zoekeindpunt
   plugin_openproject_openid_connect:
-    description: Voegt OmniAuth OpenID Connect strategieproviders toe aan OpenProject.
-    name: OpenProject OpenID Connect
+    description: Voegt OmniAuth OpenID Connect strategieproviders toe aan PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Verwijder de provider uit de lijst met beschikbare providers.

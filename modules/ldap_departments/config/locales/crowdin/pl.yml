@@ -35,7 +35,7 @@ pl:
   ee:
     upsell:
       ldap_departments:
-        description: Zsynchronizuj strukturę jednostek organizacyjnych LDAP z hierarchią działów w OpenProject i zapewnij automatyczną synchronizację członków działów.
+        description: Zsynchronizuj strukturę jednostek organizacyjnych LDAP z hierarchią działów w PrvisProjects i zapewnij automatyczną synchronizację członków działów.
         title: Synchronizacja działu LDAP
   ldap_departments:
     label_menu_item: Synchronizacja LDAP działu
@@ -56,7 +56,7 @@ pl:
     synchronized_trees:
       add_new: Dodaj synchronizację LDAP działu
       blankslate:
-        description: Skonfiguruj synchronizację w celu odzwierciedlenia struktury jednostek organizacyjnych LDAP w hierarchii działów OpenProject.
+        description: Skonfiguruj synchronizację w celu odzwierciedlenia struktury jednostek organizacyjnych LDAP w hierarchii działów PrvisProjects.
         heading: Brak synchronizacji LDAP działów
       destroy:
         confirmation_message:
@@ -81,13 +81,13 @@ pl:
           structure: Jednostki organizacyjne
           users: Użytkownicy
         structure_filter_string_text: Filtr LDAP zgodny z RFC 4515, służący do identyfikacji wpisów jednostek organizacyjnych.
-        sync_users_text: 'Jeśli opcja ta jest włączona, użytkownicy znajdujący się poniżej bazowej nazwy DN są tworzeni również w OpenProject. W przeciwnym razie do działów przypisywane są jedynie istniejące konta.
+        sync_users_text: 'Jeśli opcja ta jest włączona, użytkownicy znajdujący się poniżej bazowej nazwy DN są tworzeni również w PrvisProjects. W przeciwnym razie do działów przypisywane są jedynie istniejące konta.
 
           '
         user_filter_string_text: 'Opcjonalny filtr LDAP zgodny z RFC 4515, służący do identyfikacji wpisów użytkowników. Pozostaw to pole puste, aby zastosować filtr połączenia lub ogólny filtr osób, jeśli nie określono żadnego filtru.
 
           '
-      help_text: 'Ten moduł odzwierciedla strukturę jednostki organizacyjnej (OU) katalogu LDAP w hierarchii działów OpenProject. Każda OU poniżej skonfigurowanej bazowej DN staje się działem, a użytkownicy są przypisywani do działu OU, w którym się znajdują. Działy są regularnie synchronizowane przez zadanie cron.
+      help_text: 'Ten moduł odzwierciedla strukturę jednostki organizacyjnej (OU) katalogu LDAP w hierarchii działów PrvisProjects. Każda OU poniżej skonfigurowanej bazowej DN staje się działem, a użytkownicy są przypisywani do działu OU, w którym się znajdują. Działy są regularnie synchronizowane przez zadanie cron.
 
         '
       no_results: Nie skonfigurowano jeszcze żadnych synchronizacji LDAP działów.
@@ -95,5 +95,5 @@ pl:
       singular: Synchronizacja LDAP działu
       synchronization_started: Synchronizacja rozpoczęła się w tle. Działy pojawią się po jej zakończeniu.
   plugin_openproject_ldap_departments:
-    description: Synchronizacja jednostek organizacyjnych LDAP z działami OpenProject.
-    name: Działy LDAP OpenProject
+    description: Synchronizacja jednostek organizacyjnych LDAP z działami PrvisProjects.
+    name: Działy LDAP PrvisProjects

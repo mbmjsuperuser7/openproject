@@ -31,7 +31,7 @@ de:
   ee:
     upsell:
       ldap_departments:
-        description: Spiegeln Sie Ihre LDAP-Organisationseinheitenstruktur in die Abteilungshierarchie von OpenProject ab und sorgen Sie dafür, dass die Abteilungsmitglieder automatisch synchronisiert werden.
+        description: Spiegeln Sie Ihre LDAP-Organisationseinheitenstruktur in die Abteilungshierarchie von PrvisProjects ab und sorgen Sie dafür, dass die Abteilungsmitglieder automatisch synchronisiert werden.
         title: LDAP-Abteilungssynchronisierung
   ldap_departments:
     label_menu_item: LDAP-Abteilungssynchronisierung
@@ -52,7 +52,7 @@ de:
     synchronized_trees:
       add_new: LDAP-Abteilungssynchronisierung hinzufügen
       blankslate:
-        description: Richten Sie eine Synchronisierung ein, um Ihre LDAP-Organisationseinheitenstruktur in die Abteilungshierarchie von OpenProject abzubilden.
+        description: Richten Sie eine Synchronisierung ein, um Ihre LDAP-Organisationseinheitenstruktur in die Abteilungshierarchie von PrvisProjects abzubilden.
         heading: Keine synchronisierte Abteilungen
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ de:
           structure: Organisationseinheiten
           users: Benutzer
         structure_filter_string_text: 'RFC 4515: LDAP-Filter zur Identifizierung von Einträgen für Organisationseinheiten.'
-        sync_users_text: 'Wenn diese Option aktiviert ist, werden auch Benutzer, die unterhalb des Basis-DN liegen, in OpenProject angelegt. Ist sie deaktiviert, werden nur bereits vorhandene Konten den Abteilungen zugeordnet.
+        sync_users_text: 'Wenn diese Option aktiviert ist, werden auch Benutzer, die unterhalb des Basis-DN liegen, in PrvisProjects angelegt. Ist sie deaktiviert, werden nur bereits vorhandene Konten den Abteilungen zugeordnet.
 
           '
         user_filter_string_text: 'Optionaler RFC4515-LDAP-Filter zur Identifizierung von Benutzereinträgen. Lassen Sie das Feld leer, um den Verbindungsfilter oder - falls kein Filter festgelegt ist - einen generischen Personenfilter zu verwenden.
 
           '
-      help_text: 'Dieses Modul bildet die Struktur der Organisationseinheiten (OU) Ihres LDAP-Verzeichnisses als Abteilungen von OpenProject ab. Jede OU unterhalb des konfigurierten Basis-DN wird zu einer Abteilung, und die Benutzer werden der Abteilung der OU zugeordnet, in der sie sich befinden. Die Abteilungen werden regelmäßig über einen Hintergrund-Job synchronisiert.
+      help_text: 'Dieses Modul bildet die Struktur der Organisationseinheiten (OU) Ihres LDAP-Verzeichnisses als Abteilungen von PrvisProjects ab. Jede OU unterhalb des konfigurierten Basis-DN wird zu einer Abteilung, und die Benutzer werden der Abteilung der OU zugeordnet, in der sie sich befinden. Die Abteilungen werden regelmäßig über einen Hintergrund-Job synchronisiert.
 
         '
       no_results: Es wurden noch keine synchronisierten Abteilungen konfiguriert.
@@ -89,5 +89,5 @@ de:
       singular: LDAP-Abteilungssynchronisierung
       synchronization_started: Die Synchronisierung wurde im Hintergrund gestartet. Die Abteilungen werden angezeigt, sobald der Vorgang abgeschlossen ist.
   plugin_openproject_ldap_departments:
-    description: Synchronisierung von LDAP-Organisationseinheiten mit den Abteilungen in OpenProject.
-    name: OpenProject-LDAP-Abteilungen
+    description: Synchronisierung von LDAP-Organisationseinheiten mit den Abteilungen in PrvisProjects.
+    name: PrvisProjects-LDAP-Abteilungen

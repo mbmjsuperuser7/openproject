@@ -71,7 +71,7 @@ tr:
         item_7:
           name: Yapı Mühendisleri
       welcome:
-        title: OpenProject BIM sürümüne hoş geldiniz!
+        title: PrvisProjects BIM sürümüne hoş geldiniz!
         text: |
           Bazı örneklerle başlamak için demo projelere göz atın.
 
@@ -120,7 +120,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    Katıldığınız için çok mutluyuz! OpenProject'e başlamak için birkaç şey denemenizi öneririz.
+                    Katıldığınız için çok mutluyuz! PrvisProjects'e başlamak için birkaç şey denemenizi öneririz.
 
                     Ancak hemen başlamadan önce, bu örnek projenin iki farklı projeye ayrıldığını bilmelisiniz:
 
@@ -179,7 +179,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    Katıldığınız için çok mutluyuz! OpenProject'e başlamak için birkaç şey denemenizi öneririz.
+                    Katıldığınız için çok mutluyuz! PrvisProjects'e başlamak için birkaç şey denemenizi öneririz.
 
                     Burada inşaat projeniz için klasik rolleri, bazı iş akışlarını ve iş paketlerini bulacaksınız.
 
@@ -433,7 +433,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    Katıldığınız için çok mutluyuz! OpenProject'e başlamak için birkaç şey denemenizi öneririz.
+                    Katıldığınız için çok mutluyuz! PrvisProjects'e başlamak için birkaç şey denemenizi öneririz.
 
                     Bu demo proje, BIM için özelleşmiş roller, iş akışları ve iş paketleri sunmaktadır.
 
@@ -709,7 +709,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    Katıldığınız için çok mutluyuz! OpenProject'e başlamak için birkaç şey denemenizi öneririz.
+                    Katıldığınız için çok mutluyuz! PrvisProjects'e başlamak için birkaç şey denemenizi öneririz.
 
                     Bu demo proje BCF yönetim işlevlerini göstermektedir.
 

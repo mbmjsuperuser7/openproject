@@ -2,13 +2,13 @@
 pl:
   plugin_openproject_recaptcha:
     description: Ten moduł dostarcza funkcje ReCaptcha podczas logowania.
-    name: OpenProject ReCaptcha
+    name: PrvisProjects ReCaptcha
   recaptcha:
     button_please_wait: Czekaj...
     error_captcha: Nie można zweryfikować tego konta. Skontaktuj się z administratorem.
     label_recaptcha: reCAPTCHA
     settings:
-      captcha_description_html: 'reCAPTCHA jest bezpłatną usługą Google, którą można włączyć dla Twojego wystąpienia OpenProject. Jeśli jest włączona, formularz captcha będzie wyświetlany przy logowaniu wszystkim użytkownikom, którzy nie zweryfikowali jeszcze captcha. <br/> Aby uzyskać więcej informacji na temat reCAPTCHA i ich wersji oraz sposobu tworzenia witryny internetowej i tajnych kluczy, sprawdź poniższy link: %{recaptcha_link} <br/> HCaptcha jest bezpłatną alternatywą dla Google, której możesz użyć, jeśli nie chcesz używać reCAPTCHA. Sprawdź ten link, aby uzyskać więcej informacji: %{hcaptcha_link} <br/> Cloudflare Turnstile™ to kolejna alternatywa, która jest wygodniejsza dla użytkowników, a jednocześnie zapewnia ten sam poziom bezpieczeństwa. Sprawdź ten link, aby uzyskać więcej informacji: %{turnstile_link}
+      captcha_description_html: 'reCAPTCHA jest bezpłatną usługą Google, którą można włączyć dla Twojego wystąpienia PrvisProjects. Jeśli jest włączona, formularz captcha będzie wyświetlany przy logowaniu wszystkim użytkownikom, którzy nie zweryfikowali jeszcze captcha. <br/> Aby uzyskać więcej informacji na temat reCAPTCHA i ich wersji oraz sposobu tworzenia witryny internetowej i tajnych kluczy, sprawdź poniższy link: %{recaptcha_link} <br/> HCaptcha jest bezpłatną alternatywą dla Google, której możesz użyć, jeśli nie chcesz używać reCAPTCHA. Sprawdź ten link, aby uzyskać więcej informacji: %{hcaptcha_link} <br/> Cloudflare Turnstile™ to kolejna alternatywa, która jest wygodniejsza dla użytkowników, a jednocześnie zapewnia ten sam poziom bezpieczeństwa. Sprawdź ten link, aby uzyskać więcej informacji: %{turnstile_link}
 
         '
       response_limit: Limit odpowiedzi HCaptcha

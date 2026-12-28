@@ -87,7 +87,7 @@ hu:
         '
       options: Beállítások
       request_backup: Biztonsági mentés kérés
-      title: 'Az OpenProject biztonsági mentése
+      title: 'Az PrvisProjects biztonsági mentése
 
         '
     baseline:
@@ -730,7 +730,7 @@ hu:
           overview: 'Válassza a <b>táblák</b> lehetőséget a nézetváltáshoz, és kezelje projektjét az agilis táblák nézetben.
 
             '
-        help_menu: The Help (?) menu provides <b>additional help resources</b>. Here you can find a user guide, helpful how-to videos and more. <br> Enjoy your work with OpenProject!
+        help_menu: The Help (?) menu provides <b>additional help resources</b>. Here you can find a user guide, helpful how-to videos and more. <br> Enjoy your work with PrvisProjects!
         members: Új <b>tagok</b> meghívása, hogy a projekthez csatlakozzanak.
         quick_add_button: Kattintson a fejlécben található (+) ikonra hogy   <b>create a new project</b> vagy  <b>invite coworkers</b>.
         sidebar_arrow: Használja a vissza nyilat bal felül hogy visszatérjen a projektekhez <b>main menu</b>..

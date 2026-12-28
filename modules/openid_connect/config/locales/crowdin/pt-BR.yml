@@ -107,7 +107,7 @@ pt-BR:
       tenant_html: Substitua o locatário padrão pelo seu, se aplicável. Consulte <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">este link</a>.
     menu_title: Provedores OpenID
     providers:
-      client_details_description: Detalhes de configuração do OpenProject como cliente OIDC
+      client_details_description: Detalhes de configuração do PrvisProjects como cliente OIDC
       custom:
         name: Personalizar
       google:
@@ -131,12 +131,12 @@ pt-BR:
       notice_created: Um novo provedor OpenID foi criado com sucesso.
       plural: Provedores OpenID
       section_texts:
-        attribute_mapping: Configure o mapeamento de atributos entre o OpenProject e o provedor do OpenID Connect.
+        attribute_mapping: Configure o mapeamento de atributos entre o PrvisProjects e o provedor do OpenID Connect.
         claims: Solicite reivindicações adicionais para a resposta de token de ID ou userinfo.
         configuration: Detalhes de configuração do provedor do OpenID Connect
         configuration_metadata: As informações foram pré-preenchidas usando o endpoint de descoberta fornecido e, na maioria dos casos, não precisam ser editadas.
         display_name: Nome de exibição que aparece para os usuários.
-        group_mapping: Mapear nomes de grupos fornecidos pelo provedor de identidade para grupos no OpenProject.
+        group_mapping: Mapear nomes de grupos fornecidos pelo provedor de identidade para grupos no PrvisProjects.
         metadata: Pré-preencher a configuração utilizando um URL de endpoint de descoberta do OpenID Connect
         metadata_form_banner: Editar o endpoint de descoberta pode substituir os valores de metadados pré-preenchidos automaticamente.
         metadata_form_description: Se o seu provedor de identidade tiver um URL de endpoint de descoberta, use-o abaixo para pré-preencher a configuração.
@@ -146,7 +146,7 @@ pt-BR:
           backchannel_logout_url: URL de logout backchannel
       singular: Provedor OpenID
       upsell:
-        description: Conectar o OpenProject a um provedor de identidade do OpenID Connect
+        description: Conectar o PrvisProjects a um provedor de identidade do OpenID Connect
         title: Autenticação única (SSO) com OpenID Connect
     setting_instructions:
       limit_self_registration: 'Se ativado, os usuários poderão se registrar apenas por meio deste provedor, desde que a configuração de auto-registro permita.
@@ -157,8 +157,8 @@ pt-BR:
       metadata_none: Não tenho esta informação
       metadata_url: Tenho um URL de endpoint de descoberta
   plugin_openproject_openid_connect:
-    description: Adiciona provedores de estratégia OmniAuth OpenID Connect ao OpenProject.
-    name: Conectar OpenProject OpenID
+    description: Adiciona provedores de estratégia OmniAuth OpenID Connect ao PrvisProjects.
+    name: Conectar PrvisProjects OpenID
   provider:
     delete_warning:
       delete_result_1: Remover o provedor da lista de provedores disponíveis.

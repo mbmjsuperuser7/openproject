@@ -11,7 +11,7 @@ uk:
   permission_view_team_planner: Перегляд командного планувальника
   plugin_openproject_team_planner:
     description: Дає змогу переглядати дані планувальника команд.
-    name: Планувальник команд OpenProject
+    name: Планувальник команд PrvisProjects
   project_module_team_planner_view: Командні планувальники
   team_planner:
     label_assignees: Виконавці

@@ -609,7 +609,7 @@ ro:
         empty: nu poate fi gol.
         enterprise_plan_required: requires at least the %{plan_name}.
         error_conflict: Informaţia a fost actualizată de cel puţin un alt utilizator între timp.
-        error_enterprise_only: "%{action} is only available in the OpenProject Enterprise edition."
+        error_enterprise_only: "%{action} is only available in the PrvisProjects Enterprise edition."
         error_not_found: nu a fost găsit.
         error_readonly: a fost încercat să fie scris, dar nu este inscriptibil.
         error_unauthorized: nu pot fi accesate.
@@ -661,7 +661,7 @@ ro:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: trebuie să fie mai mic sau egal cu lungimea maximă.
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: este deja utilizat
@@ -919,7 +919,7 @@ ro:
         repository:
           invalid_url: nu este o adresă URL sau o cale validă a depozitului.
           must_not_be_ssh: nu trebuie să fie o adresă SSH.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: nu este un director.
           not_available: Nu este disponibil furnizorul de SCM
           not_whitelisted: nu este permisă de configurație.
@@ -1606,15 +1606,15 @@ ro:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1630,13 +1630,13 @@ ro:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Culoarea temei
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Personalizat)"
       colors:
         accent-color: Accent
@@ -1703,7 +1703,7 @@ ro:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc memory allocator
@@ -1721,7 +1721,7 @@ ro:
         title: Beta - Try it out!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1749,7 +1749,7 @@ ro:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -1899,7 +1899,7 @@ ro:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -2005,7 +2005,7 @@ ro:
               button_continue: Continue
               button_select: Select projects
               button_select_projects: Select projects to import
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Completed
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2142,11 +2142,11 @@ ro:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Resources
         resources_submit: Update resources
-        tools_description: OpenProject implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
+        tools_description: PrvisProjects implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
         tools_heading: Tools
         tools_submit: Update tools
       multi_update:
@@ -2229,19 +2229,19 @@ ro:
       edit:
         label_delete_scim_client: Delete SCIM client
       form:
-        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in OpenProject.
-        authentication_method_description_html: This is how the SCIM client authenticates at OpenProject. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
+        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in PrvisProjects.
+        authentication_method_description_html: This is how the SCIM client authenticates at PrvisProjects. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
         description: Please refer to our [documentation on configuring SCIM clients](docs_url) for more information on these configuration options.
         jwt_sub_description: For example, for Keycloak, this is the UUID of the service account  associated with the SCIM client. Consult [our documentation](docs_url) to learn how to find  the subject claim for your use case.
         name_description: Choose a name that will help other admins better understand why this client was configured.
       index:
-        description: SCIM clients configured here are able to interact with OpenProject SCIM server API to provision, update, and deprovision user accounts and groups.
+        description: SCIM clients configured here are able to interact with PrvisProjects SCIM server API to provision, update, and deprovision user accounts and groups.
         label_create_button: Add SCIM client
       new:
         title: New SCIM client
       revoke_static_token_dialog_component:
         confirm_button: Revocă
-        description: The SCIM client that uses this token will no longer be able to access OpenProject's SCIM server API.
+        description: The SCIM client that uses this token will no longer be able to access PrvisProjects's SCIM server API.
         heading: Are you sure you want to revoke this token?
         title: Revoke static token
       table_component:
@@ -2250,7 +2250,7 @@ ro:
           title: No SCIM clients configured yet
         user_count: Utilizatori
       token_list_component:
-        description: The tokens you generate here can be passed by a SCIM client to access the OpenProject SCIM API.
+        description: The tokens you generate here can be passed by a SCIM client to access the PrvisProjects SCIM API.
         heading: Tokens
         label_add_token: Token
         label_aria_add_token: Add token
@@ -2325,7 +2325,7 @@ ro:
             few: "... %{count} more projects"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2664,7 +2664,7 @@ ro:
     work_package_id: Pachet de lucru
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Login and registration
@@ -2689,7 +2689,7 @@ ro:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2717,7 +2717,7 @@ ro:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: Creează token copie de rezervă
       heading_reset: Resetează token copie de rezervă
-      implications: 'Activarea copiilor de rezervă va permite oricărui utilizator cu permisiunile necesare și acestui token pentru copii de rezervă să descarce o copie de rezervă care conține toate datele acestei instalări OpenProject. Acestea includ datele tuturor celorlalți utilizatori.
+      implications: 'Activarea copiilor de rezervă va permite oricărui utilizator cu permisiunile necesare și acestui token pentru copii de rezervă să descarce o copie de rezervă care conține toate datele acestei instalări PrvisProjects. Acestea includ datele tuturor celorlalți utilizatori.
 
         '
       info: 'Va trebui să generezi un token pentru copia de rezervă pentru a putea crea o copie de rezervă. De fiecare dată când vrei să soliciți o copie de rezervă va trebui să furnizezi acest token. Poți șterge token-ul pentru copia de rezervă pentru a dezactiva copiile de rezervă ale acestui utilizator.
@@ -3061,7 +3061,7 @@ ro:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: No role assignment
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Work package or project selection is required first
     project_specific_values:
@@ -3396,7 +3396,7 @@ ro:
       already_retrieved: 'Your trial enterprise token was already retrieved. Please check your emails for the token being attached. Please reach out to our support team if you need a new one.
 
         '
-      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of OpenProject Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
+      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of PrvisProjects Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
 
         '
       confirmation_subline: 'Please, check your inbox and follow the steps to start your 14-day free trial.
@@ -3405,13 +3405,13 @@ ro:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: The token will be valid for your currently configured host name.
       not_found: You have requested a trial token, but that request is no longer available. Please try again.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Request again
       resend_action: Resend confirmation email
       successfully_saved: Your trial enterprise token has been successfully retrieved.
       token_sent: Trial token requested
       wait_for_confirmation: We sent you an email to confirm your address in order to retrieve a trial token.
-      welcome_description: Obține o imagine de ansamblu rapidă a gestionării proiectelor și a colaborării în echipă cu OpenProject Enterprise edition.
+      welcome_description: Obține o imagine de ansamblu rapidă a gestionării proiectelor și a colaborării în echipă cu PrvisProjects Enterprise edition.
       welcome_title: Quick feature overview
     upsell:
       already_have_token: 'Already have a token? Add it using the button below to upgrade to the booked Enterprise plan.
@@ -3428,7 +3428,7 @@ ro:
         premium_features: Enterprise add-on-uri
         premium_features_text: Tablouri agile, temă și logo personalizate, grafice, fluxuri de lucru inteligente cu acțiuni personalizate, căutare în text complet pentru atașamentele pachetelor de lucru și câmpuri personalizate cu selectare multiplă.
         professional_support: Suport profesional
-        professional_support_text: Beneficiază de asistență fiabilă, de înaltă calitate, din partea unor ingineri de asistență seniori cu, cunoștințe de specialitate în ceea ce privește utilizarea OpenProject în medii critice pentru afaceri.
+        professional_support_text: Beneficiază de asistență fiabilă, de înaltă calitate, din partea unor ingineri de asistență seniori cu, cunoștințe de specialitate în ceea ce privește utilizarea PrvisProjects în medii critice pentru afaceri.
       buy_now_button: Cumpără acum
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3442,7 +3442,7 @@ ro:
       customize_life_cycle:
         description: Creează și organizează diferite faze de proiect decât cele furnizate de planificarea ciclului proiectului PM2.
       define_custom_style:
-        description: Personalizează-ți instalarea OpenProject cu propriul logo și culori.
+        description: Personalizează-ți instalarea PrvisProjects cu propriul logo și culori.
         more_info: 'Notă: logo-ul utilizat va fi accesibil publicului.'
         title: Custom color theme and logo
       edit_attribute_groups:
@@ -3452,7 +3452,7 @@ ro:
           related: Add a table of related work packages
           rename: Rename attribute sections
       hide_banner: Hide this banner
-      homescreen_description: 'Enterprise plans extend the Community edition of OpenProject with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running OpenProject in a mission-critical environment.
+      homescreen_description: 'Enterprise plans extend the Community edition of PrvisProjects with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running PrvisProjects in a mission-critical environment.
 
         '
       homescreen_subline: By upgrading, you will also be supporting an open source project.
@@ -3468,7 +3468,7 @@ ro:
         description: Enable seamless and secure authentication for your Nextcloud storage with Single Sign-On. Simplify access management and enhance user convenience.
         title: Single Sign-On for Nextcloud Storage
       placeholder_users:
-        description: 'Utilizatorii de tip placeholder sunt o modalitate de a atribui pachete de lucru utilizatorilor care nu fac parte din proiectul tău. Acesta poate fi utilă într-o serie de scenarii; de exemplu, dacă trebuie să urmărești sarcinile pentru o resursă care nu este încă numită sau disponibilă, sau dacă nu vrei să acorzi acestei persoane acces la OpenProject dar totuși vrei să urmărești sarcinile care le-au fost atribuite.
+        description: 'Utilizatorii de tip placeholder sunt o modalitate de a atribui pachete de lucru utilizatorilor care nu fac parte din proiectul tău. Acesta poate fi utilă într-o serie de scenarii; de exemplu, dacă trebuie să urmărești sarcinile pentru o resursă care nu este încă numită sau disponibilă, sau dacă nu vrei să acorzi acestei persoane acces la PrvisProjects dar totuși vrei să urmărești sarcinile care le-au fost atribuite.
 
           '
         title: Utilizatori Placeholder
@@ -3487,7 +3487,7 @@ ro:
       readonly_work_packages:
         description: Mark work packages as read-only for specific statuses.
       scim_api:
-        description: Automate user management in OpenProject by seamlessly integrating external identity services like Microsoft Entra or Keycloak through our SCIM Server API. Available starting with the Enterprise corporate plan.
+        description: Automate user management in PrvisProjects by seamlessly integrating external identity services like Microsoft Entra or Keycloak through our SCIM Server API. Available starting with the Enterprise corporate plan.
         title: Clienți SCIM
       sso_auth_providers:
         description: Enable users to log in via external SSO providers using SAML or OpenID Connect for seamless access and integration with existing identity systems.
@@ -3499,7 +3499,7 @@ ro:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: Nelimitat
       virus_scanning:
-        description: Ensure uploaded files in OpenProject are scanned for viruses before being accessible by other users.
+        description: Ensure uploaded files in PrvisProjects are scanned for viruses before being accessible by other users.
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3543,7 +3543,7 @@ ro:
   error_check_user_and_role: Alege un utilizator și un rol.
   error_code: Eroare %{code}
   error_color_could_not_be_saved: Culoarea nu a putut fi salvată
-  error_cookie_missing: Cookie-ul OpenProject lipseşte. Vă rugăm să verificați setările referitoare la cookies, această aplicație nu va funcţiona corespunzător fără acestea.
+  error_cookie_missing: Cookie-ul PrvisProjects lipseşte. Vă rugăm să verificați setările referitoare la cookies, această aplicație nu va funcţiona corespunzător fără acestea.
   error_custom_option_not_found: Opțiunea nu există.
   error_enterprise_activation_user_limit: Contul dvs. nu a putut fi activat (limita utilizatorilor a fost atinsă). Contactați administratorul dvs. pentru a avea acces.
   error_enterprise_plan_needed: You need the %{plan} enterprise plan to perform this action.
@@ -3557,7 +3557,7 @@ ro:
   error_journal_attribute_not_present: Jurnalul nu conține atributul %{attribute}.
   error_menu_item_not_created: Meniu nu a putut fi adăugat
   error_menu_item_not_saved: Meniul nu a putut fi salvat
-  error_migrations_are_pending: Instalarea OpenProject are migrări de baze de date în așteptare. Probabil că nu ați reușit să executați migrările la ultima actualizare. Vă rugăm să consultați ghidul de actualizare pentru a vă actualiza corect instalarea.
+  error_migrations_are_pending: Instalarea PrvisProjects are migrări de baze de date în așteptare. Probabil că nu ați reușit să executați migrările la ultima actualizare. Vă rugăm să consultați ghidul de actualizare pentru a vă actualiza corect instalarea.
   error_migrations_visit_upgrade_guides: Vă rugăm să vizitați documentația ghidului nostru de actualizare
   error_must_be_project_member: trebuie să fie membru al proiectului
   error_no_default_work_package_status: Nu există un status implicit al pachetelor de lucru. Verificați configurația ("Administrare -> Stări pachete de lucru").
@@ -3623,7 +3623,7 @@ ro:
   export:
     demo:
       button_text: Generate Demo PDF
-      footer: Generated by OpenProject
+      footer: Generated by PrvisProjects
       heading: Demo PDF
     dialog:
       columns:
@@ -3718,8 +3718,8 @@ ro:
   external_link_warning:
     continue_button: Continue to external website
     continue_message: Are you sure you want to proceed to the following external link?
-    title: Leaving OpenProject
-    warning_message: You are about to leave OpenProject and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
+    title: Leaving PrvisProjects
+    warning_message: You are about to leave PrvisProjects and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
   extraction:
     available:
       catdoc: Catdoc disponibil (opțional)
@@ -3981,7 +3981,7 @@ ro:
       projects: Proiecte vizibile noi.
       users: Cei mai noi utilizatori înregistrați.
     blocks:
-      community: Comunitatea OpenProject
+      community: Comunitatea PrvisProjects
       new_features:
         '18_0':
           new_features_list:
@@ -3994,7 +3994,7 @@ ro:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -4010,7 +4010,7 @@ ro:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -4022,7 +4022,7 @@ ro:
       upsell:
         title: Actualizează la ediția Enterprise
     links:
-      blog: Blog-ul OpenProject
+      blog: Blog-ul PrvisProjects
       faq: Întrebări Frecvente
       forums: Forum comunitate
       glossary: Glosar
@@ -4293,7 +4293,7 @@ ro:
   label_custom_field_plural: Câmpuri personalizate
   label_custom_pdf_export_settings: Custom PDF export settings
   label_custom_style: Design
-  label_custom_style_description: Choose how OpenProject looks to you with themes, select your default colors to use in the app and how exports look like.
+  label_custom_style_description: Choose how PrvisProjects looks to you with themes, select your default colors to use in the app and how exports look like.
   label_custom_touch_icon: Pictogramă touch personalizată
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Panou de control
@@ -4320,7 +4320,7 @@ ro:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Descrescător
@@ -4587,7 +4587,7 @@ ro:
   label_open_menu: Deschidere meniu
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: deschise
-  label_openproject_website: Site-ul OpenProject
+  label_openproject_website: Site-ul PrvisProjects
   label_operator_all: nu este gol
   label_operator_equals_all: este (ȘI)
   label_operator_equals_or: este (SAU)
@@ -4951,25 +4951,25 @@ ro:
   label_zen_mode: Mod zen
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Opțional: Cheia atributului în LDAP care, <strong>dacă este prezentă</strong>, marchează utilizatorul OpenProject ca fiind administrator. Lăsați gol dacă aveți îndoieli.'
+      admin_map_html: 'Opțional: Cheia atributului în LDAP care, <strong>dacă este prezentă</strong>, marchează utilizatorul PrvisProjects ca fiind administrator. Lăsați gol dacă aveți îndoieli.'
       base_dn: |
-        Introdu DN-ul de bază al subarborelui din LDAP în care vrei ca OpenProject să caute utilizatori și grupuri.
-        OpenProject va filtra numai pentru numele de utilizator furnizate în acest subarbore.
+        Introdu DN-ul de bază al subarborelui din LDAP în care vrei ca PrvisProjects să caute utilizatori și grupuri.
+        PrvisProjects va filtra numai pentru numele de utilizator furnizate în acest subarbore.
         Exemplu: ou=users,dc=example,dc=com
       filter_string: |
         Adaugă un filtru RFC4515 opțional care să se aplice rezultatelor returnate pentru utilizatorii filtrați în LDAP.
-        Acesta poate fi utilizat pentru a restricționa setul de utilizatori care sunt găsiți de OpenProject pentru autentificare și sincronizare de grup.
+        Acesta poate fi utilizat pentru a restricționa setul de utilizatori care sunt găsiți de PrvisProjects pentru autentificare și sincronizare de grup.
       filter_string_concat: |
-        OpenProject va filtra întotdeauna pentru atributul de autentificare furnizat de utilizator pentru a identifica înregistrarea. Dacă furnizați un filtru aici,
+        PrvisProjects va filtra întotdeauna pentru atributul de autentificare furnizat de utilizator pentru a identifica înregistrarea. Dacă furnizați un filtru aici,
         acesta va fi concatenat cu un AND. În mod implicit, ca filtru se va utiliza un "catch-all" (objectClass=*).
-      generic_map: Cheia atributului din LDAP care este mapată pe atributul OpenProject `%{attribute}`
+      generic_map: Cheia atributului din LDAP care este mapată pe atributul PrvisProjects `%{attribute}`
       host: Numele gazdei LDAP sau adresa IP
       login_map: Cheia atributului în LDAP care este utilizată pentru a identifica autentificarea unică a utilizatorului. De obicei, aceasta va fi `uid` sau `samAccountName`.
       name: Numele arbitrar al conexiunii LDAP
       onthefly_register: |
-        Dacă bifezi această casetă, OpenProject va crea automat noi utilizatori din intrările LDAP ale acestora
-        atunci când aceștia se autentifică pentru prima dată cu OpenProject.
-        Lasă această casetă debifată pentru a permite doar conturilor existente în OpenProject să se autentifice prin LDAP!
+        Dacă bifezi această casetă, PrvisProjects va crea automat noi utilizatori din intrările LDAP ale acestora
+        atunci când aceștia se autentifică pentru prima dată cu PrvisProjects.
+        Lasă această casetă debifată pentru a permite doar conturilor existente în PrvisProjects să se autentifice prin LDAP!
       system_user_dn_html: |
         Enter the DN of the system user used for read-only access.
         <br>
@@ -4984,7 +4984,7 @@ ro:
     sync_failed: 'Failed to synchronize from LDAP: %{message}.'
     system_account: Contul de sistem
     system_account_legend: |
-      OpenProject necesită acces doar pentru citire printr-un cont de sistem pentru a căuta utilizatori și grupuri în arborele LDAP.
+      PrvisProjects necesită acces doar pentru citire printr-un cont de sistem pentru a căuta utilizatori și grupuri în arborele LDAP.
       Te rog să specifici acreditările de conectare pentru acest utilizator de sistem în secțiunea următoare.
     technical_warning: |
       This LDAP form requires technical knowledge of your LDAP / Active Directory setup.
@@ -5007,8 +5007,8 @@ ro:
         '
     user_settings: Lista Mapare Atribute
     user_settings_legend: |
-      Următoarele câmpuri sunt legate de modul în care sunt creați utilizatorii în OpenProject din intrările LDAP și
-      ce atribute LDAP sunt utilizate pentru a defini atributele unui utilizator OpenProject (cartografiere de atribute).
+      Următoarele câmpuri sunt legate de modul în care sunt creați utilizatorii în PrvisProjects din intrările LDAP și
+      ce atribute LDAP sunt utilizate pentru a defini atributele unui utilizator PrvisProjects (cartografiere de atribute).
   link: link
   links:
     configuration_guide: Ghid de configurare
@@ -5142,20 +5142,20 @@ ro:
   mail_body_backup_token_info: Token-ul anterior nu mai este valid.
   mail_body_backup_token_reset_admin_info: Token-ul de backup pentru utilizatorul '%{user}' a fost resetat.
   mail_body_backup_token_reset_user_info: Token-ul backup a fost resetat.
-  mail_body_backup_token_warning: Dacă nu ai fost tu, conectează-te la OpenProject imediat și resetează-l din nou.
+  mail_body_backup_token_warning: Dacă nu ai fost tu, conectează-te la PrvisProjects imediat și resetează-l din nou.
   mail_body_backup_waiting_period: Noul token va fi activat în %{hours} ore.
   mail_body_group_reminder: '%{count} pachetul (pachetele) de lucru care sunt atribuite grupului "%{group}" trebuie depuse în următoarele %{days} zile:'
-  mail_body_incoming_email_error: E-mailul trimis la OpenProject nu a putut fi procesat.
+  mail_body_incoming_email_error: E-mailul trimis la PrvisProjects nu a putut fi procesat.
   mail_body_incoming_email_error_in_reply_to: La %{received_at} %{from_email} a scris
   mail_body_incoming_email_error_logs: Jurnale
   mail_body_lost_password: 'Pentru a vă modifica parola, dați click pe următorul link:'
   mail_body_register: 'Bine ai venit la %{app_title}. Te rog să activezi contul făcând clic pe acest link:'
-  mail_body_register_closing: Echipa dumneavoastră OpenProject
+  mail_body_register_closing: Echipa dumneavoastră PrvisProjects
   mail_body_register_ending: Rămâneți conectați! Vă salutăm cu drag,
   mail_body_register_header_title: E-mail de invitație pentru membrii proiectului
   mail_body_register_links_html: |
     Nu ezita să navighezi pe canalul nostru de youtube (%{youtube_link}) unde oferim un webinar (%{webinar_link})
-    și videoclipuri cu “Începe” (%{get_started_link}) pentru a face primii pași în OpenProject cât mai ușor posibil.
+    și videoclipuri cu “Începe” (%{get_started_link}) pentru a face primii pași în PrvisProjects cât mai ușor posibil.
     <br />
     Dacă ai orice întrebări suplimentare, consultă documentația noastră (%{documentation_link}) sau contactează administratorul.
   mail_body_register_user: Dragă %{name},
@@ -5190,14 +5190,14 @@ ro:
   mail_subject_account_activation_request: cererea de activare a contului %{value}
   mail_subject_backup_ready: Copia ta de rezervă este gata
   mail_subject_backup_token_reset: Resetează token-ul pentru copia de rezervă
-  mail_subject_incoming_email_error: Un e-mail pe care l-ai trimis la OpenProject nu a putut fi procesat
+  mail_subject_incoming_email_error: Un e-mail pe care l-ai trimis la PrvisProjects nu a putut fi procesat
   mail_subject_lost_password: Parola dumneavoastră pentru %{value}
   mail_subject_register: Activarea contului dumneavoastră %{value}
   mail_subject_wiki_content_added: Pagina de wiki '%{id}' a fost adăugată
   mail_subject_wiki_content_updated: Pagina wiki '%{id}' a fost actualizată
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Actualizați planul de plată ([here](upgrade_url))
@@ -5206,7 +5206,7 @@ ro:
     subject: Limita numărului de utilizatori activi a fost atinsă
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Server URL
   members:
     columns:
@@ -5340,7 +5340,7 @@ ro:
   my_account:
     access_tokens:
       access_tokens: Token-uri de acces
-      description: Provider tokens are issued by OpenProject, allowing other applications to access it. Client tokens are issued by other applications, allowing OpenProject to access them.
+      description: Provider tokens are issued by PrvisProjects, allowing other applications to access it. Client tokens are issued by other applications, allowing PrvisProjects to access them.
       expired_on: Expired on %{date}
       headers:
         action: Acțiune
@@ -5350,7 +5350,7 @@ ro:
         blank_title: No iCalendar token
         disabled_text: iCalendar subscriptions are not enabled by the administrator. Please contact your administrator to use this feature.
         table_title: iCalendar tokens
-        text_hint_link: iCalendar tokens allow users to [subscribe to OpenProject calendars](docs_url) and view up-to-date work package information from external clients.
+        text_hint_link: iCalendar tokens allow users to [subscribe to PrvisProjects calendars](docs_url) and view up-to-date work package information from external clients.
         title: iCalendar
       indefinite_expiration: Niciodată
       no_results:
@@ -5362,7 +5362,7 @@ ro:
         blank_title: No OAuth application token
         last_refreshed_at: Last refreshed at
         table_title: OAuth application tokens
-        text_hint: OAuth application tokens allow third-party applications to connect with this OpenProject instance.
+        text_hint: OAuth application tokens allow third-party applications to connect with this PrvisProjects instance.
         title: OAuth
       oauth_client:
         blank_description: There are no OAuth client tokens yet.
@@ -5372,7 +5372,7 @@ ro:
         remove_token: Do you really want to remove this token? You will need to login again on %{integration}.
         removed: OAuth client token successfully removed
         table_title: OAuth client tokens
-        text_hint: OAuth client tokens allow this OpenProject instance to connect with external applications, such as file storages.
+        text_hint: OAuth client tokens allow this PrvisProjects instance to connect with external applications, such as file storages.
         title: OAuth
         unknown_integration: Unknown
       simple_revoke_confirmation: Are you sure you want to revoke this token?
@@ -5390,7 +5390,7 @@ ro:
         disabled_text: API tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: API token
         table_title: API tokens
-        text_hint: API tokens allow third-party applications to communicate with this OpenProject instance via REST APIs.
+        text_hint: API tokens allow third-party applications to communicate with this PrvisProjects instance via REST APIs.
         title: API
       token/rss:
         add_button: RSS token
@@ -5399,7 +5399,7 @@ ro:
         disabled_text: RSS tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: RSS token
         table_title: RSS tokens
-        text_hint: RSS tokens allow users to keep up with the latest changes in this OpenProject instance via an external RSS reader.
+        text_hint: RSS tokens allow users to keep up with the latest changes in this PrvisProjects instance via an external RSS reader.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5482,7 +5482,7 @@ ro:
       no_results_content_text: Adaugă știre nouă
       no_results_title_text: În acest moment nu există știri de raportat.
   no_results_title_text: În acest moment nu este nimic de afișat.
-  noscript_description: Trebuie să activaţi JavaScript pentru a utiliza OpenProject!
+  noscript_description: Trebuie să activaţi JavaScript pentru a utiliza PrvisProjects!
   noscript_heading: JavaScript dezactivat
   noscript_learn_more: Află mai multe
   note: Notă
@@ -5508,7 +5508,7 @@ ro:
   notice_account_updated: Contul a fost actualizat cu succes.
   notice_account_wrong_password: Parolă greşită
   notice_activation_failed: Contul nu a putut fi activat.
-  notice_attachment_migration_wiki_page: 'Această pagină a fost generată automat în timpul actualizării OpenProject. Aceasta conține toate atașamentele asociate anterior cu %{container_type} "%{container_name}".
+  notice_attachment_migration_wiki_page: 'Această pagină a fost generată automat în timpul actualizării PrvisProjects. Aceasta conține toate atașamentele asociate anterior cu %{container_type} "%{container_name}".
 
     '
   notice_auth_stage_error: Etapa de autentificare '%{stage}' a eșuat.
@@ -5624,7 +5624,7 @@ ro:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5640,18 +5640,18 @@ ro:
       cancel: Anulează și refuză autorizarea.
       prompt_html: Autorizarea <strong>%{application_name}</strong> pentru a utiliza contul dvs <em>%{login}</em>?
       title: Autorizează %{application_name}
-      wants_to_access_html: 'Această aplicație solicită acces la contul dumneavoastră OpenProject. <br/> <strong>A solicitat următoarele permisiuni</strong>:
+      wants_to_access_html: 'Această aplicație solicită acces la contul dumneavoastră PrvisProjects. <br/> <strong>A solicitat următoarele permisiuni</strong>:
 
         '
     authorization_error: A apărut o eroare internă.
     client_credentials: Credențiale client ID utilizator
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: Credențiale client ID utilizator
     client_credentials_impersonation_warning: 'Notă: Clienții care utilizează fluxul "Client credentials" în această aplicație vor avea drepturile acestui utilizator'
     client_id: ID Client
-    client_secret_notice: 'Acesta este singurul moment în care putem imprima secretul clientului, vă rugăm să îl notați și să îl păstrați în siguranță. Acesta trebuie tratat ca o parolă și nu poate fi recuperat ulterior de OpenProject.
+    client_secret_notice: 'Acesta este singurul moment în care putem imprima secretul clientului, vă rugăm să îl notați și să îl păstrați în siguranță. Acesta trebuie tratat ca o parolă și nu poate fi recuperat ulterior de PrvisProjects.
 
       '
     confirm_revoke_my_application:
@@ -5673,17 +5673,17 @@ ro:
     my_registered_applications: Aplicații OAuth înregistrate
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Aplicația va primi acces complet de citire și scriere la OpenProject API v3 pentru a efectua acțiuni în numele dumneavoastră.
+      api_v3_text: Aplicația va primi acces complet de citire și scriere la PrvisProjects API v3 pentru a efectua acțiuni în numele dumneavoastră.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 Authorization grant unsuccessful
       oauth_client_not_found: Clientul OAuth2 nu a fost găsit în endpoint-ul  'callback' (redirect_uri).
-      oauth_client_not_found_explanation: 'Această eroare apare după ce ați actualizat client_id și client_secret în OpenProject, dar nu ați actualizat câmpul "Return URI" în furnizorul OAuth2.
+      oauth_client_not_found_explanation: 'Această eroare apare după ce ați actualizat client_id și client_secret în PrvisProjects, dar nu ați actualizat câmpul "Return URI" în furnizorul OAuth2.
 
         '
       oauth_code_not_present: OAuth2 'code' nu a fost găsit în parametrul 'callback' (redirect_uri).
@@ -5696,10 +5696,10 @@ ro:
       oauth_returned_json_error: OAuth2 a returnat o eroare JSON
       oauth_returned_standard_error: OAuth2 a returnat o eroare internă
       oauth_state_not_present: OAuth2 'state' nu a fost găsit în parametrul 'callback' (redirect_uri).
-      oauth_state_not_present_explanation: "'State' este utilizat pentru a indica OpenProject unde să continue după o autorizare OAuth2 reușită. Un 'state' lipsă este o eroare internă care poate apărea în timpul configurării. Vă rugăm să vă contactați administratorul de sistem.\n"
+      oauth_state_not_present_explanation: "'State' este utilizat pentru a indica PrvisProjects unde să continue după o autorizare OAuth2 reușită. Un 'state' lipsă este o eroare internă care poate apărea în timpul configurării. Vă rugăm să vă contactați administratorul de sistem.\n"
       rack_oauth2:
         client_secret_invalid: Secretul clientului nu este valabil (client_secret_invalid)
-        invalid_client: Serverul de autorizare OAuth2 nu recunoaște OpenProject (invalid_client).
+        invalid_client: Serverul de autorizare OAuth2 nu recunoaște PrvisProjects (invalid_client).
         invalid_grant: Serverul de Autorizare OAuth2 vă cere să reautorizați (invalid_grant).
         invalid_request: 'OAuth2 Serverul de autorizare a răspuns cu ''invalid_request''. Această eroare apare dacă încercați să autorizați de mai multe ori sau în cazul unor probleme tehnice.
 
@@ -5726,7 +5726,7 @@ ro:
   onboarding:
     heading_getting_started: Urmărește prezentarea generală
     select_language: Te rog selectează limba
-    text_getting_started_description: Obține o imagine de ansamblu rapidă a gestionării proiectelor și a colaborării în echipă cu OpenProject. Poți reporni acest videoclip din meniul de ajutor.
+    text_getting_started_description: Obține o imagine de ansamblu rapidă a gestionării proiectelor și a colaborării în echipă cu PrvisProjects. Poți reporni acest videoclip din meniul de ajutor.
     welcome: Bun venit la %{app_title}
   op_dry_validation:
     errors:
@@ -5973,7 +5973,7 @@ ro:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: Vizualizare revizii repo în OpenProject
+  permission_view_changesets: Vizualizare revizii repo în PrvisProjects
   permission_view_commit_author_statistics: Vizualizare statistici autor înregistrări
   permission_view_dashboards: Vezi panouri
   permission_view_internal_comments: Vezi comentariile interne
@@ -6021,10 +6021,10 @@ ro:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: Integration of OmniAuth strategy providers for authentication in OpenProject.
-    name: Plugin-urile OpenProject Auth
+    description: Integration of OmniAuth strategy providers for authentication in PrvisProjects.
+    name: Plugin-urile PrvisProjects Auth
   plugin_openproject_auth_saml:
-    description: Adaugă furnizorul SAML OmniAuth la OpenProject
+    description: Adaugă furnizorul SAML OmniAuth la PrvisProjects
     name: OmniAuth SAML / Single-Sign On
   portfolio:
     count:
@@ -6433,7 +6433,7 @@ ro:
     delete_sucessful: Repo-ul a fost șters.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6448,8 +6448,8 @@ ro:
       filesystem_access_failed: 'A apărut o eroare la accesarea repo-ului în sistemul de fişiere: %{message}'
       managed_delete: Nu se poate șterge repo-ul gestionat.
       managed_delete_local: 'Nu se poate șterge repo-ul local de la adresa ''%{path}'': %{error_message}'
-      not_manageable: Acest furnizor de repo nu poate fi gestionat de OpenProject.
-      path_permission_failed: 'A apărut o eroare la încercarea de a crea calea următoare: %{path}. Asiguraţi-vă că OpenProject are drepturi de scriere în acel folder.'
+      not_manageable: Acest furnizor de repo nu poate fi gestionat de PrvisProjects.
+      path_permission_failed: 'A apărut o eroare la încercarea de a crea calea următoare: %{path}. Asiguraţi-vă că PrvisProjects are drepturi de scriere în acel folder.'
       remote_call_failed: 'Apelarea serviciului la distanță a eșuat cu mesajul ''%{message}'' (Cod: %{code})'
       remote_invalid_response: A fost primit un răspuns invalid de la serviciul la distanță.
       remote_save_failed: Repo-ul nu a putut fi salvat cu parametrii primiți de la serviciul la distanță.
@@ -6460,11 +6460,11 @@ ro:
         managed_url: Aceasta este adresa URL a repo-ului Git gestionat (local).
         path: Specifică calea către depozitul Git local ( de exemplu, %{example_path} ). De asemenea, poți utiliza depozite la distanță care sunt clonate într-o copie locală utilizând o valoare care începe cu http(s):// sau file://.
         path_encoding: 'Suprascriere codificare text Git (implicit: UTF-8)'
-      local_introduction: Dacă aveţi deja un repo de Git local, puteți să-l conectați cu OpenProject pentru a-l accesa din aplicație.
+      local_introduction: Dacă aveţi deja un repo de Git local, puteți să-l conectați cu PrvisProjects pentru a-l accesa din aplicație.
       local_title: Legare la repo Git local existent
       local_url: URL local
-      managed_introduction: Permiteți aplicației OpenProject să creeze şi să integreze un repo Git local automat.
-      managed_title: Repo Git integrat cu OpenProject
+      managed_introduction: Permiteți aplicației PrvisProjects să creeze şi să integreze un repo Git local automat.
+      managed_title: Repo Git integrat cu PrvisProjects
       managed_url: URL gestionat
       path: Calea către repo-ul Git
       path_encoding: Codificare cale
@@ -6477,7 +6477,7 @@ ro:
     scm_types:
       existing: Link la repo existent
       local: Link la repo local
-      managed: Creează repo nou în OpenProject
+      managed: Creează repo nou în PrvisProjects
     scm_vendor: Sistem de management al controlului codului sursă
     settings:
       automatic_managed_repos: Creare automată a repo-urilor gestionate
@@ -6485,7 +6485,7 @@ ro:
       automatic_managed_repos_text: Prin setarea unui furnizor aici, proiectele nou create vor primi automat un repo gestionat al acestui vendor.
     storage:
       not_available: Consumul de spațiu de stocare nu este disponibil pentru acest repo.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: Mergi la pagina setări
       setup_documentation_details: 'Dacă ai nevoie de ajutor pentru configurarea unui nou depozit de fișiere, consultă documentația: '
       setup_documentation_details_link_text: Configurarea stocărilor de fișiere
@@ -6494,7 +6494,7 @@ ro:
         Păstrează ultimele informații privind spațiul necesar pe disc pentru un depozit timp de N minute.
         Deoarece numărarea spațiului necesar pe disc al unui depozit poate fi costisitoare, crește această valoare pentru a reduce impactul asupra performanței.
     subversion:
-      existing_introduction: Dacă aveţi deja un repo de Subversion, puteți să-l conectați cu OpenProject pentru a-l accesa din aplicație.
+      existing_introduction: Dacă aveţi deja un repo de Subversion, puteți să-l conectați cu PrvisProjects pentru a-l accesa din aplicație.
       existing_title: Repo Subversion existent
       existing_url: URL existent
       instructions:
@@ -6502,8 +6502,8 @@ ro:
         url: |-
           Introduceţi adresa URL a repo-ului. Aceasta poate să adreseze fie un repo local (începe cu %{local_proto}), fie un repo la distanță.
           Următoarele modele de adrese URL sunt acceptate:
-      managed_introduction: Permiteți aplicației OpenProject să creeze şi să integreze un repo Subversion local automat.
-      managed_title: Repo Subversion integrat cu OpenProject
+      managed_introduction: Permiteți aplicației PrvisProjects să creeze şi să integreze un repo Subversion local automat.
+      managed_title: Repo Subversion integrat cu PrvisProjects
       managed_url: URL gestionat
       password: Parola repo
       username: Utilizatorul repo
@@ -6590,12 +6590,12 @@ ro:
   setting_antivirus_scan_action: Infected file action
   setting_antivirus_scan_mode: Scan mode
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: Activați CORS
   setting_apiv3_cors_origins: API V3 Cross-Origin Resource Sharing (CORS) origini permise
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Cross-Origin Resource Sharing (CORS)
@@ -6832,7 +6832,7 @@ ro:
       modes:
         clamav_host_html: Enter the hostname and port to the clamd daemon separated by colon. e.g., %{example}
         clamav_socket_html: Enter the socket to the clamd daemon, e.g., %{example}
-        description_html: 'Select the mode in which the antivirus scanner integration should operate. <br/> <ul> <li><strong>%{disabled_option}</strong>: Uploaded files are not scanned for viruses.</li> <li><strong>%{socket_option}</strong>: You have set up ClamAV on the same server as OpenProject and the scan daemon clamd is running in the background</li> <li><strong>%{host_option}</strong>: You are streaming files to an external virus scanning host.</li> </ul>
+        description_html: 'Select the mode in which the antivirus scanner integration should operate. <br/> <ul> <li><strong>%{disabled_option}</strong>: Uploaded files are not scanned for viruses.</li> <li><strong>%{socket_option}</strong>: You have set up ClamAV on the same server as PrvisProjects and the scan daemon clamd is running in the background</li> <li><strong>%{host_option}</strong>: You are streaming files to an external virus scanning host.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6868,7 +6868,7 @@ ro:
 
         '
       registration: Registration
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: Single Sign-On (SSO)
@@ -6885,8 +6885,8 @@ ro:
       not_writable: The setting is not writable and can only be changed by a sysadmin.
     experimental:
       feature_flags: Feature flags
-      save_confirmation: Caution! Risk of data loss! Only activate experimental features if you do not mind breaking your OpenProject installation and losing all of its data.
-      warning_toast: Feature flags are settings that activate features that are still under development. They shall only be used for testing purposes. They shall never be activated on OpenProject installations holding important data. These features will very likely corrupt your data. Use them at your own risk.
+      save_confirmation: Caution! Risk of data loss! Only activate experimental features if you do not mind breaking your PrvisProjects installation and losing all of its data.
+      warning_toast: Feature flags are settings that activate features that are still under development. They shall only be used for testing purposes. They shall never be activated on PrvisProjects installations holding important data. These features will very likely corrupt your data. Use them at your own risk.
     general: General
     highlighting:
       mode_long:
@@ -6896,7 +6896,7 @@ ro:
         status: Întregul rând după Stare
         type: Întregul rând pe tipuri
     icalendar:
-      enable_subscriptions_text_html: Permite utilizatorilor cu permisiunile necesare să se aboneze la calendarele OpenProject şi să acceseze informaţiile pachetului de lucru prin intermediul unui client extern al calendarului. <strong>Notă:</strong> Te rog să citești despre <a href="%{link}" target="_blank">abonamentele iCalendar</a> pentru a înţelege potenţialele riscuri de securitate înainte de a activa acest lucru.
+      enable_subscriptions_text_html: Permite utilizatorilor cu permisiunile necesare să se aboneze la calendarele PrvisProjects şi să acceseze informaţiile pachetului de lucru prin intermediul unui client extern al calendarului. <strong>Notă:</strong> Te rog să citești despre <a href="%{link}" target="_blank">abonamentele iCalendar</a> pentru a înţelege potenţialele riscuri de securitate înainte de a activa acest lucru.
     language_name_being_default: "%{language_name} (default)"
     notifications:
       delay_minutes_explanation: Trimiterea e-mailurilor poate fi întârziată pentru a permite utilizatorilor cu notificare configurată în aplicație să confirme notificarea în cadrul aplicației înainte de a trimite un e-mail. Utilizatorii care citesc o notificare în cadrul aplicației nu vor primi un e-mail pentru notificarea deja citită.
@@ -6931,14 +6931,14 @@ ro:
               label: Side panel
     project_initiation_request:
       blankslate:
-        description: OpenProject poate genera un asistent pas cu pas pentru a ajuta managerii de proiect să completeze o cerere de inițiere a proiectului. Puteți alege ce atribute ale proiectului ar trebui să fie incluse și ce să faceți cu documentul de ieșire. Activați-l aici pentru a începe configurarea expertului.
+        description: PrvisProjects poate genera un asistent pas cu pas pentru a ajuta managerii de proiect să completeze o cerere de inițiere a proiectului. Puteți alege ce atribute ale proiectului ar trebui să fie incluse și ce să faceți cu documentul de ieșire. Activați-l aici pentru a începe configurarea expertului.
         title: Cererea de inițiere nu este activată
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Dezactivează solicitarea de inițiere a proiectului
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -7169,7 +7169,7 @@ ro:
     array:
       sentence_connector: și
       skip_last_comma: fals
-  text_access_token_hint: Tichetele de acces permit aplicaţiilor externe accesul la resurse din OpenProject.
+  text_access_token_hint: Tichetele de acces permit aplicaţiilor externe accesul la resurse din PrvisProjects.
   text_analyze: 'Continuare analiză: %{subject}'
   text_are_you_sure: Sunteți sigur?
   text_are_you_sure_continue: Sigur dorești să continui?
@@ -7262,14 +7262,14 @@ ro:
   text_length_between: Lungime între %{min} şi %{max} de caractere.
   text_line_separated: Sunt permise valori multiple (un rând pentru fiecare valoare).
   text_load_default_configuration: Încărcare configurația implicită
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Nu există tichete de acces care pot fi configurate.
   text_no_configuration_data: |-
     Rolurile, tipurile, stările pachetelor de lucru și fluxul de lucru nu au fost configurate încă.
     Este recomandat să încărcați configurația implicită. Veți putea să o modificați după ce e încărcată.
   text_no_notes: Nu sunt comentarii disponibile pentru acest pachet de lucru.
   text_no_roles_defined: Nu există roluri definite.
-  text_notice_security_badge_displayed_html: 'Notă: dacă este activată, aceasta va afișa o insignă cu starea instalării în fereastra <a href="%{information_panel_path}">%{information_panel_label}</a> panoul de administrare și pe pagina principală. Aceasta este afișată numai pentru administratori. <br/> Insigna va verifica versiunea curentă a OpenProject în raport cu baza de date oficială a versiunilor OpenProject pentru a alerta cu privire la orice actualizări sau vulnerabilități cunoscute. Pentru mai multe informații despre ce oferă verificarea, ce date sunt necesare pentru a furniza actualizările disponibile și cum să dezactivezi această verificare, te rog să vizitezi <a href="%{more_info_url}">documentația de configurare</a>.
+  text_notice_security_badge_displayed_html: 'Notă: dacă este activată, aceasta va afișa o insignă cu starea instalării în fereastra <a href="%{information_panel_path}">%{information_panel_label}</a> panoul de administrare și pe pagina principală. Aceasta este afișată numai pentru administratori. <br/> Insigna va verifica versiunea curentă a PrvisProjects în raport cu baza de date oficială a versiunilor PrvisProjects pentru a alerta cu privire la orice actualizări sau vulnerabilități cunoscute. Pentru mai multe informații despre ce oferă verificarea, ce date sunt necesare pentru a furniza actualizările disponibile și cum să dezactivezi această verificare, te rog să vizitezi <a href="%{more_info_url}">documentația de configurare</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Atenție: Afişarea unui număr mai mare de 100 de articole pe pagină poate creşte durata de încărcare.'
@@ -7290,8 +7290,8 @@ ro:
   text_regexp_multiline: 'Formula regex este aplicată într-un mod multilinie - de exemplu: ^---\s+'
   text_rename_wiki_page: Redenumește pagină wiki
   text_repository_usernames_mapping: |-
-    Selectați sau modificați contul OpenProject mapat la fiecare cont din istoricul repo-ului.
-    Utilizatorii cu cont sau e-mail identic în OpenProject și repo sunt echivalați automat.
+    Selectați sau modificați contul PrvisProjects mapat la fiecare cont din istoricul repo-ului.
+    Utilizatorii cu cont sau e-mail identic în PrvisProjects și repo sunt echivalați automat.
   text_setup_mail_configuration: Configuraţi furnizorul dvs. de e-mail
   text_status_changed_by_changeset: Aplicat prin editarea %{value}.
   text_table_difference_description: În acest tabel este prezentat un singur %{entries}. Puteți vizualiza diferența dintre oricare două intrări selectând mai întâi casetele de selectare corespunzătoare din tabel. Când faceți clic pe butonul de sub tabel, se afișează diferențele.
@@ -7807,7 +7807,7 @@ ro:
     all: toate
     assign_random_password: Atribuiţi o parolă aleatoare (trimisă utilizatorului prin e-mail)
     authentication_provider: Furnizor de autentificare
-    authentication_settings_disabled_due_to_external_authentication: 'Acest utilizator se autentifică prin intermediul unui furnizor de autentificare extern, prin urmare nu există o parolă în OpenProject care să poată fi schimbată.
+    authentication_settings_disabled_due_to_external_authentication: 'Acest utilizator se autentifică prin intermediul unui furnizor de autentificare extern, prin urmare nu există o parolă în PrvisProjects care să poată fi schimbată.
 
       '
     authorization_rejected: Nu aveți drepturi de autentificare.
@@ -8005,7 +8005,7 @@ ro:
 
         '
       title: Configurare greșită a modului HTTPS
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

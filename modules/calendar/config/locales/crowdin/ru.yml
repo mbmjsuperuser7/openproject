@@ -8,5 +8,5 @@ ru:
   permission_view_calendar: Просмотр календарей
   plugin_openproject_calendar:
     description: Предоставляет просмотры календаря.
-    name: Календарь OpenProject
+    name: Календарь PrvisProjects
   project_module_calendar_view: Календари

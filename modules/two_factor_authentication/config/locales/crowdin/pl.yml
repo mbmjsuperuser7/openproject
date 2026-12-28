@@ -61,8 +61,8 @@ pl:
   notice_developer_strategy_otp: 'Strategia programisty wygenerowała następujące jednorazowe hasło: %{token} (kanał:%{channel})'
   notice_phone_number_format: 'Wprowadź numer w następującym formacie: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Ta wtyczka OpenProject uwierzytelnia Twoich użytkowników przy użyciu uwierzytelniania dwuskładnikowego za pomocą jednorazowego hasła w standardzie TOTP (Google Authenticator) lub wysyłanego na telefon komórkowy użytkownika w wiadomości SMS lub za pośrednictwem połączenia głosowego.
-    name: Autoryzacja dwuskładnikowa OpenProject
+    description: Ta wtyczka PrvisProjects uwierzytelnia Twoich użytkowników przy użyciu uwierzytelniania dwuskładnikowego za pomocą jednorazowego hasła w standardzie TOTP (Google Authenticator) lub wysyłanego na telefon komórkowy użytkownika w wiadomości SMS lub za pośrednictwem połączenia głosowego.
+    name: Autoryzacja dwuskładnikowa PrvisProjects
   text_otp_not_receive: Inne metody weryfikacji
   text_send_otp_again: 'Ponownie wyślij hasło jednorazowe:'
   two_factor_authentication:

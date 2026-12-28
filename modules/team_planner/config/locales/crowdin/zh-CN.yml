@@ -11,7 +11,7 @@ zh-CN:
   permission_view_team_planner: 查看工作组规划器
   plugin_openproject_team_planner:
     description: 提供工作组规划器视图。
-    name: OpenProject 工作组规划器
+    name: PrvisProjects 工作组规划器
   project_module_team_planner_view: 工作组规划器
   team_planner:
     label_assignees: 受理人

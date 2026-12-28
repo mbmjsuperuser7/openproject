@@ -11,7 +11,7 @@ nl:
   permission_view_team_planner: Bekijk teamplanner
   plugin_openproject_team_planner:
     description: Biedt teamplannerweergaven.
-    name: OpenProject Teamplanner
+    name: PrvisProjects Teamplanner
   project_module_team_planner_view: Team planners
   team_planner:
     label_assignees: Toegewezenen

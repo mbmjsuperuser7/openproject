@@ -8,5 +8,5 @@ ro:
   permission_view_calendar: Vezi calendarele
   plugin_openproject_calendar:
     description: Oferă vizualizări calendar.
-    name: Calendar OpenProject
+    name: Calendar PrvisProjects
   project_module_calendar_view: Calendare

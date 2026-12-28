@@ -107,8 +107,8 @@ zh-TW:
   permission_save_cost_reports: 保存公開成本報告
   permission_save_private_cost_reports: 保存私密成本報告
   plugin_openproject_reporting:
-    description: 本外掛允許透過OpenProject 時間及成本外掛，建立具篩選及群組的客製化成本報表
-    name: OpenProject 報表
+    description: 本外掛允許透過PrvisProjects 時間及成本外掛，建立具篩選及群組的客製化成本報表
+    name: PrvisProjects 報表
   reporting:
     group_by:
       selected_columns: 選擇列

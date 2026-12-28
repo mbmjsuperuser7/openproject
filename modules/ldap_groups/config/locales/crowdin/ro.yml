@@ -31,7 +31,7 @@ ro:
   ee:
     upsell:
       ldap_groups:
-        description: Synchronize LDAP groups with OpenProject groups to manage users, change their permissions and facilitate user management across groups.
+        description: Synchronize LDAP groups with PrvisProjects groups to manage users, change their permissions and facilitate user management across groups.
         title: Sincronizarea grupurilor LDAP
   ldap_groups:
     label_group_key: Cheia de filtrare a grupului LDAP
@@ -39,22 +39,22 @@ ro:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: Atributul "nume de grup LDAP
-      name_attribute_text: Atributul LDAP utilizat pentru denumirea grupului OpenProject atunci când este creat de un filtru
+      name_attribute_text: Atributul LDAP utilizat pentru denumirea grupului PrvisProjects atunci când este creat de un filtru
     synchronized_filters:
       add_new: Adăugați un filtru LDAP sincronizat
       destroy:
         confirmation: Dacă continuați, filtrul sincronizat %{name} și toate grupurile %{groups_count} create prin intermediul acestuia vor fi eliminate.
         heading: Remove synchronized filter %{name}?
-        removed_groups: 'Avertisment: Acest lucru va elimina următoarele grupuri din OpenProject și le va elimina din toate proiectele!'
+        removed_groups: 'Avertisment: Acest lucru va elimina următoarele grupuri din PrvisProjects și le va elimina din toate proiectele!'
         title: Elimină filtrul sincronizat %{name}
         verification_html: Enter the filter name %{name} to verify the deletion.
       form:
         base_dn_text: 'Introdu DN-ul de bază de căutare care urmează să fie utilizat pentru acest filtru. Acesta trebuie să fie sub DN de bază al conexiunii LDAP selectate. Lasă această opțiune goală pentru a reutiliza DN-ul de bază al conexiunii
 
           '
-        filter_string_text: Introdu filtrul LDAP RFC4515 care returnează grupurile din LDAP pentru a le sincroniza cu OpenProject.
-        group_name_attribute_text: Introdu atributul grupului LDAP utilizat pentru a seta numele grupului OpenProject.
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        filter_string_text: Introdu filtrul LDAP RFC4515 care returnează grupurile din LDAP pentru a le sincroniza cu PrvisProjects.
+        group_name_attribute_text: Introdu atributul grupului LDAP utilizat pentru a seta numele grupului PrvisProjects.
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -68,19 +68,19 @@ ro:
       destroy:
         confirmation: Dacă, continui, grupul sincronizat %{name} și toți utilizatorii %{users_count} sincronizați prin intermediul acestuia vor fi eliminați.
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: Îndepărtați grupul sincronizat %{name}
       form:
         auth_source_text: Selectează ce conexiune LDAP trebuie utilizată.
         dn_text: Introdu DN-ul complet al grupului în LDAP
-        group_text: Selectează un grup OpenProject existent cu care membrii grupului LDAP trebuie să fie sincronizați
-        sync_users_text: 'Dacă activați această opțiune, utilizatorii găsiți vor fi, de asemenea, creați automat în OpenProject. Fără această opțiune, doar conturile existente în OpenProject vor fi adăugate la grupuri.
+        group_text: Selectează un grup PrvisProjects existent cu care membrii grupului LDAP trebuie să fie sincronizați
+        sync_users_text: 'Dacă activați această opțiune, utilizatorii găsiți vor fi, de asemenea, creați automat în PrvisProjects. Fără această opțiune, doar conturile existente în PrvisProjects vor fi adăugate la grupuri.
 
           '
       help_text_html: |
-        Acest modul vă permite să configurați o sincronizare între grupurile LDAP și cele din OpenProject.
+        Acest modul vă permite să configurați o sincronizare între grupurile LDAP și cele din PrvisProjects.
         <br/>
-        În mod implicit, OpenProject utilizează <strong>căutarea inversă</strong>: caută utilizatorii al căror atribut <em>„memberOf”</em> corespunde cu DN-ul grupului.
+        În mod implicit, PrvisProjects utilizează <strong>căutarea inversă</strong>: caută utilizatorii al căror atribut <em>„memberOf”</em> corespunde cu DN-ul grupului.
         Acest lucru necesită ca atributul <em>„memberOf”</em> să fie prezent în înregistrările utilizatorilor (Active Directory, OpenLDAP cu overlay „memberOf”).
         <br/>
         Dacă serverul dvs. LDAP nu menține <em>atributul „memberOf”</em> în înregistrările utilizatorilor (de exemplu, utilizează <em>„groupOfUniqueNames”</em> cu <em>„uniqueMember”</em>),
@@ -96,4 +96,4 @@ ro:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: Synchronization of LDAP group memberships.
-    name: OpenProject LDAP groups
+    name: PrvisProjects LDAP groups

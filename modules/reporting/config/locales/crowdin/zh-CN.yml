@@ -107,8 +107,8 @@ zh-CN:
   permission_save_cost_reports: 保存公共成本报告
   permission_save_private_cost_reports: 保存私人成本报告
   plugin_openproject_reporting:
-    description: 该插件允许使用 OpenProject 工时和成本插件创建自定义成本报告，并具有过滤和分组功能。
-    name: OpenProject 报告
+    description: 该插件允许使用 PrvisProjects 工时和成本插件创建自定义成本报告，并具有过滤和分组功能。
+    name: PrvisProjects 报告
   reporting:
     group_by:
       selected_columns: 选定的列

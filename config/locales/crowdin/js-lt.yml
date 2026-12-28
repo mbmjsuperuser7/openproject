@@ -83,7 +83,7 @@ lt:
         '
       options: Parinktys
       request_backup: Prašyti atsarginės kopijos
-      title: OpenProject atsarginė kopija
+      title: PrvisProjects atsarginė kopija
     baseline:
       apply: Taikyti
       clear: Išvalyti
@@ -706,7 +706,7 @@ lt:
           lists_basic: Čia galite sukurti kelis sąrašus (stulpelius) jūsų agile lentoje.
           lists_kanban: Lentoje galite sukurti keletą sąrašų (stulpelių) . Ši funkcija leidžia sukurti <b>Kanban lentą</b>.
           overview: Pasirinkite <b>lentas</b> siekdami pakeisti vaizdą ir valdyti projektą naudodami agile lentų vaizdą.
-        help_menu: Pagalbos (?) meniu yra <b>papildomi pagalbos resursai</b>. Čia jūs galite rasti naudotojo vadovą, naudingus video kaip atlikti veiksmus ir dar daugiau. <br>Sėkmės naudojant OpenProject!
+        help_menu: Pagalbos (?) meniu yra <b>papildomi pagalbos resursai</b>. Čia jūs galite rasti naudotojo vadovą, naudingus video kaip atlikti veiksmus ir dar daugiau. <br>Sėkmės naudojant PrvisProjects!
         members: Pakvieskite naujus <b>narius</b> prisijungti prie projekto.
         quick_add_button: Paspauskite pliuso (+) ženklą navigacijos antraštėje ir <b>sukursite naują projektą</b> arba </b>pakviesite bendradarbius</b>.
         sidebar_arrow: Pasinaudokite grįžimo rodykle viršutiniame kairiajame kampe grįžimui į projekto <b>pagrindinį meniu</b>.

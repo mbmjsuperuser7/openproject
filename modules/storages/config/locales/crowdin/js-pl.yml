@@ -42,7 +42,7 @@ pl:
           403: 'Nie można przesłać pliku (%{fileName}) ze względu na ograniczenia systemu. Aby uzyskać więcej informacji, skontaktuj się z administratorem.
 
             '
-          413: 'Plik (%{fileName}) ma rozmiar większy niż ten, który OpenProject może przesłać do %{storageType}. Możesz najpierw przesłać go bezpośrednio do %{storageType} , a następnie powiązać plik.
+          413: 'Plik (%{fileName}) ma rozmiar większy niż ten, który PrvisProjects może przesłać do %{storageType}. Możesz najpierw przesłać go bezpośrednio do %{storageType} , a następnie powiązać plik.
 
             '
           507: 'Plik (%{fileName}) jest większy niż dozwolony limit przechowywania. Aby zmodyfikować ten limit, skontaktuj się z administratorem.
@@ -52,7 +52,7 @@ pl:
 
             '
           detail:
-            nextcloud: 'Sprawdź, czy zainstalowana jest najnowsza wersja aplikacji Nextcloud „OpenProject Integration” i skontaktuj się z administratorem, aby uzyskać więcej informacji.
+            nextcloud: 'Sprawdź, czy zainstalowana jest najnowsza wersja aplikacji Nextcloud „PrvisProjects Integration” i skontaktuj się z administratorem, aby uzyskać więcej informacji.
 
               '
       files:

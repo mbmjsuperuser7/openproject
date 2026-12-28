@@ -43,7 +43,7 @@ et:
   label_current_avatar: Praegune profiilipilt
   message_avatar_uploaded: Profiilipilt vahetatud.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Profiilipildid
   unable_to_delete_avatar: Profiilipilti ei saanud kustutada.
   wrong_file_format: Lubatud vormingud on jpg, png, gif.

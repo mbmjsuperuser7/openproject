@@ -43,7 +43,7 @@ de:
   label_current_avatar: Aktuelles Profilbild
   message_avatar_uploaded: Das Porfilbild wurde erfolgreich geändert.
   plugin_openproject_avatars:
-    description: Dieses Plugin erlaubt es OpenProject-Benutzern, Avatare hochzuladen oder von Gravatar zu übernehmen.
+    description: Dieses Plugin erlaubt es PrvisProjects-Benutzern, Avatare hochzuladen oder von Gravatar zu übernehmen.
     name: Avatars
   unable_to_delete_avatar: Profilbild konnte nicht gelöscht werden.
   wrong_file_format: Erlaubte Formate sind JPG, PNG und GIF

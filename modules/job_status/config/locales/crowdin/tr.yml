@@ -23,4 +23,4 @@ tr:
   label_job_status_plural: İş durumu
   plugin_openproject_job_status:
     description: Arka plan işlerinin durumu listeleniyor.
-    name: OpenProject İş durumu
+    name: PrvisProjects İş durumu

@@ -6,7 +6,7 @@ fr:
         allowed_clock_drift: Dérive d'horloge autorisée
         assertion_consumer_service_url: URL ACS (Assertion Consumer Service)
         authn_requests_signed: Signer les requêtes SAML AuthnRequest
-        certificate: Certificat utilisé par OpenProject pour les requêtes SAML
+        certificate: Certificat utilisé par PrvisProjects pour les requêtes SAML
         digest_method: Algorithme de chiffrement
         display_name: Nom
         format: Format
@@ -20,7 +20,7 @@ fr:
         limit_self_registration: Limiter l'inscription automatique
         metadata_url: URL des métadonnées du fournisseur d'identité
         name_identifier_format: Format de l'identifiant du nom
-        private_key: Clé privée correspondante pour les requêtes SAML d'OpenProject
+        private_key: Clé privée correspondante pour les requêtes SAML d'PrvisProjects
         scope: Périmètre
         secret: Secret
         signature_method: Algorithme de signature
@@ -42,21 +42,21 @@ fr:
     delete_heading: Supprimer ce fournisseur SAML ?
     delete_title: Supprimer le fournisseur SAML
     info:
-      description: 'Utilisez ces paramètres pour configurer la connexion de votre fournisseur d''identité à OpenProject.
+      description: 'Utilisez ces paramètres pour configurer la connexion de votre fournisseur d''identité à PrvisProjects.
 
         '
       title: Paramètres de configuration du protocole SAML
     instructions:
-      allowed_clock_drift: 'Tolérance, en secondes, appliquée lors de la validation des horodatages de la réponse du fournisseur d''identité. Les fractions de seconde sont acceptées. N''utilisez cette option que si vous savez que les horloges d''OpenProject et du fournisseur d''identité sont désynchronisées, et gardez une valeur aussi basse que possible (valeur par défaut : 0).
+      allowed_clock_drift: 'Tolérance, en secondes, appliquée lors de la validation des horodatages de la réponse du fournisseur d''identité. Les fractions de seconde sont acceptées. N''utilisez cette option que si vous savez que les horloges d''PrvisProjects et du fournisseur d''identité sont désynchronisées, et gardez une valeur aussi basse que possible (valeur par défaut : 0).
 
         '
-      authn_requests_signed: 'Si cette case est cochée, OpenProject signera la requête SAML AuthnRequest. Vous devrez fournir un certificat de signature et une clé privée dans les champs ci-dessous.
+      authn_requests_signed: 'Si cette case est cochée, PrvisProjects signera la requête SAML AuthnRequest. Vous devrez fournir un certificat de signature et une clé privée dans les champs ci-dessous.
 
         '
-      certificate: 'Saisissez le certificat X509 au format PEM utilisé par OpenProject pour signer les requêtes SAML.
+      certificate: 'Saisissez le certificat X509 au format PEM utilisé par PrvisProjects pour signer les requêtes SAML.
 
         '
-      digest_method: 'Sélectionnez l''algorithme de hachage à utiliser pour la signature de la requête SAML effectuée par OpenProject (par défaut : %{default_option}).
+      digest_method: 'Sélectionnez l''algorithme de hachage à utiliser pour la signature de la requête SAML effectuée par PrvisProjects (par défaut : %{default_option}).
 
         '
       display_name: 'Le nom du fournisseur. Il sera affiché comme bouton de connexion et dans la liste des fournisseurs.
@@ -83,7 +83,7 @@ fr:
       limit_self_registration: 'Si cette option est activée, les utilisateurs ne peuvent s''inscrire en utilisant ce fournisseur que si le paramètre d''inscription automatique le permet.
 
         '
-      mapping: 'Configurez la correspondance entre la réponse SAML et les attributs de l''utilisateur dans OpenProject. Vous pouvez configurer plusieurs noms d''attributs à rechercher. OpenProject choisira le premier attribut disponible dans la réponse SAML.
+      mapping: 'Configurez la correspondance entre la réponse SAML et les attributs de l''utilisateur dans PrvisProjects. Vous pouvez configurer plusieurs noms d''attributs à rechercher. PrvisProjects choisira le premier attribut disponible dans la réponse SAML.
 
         '
       mapping_firstname: 'Attributs SAML de la réponse utilisés pour le prénom.
@@ -122,25 +122,25 @@ fr:
       request_uid: 'Attribut SAML à demander pour l''identifiant interne de l''utilisateur. Par défaut, l''attribut name_id sera utilisé pour ce champ.
 
         '
-      requested_attributes: 'Ces attributs sont ajoutés à la requête SAML XML pour communiquer au fournisseur d''identité les attributs dont OpenProject a besoin.
+      requested_attributes: 'Ces attributs sont ajoutés à la requête SAML XML pour communiquer au fournisseur d''identité les attributs dont PrvisProjects a besoin.
 
         '
       requested_format: 'Le format de l''attribut demandé. Il est utilisé pour spécifier le format de l''attribut dans la requête SAML. Veuillez consulter la [documentation sur la configuration des attributs demandés](docs_url) pour obtenir plus d''informations.
 
         '
-      signature_method: 'Sélectionnez l''algorithme de signature à utiliser pour la signature de la requête SAML effectuée par OpenProject (par défaut : %{default_option}).
+      signature_method: 'Sélectionnez l''algorithme de signature à utiliser pour la signature de la requête SAML effectuée par PrvisProjects (par défaut : %{default_option}).
 
         '
-      sp_entity_id: 'L''identifiant de l''entité du fournisseur de services (SP). Parfois également appelé Audience. Il s''agit de l''identifiant client unique de l''instance OpenProject.
+      sp_entity_id: 'L''identifiant de l''entité du fournisseur de services (SP). Parfois également appelé Audience. Il s''agit de l''identifiant client unique de l''instance PrvisProjects.
 
         '
-      sp_metadata_endpoint: 'Il s''agit de l''URL où les métadonnées SAML d''OpenProject sont disponibles. Vous pouvez également l''utiliser pour configurer votre fournisseur d''identité.
+      sp_metadata_endpoint: 'Il s''agit de l''URL où les métadonnées SAML d''PrvisProjects sont disponibles. Vous pouvez également l''utiliser pour configurer votre fournisseur d''identité.
 
         '
       want_assertions_encrypted: 'Si cette option est activée, le fournisseur d''identité doit chiffrer la réponse d''assertion à l''aide de la paire de certificats que vous fournissez.
 
         '
-      want_assertions_signed: 'Si cette case est cochée, OpenProject exigera que le fournisseur d''identité signe ses réponses avec sa propre paire de clés de certificat. OpenProject vérifiera la signature par rapport au certificat de la section de configuration de base.
+      want_assertions_signed: 'Si cette case est cochée, PrvisProjects exigera que le fournisseur d''identité signe ses réponses avec sa propre paire de clés de certificat. PrvisProjects vérifiera la signature par rapport au certificat de la section de configuration de base.
 
         '
     menu_title: Fournisseurs SAML
@@ -157,7 +157,7 @@ fr:
         expired: Cet aperçu des métadonnées a expiré ou n'est pas valide. Actualisez à nouveau les métadonnées pour examiner la dernière configuration.
         provider_changed: La configuration du fournisseur a changé depuis cet aperçu. Actualisez à nouveau les métadonnées pour examiner la dernière configuration.
       attribute_mapping: Mapping des attributs
-      attribute_mapping_text: 'Les champs suivants déterminent quels attributs transmis par le fournisseur d''identité SAML servent à renseigner les attributs utilisateur dans OpenProject
+      attribute_mapping_text: 'Les champs suivants déterminent quels attributs transmis par le fournisseur d''identité SAML servent à renseigner les attributs utilisateur dans PrvisProjects
 
         '
       label_add_new: Nouveau fournisseur d'identité SAML
@@ -169,12 +169,12 @@ fr:
       label_empty_title: Aucun fournisseur SAML n'est encore configuré.
       label_mapping: Correspondance
       label_metadata: Métadonnées
-      label_metadata_endpoint: Point de terminaison des métadonnées OpenProject
-      label_openproject_information: Informations d'OpenProject
+      label_metadata_endpoint: Point de terminaison des métadonnées PrvisProjects
+      label_openproject_information: Informations d'PrvisProjects
       label_requested_attribute_for: 'Attribut demandé pour : %{attribute}'
       label_uid: Identifiant interne de l'utilisateur
       metadata:
-        dialog: 'Il s''agit de l''URL où les métadonnées SAML d''OpenProject sont disponibles. Vous pouvez également l''utiliser pour configurer votre fournisseur d''identité :'
+        dialog: 'Il s''agit de l''URL où les métadonnées SAML d''PrvisProjects sont disponibles. Vous pouvez également l''utiliser pour configurer votre fournisseur d''identité :'
       metadata_changes:
         table_component:
           current_value: Valeur actuelle
@@ -190,7 +190,7 @@ fr:
         title: Examiner les modifications des métadonnées
       request_attributes:
         format: Format de l'attribut
-        legend: 'Ces attributs sont ajoutés aux métadonnées XML SAML pour indiquer au fournisseur d''identité les attributs dont OpenProject a besoin. Il se peut que vous deviez configurer explicitement votre fournisseur d''identité pour qu''il envoie ces attributs. Veuillez vous référer à la documentation de votre fournisseur d''identité.
+        legend: 'Ces attributs sont ajoutés aux métadonnées XML SAML pour indiquer au fournisseur d''identité les attributs dont PrvisProjects a besoin. Il se peut que vous deviez configurer explicitement votre fournisseur d''identité pour qu''il envoie ces attributs. Veuillez vous référer à la documentation de votre fournisseur d''identité.
 
           '
         name: Clé de l'attribut demandé
@@ -204,8 +204,8 @@ fr:
         configuration_metadata: Ces informations ont été préremplies à l'aide des métadonnées fournies. Dans la plupart des cas, elles n'ont pas besoin d'être modifiées.
         display_name: Configurez le nom d'affichage du fournisseur SAML.
         encryption: Configurez les signatures d'assertion et le chiffrement des requêtes et des réponses SAML.
-        encryption_form: Si vous le souhaitez, vous pouvez chiffrer la réponse d'assertion ou faire signer les requêtes d'OpenProject.
-        mapping: Ajustez manuellement la correspondance entre la réponse SAML et les attributs de l'utilisateur dans OpenProject.
+        encryption_form: Si vous le souhaitez, vous pouvez chiffrer la réponse d'assertion ou faire signer les requêtes d'PrvisProjects.
+        mapping: Ajustez manuellement la correspondance entre la réponse SAML et les attributs de l'utilisateur dans PrvisProjects.
         metadata: Préremplissez la configuration à l'aide d'une URL de métadonnées ou en collant des métadonnées XML
         metadata_form: Si votre fournisseur d'identité dispose d'un point de terminaison de métadonnées ou d'un téléchargement XML, ajoutez-le ci-dessous pour préremplir la configuration.
         metadata_form_banner: 'La modification des métadonnées peut remplacer des valeurs existantes dans d''autres sections. '
@@ -217,7 +217,7 @@ fr:
           description: Vous pouvez vérifier si la configuration récupérée auprès de votre fournisseur d'identité a changé.
       singular: Fournisseur d'identité SAML
       upsell:
-        description: Connecter OpenProject à un fournisseur d'identité SAML
+        description: Connecter PrvisProjects à un fournisseur d'identité SAML
         title: Authentification unique (SSO) avec SAML
     settings:
       metadata_none: Je n'ai pas de métadonnées

@@ -43,7 +43,7 @@ sr:
   label_current_avatar: Trenutni Avatar
   message_avatar_uploaded: Avatar je uspešno promenjen.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Avatari
   unable_to_delete_avatar: Avatar nije moguće obrisati.
   wrong_file_format: 'Dozvoljeni formati su: jpg, png, gif'

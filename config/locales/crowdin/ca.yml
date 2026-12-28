@@ -609,7 +609,7 @@ ca:
         empty: no pot estar buit.
         enterprise_plan_required: requereix com a mínim el %{plan_name}.
         error_conflict: Mentrestant, almenys un altre usuari ha actualitzat la informació.
-        error_enterprise_only: "%{action} només està disponible a l'edició Enterprise d'OpenProject."
+        error_enterprise_only: "%{action} només està disponible a l'edició Enterprise d'PrvisProjects."
         error_not_found: no s'ha trobat.
         error_readonly: es va intentar d'escriure-hi però no és modificable.
         error_unauthorized: no és possible accedir.
@@ -661,7 +661,7 @@ ca:
         replacement_workflow_required: Cal seleccionar un flux de treball de substitució abans de poder suprimir aquest flux de treball.
         smaller_than_or_equal_to_max_length: ha de ser inferior o igual a la longitud màxima.
         smaller_than_or_equal_to_max_value: ha de ser menor o igual que el valor màxim.
-        ssrf_filtered: infringeix la política SSRF d'aquesta instància d'OpenProject.
+        ssrf_filtered: infringeix la política SSRF d'aquesta instància d'PrvisProjects.
         status_transition_invalid: no és vàlid perquè no hi ha cap transició vàlida de l'estat antic al nou per als rols de l'usuari actual.
         system_wide_non_working_day_exists: entra en conflicte amb un dia no laborable existent per a tot el sistema en aquesta data.
         taken: ja s'està utilitzant.
@@ -918,7 +918,7 @@ ca:
         repository:
           invalid_url: no és un repositori URL o enllaç vàlid.
           must_not_be_ssh: no pot ser una URL SSH.
-          must_not_point_to_openproject_directory: no pot apuntar a un directori de repositoris gestionat per OpenProject.
+          must_not_point_to_openproject_directory: no pot apuntar a un directori de repositoris gestionat per PrvisProjects.
           no_directory: no és un directori.
           not_available: El proveïdor SCM no està disponible
           not_whitelisted: no està permès per la configuració.
@@ -1496,15 +1496,15 @@ ca:
     custom_styles:
       branding:
         desktop:
-          description: Per defecte es fan servir els logotips d'OpenProject, però si pugeu logotips nous, el tema canviarà automàticament a «Tema personalitzat». Per obtenir millors resultats, us recomanem un logotip amb fons transparent.
+          description: Per defecte es fan servir els logotips d'PrvisProjects, però si pugeu logotips nous, el tema canviarà automàticament a «Tema personalitzat». Per obtenir millors resultats, us recomanem un logotip amb fons transparent.
           title: Logotips personalitzats per a escriptori
         favicon:
           field: Favicon
           field_description: La imatge ha de ser de 32x32 px en format PNG sobre fons transparent.
           title: Favicon personalitzat
-          title_description: Aquesta és la icona petita que apareix al costat del títol de la pàgina al navegador. Per defecte s'utilitza el favicon d'OpenProject, però si pugeu un favicon nou, el tema canviarà automàticament a «Tema personalitzat».
+          title_description: Aquesta és la icona petita que apareix al costat del títol de la pàgina al navegador. Per defecte s'utilitza el favicon d'PrvisProjects, però si pugeu un favicon nou, el tema canviarà automàticament a «Tema personalitzat».
         mobile:
-          description: Per defecte es fan servir els logotips d'OpenProject per a la versió del navegador mòbil; aquest canvi no actualitzarà l'aplicació mòbil nativa. Per obtenir millors resultats, us recomanem un logotip amb fons transparent.
+          description: Per defecte es fan servir els logotips d'PrvisProjects per a la versió del navegador mòbil; aquest canvi no actualitzarà l'aplicació mòbil nativa. Per obtenir millors resultats, us recomanem un logotip amb fons transparent.
           title: Logotips personalitzats per a mòbil
         modes:
           dark:
@@ -1520,13 +1520,13 @@ ca:
           field: Icona tàctil
           field_description: La imatge ha de ser de 180x180 px en format PNG i amb fons de color per evitar problemes de contrast.
           title: Icona tàctil personalitzada
-          title_description: Aquesta és la icona que apareix quan es desa un marcador a la pantalla d'inici de tauletes o mòbils. Per defecte s'utilitza la icona tàctil d'OpenProject, però si pugeu una icona tàctil nova, el tema canviarà automàticament a «Tema personalitzat».
+          title_description: Aquesta és la icona que apareix quan es desa un marcador a la pantalla d'inici de tauletes o mòbils. Per defecte s'utilitza la icona tàctil d'PrvisProjects, però si pugeu una icona tàctil nova, el tema canviarà automàticament a «Tema personalitzat».
       color_groups:
         base_colors: Colors base
         main_menu: Menú lateral principal
         top_header_colors: Colors de la capçalera superior
       color_theme: Tema de color
-      color_theme_caption: Feu servir un dels temes per defecte d'OpenProject o creeu el vostre tema amb els vostres colors seleccionant «Tema personalitzat».
+      color_theme_caption: Feu servir un dels temes per defecte d'PrvisProjects o creeu el vostre tema amb els vostres colors seleccionant «Tema personalitzat».
       color_theme_custom: "(Personalitzat)"
       colors:
         accent-color: Accent
@@ -1593,7 +1593,7 @@ ca:
     import:
       title: Importació
     info:
-      database_deprecation_html: 'A partir d''OpenProject 16.0, cal PostgreSQL 16 per utilitzar OpenProject. La vostra instal·lació continuarà funcionant amb la base de dades actual, però preveieu incompatibilitats en versions futures. <br/> Hem preparat [guies d''actualització per a tots els mètodes d''instal·lació](upgrade_guide). Podeu fer l''actualització abans del pròxim llançament en qualsevol moment seguint les guies.
+      database_deprecation_html: 'A partir d''PrvisProjects 16.0, cal PostgreSQL 16 per utilitzar PrvisProjects. La vostra instal·lació continuarà funcionant amb la base de dades actual, però preveieu incompatibilitats en versions futures. <br/> Hem preparat [guies d''actualització per a tots els mètodes d''instal·lació](upgrade_guide). Podeu fer l''actualització abans del pròxim llançament en qualsevol moment seguint les guies.
 
         '
     jemalloc_allocator: Assignador de memòria Jemalloc
@@ -1611,7 +1611,7 @@ ca:
         title: 'Beta: proveu-ho!'
       basic_auth_password_deleted: S'ha suprimit correctament la contrasenya d'autenticació bàsica.
       blank:
-        description: Configureu un amfitrió de Jira per començar a importar elements de Jira a aquesta instància d'OpenProject.
+        description: Configureu un amfitrió de Jira per començar a importar elements de Jira a aquesta instància d'PrvisProjects.
         title: Encara no hi ha cap amfitrió de Jira configurat
       client:
         401_error: L'API de Jira ha retornat un error 401. És possible que el vostre token d'autenticació hagi caducat o que no tingui els permisos necessaris. Assegureu-vos que el token pertany a un administrador de Jira.
@@ -1639,7 +1639,7 @@ ca:
         cannot_delete_with_imports: No es pot suprimir un amfitrió de Jira que té importacions
         custom_field_creation_failed: 'No s''ha pogut crear el camp personalitzat «%{name}»: %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira utilitza identificadors d'incidència formats per una clau de projecte i un número de seqüència (PRJ-123). OpenProject també ho admet, però cal activar-ho [aquí](link).
+          description: Jira utilitza identificadors d'incidència formats per una clau de projecte i un número de seqüència (PRJ-123). PrvisProjects també ho admet, però cal activar-ho [aquí](link).
           title: Cal activar els identificadors semàntics basats en el projecte.
       form:
         auth_method:
@@ -1789,7 +1789,7 @@ ca:
           import_dialog:
             confirm: Ho entenc i tinc una còpia de seguretat
             confirm_button: Inicia la importació
-            description: 'Les importacions modifiquen la configuració d''OpenProject. Després de la importació podreu revisar els canvis. Durant la revisió, podeu revertir o aprovar la importació. Un cop aprovada, ja no es podrà revertir. Per tant, assegureu-vos que teniu [una còpia de seguretat de la vostra instància d''OpenProject](link) abans de continuar.
+            description: 'Les importacions modifiquen la configuració d''PrvisProjects. Després de la importació podreu revisar els canvis. Durant la revisió, podeu revertir o aprovar la importació. Un cop aprovada, ja no es podrà revertir. Per tant, assegureu-vos que teniu [una còpia de seguretat de la vostra instància d''PrvisProjects](link) abans de continuar.
 
               '
             title: Assegureu-vos que teniu una còpia de seguretat!
@@ -1887,7 +1887,7 @@ ca:
               button_continue: Continua
               button_select: Selecciona els projectes
               button_select_projects: Selecciona els projectes que s'importaran
-              caption: Trieu què voleu importar a OpenProject
+              caption: Trieu què voleu importar a PrvisProjects
               caption_done: Completat
               caption_done_description:
                 one: "%{count} projecte seleccionat com a abast"
@@ -2021,11 +2021,11 @@ ca:
           title: Cap etiqueta no coincideix amb la cerca
     mcp_configurations:
       index:
-        description: El Model Context Protocol permet que els agents d'IA proporcionin als seus usuaris les eines i els recursos que exposa aquesta instància d'OpenProject. Aquesta funcionalitat encara és en fase beta.
-        resources_description: OpenProject implementa els recursos següents. Cadascun es pot activar, canviar de nom i descriure com vulgueu. Per a més informació, consulteu la [documentació sobre els recursos MCP](docs_url).
+        description: El Model Context Protocol permet que els agents d'IA proporcionin als seus usuaris les eines i els recursos que exposa aquesta instància d'PrvisProjects. Aquesta funcionalitat encara és en fase beta.
+        resources_description: PrvisProjects implementa els recursos següents. Cadascun es pot activar, canviar de nom i descriure com vulgueu. Per a més informació, consulteu la [documentació sobre els recursos MCP](docs_url).
         resources_heading: Recursos
         resources_submit: Actualitza els recursos
-        tools_description: OpenProject implementa les eines següents. Cadascuna es pot activar, reanomenar i descriure com vulgueu. Per a més informació, consulteu la [documentació sobre les eines MCP](docs_url).
+        tools_description: PrvisProjects implementa les eines següents. Cadascuna es pot activar, reanomenar i descriure com vulgueu. Per a més informació, consulteu la [documentació sobre les eines MCP](docs_url).
         tools_heading: Eines
         tools_submit: Actualitza les eines
       multi_update:
@@ -2107,19 +2107,19 @@ ca:
       edit:
         label_delete_scim_client: Suprimeix el client SCIM
       form:
-        auth_provider_description: Aquest és el servei que els usuaris afegits pel proveïdor SCIM utilitzaran per autenticar-se a OpenProject.
-        authentication_method_description_html: Així és com el client SCIM s'autentica a OpenProject. Assegureu-vos que els tokens OAuth inclouen l'àmbit <code>scim_v2</code>.
+        auth_provider_description: Aquest és el servei que els usuaris afegits pel proveïdor SCIM utilitzaran per autenticar-se a PrvisProjects.
+        authentication_method_description_html: Així és com el client SCIM s'autentica a PrvisProjects. Assegureu-vos que els tokens OAuth inclouen l'àmbit <code>scim_v2</code>.
         description: Consulteu la nostra [documentació sobre la configuració de clients SCIM](docs_url) per obtenir més informació sobre aquestes opcions de configuració.
         jwt_sub_description: Per exemple, en el cas de Keycloak, és l'UUID del compte de servei associat al client SCIM. Consulteu [la nostra documentació](docs_url) per saber com trobar la declaració del subjecte per al vostre cas d'ús.
         name_description: Trieu un nom que ajudi els altres administradors a entendre per què es va configurar aquest client.
       index:
-        description: Els clients SCIM configurats aquí poden interactuar amb l'API del servidor SCIM d'OpenProject per aprovisionar, actualitzar i desaprovisionar comptes i grups d'usuaris.
+        description: Els clients SCIM configurats aquí poden interactuar amb l'API del servidor SCIM d'PrvisProjects per aprovisionar, actualitzar i desaprovisionar comptes i grups d'usuaris.
         label_create_button: Afegeix un client SCIM
       new:
         title: Client SCIM nou
       revoke_static_token_dialog_component:
         confirm_button: Revoca
-        description: El client SCIM que utilitza aquest token ja no podrà accedir a l'API del servidor SCIM d'OpenProject.
+        description: El client SCIM que utilitza aquest token ja no podrà accedir a l'API del servidor SCIM d'PrvisProjects.
         heading: Segur que voleu revocar aquest token?
         title: Revoca el token estàtic
       table_component:
@@ -2128,7 +2128,7 @@ ca:
           title: Encara no s'ha configurat cap client SCIM
         user_count: Usuaris
       token_list_component:
-        description: Un client SCIM pot fer servir els tokens que genereu aquí per accedir a l'API SCIM d'OpenProject.
+        description: Un client SCIM pot fer servir els tokens que genereu aquí per accedir a l'API SCIM d'PrvisProjects.
         heading: Tokens
         label_add_token: Token
         label_aria_add_token: Afegeix un token
@@ -2202,7 +2202,7 @@ ca:
             one: "... %{count} projecte més"
             other: "... %{count} projectes més"
         banner:
-          existing_identifiers_notice: 'Els identificadors existents de %{project_count} projectes no compleixen els requisits dels identificadors semàntics basats en el projecte. OpenProject els pot actualitzar automàticament perquè siguin vàlids, com en els exemples següents. Feu clic a «Converteix els identificadors» per actualitzar d''aquesta manera els identificadors de tots els projectes i activar els identificadors semàntics basats en el projecte.
+          existing_identifiers_notice: 'Els identificadors existents de %{project_count} projectes no compleixen els requisits dels identificadors semàntics basats en el projecte. PrvisProjects els pot actualitzar automàticament perquè siguin vàlids, com en els exemples següents. Feu clic a «Converteix els identificadors» per actualitzar d''aquesta manera els identificadors de tots els projectes i activar els identificadors semàntics basats en el projecte.
 
             '
         box_header:
@@ -2538,7 +2538,7 @@ ca:
     work_package_id: Paquet de treball
   authentication:
     instructions:
-      additional_form_action_urls: 'Feu servir aquesta opció només si l''inici de sessió falla perquè el proveïdor d''identitat redirigeix el navegador a altres servidors. Introduïu un URL per línia, per exemple l''adreça que la consola del navegador mostra com a bloquejada. Durant l''inici de sessió, OpenProject permet redireccions als amfitrions d''aquests URL.
+      additional_form_action_urls: 'Feu servir aquesta opció només si l''inici de sessió falla perquè el proveïdor d''identitat redirigeix el navegador a altres servidors. Introduïu un URL per línia, per exemple l''adreça que la consola del navegador mostra com a bloquejada. Durant l''inici de sessió, PrvisProjects permet redireccions als amfitrions d''aquests URL.
 
         '
     login_and_registration: Inici de sessió i registre
@@ -2563,7 +2563,7 @@ ca:
       button:
         button_label: Etiqueta del botó
         label: Prémer un botó
-      more_coming: OpenProject aviat afegirà més tipus d'activadors.
+      more_coming: PrvisProjects aviat afegirà més tipus d'activadors.
       name: Activadors
   background_jobs:
     status:
@@ -2589,7 +2589,7 @@ ca:
       checkbox_confirmation_reset: Entenc que el token de còpia de seguretat actual deixarà de ser vàlid
       heading_create: Crea un token de còpia de seguretat
       heading_reset: Reinicia el token de còpia de seguretat
-      implications: 'Activar les còpies de seguretat permetrà a qualsevol usuari amb els permisos adients i aquest token de còpia de seguretat descarregar-lo i obtenir totes les dades d''aquesta instal·lació d''OpenProject. Això, inclou les dades de tots els altres usuaris.
+      implications: 'Activar les còpies de seguretat permetrà a qualsevol usuari amb els permisos adients i aquest token de còpia de seguretat descarregar-lo i obtenir totes les dades d''aquesta instal·lació d''PrvisProjects. Això, inclou les dades de tots els altres usuaris.
 
         '
       info: 'Hauràs de generar un token de còpia de seguretat per tal de crear la còpia de seguretat. Cada vegada que demanis una còpia de seguretat hauràs de validar aquest token. Pots eliminar el token de còpia de seguretat per desactivar les còpies de seguretat per aquest usuari.
@@ -2933,7 +2933,7 @@ ca:
     no_results_title_text: Ara mateix no hi ha cap camp personalitzat.
     no_role_assigment: Cap assignació de rol
     overview:
-      description: 'A OpenProject podeu afegir camps personalitzats als paquets de treball, als perfils d''usuari i fins i tot als registres de temps. Aquests paràmetres s''han traslladat a les seccions corresponents:'
+      description: 'A PrvisProjects podeu afegir camps personalitzats als paquets de treball, als perfils d''usuari i fins i tot als registres de temps. Aquests paràmetres s''han traslladat a les seccions corresponents:'
       heading: Paràmetres traslladats
     placeholder_version_select: Primer cal seleccionar el paquet de treball o el projecte
     project_specific_values:
@@ -3247,7 +3247,7 @@ ca:
       already_retrieved: 'El vostre token Enterprise de prova ja s''ha obtingut. Comproveu el correu electrònic: hi trobareu el token adjunt. Si en necessiteu un de nou, poseu-vos en contacte amb el nostre equip d''assistència.
 
         '
-      confirmation_info: 'El %{date} us vam enviar un correu electrònic a %{email} amb tota la informació per començar la prova gratuïta d''OpenProject Enterprise. Comproveu la safata d''entrada i feu clic a l''enllaç de confirmació per començar la prova gratuïta de 14 dies.
+      confirmation_info: 'El %{date} us vam enviar un correu electrònic a %{email} amb tota la informació per començar la prova gratuïta d''PrvisProjects Enterprise. Comproveu la safata d''entrada i feu clic a l''enllaç de confirmació per començar la prova gratuïta de 14 dies.
 
         '
       confirmation_subline: 'Comproveu la safata d''entrada i seguiu els passos per començar la prova gratuïta de 14 dies.
@@ -3256,13 +3256,13 @@ ca:
       consent: Accepto les [condicions del servei](tos_url) i la [política de privadesa](privacy_url).
       domain_caption: El token serà vàlid per al nom d'amfitrió que teniu configurat actualment.
       not_found: Heu sol·licitat un token de prova, però aquesta sol·licitud ja no està disponible. Torneu-ho a provar.
-      receive_newsletter: Vull rebre el [butlletí](newsletter_url) d'OpenProject.
+      receive_newsletter: Vull rebre el [butlletí](newsletter_url) d'PrvisProjects.
       request_again: Torna-ho a sol·licitar
       resend_action: Torna a enviar el correu de confirmació
       successfully_saved: El vostre token Enterprise de prova s'ha obtingut correctament.
       token_sent: S'ha sol·licitat el token de prova
       wait_for_confirmation: Us hem enviat un correu electrònic perquè confirmeu la vostra adreça i pugueu obtenir un token de prova.
-      welcome_description: Obteniu una visió general ràpida de la gestió de projectes i la col·laboració en equip amb l'edició Enterprise d'OpenProject.
+      welcome_description: Obteniu una visió general ràpida de la gestió de projectes i la col·laboració en equip amb l'edició Enterprise d'PrvisProjects.
       welcome_title: Visió general ràpida de les funcionalitats
     upsell:
       already_have_token: 'Ja teniu un token? Afegiu-lo amb el botó de sota per passar al pla Enterprise contractat.
@@ -3279,7 +3279,7 @@ ca:
         premium_features: Complements Enterprise
         premium_features_text: Taulers àgils, tema i logotip personalitzats, gràfiques, fluxos de treball intel·ligents amb accions personalitzades, cerca de text complet als fitxers adjunts dels paquets de treball i camps personalitzats de selecció múltiple.
         professional_support: Suport professional
-        professional_support_text: Obteniu un suport fiable i proper d'enginyers de suport sèniors amb coneixements experts sobre l'ús d'OpenProject en entorns crítics per al negoci.
+        professional_support_text: Obteniu un suport fiable i proper d'enginyers de suport sèniors amb coneixements experts sobre l'ús d'PrvisProjects en entorns crítics per al negoci.
       buy_now_button: Compra ara
       calculated_values:
         description: Els valors calculats us permeten crear un atribut basat en una fórmula matemàtica amb valors numèrics i altres atributs del projecte i camps personalitzats.
@@ -3293,7 +3293,7 @@ ca:
       customize_life_cycle:
         description: Creeu i organitzeu fases de projecte diferents de les que proporciona la planificació del cicle de projecte PM2.
       define_custom_style:
-        description: Personalitzeu la vostra instal·lació d'OpenProject amb el vostre logotip i els vostres colors.
+        description: Personalitzeu la vostra instal·lació d'PrvisProjects amb el vostre logotip i els vostres colors.
         more_info: 'Nota: el logotip utilitzat serà accessible públicament.'
         title: Tema de colors i logotip personalitzats
       edit_attribute_groups:
@@ -3303,7 +3303,7 @@ ca:
           related: Afegeix una taula de paquets de treball relacionats
           rename: Reanomena les seccions d'atributs
       hide_banner: Amaga aquest bàner
-      homescreen_description: 'Els plans Enterprise amplien l''edició Community d''OpenProject amb [complements Enterprise](enterprise_url) addicionals i assistència professional, ideals per a organitzacions que utilitzen OpenProject en un entorn crític.
+      homescreen_description: 'Els plans Enterprise amplien l''edició Community d''PrvisProjects amb [complements Enterprise](enterprise_url) addicionals i assistència professional, ideals per a organitzacions que utilitzen PrvisProjects en un entorn crític.
 
         '
       homescreen_subline: Si milloreu el pla, també donareu suport a un projecte de codi obert.
@@ -3319,7 +3319,7 @@ ca:
         description: Activeu una autenticació fluida i segura per a l'emmagatzematge Nextcloud amb l'inici de sessió únic. Simplifiqueu la gestió de l'accés i feu-ho més còmode per als usuaris.
         title: Inici de sessió únic per a l'emmagatzematge Nextcloud
       placeholder_users:
-        description: 'Els usuaris de marcador de posició són una manera d''assignar paquets de treball a usuaris que no formen part del vostre projecte. Poden ser útils en molts casos; per exemple, si heu de fer el seguiment de tasques per a un recurs que encara no té nom o no està disponible, o si no voleu donar accés a OpenProject a aquella persona però sí que voleu fer el seguiment de les tasques que té assignades.
+        description: 'Els usuaris de marcador de posició són una manera d''assignar paquets de treball a usuaris que no formen part del vostre projecte. Poden ser útils en molts casos; per exemple, si heu de fer el seguiment de tasques per a un recurs que encara no té nom o no està disponible, o si no voleu donar accés a PrvisProjects a aquella persona però sí que voleu fer el seguiment de les tasques que té assignades.
 
           '
         title: Usuaris de marcador de posició
@@ -3338,7 +3338,7 @@ ca:
       readonly_work_packages:
         description: Marqueu els paquets de treball com a de només lectura per a estats concrets.
       scim_api:
-        description: Automatitzeu la gestió d'usuaris a OpenProject integrant fàcilment serveis d'identitat externs com Microsoft Entra o Keycloak mitjançant la nostra API del servidor SCIM. Disponible a partir del pla corporatiu d'Enterprise.
+        description: Automatitzeu la gestió d'usuaris a PrvisProjects integrant fàcilment serveis d'identitat externs com Microsoft Entra o Keycloak mitjançant la nostra API del servidor SCIM. Disponible a partir del pla corporatiu d'Enterprise.
         title: Clients SCIM
       sso_auth_providers:
         description: Permet als usuaris iniciar la sessió mitjançant proveïdors SSO externs amb SAML o OpenID Connect, per a un accés fluid i una integració amb els sistemes d'identitat existents.
@@ -3350,7 +3350,7 @@ ca:
       trial_text: Aquesta funcionalitat està inclosa en la vostra prova activa d'Enterprise.
       unlimited: Il·limitat
       virus_scanning:
-        description: Assegureu-vos que els fitxers pujats a OpenProject s'analitzen per detectar-hi virus abans que altres usuaris hi puguin accedir.
+        description: Assegureu-vos que els fitxers pujats a PrvisProjects s'analitzen per detectar-hi virus abans que altres usuaris hi puguin accedir.
       weighted_item_lists:
         description: Les llistes d'elements ponderades us permeten crear una llista amb valors numèrics associats.
       work_package_sharing:
@@ -3394,7 +3394,7 @@ ca:
   error_check_user_and_role: Trieu un usuari i un rol.
   error_code: Error %{code}
   error_color_could_not_be_saved: No s'ha pogut desar el color
-  error_cookie_missing: La cookie d'OpenProject no s'ha trobat. Assegureu-vos que les cookies estan habilitades, ja que aquesta aplicació no pot funcionar correctament sense.
+  error_cookie_missing: La cookie d'PrvisProjects no s'ha trobat. Assegureu-vos que les cookies estan habilitades, ja que aquesta aplicació no pot funcionar correctament sense.
   error_custom_option_not_found: L'opció no existeix.
   error_enterprise_activation_user_limit: El teu compte no s'ha pogut activar (límit d'usuaris assolit). Si us plau, contacte amb el teu administrador per obtenir accés.
   error_enterprise_plan_needed: Necessiteu el pla Enterprise %{plan} per dur a terme aquesta acció.
@@ -3408,7 +3408,7 @@ ca:
   error_journal_attribute_not_present: El diari no conté l'atribut %{attribute}.
   error_menu_item_not_created: No es pot afegir l'element de menú
   error_menu_item_not_saved: No es pot desar l'element de menú
-  error_migrations_are_pending: La teva instal·lació d'OpenProject té migracions de base de dades pendents. Probablement no vas fer les migracions en la teva última actualització. Si us plau, comprova la guia d'actualització per actualitzar la teva instal·lació correctament.
+  error_migrations_are_pending: La teva instal·lació d'PrvisProjects té migracions de base de dades pendents. Probablement no vas fer les migracions en la teva última actualització. Si us plau, comprova la guia d'actualització per actualitzar la teva instal·lació correctament.
   error_migrations_visit_upgrade_guides: Si us plau, visita la nostra guia d'actualització a la nostra documentació
   error_must_be_project_member: ha de ser membre del projecte
   error_no_default_work_package_status: No hi ha cap estat de paquet de treball definit per defecte. Comprova la configuració ("Administració-> Estats dels paquets de treball").
@@ -3470,7 +3470,7 @@ ca:
   export:
     demo:
       button_text: Genera un PDF de demostració
-      footer: Generat per OpenProject
+      footer: Generat per PrvisProjects
       heading: PDF de demostració
     dialog:
       columns:
@@ -3565,8 +3565,8 @@ ca:
   external_link_warning:
     continue_button: Continua al lloc web extern
     continue_message: Segur que voleu anar a l'enllaç extern següent?
-    title: Sortida d'OpenProject
-    warning_message: Esteu a punt de sortir d'OpenProject i visitar un lloc web extern. Tingueu en compte que els llocs web externs no estan sota el nostre control i poden tenir polítiques de privadesa i seguretat diferents.
+    title: Sortida d'PrvisProjects
+    warning_message: Esteu a punt de sortir d'PrvisProjects i visitar un lloc web extern. Tingueu en compte que els llocs web externs no estan sota el nostre control i poden tenir polítiques de privadesa i seguretat diferents.
   extraction:
     available:
       catdoc: Catdoc disponible (opcional)
@@ -3818,7 +3818,7 @@ ca:
       projects: Els projectes més visibles en aquesta instància.
       users: Els usuaris més nous registrats en aquesta instància.
     blocks:
-      community: Comunitat OpenProject
+      community: Comunitat PrvisProjects
       new_features:
         '18_0':
           new_features_list:
@@ -3831,7 +3831,7 @@ ca:
               title: Informes àgils
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Reviseu, reescriviu i estructureu text directament a OpenProject (pla Professional).
+              description: Reviseu, reescriviu i estructureu text directament a PrvisProjects (pla Professional).
               title: Assistent de text amb IA
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3847,7 +3847,7 @@ ca:
               title: Accessibilitat millorada
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connecteu assistents d'IA externs a OpenProject.
+              description: Connecteu assistents d'IA externs a PrvisProjects.
               title: Servidor MCP disponible a l'edició Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'El llançament inclou diverses funcionalitats noves i millores, com ara:
@@ -3859,7 +3859,7 @@ ca:
       upsell:
         title: Actualitza a l'edició Enterprise
     links:
-      blog: Blog OpenProject
+      blog: Blog PrvisProjects
       faq: Preguntes Més Freqüents
       forums: Fòrum de la comunitat
       glossary: Glossari
@@ -3961,7 +3961,7 @@ ca:
       meeting_outcome_recorded_html: "<strong>Afegit com a resultat a la reunió</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: S'ha actualitzat el càlcul del progrés
       status_changed: Estat «%{status_name}»
-      system_update: 'Actualització del sistema OpenProject:'
+      system_update: 'Actualització del sistema PrvisProjects:'
       total_percent_complete_mode_changed_to_simple_average: El càlcul dels totals de % completat ara es basa en una mitjana simple només dels valors de % completat.
       total_percent_complete_mode_changed_to_work_weighted_average: El càlcul dels totals de % completat ara es pondera pel treball.
       type_changed: Status updated
@@ -4129,7 +4129,7 @@ ca:
   label_custom_field_plural: Camps personalitzats
   label_custom_pdf_export_settings: Configuració personalitzada d'exportació a PDF
   label_custom_style: Disseny
-  label_custom_style_description: Trieu l'aspecte d'OpenProject amb els temes, seleccioneu els colors per defecte de l'aplicació i definiu l'aspecte de les exportacions.
+  label_custom_style_description: Trieu l'aspecte d'PrvisProjects amb els temes, seleccioneu els colors per defecte de l'aplicació i definiu l'aspecte de les exportacions.
   label_custom_touch_icon: Icona "touch" personalitzada
   label_custom_value_no_longer_available: "(El valor ja no està disponible)"
   label_dashboard: Tauler de control
@@ -4156,7 +4156,7 @@ ca:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(versió suprimida)"
   label_departments: Organització
-  label_departments_description_html: 'Definiu l''estructura de la vostra empresa creant departaments i subdepartaments de manera jeràrquica. Això us permet reflectir les línies jeràrquiques i mantenir una visió general clara i estructurada de la vostra organització dins d''OpenProject. També podeu importar una estructura organitzativa existent mitjançant la [sincronització de departaments d''LDAP](ldap_docs_article).
+  label_departments_description_html: 'Definiu l''estructura de la vostra empresa creant departaments i subdepartaments de manera jeràrquica. Això us permet reflectir les línies jeràrquiques i mantenir una visió general clara i estructurada de la vostra organització dins d''PrvisProjects. També podeu importar una estructura organitzativa existent mitjançant la [sincronització de departaments d''LDAP](ldap_docs_article).
 
     '
   label_descending: Descendent
@@ -4423,7 +4423,7 @@ ca:
   label_open_menu: Obrir menú
   label_open_work_packages: oberts (pendents + en curs)
   label_open_work_packages_plural: obrir
-  label_openproject_website: Pàgina web d'OpenProject
+  label_openproject_website: Pàgina web d'PrvisProjects
   label_operator_all: no està buit
   label_operator_equals_all: és (AND)
   label_operator_equals_or: és (OR)
@@ -4782,24 +4782,24 @@ ca:
   label_zen_mode: Mode zen
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Opcional: La clau d''atribut en LDAP que <strong>si hi és</strong> marca l''usuari d''OpenProject com a administrador. Deixeu-ho buit en cas de dubte.'
+      admin_map_html: 'Opcional: La clau d''atribut en LDAP que <strong>si hi és</strong> marca l''usuari d''PrvisProjects com a administrador. Deixeu-ho buit en cas de dubte.'
       base_dn: |
-        Introdueix la DN Base del subarbre del LDAP la qual vols que OpenProject faci servir per a buscar usuaris i grups.
-        OpenProject filtrarà els noms d'usuaris proporcionats només en aquest subarbre.
+        Introdueix la DN Base del subarbre del LDAP la qual vols que PrvisProjects faci servir per a buscar usuaris i grups.
+        PrvisProjects filtrarà els noms d'usuaris proporcionats només en aquest subarbre.
         Exemple: ou=usuaris,dc=exemple,dc=com
       filter_string: |
         Afegeix un filtre RFC4515 opcional per aplicar els resultats retornats per usuaris filtrats en el LDAP.
-        Això, pot ser utilitzat per a restringir el set d'usuaris que OpenProject troba per autentificar i agrupar la sincronització.
-      filter_string_concat: 'OpenProject sempre filtre segons l''atribut d''inici de sessió subministrat per l''usuari per tal d''identificar el registre. Si heu proporcionat un filtre aquí, serà encadenat amb un "I". Per defecte, un filtre catch-all (objectClass=*) serà utilitzat.
+        Això, pot ser utilitzat per a restringir el set d'usuaris que PrvisProjects troba per autentificar i agrupar la sincronització.
+      filter_string_concat: 'PrvisProjects sempre filtre segons l''atribut d''inici de sessió subministrat per l''usuari per tal d''identificar el registre. Si heu proporcionat un filtre aquí, serà encadenat amb un "I". Per defecte, un filtre catch-all (objectClass=*) serà utilitzat.
 
         '
-      generic_map: La clau d'atribut en LDAP que és assignada a l'atribut `%{attribute}` d'OpenProject
+      generic_map: La clau d'atribut en LDAP que és assignada a l'atribut `%{attribute}` d'PrvisProjects
       host: Nom d'amfitrió o adreça IP de LDAP
       login_map: La clau d'atribut en LDAP que es fa servir per a identificar un inici de sessió d'usuari únic. Normalment, aquesta serà `uid` o `samAccountName`.
       name: Nom arbitrari de la connexió LDAP
       onthefly_register: |
-        Si actives aquesta casella, OpenProject automàticament crearà nous usuaris a partir de les seves entrades LDAP durant la seva primera autentificació a OpenProject.
-        Deixa-la desactivada si sols voleu permetre a comptes existents a OpenProject que s'autentifiquin via LDAP!
+        Si actives aquesta casella, PrvisProjects automàticament crearà nous usuaris a partir de les seves entrades LDAP durant la seva primera autentificació a PrvisProjects.
+        Deixa-la desactivada si sols voleu permetre a comptes existents a PrvisProjects que s'autentifiquin via LDAP!
       system_user_dn_html: |
         Introduïu el DN de l'usuari del sistema que s'utilitza per a l'accés de només lectura.
         <br>
@@ -4814,7 +4814,7 @@ ca:
     sync_failed: 'No s''ha pogut sincronitzar des de LDAP: %{message}.'
     system_account: Compte de Sistema
     system_account_legend: |
-      OpenProject requereix accés de sols lectura mitjançant un compte de sistema per a buscar usuaris i grups al vostre arbre LDAP.
+      PrvisProjects requereix accés de sols lectura mitjançant un compte de sistema per a buscar usuaris i grups al vostre arbre LDAP.
       Si us plau, especifica les credencials associades a aquest usuari de sistema en al secció següent.
     technical_warning: |
       Aquest formulari LDAP requereix coneixements tècnics de la vostra configuració LDAP / Active Directory.
@@ -4836,7 +4836,7 @@ ca:
 
         '
     user_settings: Associació d'atributs
-    user_settings_legend: 'Els camps següents són relacionats amb la manera com els usuaris són creats a OpenProject a partir d''entrades LDAP i quins atributs LDAP són fets servir per a definir els atributs d''un usuari d''OpenProject (associació d''atributs).
+    user_settings_legend: 'Els camps següents són relacionats amb la manera com els usuaris són creats a PrvisProjects a partir d''entrades LDAP i quins atributs LDAP són fets servir per a definir els atributs d''un usuari d''PrvisProjects (associació d''atributs).
 
       '
   link: enllaç
@@ -4969,19 +4969,19 @@ ca:
   mail_body_backup_token_info: El token anterior ja no és vàlid.
   mail_body_backup_token_reset_admin_info: El token de còpia de seguretat per a l'usuari "%{user}" no s'ha reiniciat.
   mail_body_backup_token_reset_user_info: El teu token de còpia de seguretat s'ha reiniciat.
-  mail_body_backup_token_warning: Si no has sigut tu, inicia sessió immediatament a OpenProject i reinicia'l de nou.
+  mail_body_backup_token_warning: Si no has sigut tu, inicia sessió immediatament a PrvisProjects i reinicia'l de nou.
   mail_body_backup_waiting_period: El nou token s'activarà en %{hours} hores.
   mail_body_group_reminder: '%{count} paquet(s) de treball que estan assignats al grup "%{group}" arribaran a la seva data final en els pròxims %{days} dies:'
-  mail_body_incoming_email_error: El correu electrònic que vas enviar a OpenProject no s'ha pogut processar.
+  mail_body_incoming_email_error: El correu electrònic que vas enviar a PrvisProjects no s'ha pogut processar.
   mail_body_incoming_email_error_in_reply_to: A les %{received_at}%{from_email} ha escrit
   mail_body_incoming_email_error_logs: Registres
   mail_body_lost_password: 'Per a canviar la teva contrasenya, fes clic a l''enllaç següent:'
   mail_body_register: 'Benvingut/da a %{app_title}. Si us plau activa el teu compte fent clic a aquest enllaç:'
-  mail_body_register_closing: El teu equip d'OpenProject
+  mail_body_register_closing: El teu equip d'PrvisProjects
   mail_body_register_ending: Segueix en contacte! Atentament,
   mail_body_register_header_title: Correu electrònic d'invitació de membre del projecte
   mail_body_register_links_html: |
-    Obté més informació navegant pel nostre canal de Youtube (%{youtube_link}) on podràs trobar un "webinar" (%{webinar_link}) i vides de "Com començar" (%{get_started_link}) per facilitar el màxim possible els teus primers passos amb OpenProject.
+    Obté més informació navegant pel nostre canal de Youtube (%{youtube_link}) on podràs trobar un "webinar" (%{webinar_link}) i vides de "Com començar" (%{get_started_link}) per facilitar el màxim possible els teus primers passos amb PrvisProjects.
     Si tens qualsevol dubte, consulta la nostra documentació (%{documentation_link}) o contacte el teu administrador.
   mail_body_register_user: Benvolgut/da %{name},
   mail_body_reminder: "%{count} paquet(s) de treball que tens assignats arribaran a la seva data final en els %{days} dies vinents:"
@@ -5015,14 +5015,14 @@ ca:
   mail_subject_account_activation_request: Sol·licitud d'activació del compte de %{value}
   mail_subject_backup_ready: La teva còpia de seguretat està a punt
   mail_subject_backup_token_reset: Còpia de seguretat reiniciada
-  mail_subject_incoming_email_error: Un correu electrònic que vas enviar a OpenProject no s'ha pogut processar.
+  mail_subject_incoming_email_error: Un correu electrònic que vas enviar a PrvisProjects no s'ha pogut processar.
   mail_subject_lost_password: La teva contrasenya %{value}
   mail_subject_register: L'activació del teu compte %{value}
   mail_subject_wiki_content_added: S'ha afegit la pàgina wiki «%{id}»
   mail_subject_wiki_content_updated: S'ha actualitzat la pàgina wiki «%{id}»
   mail_user_activation_limit_reached:
     message_html: |
-      Un usuari nou (%{email}) ha intentat crear un compte en un entorn d'OpenProject que gestioneu (%{host}).
+      Un usuari nou (%{email}) ha intentat crear un compte en un entorn d'PrvisProjects que gestioneu (%{host}).
       L'usuari no pot activar el compte perquè s'ha arribat al límit d'usuaris.
     steps:
       a: Actualitza el teu pla de pagament ([here](upgrade_url))
@@ -5031,7 +5031,7 @@ ca:
     subject: S'ha arribat al límit d'activació d'usuaris
   mcp_configurations:
     server_url_component:
-      caption: L'URL on es podrà accedir al servidor MCP d'OpenProject. Cal per configurar els clients MCP.
+      caption: L'URL on es podrà accedir al servidor MCP d'PrvisProjects. Cal per configurar els clients MCP.
       label: URL del servidor
   members:
     columns:
@@ -5158,7 +5158,7 @@ ca:
   my_account:
     access_tokens:
       access_tokens: Token d'accés
-      description: Els tokens de proveïdor els emet OpenProject i permeten que altres aplicacions hi accedeixin. Els tokens de client els emeten altres aplicacions i permeten que OpenProject hi accedeixi.
+      description: Els tokens de proveïdor els emet PrvisProjects i permeten que altres aplicacions hi accedeixin. Els tokens de client els emeten altres aplicacions i permeten que PrvisProjects hi accedeixi.
       expired_on: Va caducar el %{date}
       headers:
         action: Acció
@@ -5168,7 +5168,7 @@ ca:
         blank_title: No hi ha cap token d'iCalendar
         disabled_text: L'administrador no ha activat les subscripcions d'iCalendar. Poseu-vos en contacte amb l'administrador per fer servir aquesta funcionalitat.
         table_title: Tokens d'iCalendar
-        text_hint_link: Els tokens d'iCalendar permeten als usuaris [subscriure's als calendaris d'OpenProject](docs_url) i veure informació actualitzada dels paquets de treball des de clients externs.
+        text_hint_link: Els tokens d'iCalendar permeten als usuaris [subscriure's als calendaris d'PrvisProjects](docs_url) i veure informació actualitzada dels paquets de treball des de clients externs.
         title: iCalendar
       indefinite_expiration: Mai
       no_results:
@@ -5180,7 +5180,7 @@ ca:
         blank_title: No hi ha cap token d'aplicació OAuth
         last_refreshed_at: Última actualització
         table_title: Tokens d'aplicació OAuth
-        text_hint: Els tokens d'aplicació OAuth permeten que aplicacions de tercers es connectin amb aquesta instància d'OpenProject.
+        text_hint: Els tokens d'aplicació OAuth permeten que aplicacions de tercers es connectin amb aquesta instància d'PrvisProjects.
         title: OAuth
       oauth_client:
         blank_description: Encara no hi ha cap token de client OAuth.
@@ -5190,7 +5190,7 @@ ca:
         remove_token: Segur que voleu eliminar aquest token? Haureu de tornar a iniciar la sessió a %{integration}.
         removed: S'ha eliminat correctament el token de client OAuth
         table_title: Tokens de client OAuth
-        text_hint: Els tokens de client OAuth permeten que aquesta instància d'OpenProject es connecti amb aplicacions externes, com ara emmagatzematges de fitxers.
+        text_hint: Els tokens de client OAuth permeten que aquesta instància d'PrvisProjects es connecti amb aplicacions externes, com ara emmagatzematges de fitxers.
         title: OAuth
         unknown_integration: Desconegut
       simple_revoke_confirmation: Segur que voleu revocar aquest token?
@@ -5208,7 +5208,7 @@ ca:
         disabled_text: L'administrador no ha activat els tokens d'API. Poseu-vos en contacte amb l'administrador per utilitzar aquesta funcionalitat.
         static_token_name: Token d'API
         table_title: Tokens d'API
-        text_hint: Els tokens d'API permeten que aplicacions de tercers es comuniquin amb aquesta instància d'OpenProject mitjançant API REST.
+        text_hint: Els tokens d'API permeten que aplicacions de tercers es comuniquin amb aquesta instància d'PrvisProjects mitjançant API REST.
         title: API
       token/rss:
         add_button: Token RSS
@@ -5217,7 +5217,7 @@ ca:
         disabled_text: L'administrador no ha activat els tokens RSS. Poseu-vos en contacte amb l'administrador per utilitzar aquesta funcionalitat.
         static_token_name: Token RSS
         table_title: Tokens RSS
-        text_hint: Els tokens RSS permeten als usuaris estar al dia dels últims canvis d'aquesta instància d'OpenProject mitjançant un lector RSS extern.
+        text_hint: Els tokens RSS permeten als usuaris estar al dia dels últims canvis d'aquesta instància d'PrvisProjects mitjançant un lector RSS extern.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5300,7 +5300,7 @@ ca:
       no_results_content_text: Afegir una notícia
       no_results_title_text: Actualment no hi ha cap novetat per a informar.
   no_results_title_text: Actualment no hi ha res per a mostrar.
-  noscript_description: Necessites activar el JavaScript per utilitzar OpenProject!
+  noscript_description: Necessites activar el JavaScript per utilitzar PrvisProjects!
   noscript_heading: JavaScript desactivat
   noscript_learn_more: Saber-ne més
   note: Nota
@@ -5326,7 +5326,7 @@ ca:
   notice_account_updated: El compte s'ha actualitzat correctament.
   notice_account_wrong_password: Contrasenya errònia
   notice_activation_failed: El compte no es pot activar.
-  notice_attachment_migration_wiki_page: 'Aquesta pàgina s''ha generat automàticament durant l''actualització d''OpenProject. Compte tots els fitxers adjunts que anteriorment estaven associats amb el %{container_type} "%{container_name}".
+  notice_attachment_migration_wiki_page: 'Aquesta pàgina s''ha generat automàticament durant l''actualització d''PrvisProjects. Compte tots els fitxers adjunts que anteriorment estaven associats amb el %{container_type} "%{container_name}".
 
     '
   notice_auth_stage_error: Etapa d'autentificació "%{stage}" fallida.
@@ -5443,7 +5443,7 @@ ca:
         confidential: Marqueu-ho si l'aplicació pot mantenir confidencial un secret de client. Les aplicacions mòbils natives i les aplicacions d'una sola pàgina normalment no ho poden fer, però les aplicacions web sí.
         enabled: Activeu aquesta aplicació per permetre-li obtenir tokens d'accés.
         name: El nom de la vostra aplicació. Es mostrarà als usuaris en el moment de l'autorització.
-        page_description: OAuth permet que altres aplicacions s'integrin amb OpenProject i obtinguin tokens d'accés en nom dels vostres usuaris.
+        page_description: OAuth permet que altres aplicacions s'integrin amb PrvisProjects i obtinguin tokens d'accés en nom dels vostres usuaris.
         redirect_uri_html: 'Els URL permesos als quals es poden redirigir els usuaris autoritzats. Una entrada per línia. Si la vostra aplicació no necessita cap URL de redirecció, utilitzeu l''URL següent:
 
           '
@@ -5459,18 +5459,18 @@ ca:
       cancel: Cancel·la i denega l'autorització.
       prompt_html: Vols autoritzar <strong>%{application_name}</strong> a utilitzar el teu compte <em>%{login}</em>?
       title: Autoritza %{application_name}
-      wants_to_access_html: 'Aquesta aplicació demana accés al teu compte d''OpenProject. <br/> <strong>S''han demanat els següents permisos:</strong>
+      wants_to_access_html: 'Aquesta aplicació demana accés al teu compte d''PrvisProjects. <br/> <strong>S''han demanat els següents permisos:</strong>
 
         '
     authorization_error: S'ha produït un error d'autorització.
     client_credentials: Usuari utilitzat per a les credencials de client
-    client_credentials_impersonation: 'Per defecte, OpenProject proporciona autorització OAuth 2.0 mitjançant el [flux de codi d''autorització](authorization_code). Opcionalment, podeu activar el [flux de credencials de client](client_credentials), però heu d''indicar un usuari en nom del qual es faran les sol·licituds.
+    client_credentials_impersonation: 'Per defecte, PrvisProjects proporciona autorització OAuth 2.0 mitjançant el [flux de codi d''autorització](authorization_code). Opcionalment, podeu activar el [flux de credencials de client](client_credentials), però heu d''indicar un usuari en nom del qual es faran les sol·licituds.
 
       '
     client_credentials_impersonation_set_to: Usuari de credencials de client establert a
     client_credentials_impersonation_warning: 'Nota: Els clients utilitzant el procés "Credencials de client" en aquesta aplicació no tindran els permisos d''aquest usuari'
     client_id: ID de client
-    client_secret_notice: 'Aquesta és l''única vegada que pots imprimir la clau de client secreta, si us plau, anota-la i guarda-la en un lloc segur. S''ha de tractar com una contrasenya i no pot ser regenerada més tard per OpenProject.
+    client_secret_notice: 'Aquesta és l''única vegada que pots imprimir la clau de client secreta, si us plau, anota-la i guarda-la en un lloc segur. S''ha de tractar com una contrasenya i no pot ser regenerada més tard per PrvisProjects.
 
       '
     confirm_revoke_my_application:
@@ -5491,17 +5491,17 @@ ca:
     my_registered_applications: Aplicacions OAuth registrades
     scopes:
       api_v3: Accés a l'APIv3
-      api_v3_text: L'aplicació rebrà accés complet de lectura i escriptura a la API v3 d'OpenProject per efectuar les accions en nom teu.
+      api_v3_text: L'aplicació rebrà accés complet de lectura i escriptura a la API v3 d'PrvisProjects per efectuar les accions en nom teu.
       explanations_admin:
-        api_v3: L'aplicació rebrà accés complet de lectura i escriptura a l'API v3 d'OpenProject per dur a terme accions en nom de l'usuari.
-        mcp: L'aplicació rebrà accés als punts finals MCP d'OpenProject. Són un subconjunt limitat de l'APIv3, adaptat per a l'ús amb agents d'IA.
+        api_v3: L'aplicació rebrà accés complet de lectura i escriptura a l'API v3 d'PrvisProjects per dur a terme accions en nom de l'usuari.
+        mcp: L'aplicació rebrà accés als punts finals MCP d'PrvisProjects. Són un subconjunt limitat de l'APIv3, adaptat per a l'ús amb agents d'IA.
       mcp: Accés al Model Context Protocol
-      mcp_text: L'aplicació rebrà accés als punts finals MCP d'OpenProject. Són un subconjunt limitat de l'APIv3, adaptat per a l'ús amb agents d'IA.
+      mcp_text: L'aplicació rebrà accés als punts finals MCP d'PrvisProjects. Són un subconjunt limitat de l'APIv3, adaptat per a l'ús amb agents d'IA.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: No s'ha pogut concedir l'autorització d'OAuth2
       oauth_client_not_found: No s'ha trobat el client OAuth2 en la "callback" al "endpoint" (redirect_uri).
-      oauth_client_not_found_explanation: 'Aquest error apareix després d''haver actualitzat "l''ID de client" i el "Client secret" a OpenProject sense haver actualitzat el camp "URI de retorn" en el proveïdor OAuth2.
+      oauth_client_not_found_explanation: 'Aquest error apareix després d''haver actualitzat "l''ID de client" i el "Client secret" a PrvisProjects sense haver actualitzat el camp "URI de retorn" en el proveïdor OAuth2.
 
         '
       oauth_code_not_present: No s'ha trobat el codi OAuth2 en la "callback" al "endpoint" (redirect_uri).
@@ -5514,12 +5514,12 @@ ca:
       oauth_returned_json_error: L'OAuth2 retorna un error JSON
       oauth_returned_standard_error: L'OAuth2 retorna un error intern
       oauth_state_not_present: No s'ha trobat l'estat OAuth2 en la "callback" al "endpoint" (redirect_uri).
-      oauth_state_not_present_explanation: 'L''estat s''utilitza per indicar a OpenProject on ha de continuar després d''una autorització OAuth2 correcta. La falta d''estat provoca un error intern que pot aparèixer durant la configuració. Si us plau, contacte el teu administrador.
+      oauth_state_not_present_explanation: 'L''estat s''utilitza per indicar a PrvisProjects on ha de continuar després d''una autorització OAuth2 correcta. La falta d''estat provoca un error intern que pot aparèixer durant la configuració. Si us plau, contacte el teu administrador.
 
         '
       rack_oauth2:
         client_secret_invalid: El client secret és invàlid (client_secret_invalid)
-        invalid_client: El servidor d'autorització OAuth2 no reconeix OpenProject (invalid_client).
+        invalid_client: El servidor d'autorització OAuth2 no reconeix PrvisProjects (invalid_client).
         invalid_grant: El servidor d'autorització OAuth2 demana una reautrorització (invalid_grant).
         invalid_request: 'El servidor d''autorització OAuth2 ha respost amb una "petició invàlida". Aquest error apareix si intentes autoritzar múltiples vegades o si hi ha errors tècnics.
 
@@ -5546,7 +5546,7 @@ ca:
   onboarding:
     heading_getting_started: Obté una visió general
     select_language: Si us plau, selecciona el teu idioma
-    text_getting_started_description: Obté una visió general ràpida de la gestió de projectes i col·laboració d'equips amb OpenProject. Pots tornar a veure aquest vídeo des del menú d'ajuda.
+    text_getting_started_description: Obté una visió general ràpida de la gestió de projectes i col·laboració d'equips amb PrvisProjects. Pots tornar a veure aquest vídeo des del menú d'ajuda.
     welcome: Benvingut a %{app_title}
   op_dry_validation:
     errors:
@@ -5793,7 +5793,7 @@ ca:
   permission_view_all_principals_explanation: 'Permet als usuaris veure tots els usuaris i grups del sistema, encara que no siguin membres de cap dels projectes o grups als quals pertanyen.
 
     '
-  permission_view_changesets: Veure les revisions del repositori a OpenProject
+  permission_view_changesets: Veure les revisions del repositori a PrvisProjects
   permission_view_commit_author_statistics: Veure les estadístiques de commits de l'autor
   permission_view_dashboards: Veure els taulers de control
   permission_view_internal_comments: Veure els comentaris interns
@@ -5841,10 +5841,10 @@ ca:
     default: "-"
     templated_hint: Generat automàticament pel tipus %{type}
   plugin_openproject_auth_plugins:
-    description: Integració de proveïdors d'estratègies d'OmniAuth per a l'autenticació a OpenProject.
-    name: Connectors d'autenticació d'OpenProject
+    description: Integració de proveïdors d'estratègies d'OmniAuth per a l'autenticació a PrvisProjects.
+    name: Connectors d'autenticació d'PrvisProjects
   plugin_openproject_auth_saml:
-    description: Afegeix el proveïdor OmniAuth SAML a OpenProject
+    description: Afegeix el proveïdor OmniAuth SAML a PrvisProjects
     name: OmniAuth SAML / inici de sessió únic
   portfolio:
     count:
@@ -6244,7 +6244,7 @@ ca:
     delete_sucessful: El repositori s'ha suprimit.
     destroy_dialog:
       description: El repositori %{repository_type} de %{path} i tot el seu contingut se suprimiran de manera permanent.
-      description_not_managed: El repositori %{repository_type} enllaçat a %{url} s'eliminarà del projecte. Això no suprimirà el contingut del repositori, ja que no el gestiona OpenProject.
+      description_not_managed: El repositori %{repository_type} enllaçat a %{url} s'eliminarà del projecte. Això no suprimirà el contingut del repositori, ja que no el gestiona PrvisProjects.
       heading: Voleu suprimir aquest repositori %{repository_type}?
       heading_not_managed: Voleu eliminar aquest repositori %{repository_type} enllaçat?
       title: Suprimeix el repositori
@@ -6259,8 +6259,8 @@ ca:
       filesystem_access_failed: 'S''ha produït un error a l''accedir al repositori al sistema de fitxers: %{message}'
       managed_delete: No es pot suprimir el repositori administrat.
       managed_delete_local: 'No es pot suprimir el repositori local en el sistema de fitxers a "%{path}": %{error_message}'
-      not_manageable: Aquest tipus de repositori no pot ser gestionat per OpenProject.
-      path_permission_failed: 'S''ha produït un error en intentar crear la ruta següent: %{path}. Si us plau, assegureu-vos que OpenProject pot escriure en aquesta carpeta.'
+      not_manageable: Aquest tipus de repositori no pot ser gestionat per PrvisProjects.
+      path_permission_failed: 'S''ha produït un error en intentar crear la ruta següent: %{path}. Si us plau, assegureu-vos que PrvisProjects pot escriure en aquesta carpeta.'
       remote_call_failed: 'La crida a l''administrador remot a fallat amb el missatge "%{message}" (codi: %{code})'
       remote_invalid_response: S'ha rebut una resposta no vàlida des de l'administració remota.
       remote_save_failed: No ha pogut desar el repositori amb els paràmetres obtinguts des del remot.
@@ -6271,11 +6271,11 @@ ca:
         managed_url: Aquesta és l'URL del repositori Git (local) gestionat.
         path: Especifica l'adreça al teu repositori local Git (ex. %{example_path}). També pots utilitzar repositoris remots que estiguin clonats a una còpia local utilitzant un valor que comenci per http(s):// o file://.
         path_encoding: 'Modificar la codificació de la ruta d''accés GIT (per defecte: UTF-8)'
-      local_introduction: Si ja tens un repositori de Git, pots enllaçar-lo amb OpenProject per accedir-hi des de l'aplicació.
+      local_introduction: Si ja tens un repositori de Git, pots enllaçar-lo amb PrvisProjects per accedir-hi des de l'aplicació.
       local_title: Enllaç al repositori existent Git existent
       local_url: URL local
-      managed_introduction: Permetre a OpenProject crear i integrar un repositori Git local automàticament.
-      managed_title: Repositori Git integrat en OpenProject
+      managed_introduction: Permetre a PrvisProjects crear i integrar un repositori Git local automàticament.
+      managed_title: Repositori Git integrat en PrvisProjects
       managed_url: URL gestionada
       path: Camí d'accés al Repositori Git
       path_encoding: Codificació de les rutes
@@ -6288,7 +6288,7 @@ ca:
     scm_types:
       existing: Enllaçar a repositori existent
       local: Enllaçar a repositori local existent
-      managed: Crear nou repositori a OpenProject
+      managed: Crear nou repositori a PrvisProjects
     scm_vendor: Sistema de gestió de control de font
     settings:
       automatic_managed_repos: Creació automàtica de repositoris gestionats
@@ -6296,21 +6296,21 @@ ca:
       automatic_managed_repos_text: Establint un proveïdor aquí, els projectes nous creats rebran automàticament un repositori gestionat amb aquest proveïdor.
     storage:
       not_available: El consum d'emmagatzematge de disc no està disponible per a aquest repositori.
-      oauth_application_details_html: 'El valor del secret del client no tornarà a ser accessible quan tanqueu aquesta finestra. Copieu aquests valors a la configuració de la integració d''OpenProject a Nextcloud:'
+      oauth_application_details_html: 'El valor del secret del client no tornarà a ser accessible quan tanqueu aquesta finestra. Copieu aquests valors a la configuració de la integració d''PrvisProjects a Nextcloud:'
       oauth_application_details_link_text: Ves a la pàgina de configuracions
       setup_documentation_details: 'Si necessites ajuda configurant un nou emmagatzematge de fitxer si us plau, comprova la nostra documentació:'
       setup_documentation_details_link_text: Configuració dels emmagatzematges de fitxers
       show_warning_details: Per tal d'utilitzar aquest emmagatzematge de fitxers recorda activar el mòdul i l'emmagatzematge específic a la configuració del projecte desitjat.
       update_timeout: Mantenir la darrera informació d'espai de disc necessari per a un dipòsit durant N minuts. Ja que comptar l'espai de disc necessari per un repostori pot ser costós, augmenteu aquest valor per reduir l'impacte en el rendiment.
     subversion:
-      existing_introduction: Si ja tens un repositori de Subversion, pots enllaçar-lo amb OpenProject per accedir-hi des de l'aplicació.
+      existing_introduction: Si ja tens un repositori de Subversion, pots enllaçar-lo amb PrvisProjects per accedir-hi des de l'aplicació.
       existing_title: Repositori de Subversion existent
       existing_url: URL existent
       instructions:
         managed_url: Aquesta és l'URL del repositori (local) de Subversion administrat.
         url: 'Introduïu l''URL del repositori. Això pot apuntar a un repositori local (començant amb %{local_proto}), o a un dipòsit remot. Es suporten els següents esquemes d''URL:'
-      managed_introduction: Permetre OpenProject crear i integrar automàticament un repositori Subversion local.
-      managed_title: Repositori Subversion integrat a OpenProject
+      managed_introduction: Permetre PrvisProjects crear i integrar automàticament un repositori Subversion local.
+      managed_title: Repositori Subversion integrat a PrvisProjects
       managed_url: URL gestionada
       password: Contrasenya del repositori
       username: Nom d'usuari del repositori
@@ -6391,12 +6391,12 @@ ca:
   setting_antivirus_scan_action: Acció per als fitxers infectats
   setting_antivirus_scan_mode: Mode d'anàlisi
   setting_api_tokens_enabled: Activa els tokens d'API
-  setting_api_tokens_enabled_caption: 'Decidiu si els usuaris poden crear tokens d''API personals a la configuració del seu compte. Aquests tokens es poden utilitzar per accedir a les diferents API d''OpenProject, com ara APIv3 i MCP.
+  setting_api_tokens_enabled_caption: 'Decidiu si els usuaris poden crear tokens d''API personals a la configuració del seu compte. Aquests tokens es poden utilitzar per accedir a les diferents API d''PrvisProjects, com ara APIv3 i MCP.
 
     '
   setting_apiv3_cors_enabled: Habilitar CORS
   setting_apiv3_cors_origins: '"API V3 Cross-Origin Resource Sharing (CORS)" orígens permesos'
-  setting_apiv3_cors_origins_instructions_html: 'Si CORS està activat, aquests són els orígens que poden accedir a l''API d''OpenProject. <br/> Consulteu la [documentació sobre la capçalera Origin](docs_url) per saber com especificar els valors esperats.
+  setting_apiv3_cors_origins_instructions_html: 'Si CORS està activat, aquests són els orígens que poden accedir a l''API d''PrvisProjects. <br/> Consulteu la [documentació sobre la capçalera Origin](docs_url) per saber com especificar els valors esperats.
 
     '
   setting_apiv3_cors_title: Compartició de recursos entre orígens (CORS)
@@ -6633,7 +6633,7 @@ ca:
       modes:
         clamav_host_html: Introduïu el nom d'amfitrió i el port del dimoni clamd separats per dos punts, p. ex., %{example}
         clamav_socket_html: Introduïu el sòcol del dimoni clamd, p. ex., %{example}
-        description_html: 'Seleccioneu el mode en què ha de funcionar la integració de l''antivirus. <br/> <ul> <li><strong>%{disabled_option}</strong>: no s''analitzen els fitxers pujats per detectar-hi virus.</li> <li><strong>%{socket_option}</strong>: heu configurat ClamAV al mateix servidor que OpenProject i el dimoni d''anàlisi clamd s''executa en segon pla.</li> <li><strong>%{host_option}</strong>: envieu els fitxers a un servidor extern d''anàlisi antivirus.</li> </ul>
+        description_html: 'Seleccioneu el mode en què ha de funcionar la integració de l''antivirus. <br/> <ul> <li><strong>%{disabled_option}</strong>: no s''analitzen els fitxers pujats per detectar-hi virus.</li> <li><strong>%{socket_option}</strong>: heu configurat ClamAV al mateix servidor que PrvisProjects i el dimoni d''anàlisi clamd s''executa en segon pla.</li> <li><strong>%{host_option}</strong>: envieu els fitxers a un servidor extern d''anàlisi antivirus.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'S''ha desactivat l''anàlisi de virus. %{file_count} continuen en quarantena. Per revisar els fitxers en quarantena, visiteu aquest enllaç: %{link}
@@ -6669,7 +6669,7 @@ ca:
 
         '
       registration: Registre
-      remapping_existing_users_hint: 'Si s''activa, permet que qualsevol proveïdor d''identitat configurat iniciï la sessió d''usuaris existents a partir del seu nom d''usuari, encara que l''usuari no hagi iniciat mai la sessió amb aquest proveïdor. Pot ser útil en migrar la instància d''OpenProject a un nou proveïdor de SSO, però no es recomana quan s''utilitza un proveïdor en què no confien tots els usuaris de la instància.
+      remapping_existing_users_hint: 'Si s''activa, permet que qualsevol proveïdor d''identitat configurat iniciï la sessió d''usuaris existents a partir del seu nom d''usuari, encara que l''usuari no hagi iniciat mai la sessió amb aquest proveïdor. Pot ser útil en migrar la instància d''PrvisProjects a un nou proveïdor de SSO, però no es recomana quan s''utilitza un proveïdor en què no confien tots els usuaris de la instància.
 
         '
       sso: Inici de sessió únic (SSO)
@@ -6686,8 +6686,8 @@ ca:
       not_writable: Aquesta opció de configuració no es pot modificar i només la pot canviar un administrador del sistema.
     experimental:
       feature_flags: Marcadors de funcions
-      save_confirmation: Alerta! Risc de pèrdua de dades! Només activa les funcions experimentals si no t'importà desconfigurar la teva instal·lació d'OpenProject o perdre dades.
-      warning_toast: Els marcadors de funcions són una funcionalitat que activa funcions que encara estan en desenvolupament. Només s'han d'utilitzar per a realitzar tests. No s'han d'activar mai a instal·lacions d'OpenProject amb dades importants. Aquestes funcions poden, molt probablement, corrompre les teves dades. Utilitza-les sota el teu propi risc.
+      save_confirmation: Alerta! Risc de pèrdua de dades! Només activa les funcions experimentals si no t'importà desconfigurar la teva instal·lació d'PrvisProjects o perdre dades.
+      warning_toast: Els marcadors de funcions són una funcionalitat que activa funcions que encara estan en desenvolupament. Només s'han d'utilitzar per a realitzar tests. No s'han d'activar mai a instal·lacions d'PrvisProjects amb dades importants. Aquestes funcions poden, molt probablement, corrompre les teves dades. Utilitza-les sota el teu propi risc.
     general: General
     highlighting:
       mode_long:
@@ -6697,7 +6697,7 @@ ca:
         status: Fila sencera per Estat
         type: Fila sencera per Classe
     icalendar:
-      enable_subscriptions_text_html: Permet que els usuaris amb els permisos necessaris se subscriguin als calendaris d'OpenProject i accedeixin a la informació dels paquets de treball des d'un client de calendari extern. <strong>Nota:</strong> abans d'activar-ho, llegiu la informació sobre les <a href="%{link}" target="_blank">subscripcions iCalendar</a> per entendre'n els possibles riscos de seguretat.
+      enable_subscriptions_text_html: Permet que els usuaris amb els permisos necessaris se subscriguin als calendaris d'PrvisProjects i accedeixin a la informació dels paquets de treball des d'un client de calendari extern. <strong>Nota:</strong> abans d'activar-ho, llegiu la informació sobre les <a href="%{link}" target="_blank">subscripcions iCalendar</a> per entendre'n els possibles riscos de seguretat.
     language_name_being_default: "%{language_name} (default)"
     notifications:
       delay_minutes_explanation: L'enviada de correus electrònics pot ser endarrerida per permetre als usuaris amb notificacions dins l'aplicació confirmar la notificació dins de l'aplicació abans que s'enviï. Els usuaris que han llegit la notificació a l'aplicació no rebran el correu electrònic, ja que ja han llegit la notificació.
@@ -6732,14 +6732,14 @@ ca:
               label: Plafó lateral
     project_initiation_request:
       blankslate:
-        description: OpenProject pot generar un assistent pas a pas per ajudar els caps de projecte a emplenar una sol·licitud d'inici de projecte. Podeu triar quins atributs del projecte s'han d'incloure i què cal fer amb el document resultant. Activeu-lo aquí per començar a configurar l'assistent.
+        description: PrvisProjects pot generar un assistent pas a pas per ajudar els caps de projecte a emplenar una sol·licitud d'inici de projecte. Podeu triar quins atributs del projecte s'han d'incloure i què cal fer amb el document resultant. Activeu-lo aquí per començar a configurar l'assistent.
         title: La sol·licitud d'inici no està activada
       disable_dialog:
         checkbox_message: Entenc que aquesta acció és irreversible
         confirmation_message: L'assistent de sol·licitud d'inici ja no estarà disponible per als projectes nous basats en aquesta plantilla. Els caps i els propietaris de projecte hauran de configurar i emplenar manualment la informació pertinent a la visió general del projecte.
         heading: Voleu desactivar aquesta sol·licitud d'inici de projecte?
         title: Desactiva la sol·licitud d'inici de projecte
-      header_description: 'OpenProject pot generar un assistent pas a pas per ajudar els caps de projecte a emplenar una sol·licitud d''inici de projecte. Podeu triar quins atributs del projecte s''hi han d''incloure i obtenir-ne com a resultat un artefacte en PDF.
+      header_description: 'PrvisProjects pot generar un assistent pas a pas per ajudar els caps de projecte a emplenar una sol·licitud d''inici de projecte. Podeu triar quins atributs del projecte s''hi han d''incloure i obtenir-ne com a resultat un artefacte en PDF.
 
         '
       name:
@@ -6968,7 +6968,7 @@ ca:
     array:
       sentence_connector: i
       skip_last_comma: fals
-  text_access_token_hint: Els token d'accés permeten que aplicacions externes accedeixin als recursos d'OpenProject.
+  text_access_token_hint: Els token d'accés permeten que aplicacions externes accedeixin als recursos d'PrvisProjects.
   text_analyze: 'Analitzar més en profunditat: %{subject}'
   text_are_you_sure: N'estàs segur?
   text_are_you_sure_continue: Estàs segur que vols continuar?
@@ -7061,14 +7061,14 @@ ca:
   text_length_between: Longitud entre %{min} i %{max} caràcters.
   text_line_separated: Es permeten diversos valors (una línia per cada valor).
   text_load_default_configuration: Carregar la configuració predeterminada
-  text_markdown_login_required: Inicieu la sessió o envieu una capçalera X-OpenProject-API-Key per llegir aquest document.
+  text_markdown_login_required: Inicieu la sessió o envieu una capçalera X-PrvisProjects-API-Key per llegir aquest document.
   text_no_access_tokens_configurable: No hi ha tokens d'accés que siguin configurables.
   text_no_configuration_data: |-
     Encara no s'han configurat els rols, tipus, estats dels paquet de treball i flux de treball.
     És altament recomanable que carreguis la configuració predeterminada. Podràs modificar-la un cop carregada.
   text_no_notes: No hi ha cap comentari disponible per a aquest paquet de treball.
   text_no_roles_defined: No hi ha rols definits.
-  text_notice_security_badge_displayed_html: 'Nota: si està activat, es mostra un indicador amb l''estat de la teva instal·lació <a href="%{information_panel_path}">%{information_panel_label}</a> en el panell d''administració i a la pàgina inicial. Només es mostra als administradors. <br/> L''indicador comprova la teva versió d''OpenProject actual amb la versió oficial i t''avisa si hi ha actualitzacions o qualsevol vulnerabilitat. Per a més informació en quina informació es proveïx, quines dades són necessàries per actualitzacions i com desactivar aquesta funció, si us plau, visita <a href="%{more_info_url}">la documentació de configuració</a>.
+  text_notice_security_badge_displayed_html: 'Nota: si està activat, es mostra un indicador amb l''estat de la teva instal·lació <a href="%{information_panel_path}">%{information_panel_label}</a> en el panell d''administració i a la pàgina inicial. Només es mostra als administradors. <br/> L''indicador comprova la teva versió d''PrvisProjects actual amb la versió oficial i t''avisa si hi ha actualitzacions o qualsevol vulnerabilitat. Per a més informació en quina informació es proveïx, quines dades són necessàries per actualitzacions i com desactivar aquesta funció, si us plau, visita <a href="%{more_info_url}">la documentació de configuració</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Nota: Mostrar més de 100 articles per pàgina pot augmentar el temps de càrrega de la pàgina.'
@@ -7091,8 +7091,8 @@ ca:
   text_regexp_multiline: S'aplica l'expressió regular en mode de múltilínia. Per exemple, ^---\s+
   text_rename_wiki_page: Canvia el nom de la pàgina wiki
   text_repository_usernames_mapping: |-
-    Seleccioneu l'assignació entre els usuaris del OpenProject i cada nom d'usuari trobat al repositori.
-    Els usuaris amb el mateix nom d'usuari o correu del OpenProject i del repositori s'assignaran automàticament.
+    Seleccioneu l'assignació entre els usuaris del PrvisProjects i cada nom d'usuari trobat al repositori.
+    Els usuaris amb el mateix nom d'usuari o correu del PrvisProjects i del repositori s'assignaran automàticament.
   text_setup_mail_configuration: Configura el teu proveïdor de correu electrònic
   text_status_changed_by_changeset: Aplicat en el conjunt de canvis %{value}.
   text_table_difference_description: En aquesta taula es mostren %{entries} entrades úniques. Pots veure la diferència entre qualsevol de les entrades seleccionant-les a través dels "checkboxes" de la taula. Quan has fet clic en el botó de sota la taula es mostren les diferències.
@@ -7604,7 +7604,7 @@ ca:
     all: tot
     assign_random_password: Assignar contrasenya aleatòria (enviada a usuari mitjançant e-mail)
     authentication_provider: Proveïdor d'autenticació
-    authentication_settings_disabled_due_to_external_authentication: 'Aquest usuari s''autentica mitjançant un proveïdor d''autenticació externa i no hi ha cap contrasenya a OpenProject per canviar.
+    authentication_settings_disabled_due_to_external_authentication: 'Aquest usuari s''autentica mitjançant un proveïdor d''autenticació externa i no hi ha cap contrasenya a PrvisProjects per canviar.
 
       '
     authorization_rejected: No pots iniciar la sessió.
@@ -7800,7 +7800,7 @@ ca:
 
         '
       title: Discrepància en el mode de configuració HTTPS
-  warning_imminent_user_limit_html: 'Heu convidat més usuaris dels que admet el vostre pla actual. És possible que els usuaris convidats no es puguin unir al vostre entorn d''OpenProject. [Milloreu el pla](upgrade_url) o bloquegeu usuaris existents perquè els usuaris convidats i registrats s''hi puguin unir.
+  warning_imminent_user_limit_html: 'Heu convidat més usuaris dels que admet el vostre pla actual. És possible que els usuaris convidats no es puguin unir al vostre entorn d''PrvisProjects. [Milloreu el pla](upgrade_url) o bloquegeu usuaris existents perquè els usuaris convidats i registrats s''hi puguin unir.
 
     '
   warning_protocol_mismatch_html: ''

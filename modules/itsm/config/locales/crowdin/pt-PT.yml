@@ -56,12 +56,12 @@ pt-PT:
               authentication_failed: 'O servidor de correio rejeitou o início de sessão: %{server_message}'
               fetch_in_progress: A caixa de correio já está a ser verificada.
               inactive: A caixa de correio está em pausa.
-              processing_failed: Não foi possível processar os e-mails. Permanecem na caixa de correio e será feita uma nova tentativa. Consulte os registos do trabalhador do OpenProject para obter mais detalhes.
+              processing_failed: Não foi possível processar os e-mails. Permanecem na caixa de correio e será feita uma nova tentativa. Consulte os registos do trabalhador do PrvisProjects para obter mais detalhes.
               server_error: 'O servidor de correio devolveu um erro: %{server_message}'
               timeout: O servidor de correio deixou de responder.
               tls_failed: Não foi possível estabelecer uma ligação segura ao servidor de correio. Verifique o respetivo certificado.
               unreachable: Não foi possível contactar o servidor de correio.
-              work_package_not_created: Não foi possível criar um pacote de trabalho a partir de um e-mail, por exemplo devido a um campo personalizado obrigatório sem valor predefinido. O e-mail permanece na caixa de correio e será feita uma nova tentativa. Consulte os registos do trabalhador do OpenProject para mais detalhes.
+              work_package_not_created: Não foi possível criar um pacote de trabalho a partir de um e-mail, por exemplo devido a um campo personalizado obrigatório sem valor predefinido. O e-mail permanece na caixa de correio e será feita uma nova tentativa. Consulte os registos do trabalhador do PrvisProjects para mais detalhes.
     models:
       itsm/email_message:
         one: Mensagem de e-mail
@@ -96,7 +96,7 @@ pt-PT:
       server_configuration_form:
         encryption: Encriptação
         imap:
-          instruction: 'Configure o servidor IMAP para transformar os e-mails recebidos em pacotes de trabalho. Tenha em atenção que o OpenProject não tem nenhum mecanismo para impedir a falsificação de e-mails (spoofing); certifique-se de que o servidor de correio configurado efetua verificações SPF, DKIM e DMARC e coloca em quarentena os e-mails que falhem essas verificações.
+          instruction: 'Configure o servidor IMAP para transformar os e-mails recebidos em pacotes de trabalho. Tenha em atenção que o PrvisProjects não tem nenhum mecanismo para impedir a falsificação de e-mails (spoofing); certifique-se de que o servidor de correio configurado efetua verificações SPF, DKIM e DMARC e coloca em quarentena os e-mails que falhem essas verificações.
 
             '
           title: Configuração do servidor IMAP
@@ -121,7 +121,7 @@ pt-PT:
 
             '
           incoming_email: Incoming email
-          incoming_email_description: 'Configure an IMAP mailbox as incoming email. Please note that OpenProject leaves non-processable emails in the inbox and it is the project administrators responsibility to process left-over emails.
+          incoming_email_description: 'Configure an IMAP mailbox as incoming email. Please note that PrvisProjects leaves non-processable emails in the inbox and it is the project administrators responsibility to process left-over emails.
 
             '
         outgoing_mail_configuration_form_component:

@@ -65,10 +65,10 @@ ja:
           attributes:
             host:
               authorization_header_missing: が完全にセットアップされていません。APIリクエストのベアラートークンベースの認証に必要な "Authorization "ヘッダーをNextcloudインスタンスが受け取っていません。HTTPサーバーの設定を再度ご確認ください。
-              cannot_be_connected_to: に到達できませんでした。ホストに到達可能で、OpenProject 統合アプリがインストールされていることを確認してください。
+              cannot_be_connected_to: に到達できませんでした。ホストに到達可能で、PrvisProjects 統合アプリがインストールされていることを確認してください。
               minimal_nextcloud_version_not_met: does not meet minimal version requirements (must be Nextcloud %{minimal_version} or higher, but %{detected_version} was detected)
               not_nextcloud_server: はNextcloudサーバーではありません。
-              op_application_not_installed: は、アプリ「OpenProject integration」がインストールされていないようです。インストールしてからもう一度お試しください。
+              op_application_not_installed: は、アプリ「PrvisProjects integration」がインストールされていないようです。インストールしてからもう一度お試しください。
             password:
               invalid_password: は無効である。
               unknown_error: could not be validated with the file storage provider. Please verify that the connection is functioning properly.
@@ -142,18 +142,18 @@ ja:
         set_folder_permission: 'Set managed project Folder permissions:'
     errors:
       messages:
-        error: 予期しないエラーが発生しました。OpenProject のログを確認するか、管理者に連絡してください
+        error: 予期しないエラーが発生しました。PrvisProjects のログを確認するか、管理者に連絡してください
         folder_id_collision: Multiple project storages try to manage the project folder %{folder}. Its synchronization was skipped.
-        forbidden: OpenProject could not access the requested resource. Please check your permissions configuration on the Storage Provider.
-        invalid_response: OpenProject could not process the response received from the Storage Provider. Please check OpenProject logs for more information or contact an administrator.
-        unauthorized: OpenProjectはストレージプロバイダと認証できませんでした。アクセスできることを確認してください。
+        forbidden: PrvisProjects could not access the requested resource. Please check your permissions configuration on the Storage Provider.
+        invalid_response: PrvisProjects could not process the response received from the Storage Provider. Please check PrvisProjects logs for more information or contact an administrator.
+        unauthorized: PrvisProjectsはストレージプロバイダと認証できませんでした。アクセスできることを確認してください。
       models:
         copy_project_folders_service:
           conflict: フォルダ %{destination_path} は既に存在する。上書きを避けるために処理を中断しています。
-          error: 予期しないエラーが発生しました。OpenProject のログを確認するか、管理者に連絡してください
-          forbidden: OpenProject はソースフォルダにアクセスできませんでした。ストレージ・プロバイダの権限設定を確認してください
+          error: 予期しないエラーが発生しました。PrvisProjects のログを確認するか、管理者に連絡してください
+          forbidden: PrvisProjects はソースフォルダにアクセスできませんでした。ストレージ・プロバイダの権限設定を確認してください
           not_found: ソース・テンプレートの場所 %{source_path} が見つかりませんでした。
-          unauthorized: OpenProject はストレージプロバイダと認証できませんでした。ストレージの設定を確認してください
+          unauthorized: PrvisProjects はストレージプロバイダと認証できませんでした。ストレージの設定を確認してください
         nextcloud_sync_service:
           attributes:
             add_user_to_group:
@@ -174,17 +174,17 @@ ja:
               conflict: 以下の理由により、 %{user} のユーザーを %{group} グループから削除できませんでした： %{reason}
               failed_to_remove: 以下の理由により、 %{user} のユーザーを %{group} グループから削除できませんでした： %{reason}
             rename_project_folder:
-              conflict: OpenProjectは、同じ名前のフォルダが既に存在するため、プロジェクトフォルダの名前を %{current_path} に変更できませんでした
-              forbidden: OpenProject ユーザーは %{current_path} フォルダにアクセスできません。
+              conflict: PrvisProjectsは、同じ名前のフォルダが既に存在するため、プロジェクトフォルダの名前を %{current_path} に変更できませんでした
+              forbidden: PrvisProjects ユーザーは %{current_path} フォルダにアクセスできません。
               not_found: "%{current_path} は見つからなかった。"
             set_folders_permissions:
               permission_not_set: "%{path}にパーミッションを設定できなかった。"
-          error: 予期しないエラーが発生しました。Nextcloud インスタンスに到達可能であることを確認し、OpenProject ワーカーのログを確認してください
+          error: 予期しないエラーが発生しました。Nextcloud インスタンスに到達可能であることを確認し、PrvisProjects ワーカーのログを確認してください
           group_does_not_exist: "%{group} は存在しません。Nextcloudインスタンスの設定を確認してください。"
-          insufficient_privileges: OpenProjectには、 %{group}に %{user} を追加するのに十分な権限がありません。Nextcloudのグループ設定を確認してください。
+          insufficient_privileges: PrvisProjectsには、 %{group}に %{user} を追加するのに十分な権限がありません。Nextcloudのグループ設定を確認してください。
           not_allowed: ネクストクラウドはリクエストをブロックする。
-          not_found: OpenProject could not find the file on the Nextcloud Storage Provider. Please check if it wasn't deleted.
-          unauthorized: OpenProjectがNextcloudと同期できませんでした。ストレージとNextcloudの設定を確認してください。
+          not_found: PrvisProjects could not find the file on the Nextcloud Storage Provider. Please check if it wasn't deleted.
+          unauthorized: PrvisProjectsがNextcloudと同期できませんでした。ストレージとNextcloudの設定を確認してください。
           user_does_not_exist: "%{user} はNextcloudには存在しません。"
         one_drive_sync_service:
           attributes:
@@ -194,16 +194,16 @@ ja:
             hide_inactive_folders:
               permission_not_set: "%{path}にパーミッションを設定できなかった。"
             remote_folders:
-              request_error: OpenProject は %{drive_id}ドライブにアクセスできませんでした。ストレージの設定が正しいかどうか確認してください。
+              request_error: PrvisProjects は %{drive_id}ドライブにアクセスできませんでした。ストレージの設定が正しいかどうか確認してください。
             rename_project_folder:
-              conflict: OpenProject could not rename the folder %{current_path} to %{project_folder_name} as a folder with the same name already exists.
-              forbidden: OpenProject は、 %{current_path} にアクセスできず、名前を変更できません。
+              conflict: PrvisProjects could not rename the folder %{current_path} to %{project_folder_name} as a folder with the same name already exists.
+              forbidden: PrvisProjects は、 %{current_path} にアクセスできず、名前を変更できません。
               not_found: "%{current_path} は見つからなかった。"
             set_folders_permissions:
               permission_not_set: "%{path} に権限を設定できませんでした。"
-          error: An unexpected error occurred. Please ensure that OneDrive is reachable and check OpenProject worker logs for more information.
-          not_allowed: OpenProject は、OneDrive ドライブにアクセスすることができませんでした。Azure アプリケーションの権限設定を確認してください。
-          unauthorized: OpenProjectがOneDriveと同期できませんでした。ストレージとAzureアプリケーションの設定を確認してください。
+          error: An unexpected error occurred. Please ensure that OneDrive is reachable and check PrvisProjects worker logs for more information.
+          not_allowed: PrvisProjects は、OneDrive ドライブにアクセスすることができませんでした。Azure アプリケーションの権限設定を確認してください。
+          unauthorized: PrvisProjectsがOneDriveと同期できませんでした。ストレージとAzureアプリケーションの設定を確認してください。
           user_does_not_exist: Nextcloudには%{user} は存在しません。
         sharepoint_sync_service:
           attributes:
@@ -213,15 +213,15 @@ ja:
             hide_inactive_folders:
               permission_not_set: "%{path} に権限を設定できませんでした。"
             rename_project_folder:
-              conflict: OpenProjectは既に同じ名前のフォルダとしてフォルダ %{current_path} を %{project_folder_name} にリネームできませんでした
-              forbidden: OpenProject は名前を変更するために %{current_path} にアクセスできません。
+              conflict: PrvisProjectsは既に同じ名前のフォルダとしてフォルダ %{current_path} を %{project_folder_name} にリネームできませんでした
+              forbidden: PrvisProjects は名前を変更するために %{current_path} にアクセスできません。
               not_found: "%{current_path} は見つかりませんでした。"
             set_folders_permissions:
               permission_not_set: "%{path} に権限を設定できませんでした。"
-          error: 予期しないエラーが発生しました。OneDrive に到達できることを確認し、OpenProject ワーカーのログを確認してください
-          not_allowed: OpenProject は、OneDrive ドライブにアクセスすることができませんでした。Azure アプリケーションの権限設定を確認してください。
-          not_found: OpenProject could not access your library %{drive_name}. Please check you Sharepoint site document libraries.
-          unauthorized: OpenProjectがOneDriveと同期できませんでした。ストレージとAzureアプリケーションの設定を確認してください。
+          error: 予期しないエラーが発生しました。OneDrive に到達できることを確認し、PrvisProjects ワーカーのログを確認してください
+          not_allowed: PrvisProjects は、OneDrive ドライブにアクセスすることができませんでした。Azure アプリケーションの権限設定を確認してください。
+          not_found: PrvisProjects could not access your library %{drive_name}. Please check you Sharepoint site document libraries.
+          unauthorized: PrvisProjectsがOneDriveと同期できませんでした。ストレージとAzureアプリケーションの設定を確認してください。
           user_does_not_exist: Nextcloudには%{user} は存在しません。
         upload_link_service:
           not_found: 宛先フォルダ %{folder} が %{storage_name}に見つかりませんでした。
@@ -234,19 +234,19 @@ ja:
     buttons:
       done_continue: 完了しました。続ける
       open_storage: ファイルストレージを開く
-      replace_oauth_application: OpenProject OAuthを置き換え
+      replace_oauth_application: PrvisProjects OAuthを置き換え
       replace_oauth_client: "%{provider_type} OAuthの置換"
       save_and_continue: 保存して続ける
       select_folder: フォルダを選択
     configuration_checks:
       oauth_client_incomplete:
-        nextcloud: OAuthを使用してNextcloudデータにOpenProjectがアクセスできるようにします。
-        one_drive: OpenProjectがOAuthを使用してOneDriveに接続するAzureデータにアクセスできるようにします。
-        sharepoint: OpenProject が OAuth を使って SharePoint のデータにアクセスできるようにします。
+        nextcloud: OAuthを使用してNextcloudデータにPrvisProjectsがアクセスできるようにします。
+        one_drive: PrvisProjectsがOAuthを使用してOneDriveに接続するAzureデータにアクセスできるようにします。
+        sharepoint: PrvisProjects が OAuth を使って SharePoint のデータにアクセスできるようにします。
       redirect_uri_incomplete:
         one_drive: 正しいURIリダイレクトでセットアップを完了する。
         sharepoint: 正しいURIリダイレクトでセットアップを完了する。
-    confirm_replace_oauth_application: この操作で、現在の OAuth 認証情報がリセットされます。確認後、ストレージプロバイダで認証情報を再入力する必要があり、すべてのリモートユーザは OpenProject に対して再度認証する必要があります。本当に進めますか？
+    confirm_replace_oauth_application: この操作で、現在の OAuth 認証情報がリセットされます。確認後、ストレージプロバイダで認証情報を再入力する必要があり、すべてのリモートユーザは PrvisProjects に対して再度認証する必要があります。本当に進めますか？
     confirm_replace_oauth_client: この操作により、現在のOAuth認証情報がリセットされます。確認後、ストレージプロバイダから新しい認証情報を入力する必要があり、すべてのユーザーは %{provider_type} に対して再度認証する必要があります。本当に進めますか？
     delete_warning:
       project_storage_delete_result_1: All links to corresponding files and folders will be removed
@@ -259,7 +259,7 @@ ja:
     dependencies:
       nextcloud:
         group_folders_app: Team Folders
-        integration_app: 統合 OpenProject
+        integration_app: 統合 PrvisProjects
     enabled_in_projects:
       setup_incomplete_description: このストレージはセットアップが不完全です。複数のプロジェクトで有効にする前に、セットアップを完了してください。
       setup_incomplete_header: ストレージのセットアップが不完全
@@ -268,7 +268,7 @@ ja:
       access_management:
         automatic_management: Enable automatically-managed access and folders
         automatic_management_description: Each project will be able to decide, when a storage is added to it, whether they want the automatically-managed or the manual approach to folder and access management.
-        description: OpenProject can automatically create and manage project folders when a file storage is added to a project. This can result in a more organized folder structure and straightforward access management that guarantees access to all relevant users.
+        description: PrvisProjects can automatically create and manage project folders when a file storage is added to a project. This can result in a more organized folder structure and straightforward access management that guarantees access to all relevant users.
         manual_management: Only allow manually-managed access and folders
         manual_management_description: Projects using this storage will not be offered the option of the automatically-managed approach. Folders and access must be managed manually.
         setup_incomplete: ユーザーアクセスとフォルダ作成の管理タイプを選択します。
@@ -284,7 +284,7 @@ ja:
           manual_management: Only allow manually-managed access and folders
           manual_management_description: Projects using this storage will not be offered the option of the automatically-managed approach. Folders and access must be managed manually.
       one_drive_oauth: Azure OAuth
-      openproject_oauth: OpenProject OAuth
+      openproject_oauth: PrvisProjects OAuth
       project_folders: プロジェクトフォルダ
       redirect_uri: リダイレクトURI
       sharepoint_oauth: Azure OAuth
@@ -344,7 +344,7 @@ ja:
           nc_host_not_found: No Nextcloud server found at the configured host url. Please check the configuration.
           nc_oauth_request_not_found: The endpoint to fetch the currently connected user was not found. Please check the server logs for further information.
           nc_oauth_request_unauthorized: The current user isn't authorized to access the remote file storage. Please check the server logs for further information.
-          nc_oauth_token_missing: OpenProject cannot test the user level communication with Nextcloud as the user did not yet link their Nextcloud account.
+          nc_oauth_token_missing: PrvisProjects cannot test the user level communication with Nextcloud as the user did not yet link their Nextcloud account.
           nc_project_folder_missing: The previously created project folder for project "%{project}" could not be found.
           nc_team_folder_not_found: The team folder could not be found.
           nc_unexpected_files: 'Unexpected files found in the managed team folder. For example: %{sample}'
@@ -357,7 +357,7 @@ ja:
           od_drive_id_not_found: The configured drive id could not be found. Please check the configuration.
           od_oauth_request_not_found: The endpoint to fetch the currently connected user was not found. Please check the server logs for further information.
           od_oauth_request_unauthorized: The current user isn't authorized to access the remote file storage. Please check the server logs for further information.
-          od_oauth_token_missing: OpenProject cannot test the user level communication with OneDrive as the user did not yet link their Microsoft account.
+          od_oauth_token_missing: PrvisProjects cannot test the user level communication with OneDrive as the user did not yet link their Microsoft account.
           od_tenant_id_wrong: The configured directory (tenant) id is invalid. Please check the configuration.
           od_test_folder_exists: The folder %{folder_name} needed for testing already exists. Please delete it and try again.
           od_unexpected_content: Unexpected content found in the drive.
@@ -376,7 +376,7 @@ ja:
           sp_existing_test_folder: The folder %{folder_name} needed for testing already exists in SharePoint. Please delete it and try again.
           sp_oauth_request_error: The user-bound request to SharePoint failed. Please check the server logs for further information.
           sp_oauth_request_unauthorized: The current user isn't authorized to access the remote file storage. Please check the server logs for further information.
-          sp_oauth_token_missing: OpenProject cannot test the user level communication with SharePoint as the user did not yet link their SharePoint account.
+          sp_oauth_token_missing: PrvisProjects cannot test the user level communication with SharePoint as the user did not yet link their SharePoint account.
           sp_tenant_id_missing: The configured directory (tenant) id is missing for SharePoint. Please check the configuration.
           sp_unexpected_content: Unexpected content found in the SharePoint Document Library.
           unknown_error: The connection could not be validated. An unknown error occurred. Please check the server logs for further information.
@@ -401,7 +401,7 @@ ja:
       project_folder_bulk: プロジェクトフォルダは、選択したすべてのプロジェクトのファイルアップロード用のデフォルトフォルダです。これは、各プロジェクト設定で個別に変更できます。それでも、ユーザーは他の場所にファイルをアップロードすることができます。
     instructions:
       all_available_storages_already_added: 利用可能なすべてのストレージはすでにプロジェクトに追加されている。
-      authentication_method: OpenProject とストレージ間のリクエストの認証方法。
+      authentication_method: PrvisProjects とストレージ間のリクエストの認証方法。
       automatic_folder: これにより、このプロジェクトのルート・フォルダーが自動的に作成され、各プロジェクト・メンバーのアクセス権が管理されます。
       empty_project_folder_validation: 続行するには、フォルダの選択が必須です。
       existing_manual_folder: 既存のフォルダをこのプロジェクトのルートフォルダとして指定することができます。ただし、パーミッションは自動的に管理されないため、管理者は関連するユーザーがアクセスできることを手動で確認する必要があります。選択したフォルダは、複数のプロジェクトで使用できます。
@@ -410,16 +410,16 @@ ja:
       name: ユーザーが複数のストレージを区別できるように、ストレージに名前を付ける。
       new_storage_html: Read our documentation on [setting up a %{provider_name} file storage](docs_url) integration for more information.
       nextcloud:
-        integration: ネクストクラウド管理 / OpenProject
-        oauth_configuration_html: Copy these values from [Nextcloud Administration / OpenProject](application_link).
-        provider_configuration_html: Please make sure you have administration privileges in your Nextcloud instance and the [application “Integration OpenProject”](application_link) is installed before doing the setup.
+        integration: ネクストクラウド管理 / PrvisProjects
+        oauth_configuration_html: Copy these values from [Nextcloud Administration / PrvisProjects](application_link).
+        provider_configuration_html: Please make sure you have administration privileges in your Nextcloud instance and the [application “Integration PrvisProjects”](application_link) is installed before doing the setup.
         storage_audience: Nextcloud インスタンスが ID プロバイダとの通信に使用するクライアント ID。
         storage_audience_placeholder: 例：ネクストクラウド
         token_exchange_scope: トークン交換時に要求するスコープを、それぞれスペースで区切って指定する。
       no_specific_folder: デフォルトでは、ファイルをアップロードすると、各ユーザーは自分のホームフォルダから開始します。
       no_storage_set_up: ファイルストレージはまだ設定されていない。
       not_logged_into_storage: プロジェクトフォルダを選択するには、まずログインしてください。
-      oauth_application_details_html: The client secret value will not be accessible again after you close this window. Please copy these values into the [Nextcloud OpenProject Integration settings](oauth_application_details_link).
+      oauth_application_details_html: The client secret value will not be accessible again after you close this window. Please copy these values into the [Nextcloud PrvisProjects Integration settings](oauth_application_details_link).
       one_drive:
         copy_redirect_uri: リダイレクトURIをコピーする
         drive_id_html: Please copy the ID from the desired drive by following the steps in the [OneDrive file storages documentation](drive_id_guide).
@@ -436,11 +436,11 @@ ja:
       setting_up_storages: ファイルストレージの設定については、以下をご覧ください
       setting_up_storages_non_admin: 管理者は、管理 / ファイルストレージでファイルストレージを設定できます。
       sharepoint:
-        integration: SharePoint管理 / OpenProject
+        integration: SharePoint管理 / PrvisProjects
         oauth_configuration_html: Copy these values from the desired application in the [SharePoint site](application_link).
         provider_configuration_html: Please make sure you have administration privileges in the [SharePoint site](application_link) or contact your Microsoft administrator before doing the setup. In the portal, you also need to register an Azure application or use an existing one for authentication.
       type: セットアップを行う前に、Nextcloudインスタンスに管理者権限があり、以下のアプリケーションがインストールされていることを確認してください：
-      type_link_text: "「統合OpenProject」"
+      type_link_text: "「統合PrvisProjects」"
     label_active: アクティブ
     label_add_new_storage: 新しいストレージを追加
     label_automatic_folder: 自動的にパーミッションが管理される新しいフォルダ
@@ -464,8 +464,8 @@ ja:
     label_no_selected_folder: 選択したフォルダがありません
     label_no_specific_folder: 特定のフォルダがありません
     label_oauth_client_id: OAuth クライアントID
-    label_openproject_oauth_application_id: OpenProject OAuthクライアントID
-    label_openproject_oauth_application_secret: OpenProject OAuth クライアントシークレット
+    label_openproject_oauth_application_id: PrvisProjects OAuthクライアントID
+    label_openproject_oauth_application_secret: PrvisProjects OAuth クライアントシークレット
     label_project_folder: プロジェクトフォルダ
     label_provider: プロバイダー
     label_redirect_uri: リダイレクトURI
@@ -505,7 +505,7 @@ ja:
         title: 連携のセットアップが完了しました
       timeout:
         link_text: ファイルストレージセットアップの状態の状態
-        subtitle: OpenProjectは期待された期間内にプロジェクトフォルダへのアクセスを提供できませんでした。もう一度お試しください。<br><br> それでも問題が解決しない場合は、OpenProject の管理者に連絡して %{storages_health_link}を確認してください。
+        subtitle: PrvisProjectsは期待された期間内にプロジェクトフォルダへのアクセスを提供できませんでした。もう一度お試しください。<br><br> それでも問題が解決しない場合は、PrvisProjects の管理者に連絡して %{storages_health_link}を確認してください。
       waiting:
         subtitle: 少々お待ちください、時間がかかるかもしれませんが...
         title: プロジェクトフォルダに権限を設定しています。
@@ -515,9 +515,9 @@ ja:
         subtitle: ワークパッケージ内のファイルをアップロード、リンク、管理するために、外部ファイルストレージを追加します。
       managed_project_folders:
         subtitle: |-
-          OpenProjectにプロジェクトごとにフォルダを自動的に作成させます。これは、すべてのチーム
+          PrvisProjectsにプロジェクトごとにフォルダを自動的に作成させます。これは、すべてのチーム
           メンバーが常に正しいアクセス権限を持つことを保証するために推奨されます。
-        subtitle_short: OpenProjectにプロジェクトごとにフォルダを自動的に作成させます。
+        subtitle_short: PrvisProjectsにプロジェクトごとにフォルダを自動的に作成させます。
         title: 自動的に管理されるプロジェクトフォルダ
       project_settings:
         edit: このプロジェクトのファイル・ストレージを編集する
@@ -542,7 +542,7 @@ ja:
         name: ワンドライブ
         name_placeholder: '例: OneDrive'
       sharepoint:
-        drive_description: OpenProject access-managed document library
+        drive_description: PrvisProjects access-managed document library
         label_oauth_client_id: Azure OAuthアプリケーション（クライアント）ID
         label_oauth_client_secret: Azure OAuth クライアントの秘密値
         name: シェアポイント
@@ -553,10 +553,10 @@ ja:
     storage_audience:
       documentation_intro: 以下のオプションと ID プロバイダの設定の詳細については、当社のドキュメントをお読みください。
       idp:
-        helptext: OpenProjectは、ストレージへのリクエストを認証するために、ログイン時にIDプロバイダから受け取ったアクセストークンを使用します。別のトークンを取得しようとすることはありません。
+        helptext: PrvisProjectsは、ストレージへのリクエストを認証するために、ログイン時にIDプロバイダから受け取ったアクセストークンを使用します。別のトークンを取得しようとすることはありません。
         label: ユーザーログイン時に取得したアクセストークンを使用する
       manual:
-        helptext: OpenProjectは、指定されたオーディエンスのIDプロバイダとトークンを交換します。
+        helptext: PrvisProjectsは、指定されたオーディエンスのIDプロバイダとトークンを交換します。
         label: Manually specify audience for which to exchange access token (Recommended)
     storage_list_blank_slate:
       description: ストレージを追加して、ここで見ることができる。
@@ -565,11 +565,11 @@ ja:
     upsell:
       one_drive:
         description: |-
-          Integrate your OneDrive drive as a file storage with OpenProject. Upload files and link them directly to
+          Integrate your OneDrive drive as a file storage with PrvisProjects. Upload files and link them directly to
           work packages in a project.
         title: OneDrive integration
       sharepoint:
         description: |-
-          Integrate your SharePoint site as a file storage with OpenProject. Upload files and link them directly to
+          Integrate your SharePoint site as a file storage with PrvisProjects. Upload files and link them directly to
           work packages in a project.
         title: SharePoint integration

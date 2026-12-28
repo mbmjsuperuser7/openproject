@@ -21,8 +21,8 @@ el:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Παρέχει ένα πρόσθετο API για την υποστήριξη των webhooks του OpenProject για καλύτερη ενσωμάτωση τρίτων εφαρμογών.
-    name: OpenProject Webhooks
+    description: Παρέχει ένα πρόσθετο API για την υποστήριξη των webhooks του PrvisProjects για καλύτερη ενσωμάτωση τρίτων εφαρμογών.
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ el:
         created: Δημιουργήθηκε
         internal_comment: Internal comment
         updated: Ενημερωμένο
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -56,7 +56,7 @@ el:
           selected: Μόνο επιλεγμένα έργα
           title: Ενεργοποιημένα έργα
         secret:
-          description: 'Αν οριστεί, αυτή η κρυφή τιμή χρησιμοποιείται από το OpenProject για να υπογράψει το webhook payload.
+          description: 'Αν οριστεί, αυτή η κρυφή τιμή χρησιμοποιείται από το PrvisProjects για να υπογράψει το webhook payload.
 
             '
         selected_project_ids:

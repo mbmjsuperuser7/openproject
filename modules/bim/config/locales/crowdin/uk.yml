@@ -153,9 +153,9 @@ uk:
   oauth:
     scopes:
       bcf_v2_1: Доступ до API BCF версії 2.1
-      bcf_v2_1_text: Програма отримає повний доступ для читання та запису від вашого імені через OpenProject BCF v2.1 API.
+      bcf_v2_1_text: Програма отримає повний доступ для читання та запису від вашого імені через PrvisProjects BCF v2.1 API.
       explanations_admin:
-        bcf_v2_1: Застосунок отримає повний доступ до API BCF OpenProject версії 2.1 для читання й запису, щоб виконувати дії від імені користувача.
+        bcf_v2_1: Застосунок отримає повний доступ до API BCF PrvisProjects версії 2.1 для читання й запису, щоб виконувати дії від імені користувача.
   permission_delete_bcf: Видалити помилки BCF
   permission_manage_bcf: Імпорт помилок BCF і керування ними
   permission_manage_bcf_explanation: |
@@ -165,8 +165,8 @@ uk:
   permission_view_ifc_models: Переглянути моделі IFC
   permission_view_linked_issues: Проглянути BCF помилки
   plugin_openproject_bim:
-    description: Цей плагін OpenProject упроваджує функції BIM і BCF.
-    name: OpenProject BIM і BCF
+    description: Цей плагін PrvisProjects упроваджує функції BIM і BCF.
+    name: PrvisProjects BIM і BCF
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: Моделі IFC

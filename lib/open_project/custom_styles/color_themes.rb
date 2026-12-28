@@ -31,12 +31,12 @@ module OpenProject::CustomStyles
   module ColorThemes
     module_function
 
-    OpenProject::CustomStyles::ColorThemes::DEFAULT_THEME_NAME = "OpenProject (default)"
+    OpenProject::CustomStyles::ColorThemes::DEFAULT_THEME_NAME = "PrvisProjects (default)"
 
     DEPRECATED_MAIN_MENU_COLOR = "#333739"
-    PRIMER_PRIMARY_BUTTON_COLOR = "#1F883D"
-    ACCENT_COLOR = "#0F41B5"
-    DEFAULT_HEADER_BG_COLOR = "#0F41B5"
+    PRIMER_PRIMARY_BUTTON_COLOR = "#007FA7"
+    ACCENT_COLOR = "#007FA7"
+    DEFAULT_HEADER_BG_COLOR = "#080B0D"
 
     THEMES = [
       {
@@ -46,11 +46,11 @@ module OpenProject::CustomStyles
           "accent-color" => ACCENT_COLOR,
           "header-bg-color" => DEFAULT_HEADER_BG_COLOR,
           "main-menu-bg-color" => "#FFFFFF",
-          "main-menu-bg-selected-background" => "#0F41B5"
+          "main-menu-bg-selected-background" => "#007FA7"
         }
       },
       {
-        theme: "OpenProject Gray",
+        theme: "PrvisProjects Gray",
         colors: {
           "primary-button-color" => PRIMER_PRIMARY_BUTTON_COLOR,
           "accent-color" => ACCENT_COLOR,
@@ -61,7 +61,7 @@ module OpenProject::CustomStyles
         logo: "logo_openproject.png"
       },
       {
-        theme: "OpenProject Navy Blue",
+        theme: "PrvisProjects Navy Blue",
         colors: {
           "primary-button-color" => PRIMER_PRIMARY_BUTTON_COLOR,
           "accent-color" => ACCENT_COLOR,

@@ -190,7 +190,7 @@ fr:
                 options:
                   name: Pour commencer
                   text: |
-                    Nous sommes heureux que vous nous ayez rejoints ! Nous vous suggérons d'effectuer quelques essais pour vous familiariser avec OpenProject.
+                    Nous sommes heureux que vous nous ayez rejoints ! Nous vous suggérons d'effectuer quelques essais pour vous familiariser avec PrvisProjects.
 
                     Découvrez les fonctionnalités les plus importantes grâce à notre [Visite guidée]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ fr:
                 options:
                   name: Pour commencer
                   text: |
-                    Nous sommes heureux de vous accueillir ! Nous vous suggérons d'essayer quelques actions pour bien démarrer dans OpenProject.
+                    Nous sommes heureux de vous accueillir ! Nous vous suggérons d'essayer quelques actions pour bien démarrer dans PrvisProjects.
 
                     _Essayez les étapes suivantes :_
 
@@ -509,9 +509,9 @@ fr:
             item_0:
               group_name: Tâches
       welcome:
-        title: Bienvenue sur OpenProject !
+        title: Bienvenue sur PrvisProjects !
         text: |
-          OpenProject est le principal logiciel de gestion de projet open source. Il prend en charge la gestion de projets classiques, agiles et hybrides et vous donne un contrôle total sur vos données.
+          PrvisProjects est le principal logiciel de gestion de projet open source. Il prend en charge la gestion de projets classiques, agiles et hybrides et vous donne un contrôle total sur vos données.
 
           Fonctionnalités principales et cas d'utilisation :
 

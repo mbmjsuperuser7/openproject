@@ -25,4 +25,4 @@ cs:
   label_job_status_plural: statusy Jobu
   plugin_openproject_job_status:
     description: Seznam a stav úkolů na pozadí.
-    name: Stav úlohy OpenProject
+    name: Stav úlohy PrvisProjects

@@ -46,8 +46,8 @@ ja:
   notice_developer_strategy_otp: '開発者方式では、次のワンタイムパスワードが生成されました: %{token} (チャネル: %{channel})'
   notice_phone_number_format: '次の形式で番号を入力してください: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: このOpenProjectプラグインは、TOTP標準(Google Authenticator)を介したワンタイムパスワード、またはSMSや音声通話を介したユーザーの携帯電話への送信により、二要素認証を使用してユーザーを認証します。
-    name: OpenProject の2要素認証
+    description: このPrvisProjectsプラグインは、TOTP標準(Google Authenticator)を介したワンタイムパスワード、またはSMSや音声通話を介したユーザーの携帯電話への送信により、二要素認証を使用してユーザーを認証します。
+    name: PrvisProjects の2要素認証
   text_otp_not_receive: その他の確認方法
   text_send_otp_again: 'ワンタイムパスワードを再送信:'
   two_factor_authentication:

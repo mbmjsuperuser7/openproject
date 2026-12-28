@@ -51,8 +51,8 @@ ca:
   notice_developer_strategy_otp: 'Estratègia del desenvolupador generada seguint la contrasenya d''un sol ús: %{token} (Canal: %{channel})'
   notice_phone_number_format: 'Si us plau, entra el número en el següent format: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Aquest connector d'OpenProject autentica els usuaris amb l'autenticació de dos factors mitjançant una contrasenya d'un sol ús, ja sigui amb l'estàndard TOTP (Google Authenticator) o enviada al telèfon mòbil de l'usuari per SMS o trucada de veu.
-    name: Autenticació de dos factors d'OpenProject
+    description: Aquest connector d'PrvisProjects autentica els usuaris amb l'autenticació de dos factors mitjançant una contrasenya d'un sol ús, ja sigui amb l'estàndard TOTP (Google Authenticator) o enviada al telèfon mòbil de l'usuari per SMS o trucada de veu.
+    name: Autenticació de dos factors d'PrvisProjects
   text_otp_not_receive: Altres mètodes de verificació
   text_send_otp_again: 'Reenvia la contrasenya d''un sol ús amb:'
   two_factor_authentication:

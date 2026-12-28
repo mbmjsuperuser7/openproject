@@ -83,7 +83,7 @@ ca:
         '
       options: Opcions
       request_backup: Sol·lícita còpia de seguretat
-      title: Còpia de seguretat d'OpenProject
+      title: Còpia de seguretat d'PrvisProjects
     baseline:
       apply: Aplica
       clear: Esborra
@@ -704,7 +704,7 @@ ca:
           lists_basic: Aquí pots crear múltiples llistes (columna) amb el teu taulell "agile".
           lists_kanban: Aquí pots crear múltiples llistes (columnes) en el teu taulell. Aquesta funció, per exemple, permet crear un <b>taulell Kanban</b>.
           overview: Selecciona els <b>taulers</b> per canviar la vista i administra el teu projecte utilitza la vista de taulers "agile".
-        help_menu: El menú d'Ajuda (?) proveeix <b>recursos d'ajuda addicionals</b>. Aquí podràs trobar la guia d'usuari, vídeos explicatius i molt més. <br> Gaudeix del teu treball amb OpenProject!
+        help_menu: El menú d'Ajuda (?) proveeix <b>recursos d'ajuda addicionals</b>. Aquí podràs trobar la guia d'usuari, vídeos explicatius i molt més. <br> Gaudeix del teu treball amb PrvisProjects!
         members: Convida nous <b>membres</b> a afegir-se al teu projecte.
         quick_add_button: Fes clic a la icona de més (+) en la navegació superior per <b>crear un nou projecte</b> o <b>convidar companys de feina</b>.
         sidebar_arrow: Utilitza la fletxa de retorn a la cantonada esquerra per tornar al <b>menú principal</b> del projecte.

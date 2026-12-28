@@ -11,7 +11,7 @@ ms:
   permission_view_team_planner: Lihat perancang pasukan
   plugin_openproject_team_planner:
     description: Menyediakan paparan pasukan perancangan.
-    name: Pasukan Perancangan OpenProject
+    name: Pasukan Perancangan PrvisProjects
   project_module_team_planner_view: Perancang pasukan
   team_planner:
     label_assignees: Penerima tugasan

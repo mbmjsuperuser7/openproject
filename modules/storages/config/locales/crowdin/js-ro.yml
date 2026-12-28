@@ -41,7 +41,7 @@ ro:
           403: 'Fişierul (%{fileName}) nu a putut fi încărcat din cauza restricţiilor de sistem. Vă rugăm să contactaţi administratorul pentru mai multe informaţii.
 
             '
-          413: 'Fișierul tău (%{fileName}) este mai mare decât ce poate încărca OpenProject la %{storageType}. Îl puteţi încărca direct la %{storageType} înainte şi apoi să legaţi fişierul.
+          413: 'Fișierul tău (%{fileName}) este mai mare decât ce poate încărca PrvisProjects la %{storageType}. Îl puteţi încărca direct la %{storageType} înainte şi apoi să legaţi fişierul.
 
             '
           507: 'Fişierul (%{fileName}) este mai mare decât cota de stocare permisă. Contactaţi administratorul pentru a modifica această cotă.
@@ -51,7 +51,7 @@ ro:
 
             '
           detail:
-            nextcloud: 'Te rog să verifici că, cea mai recentă versiune a Nextcloud App "OpenProject Integration" este instalată și contactează administratorul pentru mai multe informații.
+            nextcloud: 'Te rog să verifici că, cea mai recentă versiune a Nextcloud App "PrvisProjects Integration" este instalată și contactează administratorul pentru mai multe informații.
 
               '
       files:

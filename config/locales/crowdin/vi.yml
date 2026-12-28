@@ -609,7 +609,7 @@ vi:
         empty: không thể để trống
         enterprise_plan_required: yêu cầu ít nhất %{plan_name}.
         error_conflict: Thông tin đã được cập nhật bởi ít nhất một người dùng khác trong thời gian chờ đợi.
-        error_enterprise_only: "%{action} chỉ có trong phiên bản OpenProject Enterprise."
+        error_enterprise_only: "%{action} chỉ có trong phiên bản PrvisProjects Enterprise."
         error_not_found: không tìm thấy.
         error_readonly: đã được cố gắng viết nhưng không thể ghi được.
         error_unauthorized: Có thể không được truy cập.
@@ -661,7 +661,7 @@ vi:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: phải nhỏ hơn hoặc bằng với chiều dài tối đa
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: đã bị dùng rồi.
@@ -917,7 +917,7 @@ vi:
         repository:
           invalid_url: không phải là đường dẫn hoặc URL kho lưu trữ hợp lệ.
           must_not_be_ssh: không được là đường dẫn SSH.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: không phải là một thư mục.
           not_available: Nhà cung cấp SCM không có sẵn
           not_whitelisted: không được cấu hình cho phép.
@@ -1386,15 +1386,15 @@ vi:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1410,13 +1410,13 @@ vi:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Màu sắc giao diện
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Tùy chỉnh)"
       colors:
         accent-color: Màu nhấn
@@ -1483,7 +1483,7 @@ vi:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Bộ cấp phát bộ nhớ Jemalloc
@@ -1501,7 +1501,7 @@ vi:
         title: Beta - Try it out!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1529,7 +1529,7 @@ vi:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -1679,7 +1679,7 @@ vi:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject cấu hình. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects cấu hình. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -1769,7 +1769,7 @@ vi:
               button_continue: Continue
               button_select: Select projects
               button_select_projects: Select projects to import
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Đã hoàn thành
               caption_done_description:
                 other: "%{count} projects selected as scope"
@@ -1900,11 +1900,11 @@ vi:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Tài nguyên
         resources_submit: Cập nhật tài nguyên
-        tools_description: OpenProject cung cấp các công cụ sau đây. Mỗi công cụ có thể được kích hoạt, đổi tên và mô tả theo ý muốn của bạn. Để biết thêm thông tin, vui lòng tham khảo [tài liệu về các công cụ MCP](docs_url).
+        tools_description: PrvisProjects cung cấp các công cụ sau đây. Mỗi công cụ có thể được kích hoạt, đổi tên và mô tả theo ý muốn của bạn. Để biết thêm thông tin, vui lòng tham khảo [tài liệu về các công cụ MCP](docs_url).
         tools_heading: Công cụ
         tools_submit: Cập nhật công cụ
       multi_update:
@@ -1985,19 +1985,19 @@ vi:
       edit:
         label_delete_scim_client: Xóa ứng dụng khách SCIM
       form:
-        auth_provider_description: Đây là dịch vụ mà người dùng được nhà cung cấp SCIM thêm vào sẽ sử dụng để xác thực trong OpenProject.
-        authentication_method_description_html: Đây là cách ứng dụng khách SCIM xác thực tại OpenProject. Vui lòng đảm bảo rằng mã thông báo OAuth bao gồm phạm vi <code>scim_v2</code>.
+        auth_provider_description: Đây là dịch vụ mà người dùng được nhà cung cấp SCIM thêm vào sẽ sử dụng để xác thực trong PrvisProjects.
+        authentication_method_description_html: Đây là cách ứng dụng khách SCIM xác thực tại PrvisProjects. Vui lòng đảm bảo rằng mã thông báo OAuth bao gồm phạm vi <code>scim_v2</code>.
         description: Vui lòng tham khảo [documentation on configuring SCIM clients](docs_url) của chúng tôi để biết thêm thông tin về các tùy chọn cấu hình này.
         jwt_sub_description: 'Ví dụ: đối với Keycloak, đây là UUID của tài khoản dịch vụ được liên kết với máy khách SCIM. Hãy tham khảo [our documentation](docs_url) để tìm hiểu cách tìm xác nhận quyền sở hữu chủ đề cho trường hợp sử dụng của bạn.'
         name_description: Chọn một tên sẽ giúp các quản trị viên khác hiểu rõ hơn lý do tại sao ứng dụng khách này được định cấu hình.
       index:
-        description: Các máy khách SCIM được định cấu hình ở đây có thể tương tác với API máy chủ OpenProject SCIM để cung cấp, cập nhật và hủy cấp phép các tài khoản và nhóm người dùng.
+        description: Các máy khách SCIM được định cấu hình ở đây có thể tương tác với API máy chủ PrvisProjects SCIM để cung cấp, cập nhật và hủy cấp phép các tài khoản và nhóm người dùng.
         label_create_button: Thêm ứng dụng khách SCIM
       new:
         title: Khách hàng SCIM mới
       revoke_static_token_dialog_component:
         confirm_button: Thu hồi
-        description: Ứng dụng khách SCIM sử dụng mã thông báo này sẽ không thể truy cập API máy chủ SCIM của OpenProject nữa.
+        description: Ứng dụng khách SCIM sử dụng mã thông báo này sẽ không thể truy cập API máy chủ SCIM của PrvisProjects nữa.
         heading: Bạn có chắc chắn muốn thu hồi mã thông báo này không?
         title: Thu hồi mã thông báo tĩnh
       table_component:
@@ -2006,7 +2006,7 @@ vi:
           title: Chưa có máy khách SCIM nào được định cấu hình
         user_count: người dùng
       token_list_component:
-        description: Mã thông báo bạn tạo ở đây có thể được máy khách SCIM chuyển để truy cập API OpenProject SCIM.
+        description: Mã thông báo bạn tạo ở đây có thể được máy khách SCIM chuyển để truy cập API PrvisProjects SCIM.
         heading: mã thông báo
         label_add_token: mã thông báo
         label_aria_add_token: Thêm mã thông báo
@@ -2079,7 +2079,7 @@ vi:
           remaining_projects:
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2412,7 +2412,7 @@ vi:
     work_package_id: Gói công việc
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Đăng nhập và đăng ký
@@ -2437,7 +2437,7 @@ vi:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2809,7 +2809,7 @@ vi:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: Không phân công vai trò
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Lựa chọn gói công việc hoặc dự án là bắt buộc trước tiên
     project_specific_values:
@@ -3102,7 +3102,7 @@ vi:
       already_retrieved: 'Mã thông báo doanh nghiệp dùng thử của bạn đã được truy xuất. Vui lòng kiểm tra email của bạn để biết mã thông báo được đính kèm. Vui lòng liên hệ với nhóm hỗ trợ của chúng tôi nếu bạn cần một cái mới.
 
         '
-      confirmation_info: 'Chúng tôi đã gửi cho bạn email theo số %{date} tới %{email} kèm theo tất cả thông tin để bắt đầu dùng thử miễn phí OpenProject Enterprise. Vui lòng kiểm tra hộp thư đến của bạn và nhấp vào liên kết xác nhận được cung cấp để bắt đầu dùng thử miễn phí 14 ngày.
+      confirmation_info: 'Chúng tôi đã gửi cho bạn email theo số %{date} tới %{email} kèm theo tất cả thông tin để bắt đầu dùng thử miễn phí PrvisProjects Enterprise. Vui lòng kiểm tra hộp thư đến của bạn và nhấp vào liên kết xác nhận được cung cấp để bắt đầu dùng thử miễn phí 14 ngày.
 
         '
       confirmation_subline: 'Vui lòng kiểm tra hộp thư đến của bạn và làm theo các bước để bắt đầu dùng thử miễn phí 14 ngày.
@@ -3111,13 +3111,13 @@ vi:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: Mã thông báo sẽ hợp lệ cho tên máy chủ hiện được định cấu hình của bạn.
       not_found: Bạn đã yêu cầu mã thông báo dùng thử nhưng yêu cầu đó không còn nữa. Vui lòng thử lại.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Yêu cầu lại
       resend_action: Gửi lại email xác nhận
       successfully_saved: Mã thông báo doanh nghiệp dùng thử của bạn đã được truy xuất thành công.
       token_sent: Đã yêu cầu mã thông báo dùng thử
       wait_for_confirmation: Chúng tôi đã gửi cho bạn một email để xác nhận địa chỉ của bạn nhằm lấy mã thông báo dùng thử.
-      welcome_description: Nhận tổng quan nhanh về quản lý dự án và cộng tác nhóm với phiên bản OpenProject Enterprise.
+      welcome_description: Nhận tổng quan nhanh về quản lý dự án và cộng tác nhóm với phiên bản PrvisProjects Enterprise.
       welcome_title: Tổng quan về tính năng nhanh
     upsell:
       already_have_token: 'Bạn đã có mã thông báo chưa? Thêm nó bằng nút bên dưới để nâng cấp lên gói Enterprise đã đặt.
@@ -3134,7 +3134,7 @@ vi:
         premium_features: Tiện ích bổ sung dành cho doanh nghiệp
         premium_features_text: Bảng linh hoạt, chủ đề và logo tùy chỉnh, đồ thị, quy trình làm việc thông minh với các hành động tùy chỉnh, tìm kiếm toàn văn cho tệp đính kèm gói công việc và các trường tùy chỉnh nhiều lựa chọn.
         professional_support: Hỗ trợ chuyên nghiệp
-        professional_support_text: Nhận được sự hỗ trợ đáng tin cậy, liên tục từ các kỹ sư hỗ trợ cấp cao có kiến ​​thức chuyên môn về việc chạy OpenProject trong các môi trường quan trọng trong kinh doanh.
+        professional_support_text: Nhận được sự hỗ trợ đáng tin cậy, liên tục từ các kỹ sư hỗ trợ cấp cao có kiến ​​thức chuyên môn về việc chạy PrvisProjects trong các môi trường quan trọng trong kinh doanh.
       buy_now_button: Mua ngay
       calculated_values:
         description: Các giá trị được tính toán cho phép bạn tạo thuộc tính dựa trên công thức toán học bằng cách sử dụng các giá trị số cũng như các thuộc tính dự án và trường tùy chỉnh khác.
@@ -3148,7 +3148,7 @@ vi:
       customize_life_cycle:
         description: Tạo và tổ chức các giai đoạn dự án khác với các giai đoạn được cung cấp bởi việc lập kế hoạch chu trình dự án PM2.
       define_custom_style:
-        description: Tùy chỉnh cài đặt OpenProject bằng logo và màu sắc của riêng bạn.
+        description: Tùy chỉnh cài đặt PrvisProjects bằng logo và màu sắc của riêng bạn.
         more_info: 'Lưu ý: logo được sử dụng sẽ có thể truy cập công khai.'
         title: Chủ đề và logo màu tùy chỉnh
       edit_attribute_groups:
@@ -3158,7 +3158,7 @@ vi:
           related: Thêm bảng các gói công việc liên quan
           rename: Rename attribute sections
       hide_banner: Ẩn biểu ngữ này
-      homescreen_description: 'Các gói doanh nghiệp mở rộng phiên bản Cộng đồng của OpenProject với [Enterprise add-ons](enterprise_url) bổ sung và hỗ trợ chuyên nghiệp, lý tưởng cho các tổ chức chạy OpenProject trong môi trường quan trọng.
+      homescreen_description: 'Các gói doanh nghiệp mở rộng phiên bản Cộng đồng của PrvisProjects với [Enterprise add-ons](enterprise_url) bổ sung và hỗ trợ chuyên nghiệp, lý tưởng cho các tổ chức chạy PrvisProjects trong môi trường quan trọng.
 
         '
       homescreen_subline: Bằng cách nâng cấp, bạn cũng sẽ hỗ trợ một dự án nguồn mở.
@@ -3174,7 +3174,7 @@ vi:
         description: Cho phép xác thực liền mạch và an toàn cho bộ lưu trữ Nextcloud của bạn bằng Đăng nhập một lần. Đơn giản hóa việc quản lý truy cập và nâng cao sự thuận tiện cho người dùng.
         title: Đăng nhập một lần để lưu trữ Nextcloud
       placeholder_users:
-        description: 'Người dùng giữ chỗ là một cách để gán các gói công việc cho những người dùng không thuộc dự án của bạn. Chúng có thể hữu ích trong nhiều tình huống khác nhau; ví dụ: nếu bạn cần theo dõi các nhiệm vụ cho một tài nguyên chưa được đặt tên hoặc chưa có sẵn hoặc nếu bạn không muốn cấp cho người đó quyền truy cập vào OpenProject nhưng vẫn muốn theo dõi các nhiệm vụ được giao cho họ.
+        description: 'Người dùng giữ chỗ là một cách để gán các gói công việc cho những người dùng không thuộc dự án của bạn. Chúng có thể hữu ích trong nhiều tình huống khác nhau; ví dụ: nếu bạn cần theo dõi các nhiệm vụ cho một tài nguyên chưa được đặt tên hoặc chưa có sẵn hoặc nếu bạn không muốn cấp cho người đó quyền truy cập vào PrvisProjects nhưng vẫn muốn theo dõi các nhiệm vụ được giao cho họ.
 
           '
         title: Người dùng giữ chỗ
@@ -3193,7 +3193,7 @@ vi:
       readonly_work_packages:
         description: Đánh dấu các gói công việc là chỉ đọc đối với các trạng thái cụ thể.
       scim_api:
-        description: Tự động hóa việc quản lý người dùng trong OpenProject bằng cách tích hợp liền mạch các dịch vụ nhận dạng bên ngoài như Microsoft Entra hoặc Keycloak thông qua API máy chủ SCIM của chúng tôi. Có sẵn bắt đầu với gói doanh nghiệp Enterprise.
+        description: Tự động hóa việc quản lý người dùng trong PrvisProjects bằng cách tích hợp liền mạch các dịch vụ nhận dạng bên ngoài như Microsoft Entra hoặc Keycloak thông qua API máy chủ SCIM của chúng tôi. Có sẵn bắt đầu với gói doanh nghiệp Enterprise.
         title: khách hàng SCIM
       sso_auth_providers:
         description: Cho phép người dùng đăng nhập thông qua các nhà cung cấp SSO bên ngoài bằng SAML hoặc OpenID Connect để truy cập và tích hợp liền mạch với các hệ thống nhận dạng hiện có.
@@ -3205,7 +3205,7 @@ vi:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: Không giới hạn
       virus_scanning:
-        description: Đảm bảo các tệp được tải lên trong OpenProject được quét vi-rút trước khi người dùng khác có thể truy cập được.
+        description: Đảm bảo các tệp được tải lên trong PrvisProjects được quét vi-rút trước khi người dùng khác có thể truy cập được.
       weighted_item_lists:
         description: Danh sách mục có trọng số cho phép bạn tạo danh sách có các giá trị số cơ bản được liên kết.
       work_package_sharing:
@@ -3249,7 +3249,7 @@ vi:
   error_check_user_and_role: Hãy chọn người dùng và một vai trò.
   error_code: Lỗi %{code}
   error_color_could_not_be_saved: Không thể lưu màu
-  error_cookie_missing: Cookie OpenProject bị thiếu. Hãy đảm bảo rằng cookie đã được bật vì ứng dụng này sẽ không hoạt động bình thường nếu không có cookie.
+  error_cookie_missing: Cookie PrvisProjects bị thiếu. Hãy đảm bảo rằng cookie đã được bật vì ứng dụng này sẽ không hoạt động bình thường nếu không có cookie.
   error_custom_option_not_found: Tùy chọn không tồn tại.
   error_enterprise_activation_user_limit: Không thể kích hoạt tài khoản của bạn (đã đạt đến giới hạn người dùng). Vui lòng liên hệ với quản trị viên của bạn để có quyền truy cập.
   error_enterprise_plan_needed: Bạn cần có gói doanh nghiệp %{plan} để thực hiện hành động này.
@@ -3263,7 +3263,7 @@ vi:
   error_journal_attribute_not_present: Tạp chí không chứa thuộc tính %{attribute}.
   error_menu_item_not_created: Không thể thêm mục trình đơn
   error_menu_item_not_saved: Không thể lưu mục trình đơn
-  error_migrations_are_pending: Bản cài đặt OpenProject của bạn có quá trình di chuyển cơ sở dữ liệu đang chờ xử lý. Bạn có thể đã bỏ lỡ quá trình di chuyển trong lần nâng cấp gần đây nhất của mình. Vui lòng kiểm tra hướng dẫn nâng cấp để nâng cấp đúng cách cài đặt của bạn.
+  error_migrations_are_pending: Bản cài đặt PrvisProjects của bạn có quá trình di chuyển cơ sở dữ liệu đang chờ xử lý. Bạn có thể đã bỏ lỡ quá trình di chuyển trong lần nâng cấp gần đây nhất của mình. Vui lòng kiểm tra hướng dẫn nâng cấp để nâng cấp đúng cách cài đặt của bạn.
   error_migrations_visit_upgrade_guides: Vui lòng truy cập tài liệu hướng dẫn nâng cấp của chúng tôi
   error_must_be_project_member: phải là thành viên dự án
   error_no_default_work_package_status: Không có tình trạng mặc định được định nghĩa cho work package. Vui lòng kiểm tra cấu hình của bạn (đi đến "Quản lý-> các trạng thái của work package").
@@ -3325,7 +3325,7 @@ vi:
   export:
     demo:
       button_text: Tạo bản PDF demo
-      footer: Được tạo bởi OpenProject
+      footer: Được tạo bởi PrvisProjects
       heading: Bản demo PDF
     dialog:
       columns:
@@ -3420,8 +3420,8 @@ vi:
   external_link_warning:
     continue_button: Tiếp tục đến trang web bên ngoài
     continue_message: Bạn có chắc chắn muốn tiếp tục đến liên kết bên ngoài sau đây không?
-    title: Rời khỏi OpenProject
-    warning_message: Bạn sắp rời khỏi OpenProject và truy cập vào một trang web bên ngoài. Xin lưu ý rằng các trang web bên ngoài không nằm dưới sự kiểm soát của chúng tôi và có thể có các chính sách bảo mật và an ninh khác nhau.
+    title: Rời khỏi PrvisProjects
+    warning_message: Bạn sắp rời khỏi PrvisProjects và truy cập vào một trang web bên ngoài. Xin lưu ý rằng các trang web bên ngoài không nằm dưới sự kiểm soát của chúng tôi và có thể có các chính sách bảo mật và an ninh khác nhau.
   extraction:
     available:
       catdoc: Catdoc có sẵn (không bắt buộc)
@@ -3663,7 +3663,7 @@ vi:
       projects: Các dự án có thể nhìn thấy mới nhất trong trường hợp này.
       users: Người dùng đã đăng ký mới nhất trong trường hợp này.
     blocks:
-      community: Cộng đồng OpenProject
+      community: Cộng đồng PrvisProjects
       new_features:
         '18_0':
           new_features_list:
@@ -3676,7 +3676,7 @@ vi:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3692,7 +3692,7 @@ vi:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -3704,7 +3704,7 @@ vi:
       upsell:
         title: Nâng cấp lên phiên bản Enterprise
     links:
-      blog: OpenProject blog
+      blog: PrvisProjects blog
       faq: Câu hỏi thường gặp
       forums: diễn đàn cộng đồng
       glossary: Thuật ngữ
@@ -3805,7 +3805,7 @@ vi:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Đã cập nhật tính toán tiến độ
       status_changed: Trạng thái '%{status_name}'
-      system_update: 'Cập nhật hệ thống OpenProject:'
+      system_update: 'Cập nhật hệ thống PrvisProjects:'
       total_percent_complete_mode_changed_to_simple_average: Tính toán tổng số % Hoàn thành hiện dựa trên mức trung bình đơn giản chỉ là các giá trị % Hoàn thành.
       total_percent_complete_mode_changed_to_work_weighted_average: Tính toán % tổng số hoàn thành hiện được tính theo Công việc.
       type_changed: Status updated
@@ -3973,7 +3973,7 @@ vi:
   label_custom_field_plural: Trường tùy chỉnh
   label_custom_pdf_export_settings: Cài đặt xuất PDF tùy chỉnh
   label_custom_style: Thiết kế
-  label_custom_style_description: Chọn cách OpenProject hiển thị với bạn bằng các chủ đề, chọn màu mặc định để sử dụng trong ứng dụng và cách xuất sẽ trông như thế nào.
+  label_custom_style_description: Chọn cách PrvisProjects hiển thị với bạn bằng các chủ đề, chọn màu mặc định để sử dụng trong ứng dụng và cách xuất sẽ trông như thế nào.
   label_custom_touch_icon: Tùy chỉnh biểu tượng ICON
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Trang tổng quan
@@ -4000,7 +4000,7 @@ vi:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Giảm dần
@@ -4267,7 +4267,7 @@ vi:
   label_open_menu: Mở trình đơn
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: mở
-  label_openproject_website: Trang web OpenProject
+  label_openproject_website: Trang web PrvisProjects
   label_operator_all: không trống
   label_operator_equals_all: là (VÀ)
   label_operator_equals_or: là (HOẶC)
@@ -4621,27 +4621,27 @@ vi:
   label_zen_mode: Chế độ Zen
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Tùy chọn: Khóa thuộc tính trong LDAP mà <strong>nếu có</strong> đánh dấu người dùng OpenProject là quản trị viên. Để trống khi nghi ngờ.'
+      admin_map_html: 'Tùy chọn: Khóa thuộc tính trong LDAP mà <strong>nếu có</strong> đánh dấu người dùng PrvisProjects là quản trị viên. Để trống khi nghi ngờ.'
       base_dn: |
-        Nhập Base DN của cây con trong LDAP mà bạn muốn OpenProject tìm kiếm người dùng và nhóm.
-        OpenProject sẽ chỉ lọc tên người dùng được cung cấp trong cây con này.
+        Nhập Base DN của cây con trong LDAP mà bạn muốn PrvisProjects tìm kiếm người dùng và nhóm.
+        PrvisProjects sẽ chỉ lọc tên người dùng được cung cấp trong cây con này.
         Ví dụ: ou=users,dc=example,dc=com
       filter_string: |
         Thêm bộ lọc RFC4515 tùy chọn để áp dụng cho kết quả trả về cho người dùng được lọc trong LDAP.
-        Điều này có thể được sử dụng để hạn chế nhóm người dùng được OpenProject tìm thấy để xác thực và đồng bộ hóa nhóm.
+        Điều này có thể được sử dụng để hạn chế nhóm người dùng được PrvisProjects tìm thấy để xác thực và đồng bộ hóa nhóm.
       filter_string_concat: |
-        OpenProject sẽ luôn lọc thuộc tính đăng nhập do người dùng cung cấp để xác định bản ghi. Nếu bạn cung cấp bộ lọc ở đây,
+        PrvisProjects sẽ luôn lọc thuộc tính đăng nhập do người dùng cung cấp để xác định bản ghi. Nếu bạn cung cấp bộ lọc ở đây,
         nó sẽ được nối với AND. Theo mặc định, tổng hợp (objectClass=*) sẽ được sử dụng làm bộ lọc.
       generic_map: |-
         84/5000
-        Khóa thuộc tính trong LDAP được ánh xạ tới thuộc tính `%{attribute}` của OpenProject
+        Khóa thuộc tính trong LDAP được ánh xạ tới thuộc tính `%{attribute}` của PrvisProjects
       host: Tên máy chủ LDAP hoặc địa chỉ IP
       login_map: Khóa thuộc tính trong LDAP được sử dụng để xác định thông tin đăng nhập người dùng duy nhất. Thông thường, đây sẽ là `uid` hoặc` samAccountName`.
       name: Tên tùy ý của kết nối LDAP
       onthefly_register: |
-        Nếu bạn chọn hộp này, OpenProject sẽ tự động tạo người dùng mới từ các mục LDAP của họ
-        khi họ xác thực lần đầu bằng OpenProject.
-        Bỏ chọn mục này để chỉ cho phép các tài khoản hiện có trong OpenProject xác thực thông qua LDAP!
+        Nếu bạn chọn hộp này, PrvisProjects sẽ tự động tạo người dùng mới từ các mục LDAP của họ
+        khi họ xác thực lần đầu bằng PrvisProjects.
+        Bỏ chọn mục này để chỉ cho phép các tài khoản hiện có trong PrvisProjects xác thực thông qua LDAP!
       system_user_dn_html: |
         Nhập DN của người dùng hệ thống được sử dụng để truy cập chỉ đọc.
         <br>
@@ -4656,7 +4656,7 @@ vi:
     sync_failed: 'Không thể đồng bộ hóa từ LDAP: %{message}.'
     system_account: Tài khoản hệ thống
     system_account_legend: |
-      OpenProject yêu cầu quyền truy cập chỉ đọc thông qua tài khoản hệ thống để tra cứu người dùng và nhóm trong cây LDAP của bạn.
+      PrvisProjects yêu cầu quyền truy cập chỉ đọc thông qua tài khoản hệ thống để tra cứu người dùng và nhóm trong cây LDAP của bạn.
       Vui lòng chỉ định thông tin xác thực liên kết cho người dùng hệ thống đó trong phần sau.
     technical_warning: |
       Biểu mẫu LDAP này yêu cầu kiến ​​thức kỹ thuật về thiết lập LDAP/Active Directory của bạn.
@@ -4679,8 +4679,8 @@ vi:
         '
     user_settings: Ánh xạ thuộc tính
     user_settings_legend: |
-      Các trường sau đây liên quan đến cách người dùng được tạo trong OpenProject từ các mục nhập LDAP và
-      thuộc tính LDAP nào được sử dụng để xác định thuộc tính của người dùng OpenProject (ánh xạ thuộc tính).
+      Các trường sau đây liên quan đến cách người dùng được tạo trong PrvisProjects từ các mục nhập LDAP và
+      thuộc tính LDAP nào được sử dụng để xác định thuộc tính của người dùng PrvisProjects (ánh xạ thuộc tính).
   link: liên kết
   links:
     configuration_guide: Hướng dẫn cấu hình
@@ -4812,20 +4812,20 @@ vi:
   mail_body_backup_token_info: Token trước đó không còn hiệu lực.
   mail_body_backup_token_reset_admin_info: Mã token sao lưu cho người dùng '%{user}' đã được đặt lại.
   mail_body_backup_token_reset_user_info: Token sao lưu của bạn đã được thiết lập lại.
-  mail_body_backup_token_warning: Nếu đây không phải là bạn, hãy đăng nhập vào OpenProject ngay lập tức và thiết lập lại lại.
+  mail_body_backup_token_warning: Nếu đây không phải là bạn, hãy đăng nhập vào PrvisProjects ngay lập tức và thiết lập lại lại.
   mail_body_backup_waiting_period: Mã token sao lưu sẽ được kích hoạt trong %{hours} giờ.
   mail_body_group_reminder: '%{count}  gói công việc được gán cho nhóm "%{group}" là do %{days} ngày tiếp theo:'
-  mail_body_incoming_email_error: Không thể xử lý email bạn gửi tới OpenProject.
+  mail_body_incoming_email_error: Không thể xử lý email bạn gửi tới PrvisProjects.
   mail_body_incoming_email_error_in_reply_to: Tại %{received_at} %{from_email} đã viết
   mail_body_incoming_email_error_logs: Nhật ký
   mail_body_lost_password: 'Để thay đổi mật khẩu của bạn, hãy nhấp vào liên kết sau:'
   mail_body_register: 'Chào mừng đến với %{app_title}. Vui lòng kích hoạt tài khoản của bạn bằng cách nhấp vào liên kết này:'
-  mail_body_register_closing: Nhóm OpenProject của bạn
+  mail_body_register_closing: Nhóm PrvisProjects của bạn
   mail_body_register_ending: Luôn kết nối! Trân trọng,
   mail_body_register_header_title: Email mời thành viên dự án
   mail_body_register_links_html: |
     Vui lòng duyệt qua kênh youtube của chúng tôi (%{youtube_link}) nơi chúng tôi cung cấp hội thảo trên web (%{webinar_link})
-    và video “Bắt đầu” (%{get_started_link}) để thực hiện các bước đầu tiên của bạn trong OpenProject dễ dàng nhất có thể.
+    và video “Bắt đầu” (%{get_started_link}) để thực hiện các bước đầu tiên của bạn trong PrvisProjects dễ dàng nhất có thể.
     <br />
     Nếu bạn có thêm bất kỳ câu hỏi nào, hãy tham khảo tài liệu của chúng tôi (%{documentation_link}) hoặc liên hệ với quản trị viên của bạn.
   mail_body_register_user: Kính gửi %{name},
@@ -4868,14 +4868,14 @@ vi:
   mail_subject_account_activation_request: "%{value} yêu cầu kích hoạt tài khoản"
   mail_subject_backup_ready: Bản sao lưu của bạn đã sẵn sàng
   mail_subject_backup_token_reset: Đặt lại mã thông báo dự phòng
-  mail_subject_incoming_email_error: Không thể xử lý email bạn gửi tới OpenProject
+  mail_subject_incoming_email_error: Không thể xử lý email bạn gửi tới PrvisProjects
   mail_subject_lost_password: Mật khẩu %{value} của bạn
   mail_subject_register: Kích hoạt tài khoản %{value} của bạn
   mail_subject_wiki_content_added: Trang wiki '%{id}' đã được thêm
   mail_subject_wiki_content_updated: Trang wiki '%{id}' đã được cập nhật
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Nâng cấp gói thanh toán của bạn ([here](upgrade_url))
@@ -4884,7 +4884,7 @@ vi:
     subject: Đã đạt đến giới hạn kích hoạt người dùng
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Server URL
   members:
     columns:
@@ -5004,7 +5004,7 @@ vi:
   my_account:
     access_tokens:
       access_tokens: Mã thông báo truy cập
-      description: Mã thông báo của nhà cung cấp được OpenProject phát hành, cho phép các ứng dụng khác truy cập vào nó. Mã thông báo của khách hàng được phát hành bởi các ứng dụng khác, cho phép OpenProject truy cập chúng.
+      description: Mã thông báo của nhà cung cấp được PrvisProjects phát hành, cho phép các ứng dụng khác truy cập vào nó. Mã thông báo của khách hàng được phát hành bởi các ứng dụng khác, cho phép PrvisProjects truy cập chúng.
       expired_on: Expired on %{date}
       headers:
         action: Hành động
@@ -5014,7 +5014,7 @@ vi:
         blank_title: Không có mã thông báo iCalendar
         disabled_text: Quản trị viên không kích hoạt đăng ký iCalendar. Vui lòng liên hệ với quản trị viên của bạn để sử dụng tính năng này.
         table_title: mã thông báo iCalendar
-        text_hint_link: Mã thông báo iCalendar cho phép người dùng [subscribe to OpenProject calendars](docs_url) và xem thông tin gói công việc cập nhật từ các máy khách bên ngoài.
+        text_hint_link: Mã thông báo iCalendar cho phép người dùng [subscribe to PrvisProjects calendars](docs_url) và xem thông tin gói công việc cập nhật từ các máy khách bên ngoài.
         title: iCalendar
       indefinite_expiration: Không bao giờ
       no_results:
@@ -5026,7 +5026,7 @@ vi:
         blank_title: Không có mã thông báo ứng dụng OAuth
         last_refreshed_at: Last refreshed at
         table_title: Mã thông báo ứng dụng OAuth
-        text_hint: Mã thông báo ứng dụng OAuth cho phép ứng dụng của bên thứ ba kết nối với phiên bản OpenProject này.
+        text_hint: Mã thông báo ứng dụng OAuth cho phép ứng dụng của bên thứ ba kết nối với phiên bản PrvisProjects này.
         title: OAuth
       oauth_client:
         blank_description: Chưa có mã thông báo ứng dụng khách OAuth nào.
@@ -5036,7 +5036,7 @@ vi:
         remove_token: Bạn có thực sự muốn xóa mã thông báo này không? Bạn sẽ cần phải đăng nhập lại vào %{integration}.
         removed: Đã xóa thành công mã thông báo ứng dụng khách OAuth
         table_title: Mã thông báo ứng dụng khách OAuth
-        text_hint: Mã thông báo ứng dụng khách OAuth cho phép phiên bản OpenProject này kết nối với các ứng dụng bên ngoài, chẳng hạn như kho lưu trữ tệp.
+        text_hint: Mã thông báo ứng dụng khách OAuth cho phép phiên bản PrvisProjects này kết nối với các ứng dụng bên ngoài, chẳng hạn như kho lưu trữ tệp.
         title: OAuth
         unknown_integration: không rõ
       simple_revoke_confirmation: Bạn có chắc chắn muốn thu hồi mã thông báo này không?
@@ -5054,7 +5054,7 @@ vi:
         disabled_text: Mã thông báo API không được quản trị viên bật. Vui lòng liên hệ với quản trị viên của bạn để sử dụng tính năng này.
         static_token_name: Mã thông báo API
         table_title: Mã thông báo API
-        text_hint: Mã thông báo API cho phép các ứng dụng của bên thứ ba giao tiếp với phiên bản OpenProject này thông qua API REST.
+        text_hint: Mã thông báo API cho phép các ứng dụng của bên thứ ba giao tiếp với phiên bản PrvisProjects này thông qua API REST.
         title: API
       token/rss:
         add_button: Token RSS
@@ -5063,7 +5063,7 @@ vi:
         disabled_text: Mã thông báo RSS không được quản trị viên kích hoạt. Vui lòng liên hệ với quản trị viên của bạn để sử dụng tính năng này.
         static_token_name: mã thông báo RSS
         table_title: Mã thông báo RSS
-        text_hint: Mã thông báo RSS cho phép người dùng cập nhật những thay đổi mới nhất trong phiên bản OpenProject này thông qua trình đọc RSS bên ngoài.
+        text_hint: Mã thông báo RSS cho phép người dùng cập nhật những thay đổi mới nhất trong phiên bản PrvisProjects này thông qua trình đọc RSS bên ngoài.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5146,7 +5146,7 @@ vi:
       no_results_content_text: Thêm một mục tin tức
       no_results_title_text: Hiện không có tin tức báo cáo.
   no_results_title_text: Hiện không có nội dung.
-  noscript_description: Bạn cần kích hoạt JavaScript để sử dụng OpenProject!
+  noscript_description: Bạn cần kích hoạt JavaScript để sử dụng PrvisProjects!
   noscript_heading: Đã tắt JavaScript
   noscript_learn_more: Tìm hiểu thêm
   note: Lưu ý
@@ -5172,7 +5172,7 @@ vi:
   notice_account_updated: Tài khoản đã được cập nhật thành công.
   notice_account_wrong_password: Mật khẩu sai
   notice_activation_failed: Tài khoản không thể được kích hoạt.
-  notice_attachment_migration_wiki_page: 'Trang này được tạo ra tự động trong quá trình Cập Nhật của OpenProject. Nó chứa tất cả các tập tin đính kèm trước đó liên kết với %{container_type} "%{container_name}".
+  notice_attachment_migration_wiki_page: 'Trang này được tạo ra tự động trong quá trình Cập Nhật của PrvisProjects. Nó chứa tất cả các tập tin đính kèm trước đó liên kết với %{container_type} "%{container_name}".
 
     '
   notice_auth_stage_error: Xác thực giai đoạn '%{stage}' không thành công.
@@ -5284,7 +5284,7 @@ vi:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5300,18 +5300,18 @@ vi:
       cancel: Hủy bỏ và từ chối xác thực.
       prompt_html: Ủy quyền cho <strong>%{application_name}</strong> sử dụng tài khoản của bạn <em>%{login}</em>?
       title: Ủy quyền %{application_name}
-      wants_to_access_html: 'Ứng dụng này yêu cầu quyền truy cập vào tài khoản OpenProject của bạn. <br/> <strong>Nó đã yêu cầu các quyền sau:</strong>
+      wants_to_access_html: 'Ứng dụng này yêu cầu quyền truy cập vào tài khoản PrvisProjects của bạn. <br/> <strong>Nó đã yêu cầu các quyền sau:</strong>
 
         '
     authorization_error: Đã xảy ra lỗi ủy quyền.
     client_credentials: Người dùng được sử dụng cho thông tin xác thực của Khách hàng
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: Người dùng thông tin đăng nhập của khách hàng được đặt thành
     client_credentials_impersonation_warning: 'Lưu ý: Khách hàng sử dụng luồng ''Thông tin xác thực khách hàng'' trong ứng dụng này sẽ có các quyền của người dùng này'
     client_id: ID người dùng
-    client_secret_notice: 'Đây là lần duy nhất chúng tôi có thể in bí mật của khách hàng, vui lòng ghi lại và giữ an toàn. Nó phải được coi như một mật khẩu và OpenProject không thể lấy lại được sau này.
+    client_secret_notice: 'Đây là lần duy nhất chúng tôi có thể in bí mật của khách hàng, vui lòng ghi lại và giữ an toàn. Nó phải được coi như một mật khẩu và PrvisProjects không thể lấy lại được sau này.
 
       '
     confirm_revoke_my_application:
@@ -5331,17 +5331,17 @@ vi:
     my_registered_applications: Ứng dụng OAuth đã đăng ký
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Ứng dụng sẽ nhận được quyền truy cập đọc và ghi đầy đủ vào OpenProject API v3 để thay mặt bạn thực hiện các hành động.
+      api_v3_text: Ứng dụng sẽ nhận được quyền truy cập đọc và ghi đầy đủ vào PrvisProjects API v3 để thay mặt bạn thực hiện các hành động.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: Cấp quyền OAuth2 không thành công
       oauth_client_not_found: Không tìm thấy ứng dụng khách OAuth2 trong điểm cuối 'gọi lại' (redirect_uri).
-      oauth_client_not_found_explanation: 'Lỗi này xuất hiện sau khi bạn đã cập nhật client_id và client_secret trong OpenProject nhưng chưa cập nhật trường ''Return URI'' trong nhà cung cấp OAuth2.
+      oauth_client_not_found_explanation: 'Lỗi này xuất hiện sau khi bạn đã cập nhật client_id và client_secret trong PrvisProjects nhưng chưa cập nhật trường ''Return URI'' trong nhà cung cấp OAuth2.
 
         '
       oauth_code_not_present: Không tìm thấy 'mã' OAuth2 trong điểm cuối 'gọi lại' (redirect_uri).
@@ -5354,10 +5354,10 @@ vi:
       oauth_returned_json_error: OAuth2 trả về lỗi JSON
       oauth_returned_standard_error: OAuth2 trả về lỗi nội bộ
       oauth_state_not_present: Không tìm thấy 'trạng thái' OAuth2 trong điểm cuối 'gọi lại' (redirect_uri).
-      oauth_state_not_present_explanation: "'Trạng thái' được sử dụng để chỉ ra cho OpenProject nơi tiếp tục sau khi ủy quyền OAuth2 thành công. 'Trạng thái' bị thiếu là lỗi nội bộ có thể xuất hiện trong quá trình thiết lập. Vui lòng liên hệ với quản trị viên hệ thống của bạn.\n"
+      oauth_state_not_present_explanation: "'Trạng thái' được sử dụng để chỉ ra cho PrvisProjects nơi tiếp tục sau khi ủy quyền OAuth2 thành công. 'Trạng thái' bị thiếu là lỗi nội bộ có thể xuất hiện trong quá trình thiết lập. Vui lòng liên hệ với quản trị viên hệ thống của bạn.\n"
       rack_oauth2:
         client_secret_invalid: Bí mật của ứng dụng khách không hợp lệ (client_secret_invalid)
-        invalid_client: Máy chủ ủy quyền OAuth2 không nhận ra OpenProject (invalid_client).
+        invalid_client: Máy chủ ủy quyền OAuth2 không nhận ra PrvisProjects (invalid_client).
         invalid_grant: Máy chủ ủy quyền OAuth2 yêu cầu bạn ủy quyền lại (invalid_grant).
         invalid_request: 'Máy chủ ủy quyền OAuth2 phản hồi bằng ''invalid_request''. Lỗi này xuất hiện nếu bạn cố gắng ủy quyền nhiều lần hoặc trong trường hợp có vấn đề về kỹ thuật.
 
@@ -5384,7 +5384,7 @@ vi:
   onboarding:
     heading_getting_started: Nhận một cái nhìn tổng quan
     select_language: Vui lòng chọn ngôn ngữ của bạn
-    text_getting_started_description: Nhận tổng quan nhanh về quản lý dự án và cộng tác nhóm với OpenProject. Bạn có thể khởi động lại video này từ menu trợ giúp.
+    text_getting_started_description: Nhận tổng quan nhanh về quản lý dự án và cộng tác nhóm với PrvisProjects. Bạn có thể khởi động lại video này từ menu trợ giúp.
     welcome: Chào mừng đến với %{app_title}
   op_dry_validation:
     errors:
@@ -5631,7 +5631,7 @@ vi:
   permission_view_all_principals_explanation: 'Cho phép người dùng xem tất cả người dùng và nhóm trong hệ thống, ngay cả khi họ không phải là thành viên của bất kỳ dự án hoặc nhóm nào đã tham gia.
 
     '
-  permission_view_changesets: Xem các bản sửa đổi kho lưu trữ trong OpenProject
+  permission_view_changesets: Xem các bản sửa đổi kho lưu trữ trong PrvisProjects
   permission_view_commit_author_statistics: Xem số liệu thống kê về tác giả cam kết
   permission_view_dashboards: Xem trang tổng quan
   permission_view_internal_comments: Xem bình luận nội bộ
@@ -5679,10 +5679,10 @@ vi:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: Tích hợp các nhà cung cấp chiến lược OmniAuth để xác thực trong OpenProject.
-    name: Plugin xác thực OpenProject
+    description: Tích hợp các nhà cung cấp chiến lược OmniAuth để xác thực trong PrvisProjects.
+    name: Plugin xác thực PrvisProjects
   plugin_openproject_auth_saml:
-    description: Thêm nhà cung cấp SAML OmniAuth vào OpenProject
+    description: Thêm nhà cung cấp SAML OmniAuth vào PrvisProjects
     name: OmniAuth SAML / Đăng nhập một lần
   portfolio:
     count:
@@ -6085,7 +6085,7 @@ vi:
     delete_sucessful: Kho lưu trữ đã bị xóa.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6100,8 +6100,8 @@ vi:
       filesystem_access_failed: 'Đã xảy ra lỗi khi truy cập kho lưu trữ trong hệ thống tệp: %{message}'
       managed_delete: Không thể xóa kho lưu trữ được quản lý.
       managed_delete_local: 'Không thể xóa kho lưu trữ cục bộ trên hệ thống tệp tại ''%{path}'': %{error_message}'
-      not_manageable: OpenProject không thể quản lý nhà cung cấp kho lưu trữ này.
-      path_permission_failed: 'Đã xảy ra lỗi khi tạo đường dẫn sau: %{path}. Hãy đảm bảo rằng OpenProject có thể ghi vào thư mục đó.'
+      not_manageable: PrvisProjects không thể quản lý nhà cung cấp kho lưu trữ này.
+      path_permission_failed: 'Đã xảy ra lỗi khi tạo đường dẫn sau: %{path}. Hãy đảm bảo rằng PrvisProjects có thể ghi vào thư mục đó.'
       remote_call_failed: 'Gọi điều khiển từ xa được quản lý không thành công với thông báo ''%{message}'' (Mã: %{code})'
       remote_invalid_response: Đã nhận được phản hồi không hợp lệ từ điều khiển từ xa được quản lý.
       remote_save_failed: Không thể lưu kho lưu trữ với các tham số được truy xuất từ ​​​​điều khiển từ xa.
@@ -6112,11 +6112,11 @@ vi:
         managed_url: Đây là URL của kho lưu trữ Git (cục bộ) được quản lý.
         path: Chỉ định đường dẫn đến repository Git của bạn (ví dụ, %{example_path}). Bạn cũng có thể sử dụng các remote repositories mà được nhân bản với một bản sao cục bộ bằng cách sử dụng một giá trị bắt đầu với http(s) :// hoặc file://.
         path_encoding: 'Ghi đè mã hóa đường dẫn Git (Mặc định: UTF-8)'
-      local_introduction: Nếu bạn có kho lưu trữ Git cục bộ hiện có, bạn có thể liên kết nó với OpenProject để truy cập nó từ bên trong ứng dụng.
+      local_introduction: Nếu bạn có kho lưu trữ Git cục bộ hiện có, bạn có thể liên kết nó với PrvisProjects để truy cập nó từ bên trong ứng dụng.
       local_title: Liên kết kho lưu trữ Git cục bộ hiện có
       local_url: URL địa phương
-      managed_introduction: Hãy để OpenProject tự động tạo và tích hợp kho lưu trữ Git cục bộ.
-      managed_title: Kho lưu trữ Git được tích hợp vào OpenProject
+      managed_introduction: Hãy để PrvisProjects tự động tạo và tích hợp kho lưu trữ Git cục bộ.
+      managed_title: Kho lưu trữ Git được tích hợp vào PrvisProjects
       managed_url: URL được quản lý
       path: Đường dẫn đến kho Git
       path_encoding: Mã hóa đường dẫn
@@ -6129,7 +6129,7 @@ vi:
     scm_types:
       existing: Liên kết kho lưu trữ hiện có
       local: Liên kết kho lưu trữ cục bộ hiện có
-      managed: Tạo kho lưu trữ mới trong OpenProject
+      managed: Tạo kho lưu trữ mới trong PrvisProjects
     scm_vendor: Hệ thống quản lý kiểm soát nguồn
     settings:
       automatic_managed_repos: Tự động tạo các kho lưu trữ được quản lý
@@ -6137,7 +6137,7 @@ vi:
       automatic_managed_repos_text: Bằng cách đặt nhà cung cấp ở đây, các dự án mới tạo sẽ tự động nhận được kho lưu trữ được quản lý của nhà cung cấp này.
     storage:
       not_available: Mức tiêu thụ dung lượng ổ đĩa không có sẵn cho kho lưu trữ này.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration thiết lập:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration thiết lập:'
       oauth_application_details_link_text: Đi tới trang cài đặt
       setup_documentation_details: 'Nếu bạn cần trợ giúp định cấu hình bộ lưu trữ tệp mới, vui lòng kiểm tra tài liệu:'
       setup_documentation_details_link_text: Thiết lập kho lưu trữ tập tin
@@ -6146,7 +6146,7 @@ vi:
         Giữ thông tin dung lượng ổ đĩa cần thiết cuối cùng cho kho lưu trữ trong N phút.
         Vì việc tính dung lượng đĩa cần thiết của kho lưu trữ có thể tốn kém nên hãy tăng giá trị này để giảm tác động đến hiệu suất.
     subversion:
-      existing_introduction: Nếu bạn có kho lưu trữ Subversion hiện có, bạn có thể liên kết nó với OpenProject để truy cập nó từ bên trong ứng dụng.
+      existing_introduction: Nếu bạn có kho lưu trữ Subversion hiện có, bạn có thể liên kết nó với PrvisProjects để truy cập nó từ bên trong ứng dụng.
       existing_title: Kho lưu trữ Subversion hiện có
       existing_url: URL hiện tại
       instructions:
@@ -6154,8 +6154,8 @@ vi:
         url: |-
           Nhập URL kho lưu trữ. Điều này có thể nhắm mục tiêu kho lưu trữ cục bộ (bắt đầu bằng %{local_proto} ) hoặc kho lưu trữ từ xa.
           Các lược đồ URL sau được hỗ trợ:
-      managed_introduction: Hãy để OpenProject tự động tạo và tích hợp kho lưu trữ Subversion cục bộ.
-      managed_title: Kho lưu trữ Subversion được tích hợp vào OpenProject
+      managed_introduction: Hãy để PrvisProjects tự động tạo và tích hợp kho lưu trữ Subversion cục bộ.
+      managed_title: Kho lưu trữ Subversion được tích hợp vào PrvisProjects
       managed_url: URL được quản lý
       password: Mật khẩu kho lưu trữ
       username: Tên người dùng kho lưu trữ
@@ -6230,12 +6230,12 @@ vi:
   setting_antivirus_scan_action: Hành động tập tin bị nhiễm
   setting_antivirus_scan_mode: Chế độ quét
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account thiết lập. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account thiết lập. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: Kích hoạt CORS
   setting_apiv3_cors_origins: Nguồn gốc được phép chia sẻ tài nguyên chéo nguồn gốc (CORS) của API V3
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Chia sẻ tài nguyên chéo nguồn gốc (CORS)
@@ -6472,7 +6472,7 @@ vi:
       modes:
         clamav_host_html: 'Nhập tên máy chủ và cổng vào trình nền Clamd được phân tách bằng dấu hai chấm. ví dụ: %{example}'
         clamav_socket_html: 'Nhập ổ cắm vào daemon ngao, ví dụ: %{example}'
-        description_html: 'Chọn chế độ mà tích hợp trình quét antivirus nên hoạt động. <br/> <ul> <li><strong>%{disabled_option}</strong>: Các tệp tải lên sẽ không được quét virus.</li> <li><strong>%{socket_option}</strong>: Bạn đã thiết lập ClamAV trên cùng một máy chủ với OpenProject và daemon quét clamd đang chạy nền</li> <li><strong>%{host_option}</strong>: Bạn đang truyền tệp đến một máy chủ quét virus bên ngoài.</li> </ul>
+        description_html: 'Chọn chế độ mà tích hợp trình quét antivirus nên hoạt động. <br/> <ul> <li><strong>%{disabled_option}</strong>: Các tệp tải lên sẽ không được quét virus.</li> <li><strong>%{socket_option}</strong>: Bạn đã thiết lập ClamAV trên cùng một máy chủ với PrvisProjects và daemon quét clamd đang chạy nền</li> <li><strong>%{host_option}</strong>: Bạn đang truyền tệp đến một máy chủ quét virus bên ngoài.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6508,7 +6508,7 @@ vi:
 
         '
       registration: đăng ký
-      remapping_existing_users_hint: 'Nếu được bật, sẽ cho phép mọi nhà cung cấp danh tính được định cấu hình đăng nhập người dùng hiện tại dựa trên tên người dùng của họ, ngay cả khi người dùng chưa từng đăng nhập thông qua nhà cung cấp đó trước đây. Điều này có thể hữu ích khi di chuyển phiên bản OpenProject sang nhà cung cấp SSO mới, nhưng không được khuyến nghị khi sử dụng nhà cung cấp không được tất cả người dùng phiên bản của bạn tin cậy.
+      remapping_existing_users_hint: 'Nếu được bật, sẽ cho phép mọi nhà cung cấp danh tính được định cấu hình đăng nhập người dùng hiện tại dựa trên tên người dùng của họ, ngay cả khi người dùng chưa từng đăng nhập thông qua nhà cung cấp đó trước đây. Điều này có thể hữu ích khi di chuyển phiên bản PrvisProjects sang nhà cung cấp SSO mới, nhưng không được khuyến nghị khi sử dụng nhà cung cấp không được tất cả người dùng phiên bản của bạn tin cậy.
 
         '
       sso: Đăng nhập một lần (SSO)
@@ -6525,8 +6525,8 @@ vi:
       not_writable: Cài đặt này không thể ghi và chỉ có thể được thay đổi bởi quản trị viên hệ thống.
     experimental:
       feature_flags: Cờ tính năng
-      save_confirmation: Thận trọng! Nguy cơ mất dữ liệu! Chỉ kích hoạt các tính năng thử nghiệm nếu bạn không ngại phá vỡ cài đặt OpenProject và mất tất cả dữ liệu của nó.
-      warning_toast: Cờ tính năng là cài đặt kích hoạt các tính năng vẫn đang được phát triển. Chúng chỉ được sử dụng cho mục đích thử nghiệm. Chúng sẽ không bao giờ được kích hoạt trên các bản cài đặt OpenProject chứa dữ liệu quan trọng. Những tính năng này rất có thể sẽ làm hỏng dữ liệu của bạn. Sử dụng chúng có nguy cơ của riêng bạn.
+      save_confirmation: Thận trọng! Nguy cơ mất dữ liệu! Chỉ kích hoạt các tính năng thử nghiệm nếu bạn không ngại phá vỡ cài đặt PrvisProjects và mất tất cả dữ liệu của nó.
+      warning_toast: Cờ tính năng là cài đặt kích hoạt các tính năng vẫn đang được phát triển. Chúng chỉ được sử dụng cho mục đích thử nghiệm. Chúng sẽ không bao giờ được kích hoạt trên các bản cài đặt PrvisProjects chứa dữ liệu quan trọng. Những tính năng này rất có thể sẽ làm hỏng dữ liệu của bạn. Sử dụng chúng có nguy cơ của riêng bạn.
     general: chung
     highlighting:
       mode_long:
@@ -6536,7 +6536,7 @@ vi:
         status: Toàn bộ hàng theo Trạng thái
         type: Toàn bộ hàng theo loại
     icalendar:
-      enable_subscriptions_text_html: Cho phép người dùng với quyền cần thiết đăng ký các lịch OpenProject và truy cập thông tin gói công việc qua một ứng dụng lịch bên ngoài. <strong>Lưu ý:</strong> Vui lòng đọc về <a href="%{link}" target="_blank">đăng ký iCalendar</a> để hiểu các rủi ro bảo mật tiềm ẩn trước khi kích hoạt tính năng này.
+      enable_subscriptions_text_html: Cho phép người dùng với quyền cần thiết đăng ký các lịch PrvisProjects và truy cập thông tin gói công việc qua một ứng dụng lịch bên ngoài. <strong>Lưu ý:</strong> Vui lòng đọc về <a href="%{link}" target="_blank">đăng ký iCalendar</a> để hiểu các rủi ro bảo mật tiềm ẩn trước khi kích hoạt tính năng này.
     language_name_being_default: "%{language_name} (mặc định)"
     notifications:
       delay_minutes_explanation: Việc gửi email có thể bị trì hoãn để cho phép người dùng đã định cấu hình thông báo trong ứng dụng xác nhận thông báo trong ứng dụng trước khi thư được gửi đi. Người dùng đọc thông báo trong ứng dụng sẽ không nhận được email cho thông báo đã đọc.
@@ -6571,14 +6571,14 @@ vi:
               label: Bảng điều khiển bên
     project_initiation_request:
       blankslate:
-        description: OpenProject có thể tạo trình hướng dẫn từng bước để giúp người quản lý dự án điền vào yêu cầu khởi tạo dự án. Bạn có thể chọn những thuộc tính dự án nào sẽ được đưa vào và những việc cần làm với tài liệu đầu ra. Kích hoạt nó ở đây để bắt đầu cấu hình trình hướng dẫn.
+        description: PrvisProjects có thể tạo trình hướng dẫn từng bước để giúp người quản lý dự án điền vào yêu cầu khởi tạo dự án. Bạn có thể chọn những thuộc tính dự án nào sẽ được đưa vào và những việc cần làm với tài liệu đầu ra. Kích hoạt nó ở đây để bắt đầu cấu hình trình hướng dẫn.
         title: Yêu cầu bắt đầu không được kích hoạt
       disable_dialog:
         checkbox_message: Tôi hiểu rằng hành động này không thể đảo ngược
         confirmation_message: Trình hướng dẫn yêu cầu khởi tạo sẽ không còn khả dụng cho các dự án mới dựa trên mẫu này nữa. Người quản lý dự án và chủ sở hữu dự án sẽ cần định cấu hình và điền thông tin liên quan theo cách thủ công trong phần Tổng quan về dự án.
         heading: Tắt yêu cầu bắt đầu dự án này?
         title: Tắt yêu cầu khởi tạo dự án
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -6805,7 +6805,7 @@ vi:
     array:
       sentence_connector: và
       skip_last_comma: sai
-  text_access_token_hint: Mã thông báo truy cập cho phép bạn cấp cho các ứng dụng bên ngoài quyền truy cập vào tài nguyên trong OpenProject.
+  text_access_token_hint: Mã thông báo truy cập cho phép bạn cấp cho các ứng dụng bên ngoài quyền truy cập vào tài nguyên trong PrvisProjects.
   text_analyze: 'Phân tích sâu hơn: %{subject}'
   text_are_you_sure: Bạn có chắc không?
   text_are_you_sure_continue: Bạn có chắc chắn muốn tiếp tục không?
@@ -6898,14 +6898,14 @@ vi:
   text_length_between: Độ dài từ %{min} đến %{max} ký tự.
   text_line_separated: Cho phép nhiều giá trị (mỗi giá trị một dòng).
   text_load_default_configuration: Tải cấu hình mặc định
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Không có mã thông báo truy cập nào có thể được cấu hình.
   text_no_configuration_data: |-
     Vai trò, loại, trạng thái gói công việc và quy trình làm việc chưa được định cấu hình.
     Rất khuyến khích tải cấu hình mặc định. Bạn sẽ có thể sửa đổi nó sau khi tải.
   text_no_notes: Không có bình luận nào cho gói công việc này.
   text_no_roles_defined: Không có vai trò nào được xác định.
-  text_notice_security_badge_displayed_html: 'Lưu ý: nếu được kích hoạt, một bảng thông báo về tình trạng của phần mềm sẽ được hiển thị tại trang quản trị <a href="%{information_panel_path}">%{information_panel_label}</a>, và tại trang chủ. Thông tin này chỉ được thấy bởi Quản trị viên. <br/> Bảng thông báo sẽ kiểm tra các thông tin cập nhật từ OpenProject và thông báo về các cập nhật mới hay các lỗi được phát hiện. Để biết thêm chi tiết, vui lòng tham khảo <a href="%{more_info_url}">tài liệu cấu hình</a>.
+  text_notice_security_badge_displayed_html: 'Lưu ý: nếu được kích hoạt, một bảng thông báo về tình trạng của phần mềm sẽ được hiển thị tại trang quản trị <a href="%{information_panel_path}">%{information_panel_label}</a>, và tại trang chủ. Thông tin này chỉ được thấy bởi Quản trị viên. <br/> Bảng thông báo sẽ kiểm tra các thông tin cập nhật từ PrvisProjects và thông báo về các cập nhật mới hay các lỗi được phát hiện. Để biết thêm chi tiết, vui lòng tham khảo <a href="%{more_info_url}">tài liệu cấu hình</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Lưu ý: Hiển thị hơn 100 mục trên mỗi trang có thể làm tăng thời gian tải trang.'
@@ -6928,8 +6928,8 @@ vi:
   text_regexp_multiline: 'Biểu thức được áp dụng ở chế độ đa dòng. Ví dụ: ^---\s+'
   text_rename_wiki_page: Rename wiki page
   text_repository_usernames_mapping: |-
-    Chọn hoặc cập nhật người dùng OpenProject được ánh xạ tới từng tên người dùng được tìm thấy trong nhật ký kho lưu trữ.
-    Người dùng có cùng tên người dùng hoặc email của OpenProject và kho lưu trữ sẽ được tự động ánh xạ.
+    Chọn hoặc cập nhật người dùng PrvisProjects được ánh xạ tới từng tên người dùng được tìm thấy trong nhật ký kho lưu trữ.
+    Người dùng có cùng tên người dùng hoặc email của PrvisProjects và kho lưu trữ sẽ được tự động ánh xạ.
   text_setup_mail_configuration: Cấu hình nhà cung cấp email của bạn
   text_status_changed_by_changeset: Được áp dụng trong bộ thay đổi %{value}.
   text_table_difference_description: Trong bảng này, đơn %{entries} được hiển thị. Bạn có thể xem sự khác biệt giữa hai mục bất kỳ bằng cách trước tiên chọn các hộp kiểm tương ứng trong bảng. Khi nhấp vào nút bên dưới bảng, sự khác biệt sẽ được hiển thị.
@@ -7437,7 +7437,7 @@ vi:
     all: tất cả
     assign_random_password: Gán mật khẩu ngẫu nhiên (gửi cho người dùng qua email)
     authentication_provider: Nhà cung cấp xác thực
-    authentication_settings_disabled_due_to_external_authentication: 'Người dùng này xác thực thông qua nhà cung cấp xác thực bên ngoài, do đó không có mật khẩu nào trong OpenProject cần thay đổi.
+    authentication_settings_disabled_due_to_external_authentication: 'Người dùng này xác thực thông qua nhà cung cấp xác thực bên ngoài, do đó không có mật khẩu nào trong PrvisProjects cần thay đổi.
 
       '
     authorization_rejected: Bạn không được phép đăng nhập.
@@ -7631,7 +7631,7 @@ vi:
 
         '
       title: Thiết lập chế độ HTTPS không khớp
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

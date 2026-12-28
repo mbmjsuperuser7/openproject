@@ -43,7 +43,7 @@ eo:
   label_current_avatar: Nuna avataro
   message_avatar_uploaded: Avataro sukcese ŝanĝiĝis.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Avataroj
   unable_to_delete_avatar: Avatar could not be deleted.
   wrong_file_format: Allowed formats are jpg, png, gif

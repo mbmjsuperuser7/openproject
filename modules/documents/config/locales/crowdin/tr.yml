@@ -166,6 +166,6 @@ tr:
   permission_manage_documents: Belgeleri yönetme
   permission_view_documents: Belgeleri görüntüleme
   plugin_openproject_documents:
-    description: Projelerde belge oluşturulmasına izin veren bir OpenProject eklentisi.
-    name: OpenProject Belgeler
+    description: Projelerde belge oluşturulmasına izin veren bir PrvisProjects eklentisi.
+    name: PrvisProjects Belgeler
   project_module_documents: Belgeler

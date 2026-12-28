@@ -43,7 +43,7 @@ tr:
   label_current_avatar: Mevcut Avatar
   message_avatar_uploaded: Avatar başarıyla değiştirildi.
   plugin_openproject_avatars:
-    description: Bu eklenti, OpenProject kullanıcılarının avatar olarak kullanılmak üzere bir resim yüklemelerine veya Gravatar'dan kayıtlı görüntüleri kullanmalarına olanak tanır.
+    description: Bu eklenti, PrvisProjects kullanıcılarının avatar olarak kullanılmak üzere bir resim yüklemelerine veya Gravatar'dan kayıtlı görüntüleri kullanmalarına olanak tanır.
     name: Avatarlar
   unable_to_delete_avatar: Avatar silinemedi.
   wrong_file_format: İzin verilen biçimler jpg, png, gif

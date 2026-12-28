@@ -44,6 +44,6 @@ de:
   permission_manage_board_views: Boards verwalten
   permission_show_board_views: Boards anzeigen
   plugin_openproject_boards:
-    description: Board-Ansichten für OpenProject
-    name: OpenProject Boards
+    description: Board-Ansichten für PrvisProjects
+    name: PrvisProjects Boards
   project_module_board_view: Boards

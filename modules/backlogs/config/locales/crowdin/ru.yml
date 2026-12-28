@@ -564,8 +564,8 @@ ru:
   permission_start_complete_sprint: Начать/завершить спринт
   permission_view_sprints: Просмотр спринтов
   plugin_openproject_backlogs:
-    description: Этот модуль добавляет функции, позволяющие agile-командам работать с OpenProject в Scrum проектах.
-    name: OpenProject бэклоги
+    description: Этот модуль добавляет функции, позволяющие agile-командам работать с PrvisProjects в Scrum проектах.
+    name: PrvisProjects бэклоги
   project_module_backlogs: Бэклоги
   projects:
     copy:

@@ -110,8 +110,8 @@ da:
   permission_save_cost_reports: Gem offentlige omkostningsrapporter
   permission_save_private_cost_reports: Gem private omkostningsrapporter
   plugin_openproject_reporting:
-    description: Pluginnet gør det muligt at oprette egne omkostningsrapporter med filtrering og gruppering ud fra data fra OpenProject-pluginnet Tid og omkostninger.
-    name: OpenProject Reporting
+    description: Pluginnet gør det muligt at oprette egne omkostningsrapporter med filtrering og gruppering ud fra data fra PrvisProjects-pluginnet Tid og omkostninger.
+    name: PrvisProjects Reporting
   reporting:
     group_by:
       selected_columns: Valgte kolonner

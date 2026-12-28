@@ -6,7 +6,7 @@ ar:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: رابط ACS (خدمة مستهلك الخدمة)
         authn_requests_signed: توقيع طلبات مصادقة SAML
-        certificate: شهادة مستخدمة من قبل OpenProject لطلبات SAML
+        certificate: شهادة مستخدمة من قبل PrvisProjects لطلبات SAML
         digest_method: خوارزمية التلخيص
         display_name: الاسم
         format: تنسيق
@@ -20,7 +20,7 @@ ar:
         limit_self_registration: حد الإشتراك الذاتي
         metadata_url: رابط بيانات التعريف موفر الهوية
         name_identifier_format: تنسيق معرف الاسم
-        private_key: المفتاح الخصوصي المقابل لطلبات OpenProject SAML
+        private_key: المفتاح الخصوصي المقابل لطلبات PrvisProjects SAML
         scope: النطاق
         secret: السر
         signature_method: خوارزمية التوقيع
@@ -46,21 +46,21 @@ ar:
     delete_heading: هل تريد حذف مزود SAML هذا؟
     delete_title: حذف مزود SAML
     info:
-      description: 'استخدم هذه المعلمات لتكوين اتصال مزود الهوية الخاص بك بـ OpenProject.
+      description: 'استخدم هذه المعلمات لتكوين اتصال مزود الهوية الخاص بك بـ PrvisProjects.
 
         '
       title: معلمات تكوين بروتوكول SAML
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'في حالة تحديد هذا الخِيار، سيقوم OpenProject بالتوقيع على طلب المصادقة SAML [AuthnRequest]. وسيتعين عليك تقديم شهادة التوقيع والمفتاح الخاص باستخدام الحقول أدناه.
+      authn_requests_signed: 'في حالة تحديد هذا الخِيار، سيقوم PrvisProjects بالتوقيع على طلب المصادقة SAML [AuthnRequest]. وسيتعين عليك تقديم شهادة التوقيع والمفتاح الخاص باستخدام الحقول أدناه.
 
         '
-      certificate: 'أدخل الشهادة بتنسيق X509 PEM التي يستخدمها OpenProject لتوقيع طلبات SAML.
+      certificate: 'أدخل الشهادة بتنسيق X509 PEM التي يستخدمها PrvisProjects لتوقيع طلبات SAML.
 
         '
-      digest_method: 'حدد خوارزمية الملخص التي سيتم استخدامها لتوقيع طلب SAML الذي يقوم به OpenProject (الافتراضي: %{default_option}).
+      digest_method: 'حدد خوارزمية الملخص التي سيتم استخدامها لتوقيع طلب SAML الذي يقوم به PrvisProjects (الافتراضي: %{default_option}).
 
         '
       display_name: 'اسم المزود. سيُعرض هذا الاسم كزر تسجيل الدخول وفي قائمة المزودين.
@@ -87,7 +87,7 @@ ar:
       limit_self_registration: 'في حالة تمكين هذه الميزة، لا يمكن للمستخدمين التسجيل باستخدام هذا المزود إلا إذا كان إعداد التسجيل الذاتي يسمح بذلك.
 
         '
-      mapping: 'قم بتكوين التعيين بين استجابة SAML وسمات المستخدم في OpenProject. يمكنك تكوين أسماء عدة سمات للبحث عنها. وسيقوم OpenProject باختيار أول سمة متاحة من استجابة SAML.
+      mapping: 'قم بتكوين التعيين بين استجابة SAML وسمات المستخدم في PrvisProjects. يمكنك تكوين أسماء عدة سمات للبحث عنها. وسيقوم PrvisProjects باختيار أول سمة متاحة من استجابة SAML.
 
         '
       mapping_firstname: 'سمات SAML المأخوذة من الاستجابة المستخدمة للاسم المحدد.
@@ -126,25 +126,25 @@ ar:
       request_uid: 'سمة SAML لطلب معرّف المستخدم الداخلي. بشكل افتراضي، سيتم استخدام «name_id» في هذا الحقل.
 
         '
-      requested_attributes: 'تُضاف هذه السمات إلى ملف XML الخاص بطلب SAML لإبلاغ مزود الهوية بالسمات التي يتطلبها OpenProject.
+      requested_attributes: 'تُضاف هذه السمات إلى ملف XML الخاص بطلب SAML لإبلاغ مزود الهوية بالسمات التي يتطلبها PrvisProjects.
 
         '
       requested_format: 'تنسيق السمة المطلوبة. يُستخدم هذا لتحديد تنسيق السمة في طلب SAML. يرجى الاطلاع على [الوثائق المتعلقة بتكوين السمات المطلوبة](docs_url) لمزيد من المعلومات.
 
         '
-      signature_method: 'حدد خوارزمية التوقيع التي سيتم استخدامها لتوقيع طلب SAML الذي يقوم به OpenProject (الافتراضي: %{default_option}).
+      signature_method: 'حدد خوارزمية التوقيع التي سيتم استخدامها لتوقيع طلب SAML الذي يقوم به PrvisProjects (الافتراضي: %{default_option}).
 
         '
-      sp_entity_id: 'معرف الكيان لمزود الخدمات (SP). أحياناً ما يشار إليه أيضًا بالجمهور. هذا هو معرف العميل الفريد لمثيل OpenProject.
+      sp_entity_id: 'معرف الكيان لمزود الخدمات (SP). أحياناً ما يشار إليه أيضًا بالجمهور. هذا هو معرف العميل الفريد لمثيل PrvisProjects.
 
         '
-      sp_metadata_endpoint: 'هذا هو عنوان URL الذي تتوفر فيه بيانات تعريف SAML الخاصة بـ OpenProject. يمكنك استخدامه اختياريًّا لتكوين مزود الهوية الخاص بك.
+      sp_metadata_endpoint: 'هذا هو عنوان URL الذي تتوفر فيه بيانات تعريف SAML الخاصة بـ PrvisProjects. يمكنك استخدامه اختياريًّا لتكوين مزود الهوية الخاص بك.
 
         '
       want_assertions_encrypted: 'في حالة تمكين هذه الميزة، يُطلب من مزود الهوية تشفير استجابة التأكيد باستخدام زوج الشهادات الذي تقدمه.
 
         '
-      want_assertions_signed: 'في حالة تحديد هذا الخيار، سيطلب OpenProject ردودًا موقعة من مزود الهوية باستخدام زوج مفاتيح الشهادات الخاص به. وسيقوم OpenProject بالتحقق من التوقيع مقارنةً بالشهادة الواردة في قسم التكوين الأساسي.
+      want_assertions_signed: 'في حالة تحديد هذا الخيار، سيطلب PrvisProjects ردودًا موقعة من مزود الهوية باستخدام زوج مفاتيح الشهادات الخاص به. وسيقوم PrvisProjects بالتحقق من التوقيع مقارنةً بالشهادة الواردة في قسم التكوين الأساسي.
 
         '
     menu_title: مزودي خدمة SAML
@@ -161,7 +161,7 @@ ar:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: تعيين السمات
-      attribute_mapping_text: 'تحدد الحقول التالية السمات التي يوفرها مزود الهوية SAML والتي سيتم استخدامها لتوفير سمات المستخدم في OpenProject
+      attribute_mapping_text: 'تحدد الحقول التالية السمات التي يوفرها مزود الهوية SAML والتي سيتم استخدامها لتوفير سمات المستخدم في PrvisProjects
 
         '
       label_add_new: مزود هوية SAML جديد
@@ -173,12 +173,12 @@ ar:
       label_empty_title: لم يتم تكوين أي مزودي خدمة SAML حتى الآن.
       label_mapping: رسم الخرائط
       label_metadata:
-      label_metadata_endpoint: نقطة نهاية بيانات التعريف في OpenProject
-      label_openproject_information: معلومات عن OpenProject
+      label_metadata_endpoint: نقطة نهاية بيانات التعريف في PrvisProjects
+      label_openproject_information: معلومات عن PrvisProjects
       label_requested_attribute_for: 'السمة المطلوبة لـ: %{attribute}'
       label_uid: معرّف المستخدم الداخلي
       metadata:
-        dialog: 'هذا هو عنوان URL الذي تتوفر فيه بيانات تعريف SAML الخاصة بـ OpenProject. يمكنك استخدامه اختياريًّا لتكوين مزود الهوية الخاص بك:'
+        dialog: 'هذا هو عنوان URL الذي تتوفر فيه بيانات تعريف SAML الخاصة بـ PrvisProjects. يمكنك استخدامه اختياريًّا لتكوين مزود الهوية الخاص بك:'
       metadata_changes:
         table_component:
           current_value: Current value
@@ -194,7 +194,7 @@ ar:
         title: Review metadata changes
       request_attributes:
         format: تنسيق السمة
-        legend: 'تُضاف هذه السمات إلى البيانات الوصفية لـ SAML XML لإعلام مزود الهوية بالسمات التي يتطلبها OpenProject. وقد تظل بحاجة إلى تكوين مزود الهوية الخاص بك بشكل صريح لإرسال هذه السمات. يرجى الرجوع إلى وثائق مزود الهوية الخاص بك.
+        legend: 'تُضاف هذه السمات إلى البيانات الوصفية لـ SAML XML لإعلام مزود الهوية بالسمات التي يتطلبها PrvisProjects. وقد تظل بحاجة إلى تكوين مزود الهوية الخاص بك بشكل صريح لإرسال هذه السمات. يرجى الرجوع إلى وثائق مزود الهوية الخاص بك.
 
           '
         name: مفتاح السمة المطلوب
@@ -208,8 +208,8 @@ ar:
         configuration_metadata: تم ملء هذه المعلومات مسبقًا باستخدام البيانات الوصفية المُرفقة. وفي معظم الحالات، لا تحتاج إلى تعديل.
         display_name: قم بتكوين اسم العرض لمزود SAML.
         encryption: تكوين توقيعات التأكيد والتشفير لطلبات SAML وردودها.
-        encryption_form: قد ترغب، إذا أردت، في تشفير استجابة التأكيد، أو في توقيع الطلبات الواردة من OpenProject.
-        mapping: اضبط يدويًّا التعيين بين استجابة SAML وسمات المستخدم في OpenProject.
+        encryption_form: قد ترغب، إذا أردت، في تشفير استجابة التأكيد، أو في توقيع الطلبات الواردة من PrvisProjects.
+        mapping: اضبط يدويًّا التعيين بين استجابة SAML وسمات المستخدم في PrvisProjects.
         metadata: تكوين التعبئة المسبقة باستخدام عنوان URL للبيانات الوصفية أو عن طريق لصق ملف XML للبيانات الوصفية
         metadata_form: إذا كان مزود الهوية الخاص بك يوفر نقطة نهاية للبيانات الوصفية أو خيار تنزيل ملف XML، فأضفها أدناه لملء التكوين مسبقًا.
         metadata_form_banner: 'قد يؤدي تعديل البيانات الوصفية إلى استبدال القيم الموجودة في الأقسام الأخرى. '
@@ -221,7 +221,7 @@ ar:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: مزود الهوية SAML
       upsell:
-        description: ربط OpenProject بمزود هوية SAML
+        description: ربط PrvisProjects بمزود هوية SAML
         title: تسجيل الدخول الموحد (SSO) باستخدام SAML
     settings:
       metadata_none: ليس لدي بيانات وصفية

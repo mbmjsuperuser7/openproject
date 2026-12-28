@@ -8,5 +8,5 @@ cs:
   permission_view_calendar: Zobrazit kalendáře
   plugin_openproject_calendar:
     description: Poskytuje zobrazení kalendáře.
-    name: OpenProject kalendář
+    name: PrvisProjects kalendář
   project_module_calendar_view: Kalendáře

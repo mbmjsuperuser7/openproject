@@ -110,8 +110,8 @@ ca:
   permission_save_cost_reports: Guarda l'informe de costs públic
   permission_save_private_cost_reports: Guarda l'informe de costs privat
   plugin_openproject_reporting:
-    description: Aquest connector permet crear informes de costs personalitzats, amb filtres i agrupacions, a partir de les dades del connector Temps i costs d'OpenProject.
-    name: Informes d'OpenProject
+    description: Aquest connector permet crear informes de costs personalitzats, amb filtres i agrupacions, a partir de les dades del connector Temps i costs d'PrvisProjects.
+    name: Informes d'PrvisProjects
   reporting:
     group_by:
       selected_columns: Columnes seleccionades

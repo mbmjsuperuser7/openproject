@@ -159,6 +159,6 @@ zh-CN:
   permission_manage_documents: 管理文档
   permission_view_documents: 查看文档
   plugin_openproject_documents:
-    description: 允许在项目中创建文档的 OpenProject 插件。
-    name: OpenProject 文档
+    description: 允许在项目中创建文档的 PrvisProjects 插件。
+    name: PrvisProjects 文档
   project_module_documents: 文档

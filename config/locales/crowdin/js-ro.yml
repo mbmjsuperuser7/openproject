@@ -83,7 +83,7 @@ ro:
         '
       options: Opțiuni
       request_backup: Solicită backup
-      title: Copie de rezervă OpenProject
+      title: Copie de rezervă PrvisProjects
     baseline:
       apply: Aplică
       clear: Șterge
@@ -705,7 +705,7 @@ ro:
           lists_basic: Aici puteți crea mai multe liste (coloane) în cadrul panoului agile.
           lists_kanban: Aici puteţi crea mai multe liste (coloane) în cadrul secţiunii. Această funcţie vă permite să creaţi o <b>tabelă Kanban</b>, de exemplu.
           overview: Selectează secțiunile <b></b> pentru a schimba vizualizarea și administrarea proiectului tău folosind vizualizarea secțiunilor agile.
-        help_menu: Meniul Ajutor (?) oferă <b>resurse suplimentare de ajutor</b>. Aici puteți găsi un ghid de utilizator, un ghid util pentru videoclipuri și multe altele. <br> Bucurați-vă de munca dumneavoastră cu OpenProject!
+        help_menu: Meniul Ajutor (?) oferă <b>resurse suplimentare de ajutor</b>. Aici puteți găsi un ghid de utilizator, un ghid util pentru videoclipuri și multe altele. <br> Bucurați-vă de munca dumneavoastră cu PrvisProjects!
         members: Invitați noi <b>membri</b> să se alăture proiectului dumneavoastră.
         quick_add_button: Dă click pe pictograma plus (+) din antetul navigării pentru a <b>crea un nou proiect</b> sau <b>invita colaboratori</b>.
         sidebar_arrow: Folosește săgeata de întoarcere din colțul din stânga sus pentru a te întoarce în meniul <b>al proiectului</b>.

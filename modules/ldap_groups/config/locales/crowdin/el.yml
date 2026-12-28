@@ -29,7 +29,7 @@ el:
   ee:
     upsell:
       ldap_groups:
-        description: Synchronize LDAP groups with OpenProject groups to manage users, change their permissions and facilitate user management across groups.
+        description: Synchronize LDAP groups with PrvisProjects groups to manage users, change their permissions and facilitate user management across groups.
         title: Ομαδικός συγχρονισμός LDAP
   ldap_groups:
     label_group_key: Κλειδί φίλτρου ομάδα LDAP
@@ -37,22 +37,22 @@ el:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: Χαρακτηριστικό ονόματος ομάδας LDAP
-      name_attribute_text: Το LDAP χαρακτηριστικό χρησιμοποιήθηκε για την ονομασία της ομάδας OpenProject όταν δημιουργήθηκε από ένα φίλτρο.
+      name_attribute_text: Το LDAP χαρακτηριστικό χρησιμοποιήθηκε για την ονομασία της ομάδας PrvisProjects όταν δημιουργήθηκε από ένα φίλτρο.
     synchronized_filters:
       add_new: Προσθήκη συγχρονισμένου LDAP φίλτρου
       destroy:
         confirmation: Αν συνεχίσετε, το συγχρονισμένο φίλτρο %{name} και όλες οι ομάδες %{groups_count} που δημιουργήθηκαν μέσω αυτού θα αφαιρεθούν.
         heading: Remove synchronized filter %{name}?
-        removed_groups: 'Warning: This will remove the following groups from OpenProject and remove it from all projects!'
+        removed_groups: 'Warning: This will remove the following groups from PrvisProjects and remove it from all projects!'
         title: Αφαίρεση του συγχρονισμένου φίλτρου %{name}
         verification_html: Enter the filter name %{name} to verify the deletion.
       form:
         base_dn_text: 'Enter the search base DN to use for this filter. It needs to be below the base DN of the selected LDAP connection. Leave this option empty to reuse the base DN of the connection
 
           '
-        filter_string_text: Εισάγετε το φίλτρο RFC4515 LDAP που επιστρέφει τις ομάδες στο LDAP σας για συγχρονισμό με το OpenProject.
-        group_name_attribute_text: Enter the attribute of the LDAP group used for setting the OpenProject group name.
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        filter_string_text: Εισάγετε το φίλτρο RFC4515 LDAP που επιστρέφει τις ομάδες στο LDAP σας για συγχρονισμό με το PrvisProjects.
+        group_name_attribute_text: Enter the attribute of the LDAP group used for setting the PrvisProjects group name.
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -66,19 +66,19 @@ el:
       destroy:
         confirmation: Αν συνεχίσετε, η συγχρονισμένη ομάδα %{name} και οι %{users_count} χρήστες που έχουν συγχρονιστεί μέσω αυτής θα αφαιρεθούν.
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: Αφαίρεση της συγχρονισμένης ομάδας %{name}
       form:
         auth_source_text: Επιλέξτε ποια σύνδεση LDAP θα πρέπει να χρησιμοποιηθεί.
         dn_text: Εισάγετε το πλήρες DN της ομάδας σε LDAP
-        group_text: Επιλέξτε μια υπάρχουσα ομάδα OpenProject με το οποία θα συγχρονιστούν τα μέλη της ομάδας LDAP
-        sync_users_text: 'Αν ενεργοποιήσετε αυτήν την επιλογή, οι χρήστες που θα βρεθούν, θα δημιουργηθούν αυτόματα στο OpenProject. Χωρίς αυτό, μόνο οι υπάρχοντες λογαριασμοί OpenProject θα προστεθούν σε ομάδες.
+        group_text: Επιλέξτε μια υπάρχουσα ομάδα PrvisProjects με το οποία θα συγχρονιστούν τα μέλη της ομάδας LDAP
+        sync_users_text: 'Αν ενεργοποιήσετε αυτήν την επιλογή, οι χρήστες που θα βρεθούν, θα δημιουργηθούν αυτόματα στο PrvisProjects. Χωρίς αυτό, μόνο οι υπάρχοντες λογαριασμοί PrvisProjects θα προστεθούν σε ομάδες.
 
           '
       help_text_html: |
-        This module allows you to set up a synchronization between LDAP and OpenProject groups.
+        This module allows you to set up a synchronization between LDAP and PrvisProjects groups.
         <br/>
-        By default, OpenProject uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
+        By default, PrvisProjects uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
         This requires the <em>memberOf</em> attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
         <br/>
         If your LDAP server does not maintain <em>memberOf</em> on user entries (e.g. it uses <em>groupOfUniqueNames</em> with <em>uniqueMember</em>),
@@ -94,4 +94,4 @@ el:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: Συγχρονισμός των μελών ομάδων LDAP.
-    name: Ομάδες LDAP OpenProject
+    name: Ομάδες LDAP PrvisProjects

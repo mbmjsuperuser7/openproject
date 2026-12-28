@@ -65,10 +65,10 @@ sv:
           attributes:
             host:
               authorization_header_missing: är inte helt uppsatt. Nextcloud-instansen tar inte emot "Authorization"-huvudet, vilket är nödvändigt för en Bearer-tokenbaserad auktorisering av API-förfrågningar. Vänligen dubbelkolla din HTTP-serverkonfiguration.
-              cannot_be_connected_to: kunde inte nås. Kontrollera att värden är nåbar och att OpenProject integrationsappen är installerad.
+              cannot_be_connected_to: kunde inte nås. Kontrollera att värden är nåbar och att PrvisProjects integrationsappen är installerad.
               minimal_nextcloud_version_not_met: uppfyller inte minimikraven för version (måste vara Nextcloud %{minimal_version} eller senare, men %{detected_version} upptäcktes)
               not_nextcloud_server: är inte en Nextcloud-server
-              op_application_not_installed: verkar inte ha appen "OpenProject integration" installerad. Installera den först och försök sedan igen.
+              op_application_not_installed: verkar inte ha appen "PrvisProjects integration" installerad. Installera den först och försök sedan igen.
             password:
               invalid_password: är inte giltig.
               unknown_error: kunde inte valideras med fillagringsleverantören. Kontrollera att anslutningen fungerar korrekt.
@@ -148,18 +148,18 @@ sv:
         set_folder_permission: 'Ange behörigheter för hanterad projektmapp:'
     errors:
       messages:
-        error: Ett oväntat fel inträffade. Mer information finns i OpenProjects loggar, eller kontakta en administratör
+        error: Ett oväntat fel inträffade. Mer information finns i PrvisProjectss loggar, eller kontakta en administratör
         folder_id_collision: Flera projektlagringar försöker hantera projektmappen %{folder}. Synkroniseringen av den hoppades över.
-        forbidden: OpenProject kunde inte komma åt den begärda resursen. Kontrollera din behörighetskonfiguration hos lagringsleverantören.
-        invalid_response: OpenProject kunde inte behandla svaret från lagringsleverantören. Mer information finns i OpenProjects loggar, eller kontakta en administratör.
-        unauthorized: OpenProject kunde inte autentisera mot lagringsleverantören. Kontrollera att du har åtkomst till den.
+        forbidden: PrvisProjects kunde inte komma åt den begärda resursen. Kontrollera din behörighetskonfiguration hos lagringsleverantören.
+        invalid_response: PrvisProjects kunde inte behandla svaret från lagringsleverantören. Mer information finns i PrvisProjectss loggar, eller kontakta en administratör.
+        unauthorized: PrvisProjects kunde inte autentisera mot lagringsleverantören. Kontrollera att du har åtkomst till den.
       models:
         copy_project_folders_service:
           conflict: Mappen %{destination_path} finns redan. Processen avbryts för att undvika överskrivning.
-          error: Ett oväntat fel inträffade. Mer information finns i OpenProjects loggar, eller kontakta en administratör
-          forbidden: OpenProject kunde inte komma åt källmappen. Kontrollera din behörighetskonfiguration hos lagringsleverantören
+          error: Ett oväntat fel inträffade. Mer information finns i PrvisProjectss loggar, eller kontakta en administratör
+          forbidden: PrvisProjects kunde inte komma åt källmappen. Kontrollera din behörighetskonfiguration hos lagringsleverantören
           not_found: Källmallens plats %{source_path} hittades inte.
-          unauthorized: OpenProject kunde inte autentisera mot lagringsleverantören. Kontrollera din lagringskonfiguration
+          unauthorized: PrvisProjects kunde inte autentisera mot lagringsleverantören. Kontrollera din lagringskonfiguration
         nextcloud_sync_service:
           attributes:
             add_user_to_group:
@@ -180,17 +180,17 @@ sv:
               conflict: 'Användaren %{user} kunde inte tas bort från gruppen %{group} av följande anledning: %{reason}'
               failed_to_remove: 'Användaren %{user} kunde inte tas bort från gruppen %{group} av följande anledning: %{reason}'
             rename_project_folder:
-              conflict: OpenProject kunde inte byta namn på projektmappen till %{current_path} eftersom det redan finns en mapp med samma namn
-              forbidden: OpenProject-användaren har inte åtkomst till mappen %{current_path}.
+              conflict: PrvisProjects kunde inte byta namn på projektmappen till %{current_path} eftersom det redan finns en mapp med samma namn
+              forbidden: PrvisProjects-användaren har inte åtkomst till mappen %{current_path}.
               not_found: "%{current_path} hittades inte."
             set_folders_permissions:
               permission_not_set: kunde inte ange behörigheter för %{path}.
-          error: Ett oväntat fel inträffade. Kontrollera att din Nextcloud-instans går att nå och läs OpenProject-arbetarnas loggar för mer information
+          error: Ett oväntat fel inträffade. Kontrollera att din Nextcloud-instans går att nå och läs PrvisProjects-arbetarnas loggar för mer information
           group_does_not_exist: "%{group} finns inte. Kontrollera din Nextcloud-instans-konfiguration."
-          insufficient_privileges: OpenProject har inte tillräckliga behörigheter för att lägga till %{user} i %{group}. Kontrollera gruppinställningarna i Nextcloud.
+          insufficient_privileges: PrvisProjects har inte tillräckliga behörigheter för att lägga till %{user} i %{group}. Kontrollera gruppinställningarna i Nextcloud.
           not_allowed: Nextcloud blockerade begäran.
-          not_found: OpenProject kunde inte hitta filen på Nextcloud Storage Provider. Kontrollera om den inte togs bort.
-          unauthorized: OpenProject kunde inte synkroniseras med Nextcloud. Kontrollera din lagrings- och Nextcloud-konfiguration.
+          not_found: PrvisProjects kunde inte hitta filen på Nextcloud Storage Provider. Kontrollera om den inte togs bort.
+          unauthorized: PrvisProjects kunde inte synkroniseras med Nextcloud. Kontrollera din lagrings- och Nextcloud-konfiguration.
           user_does_not_exist: "%{user} finns inte i Nextcloud."
         one_drive_sync_service:
           attributes:
@@ -200,16 +200,16 @@ sv:
             hide_inactive_folders:
               permission_not_set: kunde inte ange behörigheter för %{path}.
             remote_folders:
-              request_error: OpenProject kunde inte komma åt din enhet %{drive_id}. Kontrollera att lagringskonfigurationen är korrekt.
+              request_error: PrvisProjects kunde inte komma åt din enhet %{drive_id}. Kontrollera att lagringskonfigurationen är korrekt.
             rename_project_folder:
-              conflict: OpenProject kunde inte byta namn på mappen %{current_path} till %{project_folder_name} eftersom det redan finns en mapp med samma namn.
-              forbidden: OpenProject har inte åtkomst till %{current_path} för att kunna byta namn på den.
+              conflict: PrvisProjects kunde inte byta namn på mappen %{current_path} till %{project_folder_name} eftersom det redan finns en mapp med samma namn.
+              forbidden: PrvisProjects har inte åtkomst till %{current_path} för att kunna byta namn på den.
               not_found: "%{current_path} hittades inte."
             set_folders_permissions:
               permission_not_set: kunde inte ange behörigheter för %{path}.
-          error: Ett oväntat fel inträffade. Kontrollera att OneDrive går att nå och läs OpenProject-arbetarnas loggar för mer information.
-          not_allowed: OpenProject fick inte åtkomst till din OneDrive-enhet. Kontrollera behörigheterna på Azure-programmet.
-          unauthorized: OpenProject kunde inte synkroniseras med OneDrive. Kontrollera din lagrings- och Azure-applikationskonfiguration.
+          error: Ett oväntat fel inträffade. Kontrollera att OneDrive går att nå och läs PrvisProjects-arbetarnas loggar för mer information.
+          not_allowed: PrvisProjects fick inte åtkomst till din OneDrive-enhet. Kontrollera behörigheterna på Azure-programmet.
+          unauthorized: PrvisProjects kunde inte synkroniseras med OneDrive. Kontrollera din lagrings- och Azure-applikationskonfiguration.
           user_does_not_exist: "%{user} finns inte i Nextcloud."
         sharepoint_sync_service:
           attributes:
@@ -219,15 +219,15 @@ sv:
             hide_inactive_folders:
               permission_not_set: kunde inte ange behörigheter för %{path}.
             rename_project_folder:
-              conflict: OpenProject kunde inte byta namn på mappen %{current_path} till %{project_folder_name} eftersom det redan finns en mapp med samma namn
-              forbidden: OpenProject har inte åtkomst till %{current_path} för att kunna byta namn på den.
+              conflict: PrvisProjects kunde inte byta namn på mappen %{current_path} till %{project_folder_name} eftersom det redan finns en mapp med samma namn
+              forbidden: PrvisProjects har inte åtkomst till %{current_path} för att kunna byta namn på den.
               not_found: "%{current_path} hittades inte."
             set_folders_permissions:
               permission_not_set: kunde inte ange behörigheter för %{path}.
-          error: Ett oväntat fel inträffade. Kontrollera att OneDrive går att nå och läs OpenProject-arbetarnas loggar för mer information
-          not_allowed: OpenProject fick inte åtkomst till din OneDrive-enhet. Kontrollera behörigheterna på Azure-programmet.
-          not_found: OpenProject kunde inte komma åt ditt bibliotek %{drive_name}. Kontrollera att du har dokumentbibliotek för Sharepoint-sajten.
-          unauthorized: OpenProject kunde inte synkroniseras med OneDrive. Kontrollera din lagrings- och Azure-applikationskonfiguration.
+          error: Ett oväntat fel inträffade. Kontrollera att OneDrive går att nå och läs PrvisProjects-arbetarnas loggar för mer information
+          not_allowed: PrvisProjects fick inte åtkomst till din OneDrive-enhet. Kontrollera behörigheterna på Azure-programmet.
+          not_found: PrvisProjects kunde inte komma åt ditt bibliotek %{drive_name}. Kontrollera att du har dokumentbibliotek för Sharepoint-sajten.
+          unauthorized: PrvisProjects kunde inte synkroniseras med OneDrive. Kontrollera din lagrings- och Azure-applikationskonfiguration.
           user_does_not_exist: "%{user} finns inte i Nextcloud."
         upload_link_service:
           not_found: Målmappen %{folder} kunde inte hittas på %{storage_name}.
@@ -240,19 +240,19 @@ sv:
     buttons:
       done_continue: Klar, fortsätt
       open_storage: Öppna fillagring
-      replace_oauth_application: Ersätt OpenProject OAuth
+      replace_oauth_application: Ersätt PrvisProjects OAuth
       replace_oauth_client: Ersätt %{provider_type} OAuth
       save_and_continue: Spara och fortsätt
       select_folder: Välj mapp
     configuration_checks:
       oauth_client_incomplete:
-        nextcloud: Tillåt OpenProject att komma åt Nextcloud-data med hjälp av OAuth.
-        one_drive: Tillåt OpenProject att komma åt Azure-data med OAuth för att ansluta OneDrive.
-        sharepoint: Tillåt OpenProject att få tillgång till SharePoint-data med hjälp av OAuth.
+        nextcloud: Tillåt PrvisProjects att komma åt Nextcloud-data med hjälp av OAuth.
+        one_drive: Tillåt PrvisProjects att komma åt Azure-data med OAuth för att ansluta OneDrive.
+        sharepoint: Tillåt PrvisProjects att få tillgång till SharePoint-data med hjälp av OAuth.
       redirect_uri_incomplete:
         one_drive: Slutför installationen med rätt URI omdirigering.
         sharepoint: Slutför installationen med rätt URI omdirigering.
-    confirm_replace_oauth_application: Den här åtgärden kommer att återställa de nuvarande OAuth-uppgifterna. Efter att du har bekräftat att du måste ange inloggningsuppgifterna på lagringsleverantören och alla fjärranvändare måste auktorisera mot OpenProject igen. Är du säker du vill fortsätta?
+    confirm_replace_oauth_application: Den här åtgärden kommer att återställa de nuvarande OAuth-uppgifterna. Efter att du har bekräftat att du måste ange inloggningsuppgifterna på lagringsleverantören och alla fjärranvändare måste auktorisera mot PrvisProjects igen. Är du säker du vill fortsätta?
     confirm_replace_oauth_client: Den här åtgärden kommer att återställa de nuvarande OAuth-uppgifterna. När du har bekräftat att du måste ange nya uppgifter från lagringsleverantören och alla användare måste godkänna %{provider_type} igen. Är du säker du vill fortsätta?
     delete_warning:
       project_storage_delete_result_1: Alla länkar till motsvarande filer och mappar tas bort
@@ -265,7 +265,7 @@ sv:
     dependencies:
       nextcloud:
         group_folders_app: Teammappar
-        integration_app: Integration OpenProject
+        integration_app: Integration PrvisProjects
     enabled_in_projects:
       setup_incomplete_description: Den här lagringen har en ofullständig inställning. Var god och slutföra installationen innan du aktiverar den i flera projekt.
       setup_incomplete_header: Lagringskonfigurationen är ofullständig
@@ -274,7 +274,7 @@ sv:
       access_management:
         automatic_management: Aktivera automatiskt hanterad åtkomst och mappar
         automatic_management_description: När en lagring läggs till i ett projekt kan varje projekt välja mellan automatiskt hanterad eller manuell hantering av mappar och åtkomst.
-        description: OpenProject kan automatiskt skapa och hantera projektmappar när en fillagring läggs till i ett projekt. Detta kan ge en mer organiserad mappstruktur och enkel åtkomsthantering som garanterar åtkomst för alla relevanta användare.
+        description: PrvisProjects kan automatiskt skapa och hantera projektmappar när en fillagring läggs till i ett projekt. Detta kan ge en mer organiserad mappstruktur och enkel åtkomsthantering som garanterar åtkomst för alla relevanta användare.
         manual_management: Tillåt endast manuellt hanterad åtkomst och mappar
         manual_management_description: Projekt som använder den här lagringen erbjuds inte alternativet med automatisk hantering. Mappar och åtkomst måste hanteras manuellt.
         setup_incomplete: Välj typ av hantering av användaråtkomst och skapande av mappar.
@@ -290,7 +290,7 @@ sv:
           manual_management: Tillåt endast manuellt hanterad åtkomst och mappar
           manual_management_description: Projekt som använder den här lagringen erbjuds inte alternativet med automatisk hantering. Mappar och åtkomst måste hanteras manuellt.
       one_drive_oauth: Azure OAuth
-      openproject_oauth: OpenProject OAuth
+      openproject_oauth: PrvisProjects OAuth
       project_folders: Projektmappar
       redirect_uri: Omdirigerings-URI
       sharepoint_oauth: Azure OAuth
@@ -350,7 +350,7 @@ sv:
           nc_host_not_found: Ingen Nextcloud-server hittades på den konfigurerade värd-URL:en. Kontrollera konfigurationen.
           nc_oauth_request_not_found: Slutpunkten för att hämta den för närvarande anslutna användaren hittades inte. Mer information finns i serverloggarna.
           nc_oauth_request_unauthorized: Den aktuella användaren har inte behörighet att komma åt fjärrfillagringen. Mer information finns i serverloggarna.
-          nc_oauth_token_missing: OpenProject kan inte testa kommunikationen på användarnivå med Nextcloud eftersom användaren ännu inte har länkat sitt Nextcloud-konto.
+          nc_oauth_token_missing: PrvisProjects kan inte testa kommunikationen på användarnivå med Nextcloud eftersom användaren ännu inte har länkat sitt Nextcloud-konto.
           nc_project_folder_missing: Den tidigare skapade projektmappen för projektet "%{project}" hittades inte.
           nc_team_folder_not_found: Teammappen hittades inte.
           nc_unexpected_files: 'Oväntade filer hittades i den hanterade teammappen. Exempel: %{sample}'
@@ -363,7 +363,7 @@ sv:
           od_drive_id_not_found: Det konfigurerade enhets-ID:t hittades inte. Kontrollera konfigurationen.
           od_oauth_request_not_found: Slutpunkten för att hämta den för närvarande anslutna användaren hittades inte. Mer information finns i serverloggarna.
           od_oauth_request_unauthorized: Den aktuella användaren har inte behörighet att komma åt fjärrfillagringen. Mer information finns i serverloggarna.
-          od_oauth_token_missing: OpenProject kan inte testa kommunikationen på användarnivå med OneDrive eftersom användaren ännu inte har länkat sitt Microsoft-konto.
+          od_oauth_token_missing: PrvisProjects kan inte testa kommunikationen på användarnivå med OneDrive eftersom användaren ännu inte har länkat sitt Microsoft-konto.
           od_tenant_id_wrong: Det konfigurerade katalog-ID:t (klientorganisation) är ogiltigt. Kontrollera konfigurationen.
           od_test_folder_exists: Mappen %{folder_name} som behövs för testning finns redan. Ta bort den och försök igen.
           od_unexpected_content: Oväntat innehåll hittades på enheten.
@@ -382,7 +382,7 @@ sv:
           sp_existing_test_folder: Mappen %{folder_name} som behövs för testning finns redan i SharePoint. Ta bort den och försök igen.
           sp_oauth_request_error: Den användarbundna begäran till SharePoint misslyckades. Mer information finns i serverloggarna.
           sp_oauth_request_unauthorized: Den aktuella användaren har inte behörighet att komma åt fjärrfillagringen. Mer information finns i serverloggarna.
-          sp_oauth_token_missing: OpenProject kan inte testa kommunikationen på användarnivå med SharePoint eftersom användaren ännu inte har länkat sitt SharePoint-konto.
+          sp_oauth_token_missing: PrvisProjects kan inte testa kommunikationen på användarnivå med SharePoint eftersom användaren ännu inte har länkat sitt SharePoint-konto.
           sp_tenant_id_missing: Det konfigurerade katalog-ID:t (klientorganisation) för SharePoint saknas. Kontrollera konfigurationen.
           sp_unexpected_content: Oväntat innehåll hittades i SharePoint-dokumentbiblioteket.
           unknown_error: Anslutningen kunde inte valideras. Ett okänt fel inträffade. Mer information finns i serverloggarna.
@@ -407,7 +407,7 @@ sv:
       project_folder_bulk: Projektmappen är standardmappen för filuppladdningar för alla valda projekt. Du kan ändra detta individuellt i varje projektinställningar. Användare kan ändå ladda upp filer till andra platser.
     instructions:
       all_available_storages_already_added: Alla tillgängliga lagringsplatser har redan lagts till i projektet.
-      authentication_method: Det sätt som förfrågningar mellan OpenProject och Lagringen är autentiserade.
+      authentication_method: Det sätt som förfrågningar mellan PrvisProjects och Lagringen är autentiserade.
       automatic_folder: Detta kommer automatiskt att skapa en rotmapp för detta projekt och hantera åtkomstbehörigheter för varje projektmedlem.
       empty_project_folder_validation: Det är obligatoriskt att välja en mapp.
       existing_manual_folder: Du kan ange en befintlig mapp som rotmapp för det här projektet. Behörigheterna hanteras dock inte automatiskt, administratören måste manuellt se till att relevanta användare har åtkomst. Den valda mappen kan användas av flera projekt.
@@ -416,16 +416,16 @@ sv:
       name: Ge ditt lagringsutrymme ett namn så att användarna kan skilja mellan flera lagringsutrymmen.
       new_storage_html: Läs vår dokumentation om [konfiguration av %{provider_name}-fillagring](docs_url) för mer information.
       nextcloud:
-        integration: Nextcloud Administration / OpenProject
-        oauth_configuration_html: Kopiera dessa värden från [Nextcloud-administration / OpenProject](application_link).
-        provider_configuration_html: Kontrollera att du har administratörsbehörighet i din Nextcloud-instans och att [appen ”Integration OpenProject”](application_link) är installerad innan du börjar konfigurera.
+        integration: Nextcloud Administration / PrvisProjects
+        oauth_configuration_html: Kopiera dessa värden från [Nextcloud-administration / PrvisProjects](application_link).
+        provider_configuration_html: Kontrollera att du har administratörsbehörighet i din Nextcloud-instans och att [appen ”Integration PrvisProjects”](application_link) är installerad innan du börjar konfigurera.
         storage_audience: Klient-ID som Nextcloud-instansen använder för att kommunicera med identitetsleverantören.
         storage_audience_placeholder: t.ex. nextcloud
         token_exchange_scope: De omfång som bör begäras under symboliskt utbyte, var och en åtskilda av ett utrymme.
       no_specific_folder: Som standard kommer varje användare att börja i sin egen hemmapp när de laddar upp en fil.
       no_storage_set_up: Det finns inga fillagringar konfigurerade ännu.
       not_logged_into_storage: För att välja en projektmapp, vänligen logga in först
-      oauth_application_details_html: Värdet för klienthemligheten kommer inte att vara tillgängligt igen när du stänger det här fönstret. Kopiera dessa värden till [inställningarna för Nextcloud OpenProject Integration](oauth_application_details_link).
+      oauth_application_details_html: Värdet för klienthemligheten kommer inte att vara tillgängligt igen när du stänger det här fönstret. Kopiera dessa värden till [inställningarna för Nextcloud PrvisProjects Integration](oauth_application_details_link).
       one_drive:
         copy_redirect_uri: Kopiera URI för omdirigering
         drive_id_html: Kopiera ID:t för den önskade enheten genom att följa stegen i [dokumentationen för OneDrive-fillagring](drive_id_guide).
@@ -442,11 +442,11 @@ sv:
       setting_up_storages: För att konfigurera fillagring, gå till
       setting_up_storages_non_admin: Administratörer kan konfigurera fillagring under Administration / Fillagring.
       sharepoint:
-        integration: SharePoint-administration / OpenProject
+        integration: SharePoint-administration / PrvisProjects
         oauth_configuration_html: Kopiera dessa värden från den önskade appen på [SharePoint-webbplatsen](application_link).
         provider_configuration_html: Kontrollera att du har administratörsbehörighet på [SharePoint-webbplatsen](application_link) eller kontakta din Microsoft-administratör innan du börjar konfigurera. I portalen måste du även registrera en Azure-app eller använda en befintlig för autentisering.
       type: 'Se till att du har administratörsbehörighet i din Nextcloud-instans och att följande program är installerat innan du påbörjar konfigurationen:'
-      type_link_text: "”Integration OpenProject”"
+      type_link_text: "”Integration PrvisProjects”"
     label_active: Aktiv
     label_add_new_storage: Lägg till ny lagring
     label_automatic_folder: Ny mapp med automatiskt hanterade behörigheter
@@ -470,8 +470,8 @@ sv:
     label_no_selected_folder: Ingen vald mapp
     label_no_specific_folder: Ingen specifik mapp
     label_oauth_client_id: OAuth-klient-ID
-    label_openproject_oauth_application_id: OpenProject OAuth-klient-ID
-    label_openproject_oauth_application_secret: OpenProject OAuth-klienthemlighet
+    label_openproject_oauth_application_id: PrvisProjects OAuth-klient-ID
+    label_openproject_oauth_application_secret: PrvisProjects OAuth-klienthemlighet
     label_project_folder: Projektmapp
     label_provider: Leverantör
     label_redirect_uri: Omdirigerings-URI
@@ -511,7 +511,7 @@ sv:
         title: Integrationskonfigurationen är slutförd
       timeout:
         link_text: hälsostatus för fillagringskonfigurationen
-        subtitle: OpenProject kunde inte ge dig tillgång till projektmappen inom den förväntade tidsperioden. Försök igen.<br><br> Om problemet kvarstår, kontakta din OpenProject administratör för att kontrollera %{storages_health_link}.
+        subtitle: PrvisProjects kunde inte ge dig tillgång till projektmappen inom den förväntade tidsperioden. Försök igen.<br><br> Om problemet kvarstår, kontakta din PrvisProjects administratör för att kontrollera %{storages_health_link}.
       waiting:
         subtitle: Ett ögonblick, det här kan ta en stund...
         title: Vi konfigurerar dina behörigheter för projektmappen.
@@ -521,9 +521,9 @@ sv:
         subtitle: Lägg till en extern fillagring för att ladda upp, länka och hantera filer i arbetspaket.
       managed_project_folders:
         subtitle: |-
-          Låt OpenProject skapa mappar automatiskt för varje projekt. Detta rekommenderas eftersom det säkerställer att varje team-
+          Låt PrvisProjects skapa mappar automatiskt för varje projekt. Detta rekommenderas eftersom det säkerställer att varje team-
           medlem alltid har rätt åtkomstbehörigheter.
-        subtitle_short: Låt OpenProject skapa mappar automatiskt för varje projekt.
+        subtitle_short: Låt PrvisProjects skapa mappar automatiskt för varje projekt.
         title: Automatiskt hanterade projektmappar
       project_settings:
         edit: Redigera fillagringen för det här projektet
@@ -548,7 +548,7 @@ sv:
         name: OneDrive
         name_placeholder: t. ex. OneDrive
       sharepoint:
-        drive_description: Dokumentbibliotek med OpenProject-hanterad åtkomst
+        drive_description: Dokumentbibliotek med PrvisProjects-hanterad åtkomst
         label_oauth_client_id: Azure OAuth-program-ID (klient)
         label_oauth_client_secret: Värde för Azure OAuth-klienthemlighet
         name: SharePoint
@@ -559,10 +559,10 @@ sv:
     storage_audience:
       documentation_intro: Läs vår dokumentation för detaljer om följande alternativ och konfigurationen av identitetsleverantören.
       idp:
-        helptext: OpenProject använder den åtkomsttoken som tas emot från identitetsleverantören vid inloggning för att autentisera begäranden till lagringen. Programmet försöker inte hämta någon annan token.
+        helptext: PrvisProjects använder den åtkomsttoken som tas emot från identitetsleverantören vid inloggning för att autentisera begäranden till lagringen. Programmet försöker inte hämta någon annan token.
         label: Använd åtkomsttoken som erhålls vid användarinloggning
       manual:
-        helptext: OpenProject byter ut en token med identitetsleverantören för den angivna målgruppen.
+        helptext: PrvisProjects byter ut en token med identitetsleverantören för den angivna målgruppen.
         label: Ange manuellt målgrupp för vilken åtkomsttoken ska bytas (rekommenderas)
     storage_list_blank_slate:
       description: Lägg till en lagring för att se dem här.
@@ -571,11 +571,11 @@ sv:
     upsell:
       one_drive:
         description: |-
-          Integrera din OneDrive-enhet som fillagring med OpenProject. Ladda upp filer och länka dem direkt till
+          Integrera din OneDrive-enhet som fillagring med PrvisProjects. Ladda upp filer och länka dem direkt till
           arbetspaket i ett projekt.
         title: OneDrive-integration
       sharepoint:
         description: |-
-          Integrera din SharePoint-webbplats som fillagring med OpenProject. Ladda upp filer och länka dem direkt till
+          Integrera din SharePoint-webbplats som fillagring med PrvisProjects. Ladda upp filer och länka dem direkt till
           arbetspaket i ett projekt.
         title: SharePoint-integration

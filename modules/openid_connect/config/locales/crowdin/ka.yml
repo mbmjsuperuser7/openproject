@@ -107,7 +107,7 @@ ka:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID providers
     providers:
-      client_details_description: Configuration details of OpenProject as an OIDC client
+      client_details_description: Configuration details of PrvisProjects as an OIDC client
       custom:
         name: Custom
       google:
@@ -131,12 +131,12 @@ ka:
       notice_created: A new OpenID provider was successfully created.
       plural: OpenID providers
       section_texts:
-        attribute_mapping: Configure the mapping of attributes between OpenProject and the OpenID Connect provider.
+        attribute_mapping: Configure the mapping of attributes between PrvisProjects and the OpenID Connect provider.
         claims: Request additional claims for the ID token or userinfo response.
         configuration: Configuration details of the OpenID Connect provider
         configuration_metadata: The information has been pre-filled using the supplied discovery endpoint. In most cases, they do not require editing.
         display_name: The display name visible to users.
-        group_mapping: Map group names provided by the identity provider to groups in OpenProject.
+        group_mapping: Map group names provided by the identity provider to groups in PrvisProjects.
         metadata: Pre-fill configuration using an OpenID Connect discovery endpoint URL
         metadata_form_banner: Editing the discovery endpoint may override existing pre-filled metadata values.
         metadata_form_description: If your identity provider has a discovery endpoint URL. Use it below to pre-fill configuration.
@@ -146,7 +146,7 @@ ka:
           backchannel_logout_url: Backchannel logout URL
       singular: OpenID provider
       upsell:
-        description: Connect OpenProject to an OpenID connect identity provider
+        description: Connect PrvisProjects to an OpenID connect identity provider
         title: Single Sign-On (SSO) with OpenID connect
     setting_instructions:
       limit_self_registration: 'If enabled users can only register using this provider if the self registration setting allows for it.
@@ -157,8 +157,8 @@ ka:
       metadata_none: I don't have this information
       metadata_url: I have a discovery endpoint URL
   plugin_openproject_openid_connect:
-    description: Adds OmniAuth OpenID Connect strategy providers to OpenProject.
-    name: OpenProject OpenID Connect
+    description: Adds OmniAuth OpenID Connect strategy providers to PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Remove the provider from the list of available providers.

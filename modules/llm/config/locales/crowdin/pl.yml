@@ -44,13 +44,13 @@ pl:
         llm_connection:
           attributes:
             api_format:
-              not_supported: wymaga poświadczeń, których OpenProject nie może przechowywać, takich jak osobny klucz tajny lub region.
+              not_supported: wymaga poświadczeń, których PrvisProjects nie może przechowywać, takich jak osobny klucz tajny lub region.
             api_key:
               invalid_api_key: został odrzucony przez serwer LLM.
             base:
               singleton: Aktywne może być tylko jedno połączenie z serwerem LLM.
             base_url:
-              cannot_be_connected_to: jest nieosiągalny. Upewnij się, że serwer LLM działa i jest osiągalny z OpenProject.
+              cannot_be_connected_to: jest nieosiągalny. Upewnij się, że serwer LLM działa i jest osiągalny z PrvisProjects.
               models_endpoint_missing: nie ma listy modeli pod tym adresem, więc nie udało się również zweryfikować klucza interfejsu API. Sprawdź adres URL, a w szczególności upewnij się, że zawiera on segment wskazujący wersję interfejsu API (na przykład https://example.com/v1).
               not_openai_compatible: nie zwrócił prawidłowej listy modeli. Upewnij się, że adres URL wskazuje system końcowy zgodny z interfejsem API OpenAI i zawiera segment wersji interfejsu API (na przykład https://example.com/v1).
               request_timed_out: nie odpowiedział na czas. Upewnij się, że serwer LLM jest osiągalny i nie jest przeciążony.
@@ -148,10 +148,10 @@ pl:
         not_indexing: Ten indeks semantyczny nie jest indeksowany.
         stopped: Zatrzymano indeksowanie „%{title}”.
     llm_connections:
-      header_description: Połącz OpenProject z serwerem LLM i sprawdź, jakie modele udostępnia.
+      header_description: Połącz PrvisProjects z serwerem LLM i sprawdź, jakie modele udostępnia.
       delete_api_key:
         configured_from_env: To połączenie jest skonfigurowane za pomocą zmiennych środowiskowych i nie można go zmienić tutaj.
-        description: OpenProject przestanie wysyłać klucz interfejsu API ze swoimi żądaniami. Funkcje będą nadal działać tylko wtedy, gdy serwer nie wymaga uwierzytelnienia. W każdej chwili możesz wprowadzić nowy klucz.
+        description: PrvisProjects przestanie wysyłać klucz interfejsu API ze swoimi żądaniami. Funkcje będą nadal działać tylko wtedy, gdy serwer nie wymaga uwierzytelnienia. W każdej chwili możesz wprowadzić nowy klucz.
         heading: Usunąć zapisany klucz interfejsu API?
         menu_label: Usuń klucz interfejsu API
         success: Klucz interfejsu API został usunięty.
@@ -159,17 +159,17 @@ pl:
       disabled_notice: Funkcje LLM są wyłączone w tym wystąpieniu. Najpierw włącz je tutaj.
       disconnect:
         configured_from_env: To połączenie jest skonfigurowane za pomocą zmiennych środowiskowych i nie można go zmienić tutaj.
-        description: OpenProject przestanie używać serwera LLM. Funkcje SI będą niedostępne do czasu ponownego połączenia.
+        description: PrvisProjects przestanie używać serwera LLM. Funkcje SI będą niedostępne do czasu ponownego połączenia.
         heading: Rozłączyć się z serwerem LLM?
         keeps_bindings: 'Wybór modelu dla poszczególnych funkcji zostanie zachowany: %{features}.'
         keeps_models: Lista modeli, w tym modeli dodanych ręcznie, zostanie zachowana.
         keeps_settings: System końcowy i format interfejsu API zostaną zachowane. Usunięty zostanie tylko zapisany klucz interfejsu API.
         menu_label: Rozłącz
-        success: OpenProject rozłączył się z serwerem LLM.
+        success: PrvisProjects rozłączył się z serwerem LLM.
         title: Rozłącz
       form:
         api_format_caption: Interfejs API obsługiwany przez serwer. W przypadku większości bram i samodzielnie hostowanych serwerów wybierz OpenAI.
-        api_key_caption: Klucz używany przez OpenProject do uwierzytelniania. Pozostaw pusty, jeśli serwer nie wymaga uwierzytelniania.
+        api_key_caption: Klucz używany przez PrvisProjects do uwierzytelniania. Pozostaw pusty, jeśli serwer nie wymaga uwierzytelniania.
         api_key_caption_discarded: Wprowadzony klucz nie został zapisany i nie jest ponownie wyświetlany. Wprowadź go jeszcze raz, aby go zapisać lub pozostaw pole puste, aby zachować zapisany klucz.
         api_key_caption_env: Klucz pochodzi ze środowiska.
         api_key_remove: Usuń klucz
@@ -179,7 +179,7 @@ pl:
         env_pending: To połączenie jest zdefiniowane przez zmienne środowiskowe, których jeszcze nie zastosowano. Następne dane inicjujące bazę danych zastąpią poniższe wartości i zablokują tę stronę.
         label_connecting: Nawiązywanie połączenia z serwerem LLM…
         llm_features_enabled_caption: Po wyłączeniu wszystkie funkcje SI korzystające z modeli LLM przestaną działać. Ustawienia połączenia zostaną zachowane.
-        server_description: Połącz OpenProject z serwerem obsługującym interfejs API %{api_format}, aby funkcje SI mogły z niego korzystać. Poniższy adres URL hosta określa, z którym serwerem nawiązać połączenie.
+        server_description: Połącz PrvisProjects z serwerem obsługującym interfejs API %{api_format}, aby funkcje SI mogły z niego korzystać. Poniższy adres URL hosta określa, z którym serwerem nawiązać połączenie.
         server_group: Serwer
       tabs:
         connection: Połączenie
@@ -205,7 +205,7 @@ pl:
       create_health_status_report:
         success: Wykonano kontrole.
       show:
-        blankslate_description: Wykonaj testy, aby sprawdzić, czy OpenProject może połączyć się z serwerem LLM, czy serwer akceptuje klucz interfejsu API i czy każda funkcja SI ma model, którego może używać.
+        blankslate_description: Wykonaj testy, aby sprawdzić, czy PrvisProjects może połączyć się z serwerem LLM, czy serwer akceptuje klucz interfejsu API i czy każda funkcja SI ma model, którego może używać.
         blankslate_heading: Nie sprawdzono jeszcze tego połączenia
         download: Pobierz raport
         last_check: Ostatnio sprawdzono %{datetime}.
@@ -232,7 +232,7 @@ pl:
         success: Usunięto model %{model}.
         title: Usuń model
       edit:
-        description: Edytuj sposób, w jaki OpenProject używa tego modelu.
+        description: Edytuj sposób, w jaki PrvisProjects używa tego modelu.
       form:
         context_window: Okno kontekstowe
         context_window_caption: Liczba tokenów, którą może przyjąć model. Pozostaw pole puste, jeśli jej nie znasz.
@@ -327,7 +327,7 @@ pl:
         catalogue_stale_settings: Ustawienia połączenia zmieniły się od ostatniego odświeżenia listy modeli. Odśwież listę modeli na karcie Modele.
         chat_failed: Serwer odrzucił żądanie dotyczące modelu %{model}, zwracając kod stanu %{status}.
         connection_disabled: Połączenie jest skonfigurowane, ale wyłączone, więc żadna funkcja nie będzie z niego korzystać.
-        connection_error: Serwer jest nieosiągalny. Upewnij się, że serwer działa i jest osiągalny z OpenProject.
+        connection_error: Serwer jest nieosiągalny. Upewnij się, że serwer działa i jest osiągalny z PrvisProjects.
         default_model_missing: Serwer nie oferuje już modelu %{model}.
         default_model_unset: Na karcie Modele nie wybrano modelu domyślnego, więc funkcje korzystają z modeli wybranych dla nich indywidualnie.
         empty_completion: "%{model} odpowiedział pustą wiadomością."
@@ -347,7 +347,7 @@ pl:
         semantic_index_model_missing: Aktywny indeks semantyczny „%{title}” utworzono za pomocą modelu %{model}, którego serwer już nie oferuje. Aktywuj inny indeks semantyczny, aby nadal móc wyszukiwać według znaczenia.
         server_error: Serwer odpowiedział kodem stanu %{status}.
         ssrf_filtered: System końcowy jest rozpoznawany jako zablokowany adres.
-        unsupported_api_format: "%{api_format} wymaga poświadczeń, których OpenProject nie może przechowywać."
+        unsupported_api_format: "%{api_format} wymaga poświadczeń, których PrvisProjects nie może przechowywać."
       features:
         active_semantic_index_intact: Aktywny indeks semantyczny nadal ma swój model
         bindings_resolvable: Każda funkcja ma model, z którego może korzystać

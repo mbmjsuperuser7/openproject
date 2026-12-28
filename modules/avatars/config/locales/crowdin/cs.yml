@@ -43,7 +43,7 @@ cs:
   label_current_avatar: Aktuální Avatar
   message_avatar_uploaded: Avatar byl úspěšně změněn.
   plugin_openproject_avatars:
-    description: Tento modul umožňuje uživatelům OpenProject nahrát obrázek, který bude použit jako avatar nebo použít registrované obrázky z Gravataru.
+    description: Tento modul umožňuje uživatelům PrvisProjects nahrát obrázek, který bude použit jako avatar nebo použít registrované obrázky z Gravataru.
     name: Avatary
   unable_to_delete_avatar: Avatar nelze odstranit.
   wrong_file_format: Povolené formáty jsou jpg, png, gif

@@ -609,7 +609,7 @@ da:
         empty: må ikke være tomt.
         enterprise_plan_required: kræver mindst %{plan_name}.
         error_conflict: Oplysningerne er blevet opdateret af mindst én anden bruger i mellemtiden.
-        error_enterprise_only: "%{action} findes kun i OpenProject Enterprise-udgaven."
+        error_enterprise_only: "%{action} findes kun i PrvisProjects Enterprise-udgaven."
         error_not_found: blev ikke fundet.
         error_readonly: er skrivebeskyttet og kan ikke ændres.
         error_unauthorized: kan muligvis ikke tilgås.
@@ -661,7 +661,7 @@ da:
         replacement_workflow_required: Du skal vælge en arbejdsgang, der erstatter denne, før den kan slettes.
         smaller_than_or_equal_to_max_length: skal være mindre end eller lig den maksimale længde.
         smaller_than_or_equal_to_max_value: skal være mindre end eller lig med den største værdi.
-        ssrf_filtered: overtræder SSRF-politikken for denne OpenProject-installation.
+        ssrf_filtered: overtræder SSRF-politikken for denne PrvisProjects-installation.
         status_transition_invalid: er ugyldig, fordi der ikke findes en gyldig overgang fra den gamle til den nye status for den aktuelle brugers roller.
         system_wide_non_working_day_exists: er i konflikt med en eksisterende arbejdsfri dag for hele systemet på denne dato.
         taken: er allerede taget.
@@ -918,7 +918,7 @@ da:
         repository:
           invalid_url: er ikke en gyldig URL eller sti til et repository.
           must_not_be_ssh: må ikke være en SSH-URL.
-          must_not_point_to_openproject_directory: må ikke pege på en repository-mappe, som OpenProject administrerer.
+          must_not_point_to_openproject_directory: må ikke pege på en repository-mappe, som PrvisProjects administrerer.
           no_directory: er ikke et katalog.
           not_available: SCM-leverandør utilgængelig
           not_whitelisted: tillades ikke af opsætningen.
@@ -1496,15 +1496,15 @@ da:
     custom_styles:
       branding:
         desktop:
-          description: Som standard bruges OpenProjects logoer, men hvis du overfører nye logoer, skifter temaet automatisk til Tilpasset tema. Vi anbefaler et logo med gennemsigtig baggrund for det bedste resultat.
+          description: Som standard bruges PrvisProjectss logoer, men hvis du overfører nye logoer, skifter temaet automatisk til Tilpasset tema. Vi anbefaler et logo med gennemsigtig baggrund for det bedste resultat.
           title: Egne logoer til computer
         favicon:
           field: Favicon
           field_description: Billedet skal være 32x32 px i PNG-format på gennemsigtig baggrund.
           title: Eget favicon
-          title_description: Det er det lille ikon, der vises ved sidens titel i browseren. Som standard bruges OpenProjects favicon, men hvis du overfører et nyt favicon, skifter temaet automatisk til Tilpasset tema.
+          title_description: Det er det lille ikon, der vises ved sidens titel i browseren. Som standard bruges PrvisProjectss favicon, men hvis du overfører et nyt favicon, skifter temaet automatisk til Tilpasset tema.
         mobile:
-          description: Som standard bruges OpenProjects logoer i browserversionen på mobil. Mobilappen opdateres ikke af denne ændring. Vi anbefaler et logo med gennemsigtig baggrund for det bedste resultat.
+          description: Som standard bruges PrvisProjectss logoer i browserversionen på mobil. Mobilappen opdateres ikke af denne ændring. Vi anbefaler et logo med gennemsigtig baggrund for det bedste resultat.
           title: Egne logoer til mobil
         modes:
           dark:
@@ -1520,13 +1520,13 @@ da:
           field: Touch-ikon
           field_description: Billedet skal være 180x180 px i PNG-format med farvet baggrund for at undgå problemer med kontrasten.
           title: Eget touch-ikon
-          title_description: Det er ikonet, der vises, når siden gemmes som bogmærke på startskærmen på tablets og mobiler. Som standard bruges OpenProjects touch-ikon, men hvis du overfører et nyt touch-ikon, skifter temaet automatisk til Tilpasset tema.
+          title_description: Det er ikonet, der vises, når siden gemmes som bogmærke på startskærmen på tablets og mobiler. Som standard bruges PrvisProjectss touch-ikon, men hvis du overfører et nyt touch-ikon, skifter temaet automatisk til Tilpasset tema.
       color_groups:
         base_colors: Grundfarver
         main_menu: Hovedmenu i siden
         top_header_colors: Farver i sidehovedet
       color_theme: Farvetema
-      color_theme_caption: Brug et af OpenProjects standardtemaer, eller opret dit eget tema med dine farver ved at vælge Tilpasset tema.
+      color_theme_caption: Brug et af PrvisProjectss standardtemaer, eller opret dit eget tema med dine farver ved at vælge Tilpasset tema.
       color_theme_custom: "(Tilpasset)"
       colors:
         accent-color: Fremhævningsfarve
@@ -1593,7 +1593,7 @@ da:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Fra og med OpenProject 16.0 kræver OpenProject PostgreSQL 16. Din installation fungerer fortsat med din nuværende database, men du skal regne med, at den ikke er kompatibel med kommende versioner. <br/> Vi har lavet [opgraderingsvejledninger for alle installationsmetoder](upgrade_guide). Du kan når som helst opgradere før næste version ved at følge vejledningerne.
+      database_deprecation_html: 'Fra og med PrvisProjects 16.0 kræver PrvisProjects PostgreSQL 16. Din installation fungerer fortsat med din nuværende database, men du skal regne med, at den ikke er kompatibel med kommende versioner. <br/> Vi har lavet [opgraderingsvejledninger for alle installationsmetoder](upgrade_guide). Du kan når som helst opgradere før næste version ved at følge vejledningerne.
 
         '
     jemalloc_allocator: Hukommelsesallokatoren Jemalloc
@@ -1611,7 +1611,7 @@ da:
         title: Beta – prøv det!
       basic_auth_password_deleted: Adgangskoden til basic auth er slettet.
       blank:
-        description: Konfigurer en Jira-vært for at begynde at importere elementer fra Jira til denne OpenProject-installation.
+        description: Konfigurer en Jira-vært for at begynde at importere elementer fra Jira til denne PrvisProjects-installation.
         title: Der er endnu ikke konfigureret nogen Jira-værter
       client:
         401_error: Jiras API returnerede fejl 401. Godkendelsestokenet er måske udløbet eller mangler de nødvendige tilladelser. Sørg for, at tokenet tilhører en Jira-administrator.
@@ -1639,7 +1639,7 @@ da:
         cannot_delete_with_imports: En Jira-vært med eksisterende importer kan ikke slettes
         custom_field_creation_failed: 'Det brugerdefinerede felt ''%{name}'' kunne ikke oprettes: %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira bruger id'er for sager, der består af en projektnøgle og et løbenummer (PRJ-123). OpenProject understøtter det også, men det skal slås til [her](link).
+          description: Jira bruger id'er for sager, der består af en projektnøgle og et løbenummer (PRJ-123). PrvisProjects understøtter det også, men det skal slås til [her](link).
           title: Projektbaserede semantiske id'er skal være slået til.
       form:
         auth_method:
@@ -1789,7 +1789,7 @@ da:
           import_dialog:
             confirm: Jeg forstår og har en sikkerhedskopi
             confirm_button: Start import
-            description: 'Importer ændrer din OpenProject-konfiguration. Efter importen kan du gennemse ændringerne. Under gennemsynet kan du tilbageføre eller godkende importen. Når importen er godkendt, kan den ikke længere tilbageføres. Sørg derfor for, at du har [en sikkerhedskopi af din OpenProject-installation](link), før du fortsætter.
+            description: 'Importer ændrer din PrvisProjects-konfiguration. Efter importen kan du gennemse ændringerne. Under gennemsynet kan du tilbageføre eller godkende importen. Når importen er godkendt, kan den ikke længere tilbageføres. Sørg derfor for, at du har [en sikkerhedskopi af din PrvisProjects-installation](link), før du fortsætter.
 
               '
             title: Sørg for, at du har en sikkerhedskopi!
@@ -1887,7 +1887,7 @@ da:
               button_continue: Fortsæt
               button_select: Vælg projekter
               button_select_projects: Vælg projekter, der skal importeres
-              caption: Vælg, hvad du vil importere til OpenProject
+              caption: Vælg, hvad du vil importere til PrvisProjects
               caption_done: Fuldført
               caption_done_description:
                 one: "%{count} projekt valgt som omfang"
@@ -2021,11 +2021,11 @@ da:
           title: Ingen mærkater matcher din søgning
     mcp_configurations:
       index:
-        description: Model Context Protocol lader AI-agenter give deres brugere adgang til værktøjer og ressourcer, som denne OpenProject-installation stiller til rådighed. Funktionen er stadig i beta.
-        resources_description: OpenProject implementerer følgende ressourcer. Hver af dem kan aktiveres, omdøbes og beskrives, som du vil. Se [dokumentationen om MCP-ressourcer](docs_url) for flere oplysninger.
+        description: Model Context Protocol lader AI-agenter give deres brugere adgang til værktøjer og ressourcer, som denne PrvisProjects-installation stiller til rådighed. Funktionen er stadig i beta.
+        resources_description: PrvisProjects implementerer følgende ressourcer. Hver af dem kan aktiveres, omdøbes og beskrives, som du vil. Se [dokumentationen om MCP-ressourcer](docs_url) for flere oplysninger.
         resources_heading: Ressourcer
         resources_submit: Opdater ressourcer
-        tools_description: OpenProject implementerer følgende værktøjer. Hvert af dem kan aktiveres, omdøbes og beskrives, som du vil. Se [dokumentationen om MCP-værktøjer](docs_url) for flere oplysninger.
+        tools_description: PrvisProjects implementerer følgende værktøjer. Hvert af dem kan aktiveres, omdøbes og beskrives, som du vil. Se [dokumentationen om MCP-værktøjer](docs_url) for flere oplysninger.
         tools_heading: Værktøjer
         tools_submit: Opdater værktøjer
       multi_update:
@@ -2107,19 +2107,19 @@ da:
       edit:
         label_delete_scim_client: Slet SCIM-klient
       form:
-        auth_provider_description: Det er den tjeneste, som brugere tilføjet af SCIM-udbyderen bruger til at logge ind i OpenProject.
-        authentication_method_description_html: Sådan godkender SCIM-klienten sig over for OpenProject. Sørg for, at OAuth-tokens indeholder omfanget <code>scim_v2</code>.
+        auth_provider_description: Det er den tjeneste, som brugere tilføjet af SCIM-udbyderen bruger til at logge ind i PrvisProjects.
+        authentication_method_description_html: Sådan godkender SCIM-klienten sig over for PrvisProjects. Sørg for, at OAuth-tokens indeholder omfanget <code>scim_v2</code>.
         description: Se vores [dokumentation om konfiguration af SCIM-klienter](docs_url) for at få flere oplysninger om disse indstillinger.
         jwt_sub_description: For Keycloak er det fx UUID'en for den tjenestekonto, der er knyttet til SCIM-klienten. Se [vores dokumentation](docs_url) for at finde ud af, hvordan du finder subject-claim i dit tilfælde.
         name_description: Vælg et navn, der hjælper andre administratorer med at forstå, hvorfor klienten blev konfigureret.
       index:
-        description: SCIM-klienter, der konfigureres her, kan bruge OpenProjects SCIM-server-API til at oprette, opdatere og fjerne brugerkonti og grupper.
+        description: SCIM-klienter, der konfigureres her, kan bruge PrvisProjectss SCIM-server-API til at oprette, opdatere og fjerne brugerkonti og grupper.
         label_create_button: Tilføj SCIM-klient
       new:
         title: Ny SCIM-klient
       revoke_static_token_dialog_component:
         confirm_button: Tilbagekald
-        description: Den SCIM-klient, der bruger tokenet, får ikke længere adgang til OpenProjects SCIM-server-API.
+        description: Den SCIM-klient, der bruger tokenet, får ikke længere adgang til PrvisProjectss SCIM-server-API.
         heading: Er du sikker på, at du vil tilbagekalde tokenet?
         title: Tilbagekald statisk token
       table_component:
@@ -2128,7 +2128,7 @@ da:
           title: Der er endnu ikke konfigureret nogen SCIM-klienter
         user_count: Brugere
       token_list_component:
-        description: De tokens, som du danner her, kan sendes af en SCIM-klient for at få adgang til OpenProjects SCIM-API.
+        description: De tokens, som du danner her, kan sendes af en SCIM-klient for at få adgang til PrvisProjectss SCIM-API.
         heading: Tokens
         label_add_token: Token
         label_aria_add_token: Tilføj token
@@ -2202,7 +2202,7 @@ da:
             one: "… %{count} projekt mere"
             other: "… %{count} projekter mere"
         banner:
-          existing_identifiers_notice: 'De eksisterende id''er for %{project_count} projekter opfylder ikke kravene til projektbaserede semantiske id''er. OpenProject kan opdatere dem automatisk, så de bliver gyldige som i eksemplerne nedenfor. Klik på ''Konvertér id''er'' for at opdatere id''erne for alle projekter på denne måde og slå projektbaserede semantiske id''er til.
+          existing_identifiers_notice: 'De eksisterende id''er for %{project_count} projekter opfylder ikke kravene til projektbaserede semantiske id''er. PrvisProjects kan opdatere dem automatisk, så de bliver gyldige som i eksemplerne nedenfor. Klik på ''Konvertér id''er'' for at opdatere id''erne for alle projekter på denne måde og slå projektbaserede semantiske id''er til.
 
             '
         box_header:
@@ -2538,7 +2538,7 @@ da:
     work_package_id: Arbejdspakke
   authentication:
     instructions:
-      additional_form_action_urls: 'Brug kun dette, hvis login mislykkes, fordi identitetsudbyderen sender browseren videre til andre servere. Angiv én URL pr. linje, fx den adresse, browserkonsollen viser som blokeret. Under login tillader OpenProject omdirigering til værterne i disse URL''er.
+      additional_form_action_urls: 'Brug kun dette, hvis login mislykkes, fordi identitetsudbyderen sender browseren videre til andre servere. Angiv én URL pr. linje, fx den adresse, browserkonsollen viser som blokeret. Under login tillader PrvisProjects omdirigering til værterne i disse URL''er.
 
         '
     login_and_registration: Login og registrering
@@ -2563,7 +2563,7 @@ da:
       button:
         button_label: Knappens tekst
         label: Tryk på knap
-      more_coming: OpenProject tilføjer snart flere typer udløsere.
+      more_coming: PrvisProjects tilføjer snart flere typer udløsere.
       name: Udløsere
   background_jobs:
     status:
@@ -2591,7 +2591,7 @@ da:
       checkbox_confirmation_reset: Jeg forstår, at det eksisterende token til sikkerhedskopiering bliver ugyldigt
       heading_create: Opret token til sikkerhedskopi
       heading_reset: Nulstil token til sikkerhedskopi
-      implications: 'Aktivering af sikkerhedskopier vil tillade enhver bruger med de nødvendige tilladelser og denne sikkerhedskopi token til at downloade en sikkerhedskopi, der indeholder alle data fra denne OpenProject installation. Dette omfatter data fra alle andre brugere.
+      implications: 'Aktivering af sikkerhedskopier vil tillade enhver bruger med de nødvendige tilladelser og denne sikkerhedskopi token til at downloade en sikkerhedskopi, der indeholder alle data fra denne PrvisProjects installation. Dette omfatter data fra alle andre brugere.
 
         '
       info: 'Du bliver nødt til at generere en backup token for at kunne oprette en backup. Hver gang du ønsker at anmode om en sikkerhedskopi, bliver du nødt til at give denne token. Du kan slette sikkerhedskopi token for at deaktivere sikkerhedskopier for denne bruger.
@@ -2935,7 +2935,7 @@ da:
     no_results_title_text: Der er i øjeblikket ingen brugerdefinerede felter.
     no_role_assigment: Ingen rolletildeling
     overview:
-      description: 'I OpenProject kan du tilføje brugerdefinerede felter til arbejdspakker, brugerprofiler og endda tidsregistreringer. Indstillingerne er flyttet til de respektive afsnit:'
+      description: 'I PrvisProjects kan du tilføje brugerdefinerede felter til arbejdspakker, brugerprofiler og endda tidsregistreringer. Indstillingerne er flyttet til de respektive afsnit:'
       heading: Indstillingerne er flyttet
     placeholder_version_select: Der skal først vælges en arbejdspakke eller et projekt
     project_specific_values:
@@ -3249,7 +3249,7 @@ da:
       already_retrieved: 'Dit Enterprise-prøvetoken er allerede hentet. Se efter tokenet i dine e-mails, hvor det er vedhæftet. Kontakt vores supportteam, hvis du har brug for et nyt.
 
         '
-      confirmation_info: 'Vi sendte dig en e-mail den %{date} til %{email} med alle oplysninger om at starte den gratis prøveperiode for OpenProject Enterprise. Tjek din indbakke, og klik på bekræftelses-linket for at starte din gratis prøveperiode på 14 dage.
+      confirmation_info: 'Vi sendte dig en e-mail den %{date} til %{email} med alle oplysninger om at starte den gratis prøveperiode for PrvisProjects Enterprise. Tjek din indbakke, og klik på bekræftelses-linket for at starte din gratis prøveperiode på 14 dage.
 
         '
       confirmation_subline: 'Tjek din indbakke, og følg trinene for at starte din gratis prøveperiode på 14 dage.
@@ -3258,13 +3258,13 @@ da:
       consent: Jeg accepterer [servicevilkårene](tos_url) og [privatlivspolitikken](privacy_url).
       domain_caption: Tokenet gælder for det værtsnavn, der er konfigureret nu.
       not_found: Du har anmodet om et prøvetoken, men anmodningen findes ikke længere. Prøv igen.
-      receive_newsletter: Jeg vil gerne modtage OpenProjects [nyhedsbrev](newsletter_url).
+      receive_newsletter: Jeg vil gerne modtage PrvisProjectss [nyhedsbrev](newsletter_url).
       request_again: Anmod igen
       resend_action: Send e-mailen med bekræftelse igen
       successfully_saved: Dit Enterprise-prøvetoken er hentet.
       token_sent: Prøvetoken anmodet om
       wait_for_confirmation: Vi har sendt dig en e-mail, så du kan bekræfte din adresse og hente et prøvetoken.
-      welcome_description: Få et hurtigt overblik over projektstyring og samarbejde i teams med OpenProject Enterprise-udgaven.
+      welcome_description: Få et hurtigt overblik over projektstyring og samarbejde i teams med PrvisProjects Enterprise-udgaven.
       welcome_title: Hurtigt overblik over funktionerne
     upsell:
       already_have_token: 'Har du allerede et token? Tilføj det med knappen nedenfor for at opgradere til den bestilte Enterprise-plan.
@@ -3281,7 +3281,7 @@ da:
         premium_features: Enterprise-tilføjelser
         premium_features_text: Agile tavler, eget tema og logo, grafer, intelligente arbejdsgange med brugerdefinerede handlinger, fuldtekstsøgning i vedhæftede filer til arbejdspakker og brugerdefinerede felter med flere valg.
         professional_support: Professionel support
-        professional_support_text: Få pålidelig og personlig support fra erfarne supportmedarbejdere med ekspertviden om drift af OpenProject i forretningskritiske miljøer.
+        professional_support_text: Få pålidelig og personlig support fra erfarne supportmedarbejdere med ekspertviden om drift af PrvisProjects i forretningskritiske miljøer.
       buy_now_button: Køb nu
       calculated_values:
         description: Med beregnede værdier kan du oprette en attribut ud fra en matematisk formel med talværdier og andre projektattributter og brugerdefinerede felter.
@@ -3295,7 +3295,7 @@ da:
       customize_life_cycle:
         description: Opret og organiser andre projektfaser end dem, som PM²-projektmodellen giver.
       define_custom_style:
-        description: Tilpas din OpenProject-installation med dit eget logo og dine egne farver.
+        description: Tilpas din PrvisProjects-installation med dit eget logo og dine egne farver.
         more_info: 'Bemærk: Logoet bliver offentligt tilgængeligt.'
         title: Eget farvetema og logo
       edit_attribute_groups:
@@ -3305,7 +3305,7 @@ da:
           related: Tilføj en tabel med relaterede arbejdspakker
           rename: Omdøb attributafsnit
       hide_banner: Skjul banneret
-      homescreen_description: 'Enterprise-planerne udvider OpenProjects Community-udgave med ekstra [Enterprise-tilføjelser](enterprise_url) og professionel support – ideelt for organisationer, der bruger OpenProject i et forretningskritisk miljø.
+      homescreen_description: 'Enterprise-planerne udvider PrvisProjectss Community-udgave med ekstra [Enterprise-tilføjelser](enterprise_url) og professionel support – ideelt for organisationer, der bruger PrvisProjects i et forretningskritisk miljø.
 
         '
       homescreen_subline: Når du opgraderer, støtter du også et open source-projekt.
@@ -3321,7 +3321,7 @@ da:
         description: Gør godkendelsen til dit Nextcloud-lager nem og sikker med single sign-on. Gør adgangsstyringen enklere og brugerne mere tilfredse.
         title: Single sign-on til Nextcloud-lager
       placeholder_users:
-        description: 'Med pladsholder-brugere kan du tildele arbejdspakker til personer, der ikke er med i dit projekt. De er nyttige i mange situationer, fx hvis du skal følge opgaver for en ressource, der endnu ikke har et navn eller ikke er tilgængelig, eller hvis du ikke vil give personen adgang til OpenProject, men stadig vil følge de opgaver, der er tildelt vedkommende.
+        description: 'Med pladsholder-brugere kan du tildele arbejdspakker til personer, der ikke er med i dit projekt. De er nyttige i mange situationer, fx hvis du skal følge opgaver for en ressource, der endnu ikke har et navn eller ikke er tilgængelig, eller hvis du ikke vil give personen adgang til PrvisProjects, men stadig vil følge de opgaver, der er tildelt vedkommende.
 
           '
         title: Pladsholder-brugere
@@ -3340,7 +3340,7 @@ da:
       readonly_work_packages:
         description: Markér arbejdspakker som skrivebeskyttede ved bestemte statusser.
       scim_api:
-        description: Automatiser brugeradministrationen i OpenProject ved at integrere eksterne identitetstjenester som Microsoft Entra eller Keycloak via vores SCIM-server-API. Tilgængelig fra og med Enterprise-planen corporate.
+        description: Automatiser brugeradministrationen i PrvisProjects ved at integrere eksterne identitetstjenester som Microsoft Entra eller Keycloak via vores SCIM-server-API. Tilgængelig fra og med Enterprise-planen corporate.
         title: SCIM-klienter
       sso_auth_providers:
         description: Lad brugerne logge ind via eksterne SSO-udbydere med SAML eller OpenID Connect, så de får nem adgang, og løsningen spiller sammen med eksisterende identitetssystemer.
@@ -3352,7 +3352,7 @@ da:
       trial_text: Funktionen er med i din aktive Enterprise-prøveperiode.
       unlimited: Ubegrænset
       virus_scanning:
-        description: Sørg for, at filer, der overføres til OpenProject, scannes for virus, før andre brugere får adgang til dem.
+        description: Sørg for, at filer, der overføres til PrvisProjects, scannes for virus, før andre brugere får adgang til dem.
       weighted_item_lists:
         description: Med vægtede lister kan du oprette en liste, hvor hvert element har en tilknyttet talværdi.
       work_package_sharing:
@@ -3396,7 +3396,7 @@ da:
   error_check_user_and_role: Vælg venligst en bruger og en rolle.
   error_code: Fejl %{code}
   error_color_could_not_be_saved: Farven kunne ikke gemmes
-  error_cookie_missing: OpenProject-cookien mangler. Sørg for, at cookies er slået til, da programmet ikke virker korrekt uden.
+  error_cookie_missing: PrvisProjects-cookien mangler. Sørg for, at cookies er slået til, da programmet ikke virker korrekt uden.
   error_custom_option_not_found: Valgmuligheden findes ikke.
   error_enterprise_activation_user_limit: Din konto kunne ikke aktiveres (grænsen for antal brugere er nået). Kontakt din administrator for at få adgang.
   error_enterprise_plan_needed: Du skal have Enterprise-planen %{plan} for at udføre denne handling.
@@ -3410,7 +3410,7 @@ da:
   error_journal_attribute_not_present: Journalen indeholder ikke attributten %{attribute}.
   error_menu_item_not_created: Menupunktet kunne ikke tilføjes
   error_menu_item_not_saved: Menupunktet kunne ikke gemmes
-  error_migrations_are_pending: Der er databasemigreringer, som endnu ikke er kørt i din OpenProject-installation. Du har sandsynligvis glemt at køre migreringerne ved den seneste opgradering. Se opgraderingsvejledningen for at opgradere installationen korrekt.
+  error_migrations_are_pending: Der er databasemigreringer, som endnu ikke er kørt i din PrvisProjects-installation. Du har sandsynligvis glemt at køre migreringerne ved den seneste opgradering. Se opgraderingsvejledningen for at opgradere installationen korrekt.
   error_migrations_visit_upgrade_guides: Se vores opgraderingsvejledninger
   error_must_be_project_member: skal være et medlem af projektet
   error_no_default_work_package_status: Der er ikke angivet en status som standard for denne arbejdspakke. Tjek venligst din opsætning (gå til "Administration > Status for arbejdspakker").
@@ -3474,7 +3474,7 @@ da:
   export:
     demo:
       button_text: Generér demo-PDF
-      footer: Genereret af OpenProject
+      footer: Genereret af PrvisProjects
       heading: Demo-PDF
     dialog:
       columns:
@@ -3569,8 +3569,8 @@ da:
   external_link_warning:
     continue_button: Fortsæt til det eksterne websted
     continue_message: Er du sikker på, at du vil fortsætte til følgende eksterne link?
-    title: Du forlader OpenProject
-    warning_message: Du er ved at forlade OpenProject og besøge et eksternt websted. Vær opmærksom på, at eksterne websteder ikke er under vores kontrol og kan have andre regler for privatliv og sikkerhed.
+    title: Du forlader PrvisProjects
+    warning_message: Du er ved at forlade PrvisProjects og besøge et eksternt websted. Vær opmærksom på, at eksterne websteder ikke er under vores kontrol og kan have andre regler for privatliv og sikkerhed.
   extraction:
     available:
       catdoc: Catdoc tilgængelig (valgfrit)
@@ -3822,7 +3822,7 @@ da:
       projects: Nyeste synlige projekter i denne installation.
       users: Nyeste registrerede brugere i denne installation.
     blocks:
-      community: OpenProject-fællesskabet
+      community: PrvisProjects-fællesskabet
       new_features:
         '18_0':
           new_features_list:
@@ -3835,7 +3835,7 @@ da:
               title: Agil rapportering
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Korrekturlæs, omskriv og strukturér tekst direkte i OpenProject (Professional-planen).
+              description: Korrekturlæs, omskriv og strukturér tekst direkte i PrvisProjects (Professional-planen).
               title: AI-tekstassistent
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3851,7 +3851,7 @@ da:
               title: Bedre tilgængelighed
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Forbind eksterne AI-assistenter med OpenProject.
+              description: Forbind eksterne AI-assistenter med PrvisProjects.
               title: MCP-server frigivet til Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'Versionen indeholder en række nye funktioner og forbedringer, fx:
@@ -3863,7 +3863,7 @@ da:
       upsell:
         title: Opgrader til Enterprise-udgaven
     links:
-      blog: OpenProjects blog
+      blog: PrvisProjectss blog
       faq: Spørgsmål & Svar
       forums: Fællesskabets forum
       glossary: Ordliste
@@ -3965,7 +3965,7 @@ da:
       meeting_outcome_recorded_html: "<strong>Tilføjet som resultat på mødet</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Beregning af fremdrift opdateret
       status_changed: Status '%{status_name}'
-      system_update: 'Systemopdatering af OpenProject:'
+      system_update: 'Systemopdatering af PrvisProjects:'
       total_percent_complete_mode_changed_to_simple_average: Beregningen af samlet % færdigt bygger nu på et simpelt gennemsnit af værdierne for % færdigt alene.
       total_percent_complete_mode_changed_to_work_weighted_average: Beregningen af samlet % færdigt vægtes nu efter Arbejde.
       type_changed: Status updated
@@ -4133,7 +4133,7 @@ da:
   label_custom_field_plural: Brugerdefinerede felter
   label_custom_pdf_export_settings: Brugerdefinerede indstillinger for PDF-eksport
   label_custom_style: Design
-  label_custom_style_description: Vælg, hvordan OpenProject skal se ud for dig med temaer, vælg de standardfarver, der skal bruges i programmet, og hvordan eksporter skal se ud.
+  label_custom_style_description: Vælg, hvordan PrvisProjects skal se ud for dig med temaer, vælg de standardfarver, der skal bruges i programmet, og hvordan eksporter skal se ud.
   label_custom_touch_icon: Brugerdefineret touch-ikon
   label_custom_value_no_longer_available: "(Værdien er ikke længere tilgængelig)"
   label_dashboard: Dashboard
@@ -4160,7 +4160,7 @@ da:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(slettet version)"
   label_departments: Organisation
-  label_departments_description_html: 'Definer virksomhedens struktur ved at oprette afdelinger og underafdelinger i et hierarki. Så kan du afspejle rapporteringslinjer og bevare et klart, struktureret overblik over organisationen i OpenProject. Du kan også importere en eksisterende organisationsstruktur via [LDAP-synkronisering af afdelinger](ldap_docs_article).
+  label_departments_description_html: 'Definer virksomhedens struktur ved at oprette afdelinger og underafdelinger i et hierarki. Så kan du afspejle rapporteringslinjer og bevare et klart, struktureret overblik over organisationen i PrvisProjects. Du kan også importere en eksisterende organisationsstruktur via [LDAP-synkronisering af afdelinger](ldap_docs_article).
 
     '
   label_descending: Faldende
@@ -4427,7 +4427,7 @@ da:
   label_open_menu: Åbn menuen
   label_open_work_packages: åbne (ikke startet + i gang)
   label_open_work_packages_plural: åbne
-  label_openproject_website: OpenProjects websted
+  label_openproject_website: PrvisProjectss websted
   label_operator_all: er ikke tom
   label_operator_equals_all: er (OG)
   label_operator_equals_or: er (ELLER)
@@ -4786,24 +4786,24 @@ da:
   label_zen_mode: Zen-tilstand
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Valgfri: Attribut nøglen i LDAP, som <strong>, hvis nuværende</strong> markerer OpenProject brugeren en admin. Efterlad blank når du er i tvivl.'
+      admin_map_html: 'Valgfri: Attribut nøglen i LDAP, som <strong>, hvis nuværende</strong> markerer PrvisProjects brugeren en admin. Efterlad blank når du er i tvivl.'
       base_dn: |
-        Indtast Base DN for undertræet i LDAP, du vil have OpenProject til at søge efter brugere og grupper.
-        OpenProject vil kun filtrere for angivne brugernavne i dette undertræ.
+        Indtast Base DN for undertræet i LDAP, du vil have PrvisProjects til at søge efter brugere og grupper.
+        PrvisProjects vil kun filtrere for angivne brugernavne i dette undertræ.
         Eksempel: ou=users,dc=example,dc=com
       filter_string: |
         Tilføj et valgfrit RFC4515-filter, der anvendes på de resultater, der returneres for brugere filtreret i LDAP.
-        Det kan bruges til at begrænse, hvilke brugere OpenProject finder til godkendelse og gruppesynkronisering.
+        Det kan bruges til at begrænse, hvilke brugere PrvisProjects finder til godkendelse og gruppesynkronisering.
       filter_string_concat: |
-        OpenProject filtrerer altid efter den loginattribut, som brugeren har angivet, for at finde posten. Hvis du angiver et filter her,
+        PrvisProjects filtrerer altid efter den loginattribut, som brugeren har angivet, for at finde posten. Hvis du angiver et filter her,
         kombineres det med et AND. Som standard bruges et filter, der fanger alt (objectClass=*).
-      generic_map: Attributten i LDAP, der er knyttet til attributten OpenProject `%{attribute}`
+      generic_map: Attributten i LDAP, der er knyttet til attributten PrvisProjects `%{attribute}`
       host: LDAP værtsnavn eller IP-adresse
       login_map: Attributnøglen i LDAP, der bruges til at identificere det unikke bruger-login. Normalt vil dette være 'uid' eller 'samAccountName'.
       name: Vilkårlig navn på LDAP- forbindelsen
       onthefly_register: |
-        Hvis du markerer dette felt, vil OpenProject automatisk oprette nye brugere fra deres LDAP-poster, når de først autentificerer med OpenProject.
-        Undlad at markere dette for kun at tillade eksisterende konti i OpenProject at godkende via LDAP!
+        Hvis du markerer dette felt, vil PrvisProjects automatisk oprette nye brugere fra deres LDAP-poster, når de først autentificerer med PrvisProjects.
+        Undlad at markere dette for kun at tillade eksisterende konti i PrvisProjects at godkende via LDAP!
       system_user_dn_html: |
         Angiv DN for den systembruger, der bruges til skrivebeskyttet adgang.
         <br>
@@ -4818,7 +4818,7 @@ da:
     sync_failed: 'Synkroniseringen fra LDAP mislykkedes: %{message}.'
     system_account: System konto
     system_account_legend: |
-      OpenProject kræver skrivebeskyttet adgang gennem en systemkonto for at slå brugere og grupper op i dit LDAP-træ.
+      PrvisProjects kræver skrivebeskyttet adgang gennem en systemkonto for at slå brugere og grupper op i dit LDAP-træ.
       Angiv venligst de bind legitimationsoplysninger for denne systembruger i følgende afsnit.
     technical_warning: |
       Formularen til LDAP kræver teknisk kendskab til din opsætning af LDAP/Active Directory.
@@ -4840,7 +4840,7 @@ da:
 
         '
     user_settings: Attribut kortlægning
-    user_settings_legend: 'Følgende felter er relateret til, hvordan brugere oprettes i OpenProject fra LDAP-indgange og hvilke LDAP-attributter der bruges til at definere attributterne for en OpenProject bruger (attributkortlægning).
+    user_settings_legend: 'Følgende felter er relateret til, hvordan brugere oprettes i PrvisProjects fra LDAP-indgange og hvilke LDAP-attributter der bruges til at definere attributterne for en PrvisProjects bruger (attributkortlægning).
 
       '
   link: link
@@ -4975,20 +4975,20 @@ da:
   mail_body_backup_token_info: Det tidligere token er ikke længere gyldigt.
   mail_body_backup_token_reset_admin_info: Tokenet til sikkerhedskopiering for brugeren '%{user}' er nulstillet.
   mail_body_backup_token_reset_user_info: Dit token til sikkerhedskopiering er nulstillet.
-  mail_body_backup_token_warning: Hvis det ikke var dig, så log straks ind i OpenProject, og nulstil det igen.
+  mail_body_backup_token_warning: Hvis det ikke var dig, så log straks ind i PrvisProjects, og nulstil det igen.
   mail_body_backup_waiting_period: Det nye token aktiveres om %{hours} timer.
   mail_body_group_reminder: '%{count} arbejdspakke(r) som er tildelt "%{group}" har deadline indenfor %{days} dage:'
-  mail_body_incoming_email_error: Den e-mail, som du sendte til OpenProject, kunne ikke behandles.
+  mail_body_incoming_email_error: Den e-mail, som du sendte til PrvisProjects, kunne ikke behandles.
   mail_body_incoming_email_error_in_reply_to: Den %{received_at} skrev %{from_email}
   mail_body_incoming_email_error_logs: Logge
   mail_body_lost_password: 'Klik på dette link for at ændre din adgangskode:'
   mail_body_register: 'Velkommen til %{app_title}. Aktivér din konto ved at klikke på dette link:'
-  mail_body_register_closing: Dit OpenProject-team
+  mail_body_register_closing: Dit PrvisProjects-team
   mail_body_register_ending: Vi ses! Venlig hilsen
   mail_body_register_header_title: E-mail med invitation til projektmedlem
   mail_body_register_links_html: |
     Kig gerne forbi vores YouTube-kanal (%{youtube_link}), hvor vi har et webinar (%{webinar_link})
-    og videoer om at komme i gang (%{get_started_link}), så dine første skridt i OpenProject bliver så nemme som muligt.
+    og videoer om at komme i gang (%{get_started_link}), så dine første skridt i PrvisProjects bliver så nemme som muligt.
     <br />
     Har du flere spørgsmål, så læs vores dokumentation (%{documentation_link}), eller kontakt din administrator.
   mail_body_register_user: 'Hej %{name} '
@@ -5023,14 +5023,14 @@ da:
   mail_subject_account_activation_request: Anmodning om aktivering af konto på %{value}
   mail_subject_backup_ready: Din sikkerhedskopi er klar
   mail_subject_backup_token_reset: Token til sikkerhedskopiering nulstillet
-  mail_subject_incoming_email_error: En e-mail, som du sendte til OpenProject, kunne ikke behandles
+  mail_subject_incoming_email_error: En e-mail, som du sendte til PrvisProjects, kunne ikke behandles
   mail_subject_lost_password: Din %{value} adgangskode
   mail_subject_register: Din %{value} kontoaktivering
   mail_subject_wiki_content_added: Wiki-siden '%{id}' er tilføjet
   mail_subject_wiki_content_updated: "'%{id}' wiki-side er blevet opdateret"
   mail_user_activation_limit_reached:
     message_html: |
-      En ny bruger (%{email}) forsøgte at oprette en konto i et OpenProject-miljø, som du administrerer (%{host}).
+      En ny bruger (%{email}) forsøgte at oprette en konto i et PrvisProjects-miljø, som du administrerer (%{host}).
       Brugeren kan ikke aktivere sin konto, fordi grænsen for antal brugere er nået.
     steps:
       a: Opgrader din betalingsplan ([her](upgrade_url))
@@ -5039,7 +5039,7 @@ da:
     subject: Grænsen for aktivering af brugere er nået
   mcp_configurations:
     server_url_component:
-      caption: Den URL, hvor OpenProjects MCP-server kan nås. Den skal bruges til at opsætte MCP-klienter.
+      caption: Den URL, hvor PrvisProjectss MCP-server kan nås. Den skal bruges til at opsætte MCP-klienter.
       label: Serverens URL
   members:
     columns:
@@ -5166,7 +5166,7 @@ da:
   my_account:
     access_tokens:
       access_tokens: Adgangstokens
-      description: Udbydertokens udstedes af OpenProject og giver andre programmer adgang til OpenProject. Klienttokens udstedes af andre programmer og giver OpenProject adgang til dem.
+      description: Udbydertokens udstedes af PrvisProjects og giver andre programmer adgang til PrvisProjects. Klienttokens udstedes af andre programmer og giver PrvisProjects adgang til dem.
       expired_on: Udløb den %{date}
       headers:
         action: Handling
@@ -5176,7 +5176,7 @@ da:
         blank_title: Intet iCalendar-token
         disabled_text: iCalendar-abonnementer er ikke aktiveret af administratoren. Kontakt din administrator for at bruge funktionen.
         table_title: iCalendar-tokens
-        text_hint_link: Med iCalendar-tokens kan brugerne [abonnere på OpenProject-kalendere](docs_url) og se aktuelle oplysninger om arbejdspakker i eksterne programmer.
+        text_hint_link: Med iCalendar-tokens kan brugerne [abonnere på PrvisProjects-kalendere](docs_url) og se aktuelle oplysninger om arbejdspakker i eksterne programmer.
         title: iCalendar
       indefinite_expiration: Aldrig
       no_results:
@@ -5188,7 +5188,7 @@ da:
         blank_title: Intet token til OAuth-program
         last_refreshed_at: Senest fornyet
         table_title: Tokens til OAuth-programmer
-        text_hint: Med tokens til OAuth-programmer kan tredjepartsprogrammer oprette forbindelse til denne OpenProject-installation.
+        text_hint: Med tokens til OAuth-programmer kan tredjepartsprogrammer oprette forbindelse til denne PrvisProjects-installation.
         title: OAuth
       oauth_client:
         blank_description: Der er endnu ingen OAuth-klienttokens.
@@ -5198,7 +5198,7 @@ da:
         remove_token: Vil du virkelig fjerne tokenet? Du skal logge ind igen på %{integration}.
         removed: OAuth-klienttokenet er fjernet
         table_title: OAuth-klienttokens
-        text_hint: Med OAuth-klienttokens kan denne OpenProject-installation oprette forbindelse til eksterne programmer, fx fillagre.
+        text_hint: Med OAuth-klienttokens kan denne PrvisProjects-installation oprette forbindelse til eksterne programmer, fx fillagre.
         title: OAuth
         unknown_integration: Ukendt
       simple_revoke_confirmation: Er du sikker på, at du vil tilbagekalde tokenet?
@@ -5216,7 +5216,7 @@ da:
         disabled_text: API-tokens er ikke aktiveret af administratoren. Kontakt din administrator for at bruge funktionen.
         static_token_name: API-token
         table_title: API-tokens
-        text_hint: Med API-tokens kan tredjepartsprogrammer kommunikere med denne OpenProject-installation via REST-API'er.
+        text_hint: Med API-tokens kan tredjepartsprogrammer kommunikere med denne PrvisProjects-installation via REST-API'er.
         title: API
       token/rss:
         add_button: RSS-token
@@ -5225,7 +5225,7 @@ da:
         disabled_text: RSS-tokens er ikke aktiveret af administratoren. Kontakt din administrator for at bruge funktionen.
         static_token_name: RSS-token
         table_title: RSS-tokens
-        text_hint: Med RSS-tokens kan brugerne følge med i de seneste ændringer i denne OpenProject-installation via en ekstern RSS-læser.
+        text_hint: Med RSS-tokens kan brugerne følge med i de seneste ændringer i denne PrvisProjects-installation via en ekstern RSS-læser.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5308,7 +5308,7 @@ da:
       no_results_content_text: Tilføj en nyhed
       no_results_title_text: Der er i øjeblikket ingen nyheder.
   no_results_title_text: Der er i øjeblikket ikke noget at vise.
-  noscript_description: Du skal aktivere JavaScript for at bruge OpenProject!
+  noscript_description: Du skal aktivere JavaScript for at bruge PrvisProjects!
   noscript_heading: JavaScript deaktiveret
   noscript_learn_more: Få mere at vide
   note: Note
@@ -5334,7 +5334,7 @@ da:
   notice_account_updated: Opdatering af kontoen er lykkedes.
   notice_account_wrong_password: Forkert adgangskode
   notice_activation_failed: Kontoen kunne ikke aktiveres.
-  notice_attachment_migration_wiki_page: 'Denne side blev oprettet automatisk under opdateringen af OpenProject. Den indeholder alle de vedhæftede filer, der tidligere hørte til %{container_type} "%{container_name}".
+  notice_attachment_migration_wiki_page: 'Denne side blev oprettet automatisk under opdateringen af PrvisProjects. Den indeholder alle de vedhæftede filer, der tidligere hørte til %{container_type} "%{container_name}".
 
     '
   notice_auth_stage_error: Godkendelsestrinnet '%{stage}' mislykkedes.
@@ -5447,7 +5447,7 @@ da:
         confidential: Markér feltet, hvis programmet kan holde klienthemmeligheden fortrolig. Indbyggede mobilapps og Single Page Apps kan normalt ikke, men webprogrammer kan.
         enabled: Aktivér programmet, så det kan hente adgangstokens.
         name: Navnet på dit program. Det vises for brugerne ved godkendelse.
-        page_description: Med OAuth kan andre programmer integreres med OpenProject og hente adgangstokens på vegne af dine brugere.
+        page_description: Med OAuth kan andre programmer integreres med PrvisProjects og hente adgangstokens på vegne af dine brugere.
         redirect_uri_html: 'De tilladte URL''er, som godkendte brugere kan omdirigeres til. Én pr. linje. Hvis dit program ikke har brug for en omdirigerings-URL, så brug følgende URL:
 
           '
@@ -5463,18 +5463,18 @@ da:
       cancel: Annuller, og afvis godkendelsen.
       prompt_html: Vil du give <strong>%{application_name}</strong> lov til at bruge din konto <em>%{login}</em>?
       title: Godkend %{application_name}
-      wants_to_access_html: 'Programmet beder om adgang til din OpenProject-konto. <br/> <strong>Det har bedt om følgende tilladelser:</strong>
+      wants_to_access_html: 'Programmet beder om adgang til din PrvisProjects-konto. <br/> <strong>Det har bedt om følgende tilladelser:</strong>
 
         '
     authorization_error: Der opstod en fejl under godkendelsen.
     client_credentials: Bruger til Client Credentials
-    client_credentials_impersonation: 'Som standard tilbyder OpenProject OAuth 2.0-godkendelse via [flowet Authorization Code](authorization_code). Du kan også aktivere [flowet Client Credentials](client_credentials), men så skal du angive en bruger, som forespørgslerne udføres på vegne af.
+    client_credentials_impersonation: 'Som standard tilbyder PrvisProjects OAuth 2.0-godkendelse via [flowet Authorization Code](authorization_code). Du kan også aktivere [flowet Client Credentials](client_credentials), men så skal du angive en bruger, som forespørgslerne udføres på vegne af.
 
       '
     client_credentials_impersonation_set_to: Bruger til Client Credentials er sat til
     client_credentials_impersonation_warning: 'Bemærk: Klienter, der bruger flowet ''Client Credentials'' i dette program, får denne brugers rettigheder'
     client_id: Klient-id
-    client_secret_notice: 'Det er eneste gang, at vi kan vise klienthemmeligheden. Skriv den ned, og opbevar den sikkert. Den skal behandles som en adgangskode og kan ikke hentes fra OpenProject senere.
+    client_secret_notice: 'Det er eneste gang, at vi kan vise klienthemmeligheden. Skriv den ned, og opbevar den sikkert. Den skal behandles som en adgangskode og kan ikke hentes fra PrvisProjects senere.
 
       '
     confirm_revoke_my_application:
@@ -5495,17 +5495,17 @@ da:
     my_registered_applications: Registrerede OAuth-programmer
     scopes:
       api_v3: Adgang til APIv3
-      api_v3_text: Programmet får fuld læse- og skriveadgang til OpenProjects API v3 for at udføre handlinger på dine vegne.
+      api_v3_text: Programmet får fuld læse- og skriveadgang til PrvisProjectss API v3 for at udføre handlinger på dine vegne.
       explanations_admin:
-        api_v3: Programmet får fuld læse- og skriveadgang til OpenProjects API v3 for at udføre handlinger på brugerens vegne.
-        mcp: Programmet får adgang til OpenProjects MCP-endepunkter. De er en begrænset del af APIv3, der er tilpasset brug med AI-agenter.
+        api_v3: Programmet får fuld læse- og skriveadgang til PrvisProjectss API v3 for at udføre handlinger på brugerens vegne.
+        mcp: Programmet får adgang til PrvisProjectss MCP-endepunkter. De er en begrænset del af APIv3, der er tilpasset brug med AI-agenter.
       mcp: Adgang til Model Context Protocol
-      mcp_text: Programmet får adgang til OpenProjects MCP-slutpunkter. De er et begrænset udsnit af APIv3, der er tilpasset brug med AI-agenter.
+      mcp_text: Programmet får adgang til PrvisProjectss MCP-slutpunkter. De er et begrænset udsnit af APIv3, der er tilpasset brug med AI-agenter.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2-godkendelsen mislykkedes
       oauth_client_not_found: OAuth2-klienten blev ikke fundet i slutpunktet 'callback' (redirect_uri).
-      oauth_client_not_found_explanation: 'Fejlen opstår, når du har opdateret client_id og client_secret i OpenProject, men ikke har opdateret feltet ''Return URI'' hos OAuth2-udbyderen.
+      oauth_client_not_found_explanation: 'Fejlen opstår, når du har opdateret client_id og client_secret i PrvisProjects, men ikke har opdateret feltet ''Return URI'' hos OAuth2-udbyderen.
 
         '
       oauth_code_not_present: OAuth2-'code' blev ikke fundet i slutpunktet 'callback' (redirect_uri).
@@ -5518,10 +5518,10 @@ da:
       oauth_returned_json_error: OAuth2 returnerede en JSON-fejl
       oauth_returned_standard_error: OAuth2 returnerede en intern fejl
       oauth_state_not_present: OAuth2-'state' blev ikke fundet i slutpunktet 'callback' (redirect_uri).
-      oauth_state_not_present_explanation: "'state' bruges til at fortælle OpenProject, hvor der skal fortsættes efter en vellykket OAuth2-godkendelse. Mangler 'state', er det en intern fejl, der kan opstå under opsætningen. Kontakt din systemadministrator.\n"
+      oauth_state_not_present_explanation: "'state' bruges til at fortælle PrvisProjects, hvor der skal fortsættes efter en vellykket OAuth2-godkendelse. Mangler 'state', er det en intern fejl, der kan opstå under opsætningen. Kontakt din systemadministrator.\n"
       rack_oauth2:
         client_secret_invalid: Klienthemmeligheden er ugyldig (client_secret_invalid)
-        invalid_client: OAuth2-godkendelsesserveren genkender ikke OpenProject (invalid_client).
+        invalid_client: OAuth2-godkendelsesserveren genkender ikke PrvisProjects (invalid_client).
         invalid_grant: OAuth2-godkendelsesserveren beder dig om at godkende igen (invalid_grant).
         invalid_request: 'OAuth2-godkendelsesserveren svarede med ''invalid_request''. Fejlen opstår, hvis du forsøger at godkende flere gange, eller ved tekniske problemer.
 
@@ -5548,7 +5548,7 @@ da:
   onboarding:
     heading_getting_started: Få et overblik
     select_language: Vælg dit sprog
-    text_getting_started_description: Få et hurtigt overblik over projektstyring og samarbejde i teams med OpenProject. Du kan afspille videoen igen fra menuen Hjælp.
+    text_getting_started_description: Få et hurtigt overblik over projektstyring og samarbejde i teams med PrvisProjects. Du kan afspille videoen igen fra menuen Hjælp.
     welcome: Velkommen til %{app_title}
   op_dry_validation:
     errors:
@@ -5795,7 +5795,7 @@ da:
   permission_view_all_principals_explanation: 'Giver brugerne mulighed for at se alle brugere og grupper i systemet, også selvom de ikke er medlem af de samme projekter eller grupper.
 
     '
-  permission_view_changesets: Vis revisioner i repositoryet i OpenProject
+  permission_view_changesets: Vis revisioner i repositoryet i PrvisProjects
   permission_view_commit_author_statistics: Vis statistik for tilknyttet forfatter
   permission_view_dashboards: Vis dashboards
   permission_view_internal_comments: Vis interne kommentarer
@@ -5843,10 +5843,10 @@ da:
     default: "-"
     templated_hint: Dannet automatisk af typen %{type}
   plugin_openproject_auth_plugins:
-    description: Integration af OmniAuth-udbydere til godkendelse i OpenProject.
-    name: OpenProject Auth Plugins
+    description: Integration af OmniAuth-udbydere til godkendelse i PrvisProjects.
+    name: PrvisProjects Auth Plugins
   plugin_openproject_auth_saml:
-    description: Føjer OmniAuth SAML-udbyderen til OpenProject
+    description: Føjer OmniAuth SAML-udbyderen til PrvisProjects
     name: OmniAuth SAML / Single sign-on
   portfolio:
     count:
@@ -6248,7 +6248,7 @@ da:
     delete_sucessful: Repositoriet er blevet slettet.
     destroy_dialog:
       description: "%{repository_type}-repositoryet på %{path} og hele dets indhold slettes permanent."
-      description_not_managed: Det tilknyttede %{repository_type} på %{url} fjernes fra projektet. Indholdet slettes ikke, fordi repositoryet ikke administreres af OpenProject.
+      description_not_managed: Det tilknyttede %{repository_type} på %{url} fjernes fra projektet. Indholdet slettes ikke, fordi repositoryet ikke administreres af PrvisProjects.
       heading: Vil du slette dette %{repository_type}?
       heading_not_managed: Vil du fjerne dette tilknyttede %{repository_type}?
       title: Slet repository
@@ -6263,8 +6263,8 @@ da:
       filesystem_access_failed: 'En fejl opstod under tilgang til repositoriet på disken: %{message}'
       managed_delete: Kan ikke slette det administrerede repositorie.
       managed_delete_local: 'Kan ikke slette det lokale repositorie fra filsystemet på ''%{path}'': %{error_message}'
-      not_manageable: Denne repositorieleverandør kan ikke administreres af OpenProject.
-      path_permission_failed: 'En fejl opstod under forsøget på at oprette følgende sti: %{path}. Sørg venligst for, at OpenProject har skrivetilladelse til den pågældende mappe.'
+      not_manageable: Denne repositorieleverandør kan ikke administreres af PrvisProjects.
+      path_permission_failed: 'En fejl opstod under forsøget på at oprette følgende sti: %{path}. Sørg venligst for, at PrvisProjects har skrivetilladelse til den pågældende mappe.'
       remote_call_failed: 'Kald af den administrerede fjernhåndtering mislykkedes med beskeden ''%{message}'' (kode: %{code})'
       remote_invalid_response: Modtog et ugyldigt svar fra den administrerede fjernhåndtering.
       remote_save_failed: Repositoryet kunne ikke gemmes med de parametre, der blev hentet fra fjernserveren.
@@ -6275,11 +6275,11 @@ da:
         managed_url: Dette er URL'en til det administrerede (lokale) Git-repositorie.
         path: Angiv stien til dit lokale Git-repository (fx %{example_path}). Du kan også bruge fjernrepositories, der klones til en lokal kopi, ved at bruge en værdi, der begynder med http(s):// eller file://.
         path_encoding: 'Tilsidesæt Git-stikodning (standard: UTF-8)'
-      local_introduction: Har du et eksisterende underversions-repositorie, kan du lænke dette med OpenProject for at kunne tilgå det indefra applikationen.
+      local_introduction: Har du et eksisterende underversions-repositorie, kan du lænke dette med PrvisProjects for at kunne tilgå det indefra applikationen.
       local_title: Link eksisterende lokalt Git-repositorie
       local_url: Lokal URL
-      managed_introduction: Lad OpenProject oprette og integrere et lokalt Git-repositorie automatisk.
-      managed_title: Git-repositorie integreret i OpenProject
+      managed_introduction: Lad PrvisProjects oprette og integrere et lokalt Git-repositorie automatisk.
+      managed_title: Git-repositorie integreret i PrvisProjects
       managed_url: Administreret URL
       path: Sti til Git-repositorie
       path_encoding: Kodning af sti
@@ -6292,7 +6292,7 @@ da:
     scm_types:
       existing: Sammenkæd eksisterende repositorie
       local: Sammenkæd eksisterende lokalrepositorie
-      managed: Opret nyt repositorie i OpenProject
+      managed: Opret nyt repositorie i PrvisProjects
     scm_vendor: Kildekontrolsadministrationssystem
     settings:
       automatic_managed_repos: Automatisk oprettelse af administrerede repositorier
@@ -6300,7 +6300,7 @@ da:
       automatic_managed_repos_text: Ved at angive en leverandør her, vil nyoprettede projekter automatisk få oprettet et administreret repositorie til denne leverandør.
     storage:
       not_available: Disklagerpladsforbrug er ikke tilgængelig for dette repositorie.
-      oauth_application_details_html: 'Værdien for klienthemmeligheden kan ikke ses igen, når du lukker vinduet. Kopiér disse værdier til indstillingerne for Nextclouds OpenProject-integration:'
+      oauth_application_details_html: 'Værdien for klienthemmeligheden kan ikke ses igen, når du lukker vinduet. Kopiér disse værdier til indstillingerne for Nextclouds PrvisProjects-integration:'
       oauth_application_details_link_text: Gå til siden med indstillinger
       setup_documentation_details: 'Se dokumentationen, hvis du har brug for hjælp til at konfigurere et nyt fillager: '
       setup_documentation_details_link_text: Opsætning af fillagre
@@ -6309,7 +6309,7 @@ da:
         Behold de seneste, nødvendige disklagerpladsoplysninger for et repositorie i N minutter.
         Da opgørelsen af nødvendig disklagerplads for et repositorie kan være bekosteligt, forøg denne værdi for at reducere følgevirkninger på ydeevnen.
     subversion:
-      existing_introduction: Hvis du har et eksisterende underversions-repositorie, kan du sammenkæde dette med OpenProject for at få adgang til det indefra applikationen.
+      existing_introduction: Hvis du har et eksisterende underversions-repositorie, kan du sammenkæde dette med PrvisProjects for at få adgang til det indefra applikationen.
       existing_title: Eksisterende Subversion-repository
       existing_url: Eksisterende URL
       instructions:
@@ -6317,8 +6317,8 @@ da:
         url: |-
           Angiv repositorie-URL'en. Dette kan enten målrette et lokalt repositorie (startende med %{local_proto}) eller et eksternt repositorie.
           De følgende URL-skemaer understøttes:
-      managed_introduction: Lad OpenProject oprette og integrere et lokalt Subversion-repository automatisk.
-      managed_title: Subversion-repository integreret i OpenProject
+      managed_introduction: Lad PrvisProjects oprette og integrere et lokalt Subversion-repository automatisk.
+      managed_title: Subversion-repository integreret i PrvisProjects
       managed_url: Administreret URL
       password: Repositorie-adgangskode
       username: Repositorie-brugernavn
@@ -6399,12 +6399,12 @@ da:
   setting_antivirus_scan_action: Handling ved inficeret fil
   setting_antivirus_scan_mode: Scanningstilstand
   setting_api_tokens_enabled: Aktivér API-tokens
-  setting_api_tokens_enabled_caption: 'Bestem, om brugerne kan oprette personlige API-tokens i deres kontoindstillinger. Tokens kan bruges til at få adgang til OpenProjects forskellige API''er, fx APIv3 og MCP.
+  setting_api_tokens_enabled_caption: 'Bestem, om brugerne kan oprette personlige API-tokens i deres kontoindstillinger. Tokens kan bruges til at få adgang til PrvisProjectss forskellige API''er, fx APIv3 og MCP.
 
     '
   setting_apiv3_cors_enabled: Aktivér CORS
   setting_apiv3_cors_origins: Tilladte oprindelser for Cross-Origin Resource Sharing (CORS) i API V3
-  setting_apiv3_cors_origins_instructions_html: 'Hvis CORS er aktiveret, er det disse oprindelser, der må få adgang til OpenProjects API. <br/> Se [dokumentationen om Origin-headeren](docs_url) for, hvordan de forventede værdier angives.
+  setting_apiv3_cors_origins_instructions_html: 'Hvis CORS er aktiveret, er det disse oprindelser, der må få adgang til PrvisProjectss API. <br/> Se [dokumentationen om Origin-headeren](docs_url) for, hvordan de forventede værdier angives.
 
     '
   setting_apiv3_cors_title: Cross-Origin Resource Sharing (CORS)
@@ -6641,7 +6641,7 @@ da:
       modes:
         clamav_host_html: Angiv værtsnavn og port til clamd-daemonen adskilt af kolon, fx %{example}
         clamav_socket_html: Angiv socket til clamd-daemonen, fx %{example}
-        description_html: 'Vælg, hvordan integrationen med antivirusscanneren skal fungere. <br/> <ul> <li><strong>%{disabled_option}</strong>: Overførte filer scannes ikke for virus.</li> <li><strong>%{socket_option}</strong>: Du har installeret ClamAV på samme server som OpenProject, og scanningsdaemonen clamd kører i baggrunden</li> <li><strong>%{host_option}</strong>: Du sender filer til en ekstern vært, der scanner for virus.</li> </ul>
+        description_html: 'Vælg, hvordan integrationen med antivirusscanneren skal fungere. <br/> <ul> <li><strong>%{disabled_option}</strong>: Overførte filer scannes ikke for virus.</li> <li><strong>%{socket_option}</strong>: Du har installeret ClamAV på samme server som PrvisProjects, og scanningsdaemonen clamd kører i baggrunden</li> <li><strong>%{host_option}</strong>: Du sender filer til en ekstern vært, der scanner for virus.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virusscanning er deaktiveret. %{file_count} er stadig i karantæne. Du kan gennemse filerne i karantæne her: %{link}
@@ -6677,7 +6677,7 @@ da:
 
         '
       registration: Registrering
-      remapping_existing_users_hint: 'Hvis indstillingen er slået til, kan enhver konfigureret identitetsudbyder logge eksisterende brugere ind ud fra deres brugernavn, også selvom brugeren aldrig har logget ind via den udbyder før. Det kan være nyttigt, når OpenProject-installationen flyttes til en ny SSO-udbyder, men det anbefales ikke, hvis udbyderen ikke er betroet af alle brugere af installationen.
+      remapping_existing_users_hint: 'Hvis indstillingen er slået til, kan enhver konfigureret identitetsudbyder logge eksisterende brugere ind ud fra deres brugernavn, også selvom brugeren aldrig har logget ind via den udbyder før. Det kan være nyttigt, når PrvisProjects-installationen flyttes til en ny SSO-udbyder, men det anbefales ikke, hvis udbyderen ikke er betroet af alle brugere af installationen.
 
         '
       sso: Single sign-on (SSO)
@@ -6694,8 +6694,8 @@ da:
       not_writable: Indstillingen er skrivebeskyttet og kan kun ændres af en systemadministrator.
     experimental:
       feature_flags: Eksperimentelle funktioner
-      save_confirmation: Advarsel! Risiko for datatab! Aktivér kun eksperimentelle funktioner, hvis det ikke gør noget, at din OpenProject-installation går i stykker og mister alle sine data.
-      warning_toast: Eksperimentelle funktioner er funktioner, der stadig er under udvikling. De må kun bruges til test og må aldrig aktiveres på OpenProject-installationer med vigtige data. Funktionerne vil med stor sandsynlighed ødelægge dine data. Brug dem på eget ansvar.
+      save_confirmation: Advarsel! Risiko for datatab! Aktivér kun eksperimentelle funktioner, hvis det ikke gør noget, at din PrvisProjects-installation går i stykker og mister alle sine data.
+      warning_toast: Eksperimentelle funktioner er funktioner, der stadig er under udvikling. De må kun bruges til test og må aldrig aktiveres på PrvisProjects-installationer med vigtige data. Funktionerne vil med stor sandsynlighed ødelægge dine data. Brug dem på eget ansvar.
     general: Generelle
     highlighting:
       mode_long:
@@ -6705,7 +6705,7 @@ da:
         status: Hele rækken efter status
         type: Hele rækken efter type
     icalendar:
-      enable_subscriptions_text_html: Giver brugere med de nødvendige tilladelser mulighed for at abonnere på OpenProject-kalendere og se oplysninger om arbejdspakker i et eksternt kalenderprogram. <strong>Bemærk:</strong> Læs om <a href="%{link}" target="_blank">iCalendar-abonnementer</a> for at forstå de mulige sikkerhedsrisici, før du aktiverer funktionen.
+      enable_subscriptions_text_html: Giver brugere med de nødvendige tilladelser mulighed for at abonnere på PrvisProjects-kalendere og se oplysninger om arbejdspakker i et eksternt kalenderprogram. <strong>Bemærk:</strong> Læs om <a href="%{link}" target="_blank">iCalendar-abonnementer</a> for at forstå de mulige sikkerhedsrisici, før du aktiverer funktionen.
     language_name_being_default: "%{language_name} (standard)"
     notifications:
       delay_minutes_explanation: Afsendelse af e-mail kan forsinkes, så brugere med notifikationer i appen kan nå at bekræfte notifikationen i programmet, før der sendes en e-mail. Brugere, der læser en notifikation i programmet, får ikke en e-mail om den allerede læste notifikation.
@@ -6740,14 +6740,14 @@ da:
               label: Sidepanel
     project_initiation_request:
       blankslate:
-        description: OpenProject kan danne en trinvis guide, der hjælper projektledere med at udfylde en anmodning om projektinitiering. Du kan vælge, hvilke projektattributter der skal med, og hvad der skal ske med det færdige dokument. Aktivér funktionen her for at begynde at konfigurere guiden.
+        description: PrvisProjects kan danne en trinvis guide, der hjælper projektledere med at udfylde en anmodning om projektinitiering. Du kan vælge, hvilke projektattributter der skal med, og hvad der skal ske med det færdige dokument. Aktivér funktionen her for at begynde at konfigurere guiden.
         title: Anmodning om projektinitiering er ikke aktiveret
       disable_dialog:
         checkbox_message: Jeg forstår, at handlingen ikke kan fortrydes
         confirmation_message: Guiden til anmodning om projektinitiering vil ikke længere være tilgængelig for nye projekter, der bygger på denne skabelon. Projektledere og projektejere skal selv konfigurere og udfylde de relevante oplysninger i projektoversigten.
         heading: Vil du deaktivere denne anmodning om projektinitiering?
         title: Deaktiver anmodning om projektinitiering
-      header_description: 'OpenProject kan danne en trinvis guide, der hjælper projektledere med at udfylde en anmodning om projektinitiering. Du kan vælge, hvilke projektattributter der skal med, og få dannet et PDF-artefakt som resultat.
+      header_description: 'PrvisProjects kan danne en trinvis guide, der hjælper projektledere med at udfylde en anmodning om projektinitiering. Du kan vælge, hvilke projektattributter der skal med, og få dannet et PDF-artefakt som resultat.
 
         '
       name:
@@ -6976,7 +6976,7 @@ da:
     array:
       sentence_connector: og
       skip_last_comma: 'false'
-  text_access_token_hint: Adgangstegn tillader dig at tildele eksterne applikationer adgang til ressourcer i OpenProject.
+  text_access_token_hint: Adgangstegn tillader dig at tildele eksterne applikationer adgang til ressourcer i PrvisProjects.
   text_analyze: 'Yderligere gennemgang: %{subject}'
   text_are_you_sure: Er du sikker?
   text_are_you_sure_continue: Er du sikker på, at du vil fortsætte?
@@ -7069,12 +7069,12 @@ da:
   text_length_between: Længde mellem %{min} og %{max} tegn.
   text_line_separated: Flere værdier tilladt (én linje for hver værdi).
   text_load_default_configuration: Hent forhåndsvalgt opsætning
-  text_markdown_login_required: Log ind, eller send en X-OpenProject-API-Key-header for at læse dokumentet.
+  text_markdown_login_required: Log ind, eller send en X-PrvisProjects-API-Key-header for at læse dokumentet.
   text_no_access_tokens_configurable: Der er ingen adgangstegn, som kan konfigureres.
   text_no_configuration_data: Roller, typer, statusser for arbejdspakker og arbejdsgange er endnu ikke sat op. Det anbefales stærkt at hente forhåndsopsætningen. Du vil kunne ændre den når den er indlæst.
   text_no_notes: Der er ingen kommentarer tilgængelige til denne arbejdspakke.
   text_no_roles_defined: Der er ikke defineret nogle roller.
-  text_notice_security_badge_displayed_html: 'Bemærk: Hvis det er slået til, vises et mærke med installationens status i administrationspanelet <a href="%{information_panel_path}">%{information_panel_label}</a> og på startsiden. Det vises kun for administratorer. <br/> Mærket sammenligner din nuværende OpenProject-version med OpenProjects officielle udgivelsesdatabase og gør dig opmærksom på opdateringer eller kendte sårbarheder. Du kan læse mere om, hvad tjekket giver, hvilke data der skal til for at vise tilgængelige opdateringer, og hvordan du slår tjekket fra, i <a href="%{more_info_url}">dokumentationen om konfiguration</a>.
+  text_notice_security_badge_displayed_html: 'Bemærk: Hvis det er slået til, vises et mærke med installationens status i administrationspanelet <a href="%{information_panel_path}">%{information_panel_label}</a> og på startsiden. Det vises kun for administratorer. <br/> Mærket sammenligner din nuværende PrvisProjects-version med PrvisProjectss officielle udgivelsesdatabase og gør dig opmærksom på opdateringer eller kendte sårbarheder. Du kan læse mere om, hvad tjekket giver, hvilke data der skal til for at vise tilgængelige opdateringer, og hvordan du slår tjekket fra, i <a href="%{more_info_url}">dokumentationen om konfiguration</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Bemærk: Det kan forøge indlæsningstiden hvis der skal vises mere end 100 tegn pr side.'
@@ -7097,8 +7097,8 @@ da:
   text_regexp_multiline: Det regulære udtryk anvendes i flerlinjetilstand, fx ^---\s+
   text_rename_wiki_page: Omdøb wiki-side
   text_repository_usernames_mapping: |-
-    Vælg eller opdatér den OpenProject-bruger, der er tilknyttet hvert brugernavn i loggen for projektarkivet.
-    Brugere med det samme brugernavn eller mailadresse i OpenProject og i projektarkivet vil automatisk blive tilknyttet.
+    Vælg eller opdatér den PrvisProjects-bruger, der er tilknyttet hvert brugernavn i loggen for projektarkivet.
+    Brugere med det samme brugernavn eller mailadresse i PrvisProjects og i projektarkivet vil automatisk blive tilknyttet.
   text_setup_mail_configuration: Konfigurer din e-mailudbyder
   text_status_changed_by_changeset: Anvendt i ændringssæt %{value}.
   text_table_difference_description: Tabellen viser de enkelte %{entries}. Du kan se forskellen mellem to vilkårlige poster ved først at markere de tilhørende afkrydsningsfelter i tabellen. Når du klikker på knappen under tabellen, vises forskellene.
@@ -7610,7 +7610,7 @@ da:
     all: alle
     assign_random_password: Tildel tilfældig adgangskode (tilsendt bruger via e-mail)
     authentication_provider: Godkendelsetjeneste
-    authentication_settings_disabled_due_to_external_authentication: 'Denne bruger logger på gennem en ekstern godkendelsestjeneste, så der er ikke en OpenProject-adgangskode, der kan ændres.
+    authentication_settings_disabled_due_to_external_authentication: 'Denne bruger logger på gennem en ekstern godkendelsestjeneste, så der er ikke en PrvisProjects-adgangskode, der kan ændres.
 
       '
     authorization_rejected: Du har ikke adgang til at logge ind.
@@ -7806,7 +7806,7 @@ da:
 
         '
       title: Opsætningen af HTTPS-tilstand passer ikke
-  warning_imminent_user_limit_html: 'Du har inviteret flere brugere, end din nuværende plan understøtter. Inviterede brugere kan måske ikke komme ind i dit OpenProject-miljø. [Opgrader din plan](upgrade_url), eller bloker eksisterende brugere, så inviterede og registrerede brugere kan komme ind.
+  warning_imminent_user_limit_html: 'Du har inviteret flere brugere, end din nuværende plan understøtter. Inviterede brugere kan måske ikke komme ind i dit PrvisProjects-miljø. [Opgrader din plan](upgrade_url), eller bloker eksisterende brugere, så inviterede og registrerede brugere kan komme ind.
 
     '
   warning_protocol_mismatch_html: ''

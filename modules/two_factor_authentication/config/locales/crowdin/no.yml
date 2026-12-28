@@ -51,8 +51,8 @@
   notice_developer_strategy_otp: 'Utvikler strategi generert av følgende engangspassord: %{token} (kanal: %{channel})'
   notice_phone_number_format: 'Vennligst skriv inn nummeret i følgende format: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Dette OpenProject programtillegget godkjenner brukerne ved bruk av to-faktor autentisering ved hjelp av engangspassord gjennom TOTP-standarden (Google Authenticator) eller sendt til brukerens mobiltelefon via SMS eller telefonoppringing.
-    name: OpenProject to-faktor-autentisering
+    description: Dette PrvisProjects programtillegget godkjenner brukerne ved bruk av to-faktor autentisering ved hjelp av engangspassord gjennom TOTP-standarden (Google Authenticator) eller sendt til brukerens mobiltelefon via SMS eller telefonoppringing.
+    name: PrvisProjects to-faktor-autentisering
   text_otp_not_receive: Andre verifikasjonsmetoder
   text_send_otp_again: 'Send engangspassord på nytt ved å:'
   two_factor_authentication:

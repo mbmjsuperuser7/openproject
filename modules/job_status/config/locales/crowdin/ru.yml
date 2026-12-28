@@ -25,4 +25,4 @@ ru:
   label_job_status_plural: Статусы работы
   plugin_openproject_job_status:
     description: Список и статус фоновых заданий.
-    name: Состояние задания OpenProject
+    name: Состояние задания PrvisProjects

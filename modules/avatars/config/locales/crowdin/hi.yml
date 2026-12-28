@@ -43,7 +43,7 @@ hi:
   label_current_avatar: वर्तमान अवतार
   message_avatar_uploaded: अवतार सफ़लतापूर्वक बदल दिया गया।
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: अवतार्
   unable_to_delete_avatar: अवतार मिटाया नहीं जा सका।
   wrong_file_format: मान्य प्रकार हैं jpg, png, gif

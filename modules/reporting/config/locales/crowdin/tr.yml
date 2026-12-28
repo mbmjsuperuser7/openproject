@@ -112,8 +112,8 @@ tr:
   permission_save_cost_reports: Genele açık maliyet raporlarını kaydet
   permission_save_private_cost_reports: Özel maliyet raporlarını kaydet
   plugin_openproject_reporting:
-    description: Bu eklenti, OpenProject Zaman ve maliyetler eklentisi tarafından oluşturulan filtreleme ve gruplama ile özel maliyet raporları oluşturmaya izin verir.
-    name: OpenProject Raporlama
+    description: Bu eklenti, PrvisProjects Zaman ve maliyetler eklentisi tarafından oluşturulan filtreleme ve gruplama ile özel maliyet raporları oluşturmaya izin verir.
+    name: PrvisProjects Raporlama
   reporting:
     group_by:
       selected_columns: Seçilen sütunlar

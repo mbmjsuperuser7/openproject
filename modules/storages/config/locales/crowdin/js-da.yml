@@ -40,7 +40,7 @@ da:
           403: 'Din fil (%{fileName}) kunne ikke overføres på grund af begrænsninger i systemet. Kontakt din administrator for at få flere oplysninger.
 
             '
-          413: 'Din fil (%{fileName}) er større, end OpenProject kan overføre til %{storageType}. Du kan overføre den direkte til %{storageType} først og derefter linke filen.
+          413: 'Din fil (%{fileName}) er større, end PrvisProjects kan overføre til %{storageType}. Du kan overføre den direkte til %{storageType} først og derefter linke filen.
 
             '
           507: 'Din fil (%{fileName}) er større, end lagerets kvote tillader. Kontakt din administrator for at få kvoten ændret.
@@ -50,7 +50,7 @@ da:
 
             '
           detail:
-            nextcloud: 'Tjek, at den nyeste version af Nextcloud-appen "OpenProject Integration" er installeret, og kontakt din administrator for at få flere oplysninger.
+            nextcloud: 'Tjek, at den nyeste version af Nextcloud-appen "PrvisProjects Integration" er installeret, og kontakt din administrator for at få flere oplysninger.
 
               '
       files:

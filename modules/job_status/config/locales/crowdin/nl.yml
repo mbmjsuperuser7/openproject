@@ -23,4 +23,4 @@ nl:
   label_job_status_plural: Baanstatussen
   plugin_openproject_job_status:
     description: Lijst en status van achtergrondtaken.
-    name: OpenProject status Taak
+    name: PrvisProjects status Taak

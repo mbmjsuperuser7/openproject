@@ -17,7 +17,7 @@ de:
           attributes:
             base:
               project_already_linked: Dieses Projekt ist bereits mit einem SquashTM-Projekt verknüpft.
-              squashtm_project_not_found: Das SquashTM-Projekt %{squashtm_project_id} existiert nicht oder ist nicht für das von OpenProject verwendete SquashTM-Konto sichtbar.
+              squashtm_project_not_found: Das SquashTM-Projekt %{squashtm_project_id} existiert nicht oder ist nicht für das von PrvisProjects verwendete SquashTM-Konto sichtbar.
               squashtm_project_unavailable: Das SquashTM-Projekt %{squashtm_project_id} konnte nicht überprüft werden, da der SquashTM-Server nicht erreichbar ist. Bitte versuchen Sie es noch einmal.
               squashtm_server_not_configured: Es ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie ihren Administrator.
               work_packages_linked:
@@ -27,7 +27,7 @@ de:
           attributes:
             base:
               api_token_rejected: Der SquashTM-Server hat den API Token verweigert.
-              base_url_cannot_be_connected_to: Der SquashTM-Server konnte unter der Adresse %{url} nicht erreicht werden. Bitte stellen Sie sicher, dass dieser läuft und für OpenProject erreichbar ist.
+              base_url_cannot_be_connected_to: Der SquashTM-Server konnte unter der Adresse %{url} nicht erreicht werden. Bitte stellen Sie sicher, dass dieser läuft und für PrvisProjects erreichbar ist.
               base_url_invalid: Die SquashTM-Adresse %{url} ist keine gültige Webadresse.
               base_url_not_squashtm: Der Server auf der Adresse %{url} hat nicht wie ein SquashTM-Server geantwortet. Bitte überprüfen Sie, ob die Adresse den SquashTM-Kontextpfad enthält (z.B. https://squashtm.example.com/squash).
               base_url_request_timed_out: Der SquashTM-Server bei %{url} hat nicht rechtzeitig reagiert. Bitte stellen Sie sicher, dass er erreichbar und nicht überlastet ist.
@@ -40,7 +40,7 @@ de:
           attributes:
             base:
               squashtm_project_not_linked: Dieses Projekt ist nicht mit einem SquashTM-Projekt verknüpft.
-              squashtm_requirement_not_found: Die SquashTM-Anforderung %{squashtm_requirement_id} existiert nicht oder ist nicht für das von OpenProject verwendete SquashTM-Konto sichtbar.
+              squashtm_requirement_not_found: Die SquashTM-Anforderung %{squashtm_requirement_id} existiert nicht oder ist nicht für das von PrvisProjects verwendete SquashTM-Konto sichtbar.
               squashtm_requirement_not_in_linked_project: Die SquashTM-Anforderung %{squashtm_requirement_id} gehört nicht zu dem SquashTM-Projekt, das mit diesem Projekt verknüpft ist.
               squashtm_requirement_unavailable: Die SquashTM-Anforderung %{squashtm_requirement_id} konnte nicht verifiziert werden, da der SquashTM-Server nicht erreichbar ist. Bitte versuchen Sie es später erneut.
               squashtm_server_not_configured: Es ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie Ihren Administrator.
@@ -64,13 +64,13 @@ de:
         heading: SquashTM-Serverkonfiguration löschen?
         title: SquashTM-Server löschen
       server_form:
-        api_token_caption: Der persönliche API Token für das SquashTM-Konto, das OpenProject verwenden soll. Alles, was dieser Account in SquashTM lesen kann, wird in OpenProject angezeigt.
+        api_token_caption: Der persönliche API Token für das SquashTM-Konto, das PrvisProjects verwenden soll. Alles, was dieser Account in SquashTM lesen kann, wird in PrvisProjects angezeigt.
         api_token_caption_stored: Der Token wurde gespeichert. Lassen Sie dieses Feld leer, oder geben Sie einen neuen Token an um den bestehenden zu ersetzen.
         base_url_caption: Die Adresse des SquashTM-Servers, inklusive des Kontextpfades.
       servers:
         show:
-          description: Verbinden Sie OpenProject mit einem SquashTM-Server um Testfälle, Ausführungen und Ergebnisse auf Arbeitspaketen anzuzeigen.
-          linked_html: OpenProject ist mit dem SquashTM-Server auf der Adresse %{url} verbunden.
+          description: Verbinden Sie PrvisProjects mit einem SquashTM-Server um Testfälle, Ausführungen und Ergebnisse auf Arbeitspaketen anzuzeigen.
+          linked_html: PrvisProjects ist mit dem SquashTM-Server auf der Adresse %{url} verbunden.
           test_connection: Verbindung überprüfen
           testing_connection: Verbindung wird überprüft...
           title: SquashTM
@@ -116,7 +116,7 @@ de:
           one: und 1 weiteres Arbeitspaket
           other: und %{count} weitere Arbeitspakete
       project_link_form:
-        squashtm_project_caption: Es werden nur Projekte angezeigt, die dem OpenProject zugeteilten SquashTM-Konto sichtbar sind.
+        squashtm_project_caption: Es werden nur Projekte angezeigt, die dem PrvisProjects zugeteilten SquashTM-Konto sichtbar sind.
         squashtm_project_prompt: Wählen Sie ein SquashTM-Projekt aus
       project_links:
         destroy:
@@ -125,9 +125,9 @@ de:
           description: Verknüpfen Sie dieses Projekt mit einem SquashTM-Projekt, um seine Testfälle, Ausführungen und Ergebnisse in Arbeitspaketen anzuzeigen.
           not_linked: Dieses Projekt ist nicht mit einem SquashTM-Projekt verknüpft.
       status_banner_component:
-        linked_project_missing: Das verknüpfte SquashTM-Projekt %{name} ist in SquashTM nicht mehr sichtbar. Möglicherweise wurde es gelöscht, oder das von OpenProject verwendete SquashTM-Konto hat den Zugriff darauf verloren.
+        linked_project_missing: Das verknüpfte SquashTM-Projekt %{name} ist in SquashTM nicht mehr sichtbar. Möglicherweise wurde es gelöscht, oder das von PrvisProjects verwendete SquashTM-Konto hat den Zugriff darauf verloren.
         projects_unavailable: Die SquashTM-Projekte konnten nicht geladen werden, da der SquashTM-Server nicht erreichbar ist. Bitte versuchen Sie es später noch einmal oder kontaktieren Sie Ihren Administrator.
-        server_not_configured: Für diese OpenProject-Instanz ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie Ihren Administrator, um die SquashTM-Integration einzurichten.
+        server_not_configured: Für diese PrvisProjects-Instanz ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie Ihren Administrator, um die SquashTM-Integration einzurichten.
     requirement_statuses:
       approved: Genehmigt
       obsolete: Veraltet
@@ -146,13 +146,13 @@ de:
           description: Es gibt zu dieser Anforderung noch keine Testfälle in SquashTM.
           title: Keine Testfälle
         requirement: Anforderung
-        requirement_missing: Die verknüpfte SquashTM-Anforderung ist in SquashTM nicht mehr sichtbar. Möglicherweise wurde sie gelöscht, oder das von OpenProject verwendete SquashTM-Konto hat den Zugriff darauf verloren.
+        requirement_missing: Die verknüpfte SquashTM-Anforderung ist in SquashTM nicht mehr sichtbar. Möglicherweise wurde sie gelöscht, oder das von PrvisProjects verwendete SquashTM-Konto hat den Zugriff darauf verloren.
         test_cases: Testfälle
         unavailable: Die Testfälle konnten nicht geladen werden, da der SquashTM-Server nicht erreichbar ist. Bitte versuchen Sie es später erneut.
       no_server_component:
-        admin_description: Für diese OpenProject Instanz ist kein SquashTM Server konfiguriert. Konfigurieren Sie einen in der Administration, um SquashTM Testergebnisse hier anzuzeigen.
+        admin_description: Für diese PrvisProjects Instanz ist kein SquashTM Server konfiguriert. Konfigurieren Sie einen in der Administration, um SquashTM Testergebnisse hier anzuzeigen.
         configure: SquashTM konfigurieren
-        description: Für diese OpenProject-Instanz ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie Ihren Administrator, um die SquashTM-Integration einzurichten.
+        description: Für diese PrvisProjects-Instanz ist kein SquashTM-Server konfiguriert. Bitte kontaktieren Sie Ihren Administrator, um die SquashTM-Integration einzurichten.
         heading: SquashTM ist nicht verfügbar
       not_linked_component:
         blankslate:

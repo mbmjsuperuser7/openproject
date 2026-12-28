@@ -23,4 +23,4 @@ ca:
   label_job_status_plural: Estats de les tasques
   plugin_openproject_job_status:
     description: Llista i estat de les tasques en segon pla.
-    name: Estat de les tasques d'OpenProject
+    name: Estat de les tasques d'PrvisProjects

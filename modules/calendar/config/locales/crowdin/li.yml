@@ -8,5 +8,5 @@ li:
   permission_view_calendar: Bekiek kalenders
   plugin_openproject_calendar:
     description: Gaef kalender weergaves.
-    name: OpenProject Kalender
+    name: PrvisProjects Kalender
   project_module_calendar_view: Kalenders

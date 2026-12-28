@@ -61,8 +61,8 @@ ru:
   notice_developer_strategy_otp: 'Стратегия разработчика сформировала следующий одноразовый пароль: %{token} (канал: %{channel})'
   notice_phone_number_format: 'Введите номер в следующем формате: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Этот плагин OpenProject аутентифицирует ваших пользователей, использующих двухфакторную аутентификацию с помощью одноразового пароля через стандарт TOTP (Google Authenticator) или послан на мобильный телефон пользователя с помощью SMS или голосового вызова.
-    name: Двухфакторная аутентификация OpenProject
+    description: Этот плагин PrvisProjects аутентифицирует ваших пользователей, использующих двухфакторную аутентификацию с помощью одноразового пароля через стандарт TOTP (Google Authenticator) или послан на мобильный телефон пользователя с помощью SMS или голосового вызова.
+    name: Двухфакторная аутентификация PrvisProjects
   text_otp_not_receive: Другие способы проверки
   text_send_otp_again: 'Повторно отправить одноразовый пароль:'
   two_factor_authentication:

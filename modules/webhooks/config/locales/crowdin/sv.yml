@@ -21,8 +21,8 @@ sv:
         one: Webhook
         other: Webbhookar
   plugin_openproject_webhooks:
-    description: Tillhandahåller ett plug-in API för att stödja OpenProject webhooks för bättre integration med tredje part.
-    name: Webhooks för OpenProject
+    description: Tillhandahåller ett plug-in API för att stödja PrvisProjects webhooks för bättre integration med tredje part.
+    name: Webhooks för PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ sv:
         created: Skapad
         internal_comment: Intern kommentar
         updated: Uppdaterad
-      explanation_html: 'När en händelse inträffar, till exempel när ett arbetspaket skapas eller ett projekt uppdateras, skickar OpenProject en POST-begäran till de konfigurerade webbslutpunkterna. Händelsen skickas ofta efter att den [konfigurerade aggregeringsperioden](aggregation_path) har löpt ut.
+      explanation_html: 'När en händelse inträffar, till exempel när ett arbetspaket skapas eller ett projekt uppdateras, skickar PrvisProjects en POST-begäran till de konfigurerade webbslutpunkterna. Händelsen skickas ofta efter att den [konfigurerade aggregeringsperioden](aggregation_path) har löpt ut.
 
         '
       form:
@@ -56,7 +56,7 @@ sv:
           selected: Endast utvalda projekt
           title: Aktiverade projekt
         secret:
-          description: 'Om angiven används detta hemliga värde av OpenProject för att signera webhook-nyttolasten.
+          description: 'Om angiven används detta hemliga värde av PrvisProjects för att signera webhook-nyttolasten.
 
             '
         selected_project_ids:

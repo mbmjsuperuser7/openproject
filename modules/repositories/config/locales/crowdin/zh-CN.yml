@@ -27,7 +27,7 @@ zh-CN:
           branches_and_commits: 从此提供商接收的所有分支和提交，以及它们与工作包的关联。
           issues: 从此提供商接收的所有问题，以及它们与工作包的关联。
           merge_requests: 从此提供商接收的所有合并请求和流水线，以及它们与工作包的关联。
-        description_html: 仓库提供商 %{provider} 将连同 OpenProject 从其中接收的所有数据一起删除。这包括：
+        description_html: 仓库提供商 %{provider} 将连同 PrvisProjects 从其中接收的所有数据一起删除。这包括：
         heading: 是否永久删除此仓库提供商？
         title: 删除仓库提供商
       gitlab_integration:
@@ -70,7 +70,7 @@ zh-CN:
           description_pending: 尚未选择 Webhook 用户。
           description_user: 必须使用 %{name} 的 API 密钥发送 Webhook。
           edit: 编辑 Webhook 用户
-          form_description: 用于通过其 API 密钥验证 Webhook 请求的 OpenProject 用户。该用户还会在工作包上发布自动评论，因此需要查看和评论工作包的权限。
+          form_description: 用于通过其 API 密钥验证 Webhook 请求的 PrvisProjects 用户。该用户还会在工作包上发布自动评论，因此需要查看和评论工作包的权限。
           title: Webhook 用户
       table:
         blank_description: 添加仓库提供商，以在工作包中查看其活动。

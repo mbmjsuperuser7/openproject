@@ -65,10 +65,10 @@ es:
           attributes:
             host:
               authorization_header_missing: no está completamente configurado. La instancia de Nextcloud no recibe la cabecera "Autorización", que es necesaria para la autorización basada en token Bearer de solicitudes API. Por favor, compruebe la configuración de tu servidor HTTP.
-              cannot_be_connected_to: no se ha podido acceder. Asegúrese de que se puede acceder al host y de que la aplicación de integración de OpenProject está instalada.
+              cannot_be_connected_to: no se ha podido acceder. Asegúrese de que se puede acceder al host y de que la aplicación de integración de PrvisProjects está instalada.
               minimal_nextcloud_version_not_met: no cumple los requisitos mínimos de versión (debe ser Nextcloud %{minimal_version} o posteriores, pero se ha detectado %{detected_version})
               not_nextcloud_server: no es un servidor de Nextcloud
-              op_application_not_installed: parece que no tienes la aplicación "Integración OpenProject" instalada. Por favor, instálala primero y vuelve a intentarlo.
+              op_application_not_installed: parece que no tienes la aplicación "Integración PrvisProjects" instalada. Por favor, instálala primero y vuelve a intentarlo.
             password:
               invalid_password: no es válido.
               unknown_error: no se ha podido validar con el proveedor de almacenamiento de archivos. Compruebe que la conexión funcione correctamente.
@@ -148,18 +148,18 @@ es:
         set_folder_permission: 'Configurar los permisos de la carpeta del proyecto gestionado:'
     errors:
       messages:
-        error: Se ha producido un error inesperado. Compruebe los registros de OpenProject para obtener más información o póngase en contacto con un administrador
+        error: Se ha producido un error inesperado. Compruebe los registros de PrvisProjects para obtener más información o póngase en contacto con un administrador
         folder_id_collision: Hay varios almacenamientos de proyectos que intentan gestionar la carpeta del proyecto %{folder}. Se ha omitido su sincronización.
-        forbidden: OpenProject no ha podido acceder al recurso solicitado. Compruebe su configuración de permisos en el proveedor de almacenamiento.
-        invalid_response: OpenProject no ha podido procesar la respuesta recibida del proveedor de almacenamiento. Consulte los registros de OpenProject para obtener más información o póngase en contacto con un administrador.
-        unauthorized: OpenProject no pudo autenticarse con el proveedor de almacenamiento. Asegúrese de que tiene acceso al mismo.
+        forbidden: PrvisProjects no ha podido acceder al recurso solicitado. Compruebe su configuración de permisos en el proveedor de almacenamiento.
+        invalid_response: PrvisProjects no ha podido procesar la respuesta recibida del proveedor de almacenamiento. Consulte los registros de PrvisProjects para obtener más información o póngase en contacto con un administrador.
+        unauthorized: PrvisProjects no pudo autenticarse con el proveedor de almacenamiento. Asegúrese de que tiene acceso al mismo.
       models:
         copy_project_folders_service:
           conflict: La carpeta %{destination_path} ya existe. Interrumpiendo el proceso para evitar sobreescrituras.
-          error: Se ha producido un error inesperado. Compruebe los registros de OpenProject para obtener más información o póngase en contacto con un administrador.
-          forbidden: OpenProject no ha podido acceder a la carpeta de origen. Compruebe su configuración de permisos en el proveedor de almacenamiento
+          error: Se ha producido un error inesperado. Compruebe los registros de PrvisProjects para obtener más información o póngase en contacto con un administrador.
+          forbidden: PrvisProjects no ha podido acceder a la carpeta de origen. Compruebe su configuración de permisos en el proveedor de almacenamiento
           not_found: No se ha encontrado la ubicación de la plantilla de origen %{source_path}.
-          unauthorized: OpenProject no pudo autenticarse con el proveedor de almacenamiento. Compruebe su configuración de almacenamiento
+          unauthorized: PrvisProjects no pudo autenticarse con el proveedor de almacenamiento. Compruebe su configuración de almacenamiento
         nextcloud_sync_service:
           attributes:
             add_user_to_group:
@@ -180,17 +180,17 @@ es:
               conflict: 'El usuario %{user} no se ha podido eliminar del grupo %{group} por la siguiente razón: %{reason}'
               failed_to_remove: 'El usuario %{user} no se ha podido eliminar del grupo %{group} por la siguiente razón: %{reason}'
             rename_project_folder:
-              conflict: OpenProject no ha podido renombrar la carpeta del proyecto en %{current_path} puesto que ya existe una carpeta con el mismo nombre
-              forbidden: El usuario de OpenProject no tiene acceso a la carpeta %{current_path}.
+              conflict: PrvisProjects no ha podido renombrar la carpeta del proyecto en %{current_path} puesto que ya existe una carpeta con el mismo nombre
+              forbidden: El usuario de PrvisProjects no tiene acceso a la carpeta %{current_path}.
               not_found: No se encontró %{current_path}.
             set_folders_permissions:
               permission_not_set: no se han podido establecer permisos en %{path}.
-          error: Se ha producido un error inesperado. Asegúrese de que su instancia de Nextcloud es accesible y compruebe los registros de los trabajadores de OpenProject para obtener más información
+          error: Se ha producido un error inesperado. Asegúrese de que su instancia de Nextcloud es accesible y compruebe los registros de los trabajadores de PrvisProjects para obtener más información
           group_does_not_exist: "%{group} no existe. Compruebe la configuración de su instancia de Nextcloud."
-          insufficient_privileges: OpenProject no tiene suficientes privilegios para añadir a %{user} a %{group}. Compruebe la configuración de su grupo en Nextcloud.
+          insufficient_privileges: PrvisProjects no tiene suficientes privilegios para añadir a %{user} a %{group}. Compruebe la configuración de su grupo en Nextcloud.
           not_allowed: Nextcloud bloquea la solicitud.
-          not_found: OpenProject no ha podido encontrar el archivo en el proveedor de almacenamiento Nextcloud. Comprueba si no ha sido eliminado.
-          unauthorized: OpenProject no pudo sincronizarse con Nextcloud. Compruebe su almacenamiento y la configuración de Nextcloud.
+          not_found: PrvisProjects no ha podido encontrar el archivo en el proveedor de almacenamiento Nextcloud. Comprueba si no ha sido eliminado.
+          unauthorized: PrvisProjects no pudo sincronizarse con Nextcloud. Compruebe su almacenamiento y la configuración de Nextcloud.
           user_does_not_exist: "%{user} no existe en Nextcloud."
         one_drive_sync_service:
           attributes:
@@ -200,16 +200,16 @@ es:
             hide_inactive_folders:
               permission_not_set: no se han podido establecer permisos en %{path}.
             remote_folders:
-              request_error: OpenProject no ha podido acceder a su unidad %{drive_id}. Compruebe si su configuración de almacenamiento es correcta.
+              request_error: PrvisProjects no ha podido acceder a su unidad %{drive_id}. Compruebe si su configuración de almacenamiento es correcta.
             rename_project_folder:
-              conflict: OpenProject no ha podido renombrar la carpeta %{current_path} a %{project_folder_name} puesto que ya existe una carpeta con el mismo nombre.
-              forbidden: OpenProject no tiene acceso a %{current_path} para cambiarle el nombre.
+              conflict: PrvisProjects no ha podido renombrar la carpeta %{current_path} a %{project_folder_name} puesto que ya existe una carpeta con el mismo nombre.
+              forbidden: PrvisProjects no tiene acceso a %{current_path} para cambiarle el nombre.
               not_found: No se encontró %{current_path}.
             set_folders_permissions:
               permission_not_set: no se han podido establecer permisos en %{path}.
-          error: Se ha producido un error inesperado. Asegúrese de que se puede acceder a OneDrive y compruebe los registros del trabajador de OpenProject para obtener más información.
-          not_allowed: OpenProject no tenía permiso para acceder a su unidad OneDrive. Compruebe los permisos establecidos en la aplicación Azure.
-          unauthorized: OpenProject no pudo sincronizarse con OneDrive. Compruebe su almacenamiento y la configuración de la aplicación Azure.
+          error: Se ha producido un error inesperado. Asegúrese de que se puede acceder a OneDrive y compruebe los registros del trabajador de PrvisProjects para obtener más información.
+          not_allowed: PrvisProjects no tenía permiso para acceder a su unidad OneDrive. Compruebe los permisos establecidos en la aplicación Azure.
+          unauthorized: PrvisProjects no pudo sincronizarse con OneDrive. Compruebe su almacenamiento y la configuración de la aplicación Azure.
           user_does_not_exist: "%{user} no existe en Nextcloud."
         sharepoint_sync_service:
           attributes:
@@ -219,15 +219,15 @@ es:
             hide_inactive_folders:
               permission_not_set: no se han podido establecer permisos en %{path}.
             rename_project_folder:
-              conflict: OpenProject no ha podido renombrar la carpeta %{current_path} a %{project_folder_name} puesto que ya existe una carpeta con el mismo nombre
-              forbidden: OpenProject no tiene acceso a %{current_path} para cambiarle el nombre.
+              conflict: PrvisProjects no ha podido renombrar la carpeta %{current_path} a %{project_folder_name} puesto que ya existe una carpeta con el mismo nombre
+              forbidden: PrvisProjects no tiene acceso a %{current_path} para cambiarle el nombre.
               not_found: No se encontró %{current_path}.
             set_folders_permissions:
               permission_not_set: no se han podido establecer permisos en %{path}.
-          error: Se ha producido un error inesperado. Asegúrese de que se puede acceder a OneDrive y compruebe los registros del trabajador de OpenProject para obtener más información
-          not_allowed: OpenProject no tenía permiso para acceder a su unidad OneDrive. Compruebe los permisos establecidos en la aplicación Azure.
-          not_found: OpenProject no pudo acceder a su biblioteca %{drive_name}. Compruebe las bibliotecas de documentos de su sitio de Sharepoint.
-          unauthorized: OpenProject no pudo sincronizarse con OneDrive. Compruebe su almacenamiento y la configuración de la aplicación Azure.
+          error: Se ha producido un error inesperado. Asegúrese de que se puede acceder a OneDrive y compruebe los registros del trabajador de PrvisProjects para obtener más información
+          not_allowed: PrvisProjects no tenía permiso para acceder a su unidad OneDrive. Compruebe los permisos establecidos en la aplicación Azure.
+          not_found: PrvisProjects no pudo acceder a su biblioteca %{drive_name}. Compruebe las bibliotecas de documentos de su sitio de Sharepoint.
+          unauthorized: PrvisProjects no pudo sincronizarse con OneDrive. Compruebe su almacenamiento y la configuración de la aplicación Azure.
           user_does_not_exist: "%{user} no existe en Nextcloud."
         upload_link_service:
           not_found: No se ha podido encontrar la carpeta de destino %{folder} en %{storage_name}.
@@ -240,19 +240,19 @@ es:
     buttons:
       done_continue: Hecho, continuar
       open_storage: Abrir almacenamiento de archivos
-      replace_oauth_application: Reemplazar OpenProject OAuth
+      replace_oauth_application: Reemplazar PrvisProjects OAuth
       replace_oauth_client: Reemplazar %{provider_type} OAuth
       save_and_continue: Guardar y continuar
       select_folder: Seleccionar carpeta
     configuration_checks:
       oauth_client_incomplete:
-        nextcloud: Permitir a OpenProject acceder a los datos de Nextcloud usando OAuth.
-        one_drive: Permitir a OpenProject acceder a datos Azure usando OAuth para conectar OneDrive.
-        sharepoint: Permitir a OpenProject acceder a los datos de SharePoint usando OAuth.
+        nextcloud: Permitir a PrvisProjects acceder a los datos de Nextcloud usando OAuth.
+        one_drive: Permitir a PrvisProjects acceder a datos Azure usando OAuth para conectar OneDrive.
+        sharepoint: Permitir a PrvisProjects acceder a los datos de SharePoint usando OAuth.
       redirect_uri_incomplete:
         one_drive: Completa la configuración con la redirección URI correcta.
         sharepoint: Complete la configuración con la redirección URI correcta.
-    confirm_replace_oauth_application: Esta acción restablecerá las credenciales OAuth actuales. Después de confirmar tendrá que volver a introducir las credenciales en el proveedor de almacenamiento y todos los usuarios remotos tendrán que autorizarse contra OpenProject de nuevo. ¿Seguro que desea continuar?
+    confirm_replace_oauth_application: Esta acción restablecerá las credenciales OAuth actuales. Después de confirmar tendrá que volver a introducir las credenciales en el proveedor de almacenamiento y todos los usuarios remotos tendrán que autorizarse contra PrvisProjects de nuevo. ¿Seguro que desea continuar?
     confirm_replace_oauth_client: Esta acción restablecerá las credenciales OAuth actuales. Después de confirmar tendrá que introducir nuevas credenciales del proveedor de almacenamiento y todos los usuarios tendrán que autorizarse contra %{provider_type} de nuevo. ¿Seguro que desea continuar?
     delete_warning:
       project_storage_delete_result_1: Se eliminarán todos los enlaces a los archivos y carpetas correspondientes
@@ -265,7 +265,7 @@ es:
     dependencies:
       nextcloud:
         group_folders_app: Carpetas de equipo
-        integration_app: Integración OpenProject
+        integration_app: Integración PrvisProjects
     enabled_in_projects:
       setup_incomplete_description: Este almacenamiento tiene una configuración incompleta. Complete la configuración antes de habilitarlo en varios proyectos.
       setup_incomplete_header: Configuración de almacenamiento incompleta
@@ -274,7 +274,7 @@ es:
       access_management:
         automatic_management: Habilitar el acceso y las carpetas gestionados automáticamente
         automatic_management_description: Cada proyecto podrá decidir, cuando se le añada un almacenamiento, si desea el enfoque de gestión automática o manual para la gestión de carpetas y accesos.
-        description: OpenProject puede crear y gestionar automáticamente carpetas de proyectos cuando se añade un almacenamiento de archivos a un proyecto. Esto puede dar lugar a una estructura de carpetas más organizada y a una gestión de acceso sencilla que garantiza el acceso a todos los usuarios relevantes.
+        description: PrvisProjects puede crear y gestionar automáticamente carpetas de proyectos cuando se añade un almacenamiento de archivos a un proyecto. Esto puede dar lugar a una estructura de carpetas más organizada y a una gestión de acceso sencilla que garantiza el acceso a todos los usuarios relevantes.
         manual_management: Solo permitir el acceso y las carpetas gestionados manualmente
         manual_management_description: Los proyectos que utilicen este almacenamiento no tendrán la opción de utilizar el enfoque de gestión automática. Las carpetas y el acceso deben gestionarse manualmente.
         setup_incomplete: Seleccione el tipo de gestión del acceso de los usuarios y la creación de carpetas.
@@ -290,7 +290,7 @@ es:
           manual_management: Solo permitir el acceso y las carpetas gestionados manualmente
           manual_management_description: Los proyectos que utilicen este almacenamiento no tendrán la opción de utilizar el enfoque de gestión automática. Las carpetas y el acceso deben gestionarse manualmente.
       one_drive_oauth: Azure OAuth
-      openproject_oauth: OpenProject OAuth
+      openproject_oauth: PrvisProjects OAuth
       project_folders: Carpeta del proyecto
       redirect_uri: Redirigir URI
       sharepoint_oauth: Azure OAuth
@@ -350,7 +350,7 @@ es:
           nc_host_not_found: No se ha encontrado ningún servidor Nextcloud en la URL de host configurada. Compruebe la configuración.
           nc_oauth_request_not_found: No se ha encontrado el terminal para obtener el usuario actualmente conectado. Consulte los registros del servidor para obtener más información.
           nc_oauth_request_unauthorized: El usuario actual no está autorizado a acceder al almacenamiento remoto de archivos. Consulte los registros del servidor para obtener más información.
-          nc_oauth_token_missing: OpenProject no puede probar la comunicación a nivel de usuario con Nextcloud, ya que el usuario aún no ha vinculado su cuenta de Nextcloud.
+          nc_oauth_token_missing: PrvisProjects no puede probar la comunicación a nivel de usuario con Nextcloud, ya que el usuario aún no ha vinculado su cuenta de Nextcloud.
           nc_project_folder_missing: No se ha encontrado la carpeta del proyecto «%{project}» creada anteriormente.
           nc_team_folder_not_found: No se ha podido encontrar la carpeta del equipo.
           nc_unexpected_files: 'Se han encontrado archivos inesperados en la carpeta del equipo gestionado. Por ejemplo: %{sample}'
@@ -363,7 +363,7 @@ es:
           od_drive_id_not_found: No se ha podido encontrar el ID de unidad configurado. Compruebe la configuración.
           od_oauth_request_not_found: No se ha encontrado el terminal para obtener el usuario actualmente conectado. Consulte los registros del servidor para obtener más información.
           od_oauth_request_unauthorized: El usuario actual no está autorizado a acceder al almacenamiento remoto de archivos. Consulte los registros del servidor para obtener más información.
-          od_oauth_token_missing: OpenProject no puede probar la comunicación a nivel de usuario con OneDrive, ya que el usuario aún no ha vinculado su cuenta de Microsoft.
+          od_oauth_token_missing: PrvisProjects no puede probar la comunicación a nivel de usuario con OneDrive, ya que el usuario aún no ha vinculado su cuenta de Microsoft.
           od_tenant_id_wrong: El ID de directorio (inquilino) configurado no es válido. Compruebe la configuración.
           od_test_folder_exists: La carpeta %{folder_name} necesaria para la prueba ya existe. Elimínela e inténtelo de nuevo.
           od_unexpected_content: Contenido inesperado encontrado dentro la unidad.
@@ -382,7 +382,7 @@ es:
           sp_existing_test_folder: La carpeta %{folder_name} necesaria para la prueba ya existe en SharePoint. Elimínela e inténtelo de nuevo.
           sp_oauth_request_error: Ha habido un error en la solicitud vinculada al usuario a SharePoint. Consulte los registros del servidor para obtener más información.
           sp_oauth_request_unauthorized: El usuario actual no está autorizado a acceder al almacenamiento remoto de archivos. Consulte los registros del servidor para obtener más información.
-          sp_oauth_token_missing: OpenProject no puede probar la comunicación a nivel de usuario con SharePoint, ya que el usuario aún no ha vinculado su cuenta de SharePoint.
+          sp_oauth_token_missing: PrvisProjects no puede probar la comunicación a nivel de usuario con SharePoint, ya que el usuario aún no ha vinculado su cuenta de SharePoint.
           sp_tenant_id_missing: Falta el ID de directorio (inquilino) configurado para SharePoint. Compruebe la configuración.
           sp_unexpected_content: Se ha encontrado contenido inesperado en la biblioteca de documentos de SharePoint.
           unknown_error: No se ha podido validar la conexión. Se ha producido un error desconocido. Compruebe los registros del servidor para obtener más información.
@@ -407,7 +407,7 @@ es:
       project_folder_bulk: La carpeta del proyecto es la carpeta predeterminada para la carga de archivos de todos los proyectos seleccionados. Puede modificar esto individualmente en los ajustes de cada proyecto. No obstante, los usuarios pueden subir archivos a otras ubicaciones.
     instructions:
       all_available_storages_already_added: Ya se añadieron todos los almacenes disponibles al proyecto.
-      authentication_method: La forma en que se autentican las solicitudes entre OpenProject y el Almacenamiento.
+      authentication_method: La forma en que se autentican las solicitudes entre PrvisProjects y el Almacenamiento.
       automatic_folder: Esto creará automáticamente una carpeta raíz para este proyecto y gestionará los permisos de acceso para cada miembro del proyecto.
       empty_project_folder_validation: Es obligatorio seleccionar una carpeta para continuar.
       existing_manual_folder: Puede designar una carpeta existente como carpeta raíz de este proyecto. Sin embargo, los permisos no se gestionan automáticamente, sino que el administrador debe asegurarse manualmente de que los usuarios pertinentes tienen acceso. La carpeta seleccionada puede ser utilizada por varios proyectos.
@@ -416,16 +416,16 @@ es:
       name: Dale un nombre a tu almacenamiento para que los usuarios puedan diferenciar entre múltiples almacenamientos.
       new_storage_html: Lee nuestra documentación sobre cómo configurar la integración con el almacenamiento de archivos de [%{provider_name}](docs_url) para obtener más información.
       nextcloud:
-        integration: Administración de Nextcloud / OpenProject
-        oauth_configuration_html: Copie estos valores de [Administración de Nextcloud / OpenProject](application_link).
-        provider_configuration_html: Asegúrese de tener privilegios de administración en su instancia de Nextcloud y de que la [aplicación «Integration OpenProject»](application_link) esté instalada antes de realizar la configuración.
+        integration: Administración de Nextcloud / PrvisProjects
+        oauth_configuration_html: Copie estos valores de [Administración de Nextcloud / PrvisProjects](application_link).
+        provider_configuration_html: Asegúrese de tener privilegios de administración en su instancia de Nextcloud y de que la [aplicación «Integration PrvisProjects»](application_link) esté instalada antes de realizar la configuración.
         storage_audience: El ID del cliente que la instancia de Nextcloud utiliza para comunicarse con el proveedor de identidad.
         storage_audience_placeholder: por ejemplo, Nextcloud
         token_exchange_scope: Los ámbitos que deben solicitarse durante el intercambio de tokens, cada uno separado por un espacio.
       no_specific_folder: Por defecto, cada usuario comenzará en su propia carpeta de inicio cuando cargue un archivo.
       no_storage_set_up: Aún no se han configurado los almacenamientos de archivos.
       not_logged_into_storage: Para seleccionar una carpeta de proyecto, inicie primero la sesión
-      oauth_application_details_html: No podrás volver a acceder al valor del secreto de cliente una vez que cierres esta ventana. Copia estos valores en la [configuración de integración de Nextcloud con OpenProject](oauth_application_details_link).
+      oauth_application_details_html: No podrás volver a acceder al valor del secreto de cliente una vez que cierres esta ventana. Copia estos valores en la [configuración de integración de Nextcloud con PrvisProjects](oauth_application_details_link).
       one_drive:
         copy_redirect_uri: Copiar URI de redirección
         drive_id_html: Copie el ID de la unidad deseada siguiendo los pasos de la [documentación de almacenamiento de archivos de OneDrive](drive_id_guide).
@@ -442,11 +442,11 @@ es:
       setting_up_storages: Para configurar almacenes de archivos, visite
       setting_up_storages_non_admin: Los administradores pueden configurar almacenamientos de archivos en Administración > Almacenamientos de archivos.
       sharepoint:
-        integration: Administración de SharePoint / OpenProject
+        integration: Administración de SharePoint / PrvisProjects
         oauth_configuration_html: Copie estos valores de la aplicación deseada en el [sitio de SharePoint](application_link).
         provider_configuration_html: Asegúrese de tener privilegios de administración en el [sitio de SharePoint](application_link) o contacte con el equipo de administración de Microsoft antes de realizar la configuración. En el portal, también debe registrar una aplicación de Azure o utilizar una existente para la autenticación.
       type: 'Por favor, asegúrese de tener privilegios de administrador en su instancia de Nextcloud y tener la siguiente aplicación instalada antes de hacer la configuración:'
-      type_link_text: "“Integración OpenProject”"
+      type_link_text: "“Integración PrvisProjects”"
     label_active: Activo
     label_add_new_storage: Añadir nuevo almacenamiento
     label_automatic_folder: Nueva carpeta con permisos gestionados automáticamente
@@ -470,8 +470,8 @@ es:
     label_no_selected_folder: No hay carpeta seleccionada
     label_no_specific_folder: Ninguna carpeta específica
     label_oauth_client_id: ID de cliente OAuth
-    label_openproject_oauth_application_id: OpenProject OAuth Client ID
-    label_openproject_oauth_application_secret: OpenProject OAuth Client Secret
+    label_openproject_oauth_application_id: PrvisProjects OAuth Client ID
+    label_openproject_oauth_application_secret: PrvisProjects OAuth Client Secret
     label_project_folder: Carpeta del proyecto
     label_provider: Proveedor
     label_redirect_uri: Redirigir URI
@@ -511,7 +511,7 @@ es:
         title: Configuración de integración completada
       timeout:
         link_text: estado de salud de la configuración de almacenamiento de archivos
-        subtitle: OpenProject no ha podido proporcionarle acceso a la carpeta del proyecto en el plazo previsto. Inténtelo de nuevo.<br><br> Si el problema persiste, contacte con su administrador de OpenProject para comprobar %{storages_health_link}.
+        subtitle: PrvisProjects no ha podido proporcionarle acceso a la carpeta del proyecto en el plazo previsto. Inténtelo de nuevo.<br><br> Si el problema persiste, contacte con su administrador de PrvisProjects para comprobar %{storages_health_link}.
       waiting:
         subtitle: Un momento, por favor, esto puede llevar algún tiempo...
         title: Estamos configurando tus permisos en la carpeta del proyecto.
@@ -520,8 +520,8 @@ es:
         delete: "¿Eliminar el almacenamiento de archivos?"
         subtitle: Añadir un archivo de almacenamiento externo para subir, enlazar y gestionar los archivos en los paquetes de trabajo.
       managed_project_folders:
-        subtitle: Deja que OpenProject cree carpetas por proyecto automáticamente. Esto es recomendable, ya que garantiza que cada miembro del equipo tenga siempre los permisos de acceso correctos.
-        subtitle_short: Permitir que OpenProject cree carpetas por proyecto automáticamente.
+        subtitle: Deja que PrvisProjects cree carpetas por proyecto automáticamente. Esto es recomendable, ya que garantiza que cada miembro del equipo tenga siempre los permisos de acceso correctos.
+        subtitle_short: Permitir que PrvisProjects cree carpetas por proyecto automáticamente.
         title: Carpetas de proyecto administradas automáticamente
       project_settings:
         edit: Edite el archivo de almacenamiento a este proyecto
@@ -546,7 +546,7 @@ es:
         name: OneDrive
         name_placeholder: ej. OneDrive
       sharepoint:
-        drive_description: Biblioteca de documentos con gestión de acceso de OpenProject
+        drive_description: Biblioteca de documentos con gestión de acceso de PrvisProjects
         label_oauth_client_id: Identificador de la aplicación Azure OAuth (cliente)
         label_oauth_client_secret: Valor secreto del cliente de Azure OAuth
         name: SharePoint
@@ -557,10 +557,10 @@ es:
     storage_audience:
       documentation_intro: Lea nuestra documentación para obtener más información sobre las siguientes opciones y configuración del proveedor de identidad.
       idp:
-        helptext: OpenProject utilizará el token de acceso recibido por el proveedor de identidad durante el inicio de sesión para autenticar las solicitudes para el almacenamiento. No intentará obtener otro token.
+        helptext: PrvisProjects utilizará el token de acceso recibido por el proveedor de identidad durante el inicio de sesión para autenticar las solicitudes para el almacenamiento. No intentará obtener otro token.
         label: Usar token de acceso obtenido durante el inicio de sesión del usuario
       manual:
-        helptext: OpenProject intercambiará un token con el proveedor de identidad para la audiencia dada.
+        helptext: PrvisProjects intercambiará un token con el proveedor de identidad para la audiencia dada.
         label: Especificar manualmente la audiencia con la que intercambiar el token de acceso (recomendado)
     storage_list_blank_slate:
       description: Añade un almacenamiento para verlos aquí.
@@ -568,8 +568,8 @@ es:
     successful_storage_connection: "¡Almacenamiento conectado con éxito! Recuerda activar el almacenamiento en la pestaña Proyectos de cada proyecto deseado para usarlo."
     upsell:
       one_drive:
-        description: Integre su unidad de OneDrive como almacenamiento de archivos con OpenProject. Suba archivos y vincúlelos directamente a paquetes de trabajo en un proyecto.
+        description: Integre su unidad de OneDrive como almacenamiento de archivos con PrvisProjects. Suba archivos y vincúlelos directamente a paquetes de trabajo en un proyecto.
         title: Integración de OneDrive
       sharepoint:
-        description: Integre su SharePoint como almacenamiento de archivos con OpenProject. Suba archivos y vincúlelos directamente a paquetes de trabajo en un proyecto.
+        description: Integre su SharePoint como almacenamiento de archivos con PrvisProjects. Suba archivos y vincúlelos directamente a paquetes de trabajo en un proyecto.
         title: Integración de SharePoint

@@ -8,5 +8,5 @@ ar:
   permission_view_calendar: عرض التقويمات
   plugin_openproject_calendar:
     description: يوفر مشاهدات التقويم.
-    name: فتح تقويم OpenProject
+    name: فتح تقويم PrvisProjects
   project_module_calendar_view: التقويمات

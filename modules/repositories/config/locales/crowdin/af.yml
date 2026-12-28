@@ -29,7 +29,7 @@ af:
           branches_and_commits: All branches and commits received from this provider and their links to work packages.
           issues: All issues received from this provider and their links to work packages.
           merge_requests: All merge requests and pipelines received from this provider and their links to work packages.
-        description_html: 'The repository provider %{provider} will be deleted together with all data OpenProject received from it. This includes:'
+        description_html: 'The repository provider %{provider} will be deleted together with all data PrvisProjects received from it. This includes:'
         heading: Permanently delete this repository provider?
         title: Delete repository provider
       gitlab_integration:
@@ -72,7 +72,7 @@ af:
           description_pending: No webhook user has been chosen yet.
           description_user: Webhooks have to be sent with an API key of %{name}.
           edit: Edit webhook user
-          form_description: The OpenProject user whose API key authenticates webhook requests. This user also posts automated comments on work packages and needs permission to view and comment on them.
+          form_description: The PrvisProjects user whose API key authenticates webhook requests. This user also posts automated comments on work packages and needs permission to view and comment on them.
           title: Webhook user
       table:
         blank_description: Add a repository provider to see its activity in work packages.

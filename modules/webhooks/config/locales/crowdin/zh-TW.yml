@@ -19,8 +19,8 @@ zh-TW:
       webhooks/webhook:
         other: Webhook
   plugin_openproject_webhooks:
-    description: 為更良好整合第三方服務，提供外掛程式 API 支援 OpenProject Webhook
-    name: OpenProject Webhooks
+    description: 為更良好整合第三方服務，提供外掛程式 API 支援 PrvisProjects Webhook
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ zh-TW:
         created: 已建立
         internal_comment: 內部留言
         updated: 已更新
-      explanation_html: '發生事件時（例如建立任務或更新專案），OpenProject 會向設定的網路端點傳送 POST 請求。事件通常會在[設定的合併期間](aggregation_path)過後才傳送。
+      explanation_html: '發生事件時（例如建立任務或更新專案），PrvisProjects 會向設定的網路端點傳送 POST 請求。事件通常會在[設定的合併期間](aggregation_path)過後才傳送。
 
         '
       form:
@@ -54,7 +54,7 @@ zh-TW:
           selected: 只限已選取的專案
           title: 已啟用的專案
         secret:
-          description: '若有設定，OpenProject 會使用此密鑰值簽署 webhook payload。
+          description: '若有設定，PrvisProjects 會使用此密鑰值簽署 webhook payload。
 
             '
         selected_project_ids:

@@ -611,7 +611,7 @@ tr:
         empty: boş olamaz.
         enterprise_plan_required: en azından %{plan_name} gerektirir.
         error_conflict: Bu arada, bilgi en az bir başka kullanıcı tarafından güncellendi.
-        error_enterprise_only: "%{action} yalnızca OpenProject Enterprise sürümünde mevcuttur."
+        error_enterprise_only: "%{action} yalnızca PrvisProjects Enterprise sürümünde mevcuttur."
         error_not_found: bulunamadı.
         error_readonly: yazılmaya çalışıldı fakat yazılabilir değil.
         error_unauthorized: erişilemez.
@@ -665,7 +665,7 @@ tr:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: en fazla uzunluğa eşit veya daha küçük olmalıdır.
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: zaten alınmıştır.
@@ -922,7 +922,7 @@ tr:
         repository:
           invalid_url: geçerli bir depo URL veya yol değil.
           must_not_be_ssh: bir SSH url olmamalı.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: bir dizin değil.
           not_available: SCM satıcısı yok
           not_whitelisted: yapılandırmasına izin verilmiyor.
@@ -1500,15 +1500,15 @@ tr:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1524,13 +1524,13 @@ tr:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Renk teması
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Özel)"
       colors:
         accent-color: Vurgu rengi
@@ -1597,7 +1597,7 @@ tr:
     import:
       title: İçeri Aktar
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc bellek ayırıcı
@@ -1615,7 +1615,7 @@ tr:
         title: Beta - Try it out!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: Henüz yapılandırılmış Jira ana bilgisayarı yok
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1643,7 +1643,7 @@ tr:
         cannot_delete_with_imports: Mevcut içe aktarmalarla Jira ana bilgisayarı silinemiyor
         custom_field_creation_failed: "'%{name}' özel alanı oluşturulamadı: %{message}"
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -1793,7 +1793,7 @@ tr:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -1891,7 +1891,7 @@ tr:
               button_continue: Devam et
               button_select: Projeleri seçin
               button_select_projects: İçe aktarılacak projeleri seçin
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Completed
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2025,11 +2025,11 @@ tr:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject aşağıdaki araçları destekler. Her biri etkinleştirilebilir, adı ve açıklaması değiştirilebilir. Daha fazla bilgi için   [documentation on MCP tools](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects aşağıdaki araçları destekler. Her biri etkinleştirilebilir, adı ve açıklaması değiştirilebilir. Daha fazla bilgi için   [documentation on MCP tools](docs_url).
         resources_heading: Kaynaklar
         resources_submit: Kaynakları güncelle
-        tools_description: OpenProject aşağıdaki araçları destekler. Her biri etkinleştirilebilir, adı ve açıklaması değiştirilebilir. Daha fazla bilgi için   [documentation on MCP tools](docs_url).
+        tools_description: PrvisProjects aşağıdaki araçları destekler. Her biri etkinleştirilebilir, adı ve açıklaması değiştirilebilir. Daha fazla bilgi için   [documentation on MCP tools](docs_url).
         tools_heading: Araçlar
         tools_submit: Araçları güncelle
       multi_update:
@@ -2111,19 +2111,19 @@ tr:
       edit:
         label_delete_scim_client: SCIM istemcisini sil
       form:
-        auth_provider_description: Bu, SCIM sağlayıcısı tarafından eklenen kullanıcıların OpenProject'te kimlik doğrulaması yapmak için kullanacağı hizmettir.
-        authentication_method_description_html: SCIM istemcisi OpenProject'te bu şekilde kimlik doğrulaması yapar. Lütfen OAuth belirteçlerinin <code>scim_v2</code> kapsamını içerdiğinden emin olun.
+        auth_provider_description: Bu, SCIM sağlayıcısı tarafından eklenen kullanıcıların PrvisProjects'te kimlik doğrulaması yapmak için kullanacağı hizmettir.
+        authentication_method_description_html: SCIM istemcisi PrvisProjects'te bu şekilde kimlik doğrulaması yapar. Lütfen OAuth belirteçlerinin <code>scim_v2</code> kapsamını içerdiğinden emin olun.
         description: Bu yapılandırma seçenekleri hakkında daha fazla bilgi için lütfen [SAML sağlayıcılarını yapılandırma belgeleri] (docs_url) bakın.
         jwt_sub_description: Örneğin, Keycloak için bu, SCIM istemcisi ile ilişkili hizmet hesabının UUID'sidir. Kullanım durumunuz için söz konusu talebi nasıl bulacağınızı öğrenmek için [belgelerimize] (docs_url) başvurun.
         name_description: Diğer yöneticilerin bu istemcinin neden yapılandırıldığını daha iyi anlamalarına yardımcı olacak bir ad seçin.
       index:
-        description: Burada yapılandırılan SCIM istemcileri, kullanıcı hesaplarını ve gruplarını sağlamak, güncellemek ve onaylarını kaldırmak için OpenProject SCIM sunucu API'si ile etkileşime girebilir.
+        description: Burada yapılandırılan SCIM istemcileri, kullanıcı hesaplarını ve gruplarını sağlamak, güncellemek ve onaylarını kaldırmak için PrvisProjects SCIM sunucu API'si ile etkileşime girebilir.
         label_create_button: SCIM istemcisi ekle
       new:
         title: Yeni SCIM istemcisi
       revoke_static_token_dialog_component:
         confirm_button: İptal et
-        description: The SCIM client that uses this token will no longer be able to access OpenProject's SCIM server API.
+        description: The SCIM client that uses this token will no longer be able to access PrvisProjects's SCIM server API.
         heading: Bu belirteci iptal etmek istediğinizden emin misiniz?
         title: Statik anahtarı iptal et
       table_component:
@@ -2132,7 +2132,7 @@ tr:
           title: Henüz yapılandırılmış SCIM istemcisi yok
         user_count: Kullanıcılar
       token_list_component:
-        description: Burada oluşturduğunuz belirteçler, OpenProject SCIM API'sine erişmek için bir SCIM istemcisi tarafından geçirilebilir.
+        description: Burada oluşturduğunuz belirteçler, PrvisProjects SCIM API'sine erişmek için bir SCIM istemcisi tarafından geçirilebilir.
         heading: Anahtarlar
         label_add_token: Erişim Anahtarı
         label_aria_add_token: Anahtar ekle
@@ -2206,7 +2206,7 @@ tr:
             one: "... %{count} more project"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2544,7 +2544,7 @@ tr:
     work_package_id: İş paketi
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Giriş ve kayıt
@@ -2569,7 +2569,7 @@ tr:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2597,7 +2597,7 @@ tr:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: Yedek jeton oluşturun
       heading_reset: Yedekleme jetonunu sıfırlayın
-      implications: 'Yedeklemeleri etkinleştirmek, gerekli izinlere ve bu yedekleme jetonuna sahip herhangi bir kullanıcının bu OpenProject kurulumunun tüm verilerini içeren bir yedeği indirmesine izin verecektir. Bu, diğer tüm kullanıcıların verilerini içerir.
+      implications: 'Yedeklemeleri etkinleştirmek, gerekli izinlere ve bu yedekleme jetonuna sahip herhangi bir kullanıcının bu PrvisProjects kurulumunun tüm verilerini içeren bir yedeği indirmesine izin verecektir. Bu, diğer tüm kullanıcıların verilerini içerir.
 
         '
       info: 'Yedek oluşturabilmek için bir yedekleme belirteci oluşturmanız gerekecektir. Her yedekleme talebinde bulunduğunuzda, bu belirteci sağlamanız gerekecektir. Bu kullanıcı için yedeklemeleri devre dışı bırakmak için yedekleme jetonunu silebilirsiniz.
@@ -2941,7 +2941,7 @@ tr:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: Rol ataması yok
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Öncelikle iş paketi veya proje seçimi gereklidir
     project_specific_values:
@@ -3255,7 +3255,7 @@ tr:
       already_retrieved: 'Your trial enterprise token was already retrieved. Please check your emails for the token being attached. Please reach out to our support team if you need a new one.
 
         '
-      confirmation_info: 'Size %{date} tarihinde %{email} adresine OpenProject Enterprise''ın ücretsiz deneme sürümünü başlatmanız için gerekli tüm bilgileri içeren bir e-posta gönderdik. Lütfen gelen kutunuzu kontrol edin ve 14 günlük ücretsiz denemenizi başlatmak için verilen onay bağlantısına tıklayın.
+      confirmation_info: 'Size %{date} tarihinde %{email} adresine PrvisProjects Enterprise''ın ücretsiz deneme sürümünü başlatmanız için gerekli tüm bilgileri içeren bir e-posta gönderdik. Lütfen gelen kutunuzu kontrol edin ve 14 günlük ücretsiz denemenizi başlatmak için verilen onay bağlantısına tıklayın.
 
         '
       confirmation_subline: 'Lütfen gelen kutunuzu kontrol edin ve 14 günlük ücretsiz denemenizi başlatmak için adımları izleyin.
@@ -3264,13 +3264,13 @@ tr:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: Anahtar, şu anda yapılandırılmış ana bilgisayar adınız için geçerli olacaktır.
       not_found: Bir deneme anahtarı talep ettiniz, ancak bu talep artık mevcut değil. Lütfen tekrar deneyin.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Tekrar talep edin
       resend_action: Onay e-postasını yeniden gönder
       successfully_saved: Deneme amaçlı kurumsal anahtarınızı başarıyla alındı.
       token_sent: Deneme anahtarı talep edildi
       wait_for_confirmation: Deneme anahtarını alabilmeniz için adresinizi onaylamanız amacıyla size bir e-posta gönderdik.
-      welcome_description: OpenProject Kurumsal sürümü ile proje yönetimi ve ekip işbirliğine hızlı bir genel bakış elde edin.
+      welcome_description: PrvisProjects Kurumsal sürümü ile proje yönetimi ve ekip işbirliğine hızlı bir genel bakış elde edin.
       welcome_title: Özelliklere hızlı genel bakış
     upsell:
       already_have_token: 'Zaten bir anahtarınız mı var? Rezervasyonlu Enterprise plana yükseltmek için aşağıdaki düğmeyi kullanarak ekleyin.
@@ -3287,7 +3287,7 @@ tr:
         premium_features: Enterprise eklentiler
         premium_features_text: Çevik tahtalar, özel tema ve logo, grafikler, özel eylemlerle akıllı iş akışları, iş paketi ekleri için tam metin araması ve çoklu seçim özel alanları.
         professional_support: Profesyonel destek
-        professional_support_text: İş açısından kritik ortamlarda OpenProject çalıştırma konusunda uzman bilgiye sahip kıdemli destek mühendislerinden güvenilir, yüksek dokunuşlu destek alın.
+        professional_support_text: İş açısından kritik ortamlarda PrvisProjects çalıştırma konusunda uzman bilgiye sahip kıdemli destek mühendislerinden güvenilir, yüksek dokunuşlu destek alın.
       buy_now_button: Şimdi satın al
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3301,7 +3301,7 @@ tr:
       customize_life_cycle:
         description: PM2 proje döngüsü planlaması tarafından sağlananlardan farklı proje aşamaları oluşturun ve düzenleyin.
       define_custom_style:
-        description: OpenProject kurulumunuzu kendi logonuz ve renklerinizle özelleştirin.
+        description: PrvisProjects kurulumunuzu kendi logonuz ve renklerinizle özelleştirin.
         more_info: 'Not: Kullanılan logo herkese açık olacaktır.'
         title: Özel renk teması ve logo
       edit_attribute_groups:
@@ -3311,7 +3311,7 @@ tr:
           related: İlgili iş paketleri tablosu ekleyin
           rename: Rename attribute sections
       hide_banner: Bu afişi gizle
-      homescreen_description: 'Kurumsal planlar, OpenProject''in Topluluk sürümünü ek [Kurumsal eklentiler](enterprise_url) ve profesyonel destek ile genişletir, OpenProject''i görev açısından kritik bir ortamda çalıştıran kuruluşlar için idealdir.
+      homescreen_description: 'Kurumsal planlar, PrvisProjects''in Topluluk sürümünü ek [Kurumsal eklentiler](enterprise_url) ve profesyonel destek ile genişletir, PrvisProjects''i görev açısından kritik bir ortamda çalıştıran kuruluşlar için idealdir.
 
         '
       homescreen_subline: Yükseltme yaparak açık kaynaklı bir projeyi de desteklemiş olacaksınız.
@@ -3327,7 +3327,7 @@ tr:
         description: Enable seamless and secure authentication for your Nextcloud storage with Single Sign-On. Simplify access management and enhance user convenience.
         title: Single Sign-On for Nextcloud Storage
       placeholder_users:
-        description: 'Yer tutucu kullanıcılar, projenizin parçası olmayan kullanıcılara iş paketleri atamanın bir yoludur. Bir dizi senaryoda yararlı olabilirler; örneğin, henüz adlandırılmamış veya mevcut olmayan bir kaynak için görevleri izlemeniz gerekiyorsa veya o kişiye OpenProject''e erişim izni vermek istemiyorsanız ancak yine de kendilerine atanan görevleri izlemek istiyorsanız.
+        description: 'Yer tutucu kullanıcılar, projenizin parçası olmayan kullanıcılara iş paketleri atamanın bir yoludur. Bir dizi senaryoda yararlı olabilirler; örneğin, henüz adlandırılmamış veya mevcut olmayan bir kaynak için görevleri izlemeniz gerekiyorsa veya o kişiye PrvisProjects''e erişim izni vermek istemiyorsanız ancak yine de kendilerine atanan görevleri izlemek istiyorsanız.
 
           '
         title: Yer tutucu kullanıcı
@@ -3346,7 +3346,7 @@ tr:
       readonly_work_packages:
         description: Mark work packages as read-only for specific statuses.
       scim_api:
-        description: SCIM Server API aracılığıyla Microsoft Entra veya Keycloak gibi harici kimlik servisleriyle sorunsuz entegrasyon sağlayarak OpenProject’te kullanıcı yönetimini otomatikleştirin. Sadece Kurumsal plan başlatılırsa.
+        description: SCIM Server API aracılığıyla Microsoft Entra veya Keycloak gibi harici kimlik servisleriyle sorunsuz entegrasyon sağlayarak PrvisProjects’te kullanıcı yönetimini otomatikleştirin. Sadece Kurumsal plan başlatılırsa.
         title: SCIM istemcileri
       sso_auth_providers:
         description: Enable users to log in via external SSO providers using SAML or OpenID Connect for seamless access and integration with existing identity systems.
@@ -3358,7 +3358,7 @@ tr:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: Sınırsız
       virus_scanning:
-        description: OpenProject'te yüklenen dosyaların diğer kullanıcılar tarafından erişilmeden önce virüslere karşı tarandığından emin olun.
+        description: PrvisProjects'te yüklenen dosyaların diğer kullanıcılar tarafından erişilmeden önce virüslere karşı tarandığından emin olun.
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3402,7 +3402,7 @@ tr:
   error_check_user_and_role: Lütfen bir kullanıcı ve bir rol seçin.
   error_code: Hata  %{code}
   error_color_could_not_be_saved: Renk kaydedilemedi
-  error_cookie_missing: OpenProject çerezi yok. Lütfen uygulamanın düzgün çalışabilmesi için, tarayıcınızda çerezlere izin verildiğine emin olun.
+  error_cookie_missing: PrvisProjects çerezi yok. Lütfen uygulamanın düzgün çalışabilmesi için, tarayıcınızda çerezlere izin verildiğine emin olun.
   error_custom_option_not_found: Seçenek yok.
   error_enterprise_activation_user_limit: Hesabınız etkinleştirilemedi (kullanıcı limitine ulaşıldı). Erişim sağlamak için lütfen yöneticinize başvurun.
   error_enterprise_plan_needed: Bu eylemi gerçekleştirmek için %{plan} kurumsal planına ihtiyacınız vardır.
@@ -3416,7 +3416,7 @@ tr:
   error_journal_attribute_not_present: Günlük  %{attribute} özniteliği içermiyor.
   error_menu_item_not_created: Menü öğesini eklenemez
   error_menu_item_not_saved: Menü öğesi kaydedilemez
-  error_migrations_are_pending: OpenProject kurulumunuzda bekleyen veritabanı geçişleri var. Son yükseltme işleminizde geçiş işlemlerini gerçekleştirme ihtimalinizi büyük olasılıkla kaçırdınız. Lütfen kurulumunuzu uygun şekilde yükseltmek için yükseltme kılavuzunu kontrol edin.
+  error_migrations_are_pending: PrvisProjects kurulumunuzda bekleyen veritabanı geçişleri var. Son yükseltme işleminizde geçiş işlemlerini gerçekleştirme ihtimalinizi büyük olasılıkla kaçırdınız. Lütfen kurulumunuzu uygun şekilde yükseltmek için yükseltme kılavuzunu kontrol edin.
   error_migrations_visit_upgrade_guides: Lütfen yükseltme kılavuzu belgelerimizi ziyaret edin
   error_must_be_project_member: projesi üyesi olmalıdır
   error_no_default_work_package_status: Varsayılan iş paketi durumu tanımlanmadı. Lütfen yapılandırmanızı kontrol edin ("Yönetim -> İş paketi durumu " na gidin).
@@ -3480,7 +3480,7 @@ tr:
   export:
     demo:
       button_text: Demo PDF Oluştur
-      footer: OpenProject tarafından oluşturulmuştur
+      footer: PrvisProjects tarafından oluşturulmuştur
       heading: Demo PDF
     dialog:
       columns:
@@ -3575,8 +3575,8 @@ tr:
   external_link_warning:
     continue_button: Harici web sitesine devam edin
     continue_message: Aşağıdaki harici bağlantıya gitmek istediğinizden emin misiniz?
-    title: OpenProject'ten Ayrıl
-    warning_message: OpenProject'ten ayrılmak ve harici bir web sitesini ziyaret etmek üzeresiniz. Lütfen harici web sitelerinin bizim kontrolümüz altında olmadığını ve farklı gizlilik ve güvenlik politikalarına sahip olabileceğini unutmayın.
+    title: PrvisProjects'ten Ayrıl
+    warning_message: PrvisProjects'ten ayrılmak ve harici bir web sitesini ziyaret etmek üzeresiniz. Lütfen harici web sitelerinin bizim kontrolümüz altında olmadığını ve farklı gizlilik ve güvenlik politikalarına sahip olabileceğini unutmayın.
   extraction:
     available:
       catdoc: Catdoc kullanılabilir (isteğe bağlı)
@@ -3828,7 +3828,7 @@ tr:
       projects: Bu bölümdeki görülebilir en yeni projeler.
       users: Bu bölümdeki kaydolan en son kullanıcılar.
     blocks:
-      community: OpenProject topluluğu
+      community: PrvisProjects topluluğu
       new_features:
         '18_0':
           new_features_list:
@@ -3841,7 +3841,7 @@ tr:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3857,7 +3857,7 @@ tr:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -3869,7 +3869,7 @@ tr:
       upsell:
         title: Enterprise sürümüne yükseltin
     links:
-      blog: OpenProject blog
+      blog: PrvisProjects blog
       faq: SSS
       forums: Topluluk forumu
       glossary: Terimler sözlüğü
@@ -3971,7 +3971,7 @@ tr:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: İlerleme hesaplaması güncellendi
       status_changed: Durum '%{status_name}'
-      system_update: 'OpenProject sistem güncellemesi:'
+      system_update: 'PrvisProjects sistem güncellemesi:'
       total_percent_complete_mode_changed_to_simple_average: Calculation of % Complete totals now based on a simple average of only % Complete values.
       total_percent_complete_mode_changed_to_work_weighted_average: Tamamlanan % toplamlarının hesaplanması artık İşe göre ağırlıklandırılıyor.
       type_changed: Status updated
@@ -4139,7 +4139,7 @@ tr:
   label_custom_field_plural: Özel alanlar
   label_custom_pdf_export_settings: Özel PDF dışa aktarma ayarları
   label_custom_style: Tasarım
-  label_custom_style_description: Temalarla OpenProject görünümünü belirleyin, uygulamada kullanmak için varsayılan renklerinizi ve dışa aktarımların nasıl görüneceğini seçin.
+  label_custom_style_description: Temalarla PrvisProjects görünümünü belirleyin, uygulamada kullanmak için varsayılan renklerinizi ve dışa aktarımların nasıl görüneceğini seçin.
   label_custom_touch_icon: Özel dokunma simgesi
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Gösterge paneli
@@ -4166,7 +4166,7 @@ tr:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Azalan
@@ -4433,7 +4433,7 @@ tr:
   label_open_menu: Menüyü Aç
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: açık
-  label_openproject_website: OpenProject web sitesi
+  label_openproject_website: PrvisProjects web sitesi
   label_operator_all: boş değil
   label_operator_equals_all: "(VE) dir"
   label_operator_equals_or: "(YA DA)"
@@ -4792,25 +4792,25 @@ tr:
   label_zen_mode: Zen modu
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'İsteğe bağlı: LDAP''daki, <strong> varsa </strong> OpenProject kullanıcısına bir yönetici işaretleyen özellik anahtarı. Şüphe duyduğunuzda boş bırakın.'
+      admin_map_html: 'İsteğe bağlı: LDAP''daki, <strong> varsa </strong> PrvisProjects kullanıcısına bir yönetici işaretleyen özellik anahtarı. Şüphe duyduğunuzda boş bırakın.'
       base_dn: |
-        LDAP'da, OpenProject'in kullanıcıları ve grupları aramasını istediğiniz alt ağacın Temel DN'sini girin.
-        OpenProject yalnızca bu alt ağaçta belirtilen kullanıcı adlarını filtreleyecektir.
+        LDAP'da, PrvisProjects'in kullanıcıları ve grupları aramasını istediğiniz alt ağacın Temel DN'sini girin.
+        PrvisProjects yalnızca bu alt ağaçta belirtilen kullanıcı adlarını filtreleyecektir.
         Örnek: ou = kullanıcılar, dc = örnek, dc = com
       filter_string: |
         LDAP'de filtrelenen kullanıcılar için döndürülen sonuçlara uygulamak üzere isteğe bağlı bir RFC4515 filtresi ekleyin.
-        Bu, OpenProject tarafından kimlik doğrulama ve grup senkronizasyonu için bulunan kullanıcı kümesini kısıtlamak için kullanılabilir.
+        Bu, PrvisProjects tarafından kimlik doğrulama ve grup senkronizasyonu için bulunan kullanıcı kümesini kısıtlamak için kullanılabilir.
       filter_string_concat: |
-        OpenProject her zaman kullanıcının kaydı tanımlaması için sağlanan oturum açma özniteliğine filtre uygular. Burada bir filtre sağlarsanız,
+        PrvisProjects her zaman kullanıcının kaydı tanımlaması için sağlanan oturum açma özniteliğine filtre uygular. Burada bir filtre sağlarsanız,
         bir AND ile birleştirilecektir. Varsayılan olarak filtre olarak bir tümünü yakala (objectClass = *) kullanılır.
-      generic_map: LDAP'de, OpenProject `%{attribute}` niteliğiyle eşlenen özellik anahtarı
+      generic_map: LDAP'de, PrvisProjects `%{attribute}` niteliğiyle eşlenen özellik anahtarı
       host: LDAP ana bilgisayar adı veya IP adresi
       login_map: LDAP’deki benzersiz kullanıcı girişini tanımlamak için kullanılan özellik anahtarı. Genelde bu, 'uid' veya 'samAccountName' olacaktır.
       name: LDAP bağlantısının keyfi adı
       onthefly_register: |
-        Bu kutuyu işaretlerseniz, OpenProject otomatik olarak LDAP girişlerinden yeni kullanıcılar oluşturur
-        OpenProject ile ilk kimlik doğrulaması yaptıklarında.
-        Yalnızca OpenProject’deki mevcut hesapların LDAP üzerinden kimlik doğrulaması yapmasına izin vermek için işaretlenmemiş bırakın!
+        Bu kutuyu işaretlerseniz, PrvisProjects otomatik olarak LDAP girişlerinden yeni kullanıcılar oluşturur
+        PrvisProjects ile ilk kimlik doğrulaması yaptıklarında.
+        Yalnızca PrvisProjects’deki mevcut hesapların LDAP üzerinden kimlik doğrulaması yapmasına izin vermek için işaretlenmemiş bırakın!
       system_user_dn_html: |
         Salt okunur erişim için kullanılan sistem kullanıcısının DN'sini girin.
         <br>
@@ -4826,7 +4826,7 @@ tr:
     sync_failed: 'LDAP''den senkronizasyon başarısız oldu: %{message}.'
     system_account: Sistem hesabı
     system_account_legend: |
-      OpenProject, LDAP ağacınızdaki kullanıcıları ve grupları aramak için bir sistem hesabı üzerinden salt okunur erişim gerektirir.
+      PrvisProjects, LDAP ağacınızdaki kullanıcıları ve grupları aramak için bir sistem hesabı üzerinden salt okunur erişim gerektirir.
       Lütfen aşağıdaki bölümde bu sistem kullanıcısı için bağlama bilgilerini belirtin.
     technical_warning: |
       Bu LDAP formu, LDAP / Active Directory kurulumunuz hakkında teknik bilgi gerektirir.
@@ -4849,8 +4849,8 @@ tr:
         '
     user_settings: Öznitelik eşlemesi
     user_settings_legend: |
-      Aşağıdaki alanlar LDAP girişlerinden kullanıcıların OpenProject'te nasıl oluşturulduğuyla ilgilidir ve
-      OpenProject kullanıcısının niteliklerini tanımlamak için hangi LDAP niteliklerinin kullanıldığı (özellik eşlemesi).
+      Aşağıdaki alanlar LDAP girişlerinden kullanıcıların PrvisProjects'te nasıl oluşturulduğuyla ilgilidir ve
+      PrvisProjects kullanıcısının niteliklerini tanımlamak için hangi LDAP niteliklerinin kullanıldığı (özellik eşlemesi).
   link: bağlantı
   links:
     configuration_guide: Yapılandırma rehberi
@@ -4983,19 +4983,19 @@ tr:
   mail_body_backup_token_info: Önceki jeton artık geçerli değil.
   mail_body_backup_token_reset_admin_info: "'%{user}' kullanıcısının yedek simgesi sıfırlandı."
   mail_body_backup_token_reset_user_info: Yedek jetonunuz sıfırlandı.
-  mail_body_backup_token_warning: Bu siz değildiyseniz, hemen OpenProject'te oturum açın ve yeniden sıfırlayın.
+  mail_body_backup_token_warning: Bu siz değildiyseniz, hemen PrvisProjects'te oturum açın ve yeniden sıfırlayın.
   mail_body_backup_waiting_period: Yeni jeton %{hours} saat içinde etkinleştirilecek.
   mail_body_group_reminder: '"%{group}" grubuna atanan %{count} çalışma paketi / paketleri sonraki %{days}  gününden kaynaklanmaktadır:'
-  mail_body_incoming_email_error: OpenProject'e gönderdiğiniz e-posta işlenemedi.
+  mail_body_incoming_email_error: PrvisProjects'e gönderdiğiniz e-posta işlenemedi.
   mail_body_incoming_email_error_in_reply_to: "%{received_at} adresinde %{from_email} yazdı"
   mail_body_incoming_email_error_logs: Günlükler
   mail_body_lost_password: 'Parolanızı değiştirmek için aşağıdaki bağlantıyı tıklayın:'
   mail_body_register: "%{app_title}'e hoş geldiniz. Lütfen bu bağlantıya tıklayarak hesabınızı etkinleştirin:"
-  mail_body_register_closing: OpenProject ekibiniz
+  mail_body_register_closing: PrvisProjects ekibiniz
   mail_body_register_ending: Bağlı kalın! Saygılarımla,
   mail_body_register_header_title: Proje üyesi davet e-postası
   mail_body_register_links_html: |
-    OpenProject'teki ilk adımlarınızı olabildiğince kolaylaştırmak için bir web semineri (%{webinar_link}) ve "Başlangıç" videoları (%{get_started_link}) sağladığımız youtube kanalımıza (%{youtube_link}) göz atmaktan lütfen çekinmeyin.
+    PrvisProjects'teki ilk adımlarınızı olabildiğince kolaylaştırmak için bir web semineri (%{webinar_link}) ve "Başlangıç" videoları (%{get_started_link}) sağladığımız youtube kanalımıza (%{youtube_link}) göz atmaktan lütfen çekinmeyin.
     <br />
     Başka sorunuz varsa belgelerimize (%{documentation_link}) bakın veya yöneticinizle iletişime geçin.
   mail_body_register_user: Sevgili %{name},
@@ -5030,14 +5030,14 @@ tr:
   mail_subject_account_activation_request: "%{value} hesap etkinleştirme isteği"
   mail_subject_backup_ready: Yedeklemeniz hazır
   mail_subject_backup_token_reset: Yedek anahtarı sıfırlandı
-  mail_subject_incoming_email_error: OpenProject'e gönderdiğiniz bir e-posta işlenemedi
+  mail_subject_incoming_email_error: PrvisProjects'e gönderdiğiniz bir e-posta işlenemedi
   mail_subject_lost_password: Sizin %{value} parola
   mail_subject_register: İşletme %{value} hesap etkinleştirme
   mail_subject_wiki_content_added: "'%{id}' viki sayfası eklendi"
   mail_subject_wiki_content_updated: "'%{id}' wiki sayfası güncellendi"
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Ödeme planınızı yükseltin ([here](upgrade_url))
@@ -5046,7 +5046,7 @@ tr:
     subject: Kullanıcı etkinleştirme sınırına ulaşıldı
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Server URL
   members:
     columns:
@@ -5173,7 +5173,7 @@ tr:
   my_account:
     access_tokens:
       access_tokens: Erişim anahtarları
-      description: Provider tokens are issued by OpenProject, allowing other applications to access it. Client tokens are issued by other applications, allowing OpenProject to access them.
+      description: Provider tokens are issued by PrvisProjects, allowing other applications to access it. Client tokens are issued by other applications, allowing PrvisProjects to access them.
       expired_on: Expired on %{date}
       headers:
         action: Eylem
@@ -5183,7 +5183,7 @@ tr:
         blank_title: No iCalendar token
         disabled_text: iCalendar abonelikleri yönetici tarafından etkinleştirilmemiştir. Bu özelliği kullanmak için lütfen yöneticinize başvurun.
         table_title: iCalendar tokens
-        text_hint_link: iCalendar tokens allow users to [subscribe to OpenProject calendars](docs_url) and view up-to-date work package information from external clients.
+        text_hint_link: iCalendar tokens allow users to [subscribe to PrvisProjects calendars](docs_url) and view up-to-date work package information from external clients.
         title: iCalendar
       indefinite_expiration: Hiçbir zaman
       no_results:
@@ -5195,7 +5195,7 @@ tr:
         blank_title: No OAuth application token
         last_refreshed_at: Last refreshed at
         table_title: OAuth application tokens
-        text_hint: OAuth application tokens allow third-party applications to connect with this OpenProject instance.
+        text_hint: OAuth application tokens allow third-party applications to connect with this PrvisProjects instance.
         title: OAuth
       oauth_client:
         blank_description: There are no OAuth client tokens yet.
@@ -5205,7 +5205,7 @@ tr:
         remove_token: Do you really want to remove this token? You will need to login again on %{integration}.
         removed: OAuth client token successfully removed
         table_title: OAuth client tokens
-        text_hint: OAuth client tokens allow this OpenProject instance to connect with external applications, such as file storages.
+        text_hint: OAuth client tokens allow this PrvisProjects instance to connect with external applications, such as file storages.
         title: OAuth
         unknown_integration: Bilinmeyen
       simple_revoke_confirmation: Bu belirteci iptal etmek istediğinizden emin misiniz?
@@ -5223,7 +5223,7 @@ tr:
         disabled_text: API belirteçleri yönetici tarafından etkinleştirilmemiştir. Bu özelliği kullanmak için lütfen yöneticinize başvurun.
         static_token_name: API token
         table_title: API tokens
-        text_hint: API belirteçleri, üçüncü taraf uygulamaların REST API'leri aracılığıyla bu OpenProject kurulumunuzla iletişim kurmasına olanak tanır.
+        text_hint: API belirteçleri, üçüncü taraf uygulamaların REST API'leri aracılığıyla bu PrvisProjects kurulumunuzla iletişim kurmasına olanak tanır.
         title: API
       token/rss:
         add_button: RSS anahtarı
@@ -5232,7 +5232,7 @@ tr:
         disabled_text: RSS tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: RSS Anahtarı
         table_title: RSS Anahtarları
-        text_hint: RSS anahtarları, kullanıcıların harici bir RSS okuyucu aracılığıyla bu OpenProject örneğindeki en son değişiklikleri takip etmelerini sağlar.
+        text_hint: RSS anahtarları, kullanıcıların harici bir RSS okuyucu aracılığıyla bu PrvisProjects örneğindeki en son değişiklikleri takip etmelerini sağlar.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5315,7 +5315,7 @@ tr:
       no_results_content_text: Haber öğesi ekle
       no_results_title_text: Şu anda rapor edilecek bir haber yok.
   no_results_title_text: Şu anda gösterilecek bir şey yok.
-  noscript_description: OpenProject'i kullanmak için JavaScript'i etkinleştirmeniz gerekiyor!
+  noscript_description: PrvisProjects'i kullanmak için JavaScript'i etkinleştirmeniz gerekiyor!
   noscript_heading: JavaScript kapalı
   noscript_learn_more: Daha fazla bilgi edin
   note: Not
@@ -5341,7 +5341,7 @@ tr:
   notice_account_updated: Hesap başarıyla güncellendi.
   notice_account_wrong_password: Hatalı parola
   notice_activation_failed: Hesap etkinleştirilemedi.
-  notice_attachment_migration_wiki_page: 'Bu sayfa OpenProject güncelleme sırasında otomatik olarak yaratılır. Daha önce %{container_type} "%{container_name}" ile ilişkili tüm ekleri içerir.
+  notice_attachment_migration_wiki_page: 'Bu sayfa PrvisProjects güncelleme sırasında otomatik olarak yaratılır. Daha önce %{container_type} "%{container_name}" ile ilişkili tüm ekleri içerir.
 
     '
   notice_auth_stage_error: "'%{stage}' kimlik doğrulama aşaması başarısız oldu."
@@ -5454,7 +5454,7 @@ tr:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5470,18 +5470,18 @@ tr:
       cancel: İptal et ve izni reddet.
       prompt_html: Hesabınızı <strong>%{application_name}</strong> kullanmak için <em>%{login}</em>?yetkilendirilsin mi?
       title: "%{application_name} adlı kişiyi yetkilendir"
-      wants_to_access_html: 'Bu uygulama OpenProject hesabınıza erişim istiyor. <br/> <strong> Aşağıdaki izinleri istedi: </strong>
+      wants_to_access_html: 'Bu uygulama PrvisProjects hesabınıza erişim istiyor. <br/> <strong> Aşağıdaki izinleri istedi: </strong>
 
         '
     authorization_error: Bir yetkilendirme hatası oluştu.
     client_credentials: Müşteri kimlik bilgileri için kullanılan kullanıcı
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: İstemci kimlik bilgileri kullanıcısı olarak ayarlandı
     client_credentials_impersonation_warning: 'Not: Bu uygulamadaki ''Müşteri kimlik bilgileri'' akışını kullanan müşteriler bu kullanıcının haklarına sahip olacak'
     client_id: İstemci ID
-    client_secret_notice: 'Müşterinin sırrını basabileceğimiz tek zaman bu, lütfen not edin ve güvende tutun. Parola olarak değerlendirilmeli ve daha sonra OpenProject tarafından alınamaz.
+    client_secret_notice: 'Müşterinin sırrını basabileceğimiz tek zaman bu, lütfen not edin ve güvende tutun. Parola olarak değerlendirilmeli ve daha sonra PrvisProjects tarafından alınamaz.
 
       '
     confirm_revoke_my_application:
@@ -5502,17 +5502,17 @@ tr:
     my_registered_applications: OAuth uygulamalarını kayıtedin
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Uygulama, sizin adınıza işlem yapmak için OpenProject API v3'e tam okuma ve yazma erişimi alacaktır.
+      api_v3_text: Uygulama, sizin adınıza işlem yapmak için PrvisProjects API v3'e tam okuma ve yazma erişimi alacaktır.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 Yetkilendirme izni başarısız
       oauth_client_not_found: OAuth2 istemcisi 'geri arama' bitiş noktasında bulunamadı (redirect_uri).
-      oauth_client_not_found_explanation: 'Bu hata, OpenProject''te client_id ve client_secret''i güncelledikten sonra, ancak OAuth2 sağlayıcısındaki ''Dönüş URI''sı'' alanını güncellemedikten sonra görünür.
+      oauth_client_not_found_explanation: 'Bu hata, PrvisProjects''te client_id ve client_secret''i güncelledikten sonra, ancak OAuth2 sağlayıcısındaki ''Dönüş URI''sı'' alanını güncellemedikten sonra görünür.
 
         '
       oauth_code_not_present: OAuth2 "kodu", "geri arama" bitiş noktasında (redirect_uri) bulunamadı.
@@ -5525,12 +5525,12 @@ tr:
       oauth_returned_json_error: OAuth2 bir JSON hatası döndürdü
       oauth_returned_standard_error: OAuth2 bir dahili hata döndürdü
       oauth_state_not_present: OAuth2 "durumu", "geri arama" bitiş noktasında (redirect_uri) bulunamadı.
-      oauth_state_not_present_explanation: '''Durum'', OpenProject''e başarılı bir OAuth2 yetkilendirmesinden sonra nereye devam edileceğini belirtmek için kullanılır. Eksik bir "durum", kurulum sırasında görünebilen dahili bir hatadır. Lütfen sistem yöneticinize başvurun.
+      oauth_state_not_present_explanation: '''Durum'', PrvisProjects''e başarılı bir OAuth2 yetkilendirmesinden sonra nereye devam edileceğini belirtmek için kullanılır. Eksik bir "durum", kurulum sırasında görünebilen dahili bir hatadır. Lütfen sistem yöneticinize başvurun.
 
         '
       rack_oauth2:
         client_secret_invalid: İstemci sırrı geçersiz (client_secret_invalid)
-        invalid_client: OAuth2 Yetkilendirme Sunucusu, OpenProject'i (invalid_client) tanımıyor.
+        invalid_client: OAuth2 Yetkilendirme Sunucusu, PrvisProjects'i (invalid_client) tanımıyor.
         invalid_grant: 'OAuth2 Yetkilendirme Sunucusu, yeniden yetkilendirme yapmanızı istiyor (invalid_grant). '
         invalid_request: 'OAuth2 Yetkilendirme Sunucusu ''invalid_request'' ile yanıt verdi. Bu hata, birden çok kez yetkilendirmeye çalıştığınızda veya teknik sorunlarda ortaya çıkar.
 
@@ -5557,7 +5557,7 @@ tr:
   onboarding:
     heading_getting_started: Genel görünümü al
     select_language: Lütfen dilinizi seçin
-    text_getting_started_description: OpenProject ile proje yönetimi ve ekip çalışması konusunda genel bir fikir edinin. Bu videoyu yardım menüsünden yeniden başlatabilirsiniz.
+    text_getting_started_description: PrvisProjects ile proje yönetimi ve ekip çalışması konusunda genel bir fikir edinin. Bu videoyu yardım menüsünden yeniden başlatabilirsiniz.
     welcome: "%{app_title}'e hoş geldiniz"
   op_dry_validation:
     errors:
@@ -5804,7 +5804,7 @@ tr:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: OpenProject'de depo revizyonlarını görüntüle
+  permission_view_changesets: PrvisProjects'de depo revizyonlarını görüntüle
   permission_view_commit_author_statistics: Yazar istatistiklerini inceleyin
   permission_view_dashboards: Gösterge panellerini gösterme
   permission_view_internal_comments: Dahili yorumları görüntüle
@@ -5852,10 +5852,10 @@ tr:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: OpenProject'te kimlik doğrulama için OmniAuth entegrasyonu.
-    name: OpenProject Auth Eklentileri
+    description: PrvisProjects'te kimlik doğrulama için OmniAuth entegrasyonu.
+    name: PrvisProjects Auth Eklentileri
   plugin_openproject_auth_saml:
-    description: OmniAuth SAML sağlayıcısını OpenProject'e ekler
+    description: OmniAuth SAML sağlayıcısını PrvisProjects'e ekler
     name: OmniAuth SAML / Tek Oturum Açma
   portfolio:
     count:
@@ -6263,7 +6263,7 @@ tr:
     delete_sucessful: Depo silindi.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6278,8 +6278,8 @@ tr:
       filesystem_access_failed: Dosya sistemindeki havuza erişirken bir hata oluştu:% {message} %{message}
       managed_delete: Yönetilen depo açılamadı.
       managed_delete_local: "'% {Path}' adresindeki dosya deposundaki yerel depoyu silemedi:% {error_message} %{path} %{error_message}"
-      not_manageable: Bu depo satıcısı OpenProject tarafından yönetilemez.
-      path_permission_failed: Aşağıdaki yolu oluşturmaya çalışırken bir hata oluştu:% {path}. Lütfen OpenProject'in bu klasöre yazabileceğinden emin olun. %{path}.
+      not_manageable: Bu depo satıcısı PrvisProjects tarafından yönetilemez.
+      path_permission_failed: Aşağıdaki yolu oluşturmaya çalışırken bir hata oluştu:% {path}. Lütfen PrvisProjects'in bu klasöre yazabileceğinden emin olun. %{path}.
       remote_call_failed: Yönetilen uzaktan çağırma işlemi '% {message}' mesajıyla başarısız oldu (Kod:% {code}) %{message} %{code}
       remote_invalid_response: Yönetilen uzaktan kumandadan geçersiz bir yanıt alındı.
       remote_save_failed: Uzaktan kumandadan alınan parametrelerle depoyu kaydedemedim.
@@ -6290,11 +6290,11 @@ tr:
         managed_url: Bu yönetilen (yerel) Git deponunun URL'si.
         path: Yerel Git depo (örneğin, %{example_path}) yolunu belirtin. Yerel kopya için bir http (s) ile başlayan :// değeri veya file:// kullanarak klonlanır uzak depoları da kullanabilirsiniz.
         path_encoding: 'Git yol kodlamasını geçersiz kıl (Varsayılan: UTF-8)'
-      local_introduction: Mevcut bir yerel Git deponuz varsa, uygulamadan erişmek için onu OpenProject ile bağlayabilirsiniz.
+      local_introduction: Mevcut bir yerel Git deponuz varsa, uygulamadan erişmek için onu PrvisProjects ile bağlayabilirsiniz.
       local_title: Mevcut yerel Git deponuzu bağlayın
       local_url: Yerel adres
-      managed_introduction: OpenProject yerel bir Git deposunu otomatik olarak oluşturup entegre edin.
-      managed_title: Git deposu OpenProject'e entegredir
+      managed_introduction: PrvisProjects yerel bir Git deposunu otomatik olarak oluşturup entegre edin.
+      managed_title: Git deposu PrvisProjects'e entegredir
       managed_url: Yönetilen URL
       path: Git deposunun yolu
       path_encoding: Yol kodlaması
@@ -6307,7 +6307,7 @@ tr:
     scm_types:
       existing: Varolan depoyu bağla
       local: Varolan yerel depoyu bağla
-      managed: OpenProject'de yeni depo oluşturun
+      managed: PrvisProjects'de yeni depo oluşturun
     scm_vendor: Sürüm kontrol yönetim sistemi
     settings:
       automatic_managed_repos: Yönetilen depoların otomatik oluşturulması
@@ -6315,7 +6315,7 @@ tr:
       automatic_managed_repos_text: Burada bir satıcı ayarlayarak, yeni oluşturulan projeler otomatik olarak bu satıcının yönetilen bir deposunu alacaktır.
     storage:
       not_available: Bu depo için disk depolama tüketimi yok.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: Ayarlar sayfasına git
       setup_documentation_details: 'Yeni bir dosya deposunu yapılandırmak için yardıma ihtiyacınız varsa, lütfen belgelere bakın:'
       setup_documentation_details_link_text: Dosya depoları kurulumu
@@ -6324,7 +6324,7 @@ tr:
         Bir depo için N dakika boyunca gereken son disk alanı bilgilerini saklayın.
         Deponun gerekli disk alanını saymak maliyetli olabileceğinden performans etkisini azaltmak için bu değeri yükseltin.
     subversion:
-      existing_introduction: Varolan bir Subversion havuzunuz varsa, uygulamanın içinden erişmek için onu OpenProject ile bağlayabilirsiniz.
+      existing_introduction: Varolan bir Subversion havuzunuz varsa, uygulamanın içinden erişmek için onu PrvisProjects ile bağlayabilirsiniz.
       existing_title: Mevcut Subversion deposu
       existing_url: Varolan Adres
       instructions:
@@ -6332,8 +6332,8 @@ tr:
         url: |-
           Depo URL'sini girin. Bu, yerel bir depoyu (% {local_proto} ile başlayan) veya uzak bir depoyu hedefleyebilir.
           Aşağıdaki URL şemaları desteklenmektedir: %{local_proto}
-      managed_introduction: OpenProject yerel bir Subversion havuzunu otomatik olarak oluşturup entegre edin.
-      managed_title: OpenProject'e entegre edilen Subversion deposu
+      managed_introduction: PrvisProjects yerel bir Subversion havuzunu otomatik olarak oluşturup entegre edin.
+      managed_title: PrvisProjects'e entegre edilen Subversion deposu
       managed_url: Yönetilen URL
       password: Depo Parolası
       username: Depo kullanıcı adı
@@ -6414,12 +6414,12 @@ tr:
   setting_antivirus_scan_action: Etkilenen dosya eylemi
   setting_antivirus_scan_mode: Tarama modu
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: CORS'u etkinleştir
   setting_apiv3_cors_origins: API V3 Kaynaklar Arası Kaynak Paylaşımı (CORS) izin verilen kaynaklar
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Çapraz Kaynak Paylaşımı (CORS)
@@ -6654,7 +6654,7 @@ tr:
       modes:
         clamav_host_html: Enter the hostname and port to the clamd daemon separated by colon. e.g., %{example}
         clamav_socket_html: Enter the socket to the clamd daemon, e.g., %{example}
-        description_html: 'Antivirüs tarayıcı entegrasyonunun çalışması gereken modu seçin. <br/> <ul> <li><strong>%{disabled_option}</strong>: Yüklenen dosyalar virüslere karşı taranmaz.</li> <li><strong>%{socket_option}</strong>: ClamAV''ı OpenProject ile aynı sunucuya kurdunuz ve tarama servisi clamd arka planda çalışıyor</li> <li><strong>%{host_option}</strong>: Dosyaları harici bir virüs tarama servisine aktarıyorsunuz.</li> </ul>
+        description_html: 'Antivirüs tarayıcı entegrasyonunun çalışması gereken modu seçin. <br/> <ul> <li><strong>%{disabled_option}</strong>: Yüklenen dosyalar virüslere karşı taranmaz.</li> <li><strong>%{socket_option}</strong>: ClamAV''ı PrvisProjects ile aynı sunucuya kurdunuz ve tarama servisi clamd arka planda çalışıyor</li> <li><strong>%{host_option}</strong>: Dosyaları harici bir virüs tarama servisine aktarıyorsunuz.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6690,7 +6690,7 @@ tr:
 
         '
       registration: Üye Olma
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: Tek Oturum Açma (SSO)
@@ -6707,8 +6707,8 @@ tr:
       not_writable: The setting is not writable and can only be changed by a sysadmin.
     experimental:
       feature_flags: Özellik bayrakları
-      save_confirmation: Dikkat! Veri kaybı riski! Deneysel özellikleri sadece OpenProject kurulumunuzu bozmak ve tüm verilerini kaybetmeyi önemsemiyorsanız etkinleştirin.
-      warning_toast: Özellik bayrakları, halen geliştirilme aşamasında olan özellikleri etkinleştiren ayarlardır. Sadece test amaçlı kullanılmalıdırlar. Önemli veriler içeren OpenProject kurulumlarında asla etkinleştirilmemelidirler. Bu özellikler büyük olasılıkla verilerinizi bozacaktır. Bunları kendi sorumluluğunuzda kullanın.
+      save_confirmation: Dikkat! Veri kaybı riski! Deneysel özellikleri sadece PrvisProjects kurulumunuzu bozmak ve tüm verilerini kaybetmeyi önemsemiyorsanız etkinleştirin.
+      warning_toast: Özellik bayrakları, halen geliştirilme aşamasında olan özellikleri etkinleştiren ayarlardır. Sadece test amaçlı kullanılmalıdırlar. Önemli veriler içeren PrvisProjects kurulumlarında asla etkinleştirilmemelidirler. Bu özellikler büyük olasılıkla verilerinizi bozacaktır. Bunları kendi sorumluluğunuzda kullanın.
     general: Genel
     highlighting:
       mode_long:
@@ -6718,7 +6718,7 @@ tr:
         status: Duruma göre tüm satır
         type: Türe göre tüm satır
     icalendar:
-      enable_subscriptions_text_html: Gerekli izinlere sahip kullanıcıların OpenProject takvimlerine abone olmalarını ve harici bir takvim istemcisi aracılığıyla iş paketi bilgilerine erişmelerini sağlar. <strong>Not:</strong> Bunu etkinleştirmeden önce olası güvenlik risklerini anlamak için lütfen <a href="%{link}" target="_blank">iCalendar abonelikleri</a> hakkında bilgi edinin.
+      enable_subscriptions_text_html: Gerekli izinlere sahip kullanıcıların PrvisProjects takvimlerine abone olmalarını ve harici bir takvim istemcisi aracılığıyla iş paketi bilgilerine erişmelerini sağlar. <strong>Not:</strong> Bunu etkinleştirmeden önce olası güvenlik risklerini anlamak için lütfen <a href="%{link}" target="_blank">iCalendar abonelikleri</a> hakkında bilgi edinin.
     language_name_being_default: "%{language_name} (varsayılan)"
     notifications:
       delay_minutes_explanation: E-posta gönderimi, uygulama bildirimi yapılandırılmış olan kullanıcıların bir posta gönderilmeden önce uygulama içindeki bildirimi onaylamasına izin vermek için geciktirilebilir. Uygulama içinde bir bildirim okuyan kullanıcılar, okunan bildirim için bir e-posta almaz.
@@ -6753,14 +6753,14 @@ tr:
               label: Side panel
     project_initiation_request:
       blankslate:
-        description: OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
+        description: PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
         title: Initiation request not enabled
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Disable project initiation request
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -6989,7 +6989,7 @@ tr:
     array:
       sentence_connector: ve
       skip_last_comma: yanlış
-  text_access_token_hint: Erişim belirteçleri, OpenProject içindeki kaynaklara harici uygulamalar erişimi vermenizi sağlar.
+  text_access_token_hint: Erişim belirteçleri, PrvisProjects içindeki kaynaklara harici uygulamalar erişimi vermenizi sağlar.
   text_analyze: 'Daha fazla analiz: %{subject}'
   text_are_you_sure: Emin misiniz?
   text_are_you_sure_continue: Devam etmek istediğinize emin misiniz?
@@ -7082,12 +7082,12 @@ tr:
   text_length_between: "%{min} ve %{max} karakter arası uzunluk."
   text_line_separated: Birden fazla değer kullanılabilir (her değer için bir satır).
   text_load_default_configuration: Varsayılan yapılandırmayı yükle
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Yapılandırılacak erişim belirteçleri yok.
   text_no_configuration_data: Roller, türleri, çalışma paketi durumu ve iş akışı henüz yapılandırılmadı. Varsayılan yapılandırmayı yüklemeniz kesinlikle önerilir. Yüklendikten sonra onu değiştirebileceksiniz.
   text_no_notes: Bu çalışma paketi için bir yorum bulunmuyor.
   text_no_roles_defined: Hiçbir rol tanımlanmadı.
-  text_notice_security_badge_displayed_html: 'Not: Etkinleştirildiğinde, bu, <a href="%{information_panel_path}">%{information_panel_label}</a> yönetim panelinde ve giriş sayfasında yükleme durumunuzla birlikte bir rozet görüntüler. Sadece yöneticilere gösterilir. <br/> Rozet, mevcut OpenProject sürümünüzü resmi OpenProject sürüm veritabanına karşı kontrol eder ve sizi herhangi bir güncelleme veya bilinen güvenlik açığı hakkında uyarır. Çekin sağladığı, mevcut güncellemeleri sağlamak için hangi verilerin gerekli olduğu ve bu kontrolün nasıl devre dışı bırakılacağı hakkında daha fazla bilgi için lütfen <a href="%{more_info_url}">yapılandırma belgelerini</a> ziyaret edin.
+  text_notice_security_badge_displayed_html: 'Not: Etkinleştirildiğinde, bu, <a href="%{information_panel_path}">%{information_panel_label}</a> yönetim panelinde ve giriş sayfasında yükleme durumunuzla birlikte bir rozet görüntüler. Sadece yöneticilere gösterilir. <br/> Rozet, mevcut PrvisProjects sürümünüzü resmi PrvisProjects sürüm veritabanına karşı kontrol eder ve sizi herhangi bir güncelleme veya bilinen güvenlik açığı hakkında uyarır. Çekin sağladığı, mevcut güncellemeleri sağlamak için hangi verilerin gerekli olduğu ve bu kontrolün nasıl devre dışı bırakılacağı hakkında daha fazla bilgi için lütfen <a href="%{more_info_url}">yapılandırma belgelerini</a> ziyaret edin.
 
     '
   text_notice_too_many_values_are_inperformant: 'Not: Her sayfada 100''den fazla öğe gösterildiğinde, sayfa yükleme süresi artabilir.'
@@ -7107,7 +7107,7 @@ tr:
   text_reassign: 'İş paketine yeniden atama:'
   text_regexp_multiline: Regex (düzenli ifade) birden çok satırlı modda uygulanır. Örneğin, ^---\s+
   text_rename_wiki_page: Rename wiki page
-  text_repository_usernames_mapping: Depo günlüklerinde bulunan her kullanıcı adına eşlenen OpenProject kullanıcısını seçin veya güncelleyin. Aynı OpenProject ve depo kullanıcı adına veya e-postasına sahip kullanıcılar otomatik olarak eşleştirilir.
+  text_repository_usernames_mapping: Depo günlüklerinde bulunan her kullanıcı adına eşlenen PrvisProjects kullanıcısını seçin veya güncelleyin. Aynı PrvisProjects ve depo kullanıcı adına veya e-postasına sahip kullanıcılar otomatik olarak eşleştirilir.
   text_setup_mail_configuration: E-posta sağlayıcısını yapılandır
   text_status_changed_by_changeset: Uygulanan Değişiklik listesi %{value}.
   text_table_difference_description: Bu tabloda tek %{entries} girdisi gösteriliyor. İki girdi arasındaki farkı görmek için, tablodaki ilgili alanların üzerindeki seçim kutularını işaretlemelisiniz. Seçiminizden sonra tablonun altındakı tuşa tıklayarak farkları görebilirsiniz.
@@ -7619,7 +7619,7 @@ tr:
     all: tüm
     assign_random_password: Rastgele parola atayın (kullanıcıya e-posta ile gönderilir)
     authentication_provider: Kimlik doğrulama sağlayıcısı
-    authentication_settings_disabled_due_to_external_authentication: 'Bu kullanıcı harici bir kimlik doğrulama sağlayıcısı aracılığıyla kimlik doğrulaması yapar, böylece OpenProject''de değiştirilecek parola yoktur.
+    authentication_settings_disabled_due_to_external_authentication: 'Bu kullanıcı harici bir kimlik doğrulama sağlayıcısı aracılığıyla kimlik doğrulaması yapar, böylece PrvisProjects''de değiştirilecek parola yoktur.
 
       '
     authorization_rejected: Oturum açma izniniz yok.
@@ -7815,7 +7815,7 @@ tr:
 
         '
       title: HTTPS modu kurulum uyuşmazlığı
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

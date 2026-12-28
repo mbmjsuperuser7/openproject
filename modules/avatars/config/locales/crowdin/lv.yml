@@ -43,7 +43,7 @@ lv:
   label_current_avatar: Pašreizējais avatārs
   message_avatar_uploaded: Avatārs veiksmīgi mainīts.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Avatāri
   unable_to_delete_avatar: Avatāru nevarēja izdzēst.
   wrong_file_format: Atļautie formāti ir jpg, png, gif

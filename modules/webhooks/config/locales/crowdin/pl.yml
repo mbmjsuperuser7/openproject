@@ -25,8 +25,8 @@ pl:
         many: Webhooki
         other: Webhooki
   plugin_openproject_webhooks:
-    description: Udostępnia interfejs API wtyczek do obsługi webhooków OpenProject w celu lepszej integracji z rozwiązaniami innych firm.
-    name: Webhooki OpenProject
+    description: Udostępnia interfejs API wtyczek do obsługi webhooków PrvisProjects w celu lepszej integracji z rozwiązaniami innych firm.
+    name: Webhooki PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -38,7 +38,7 @@ pl:
         created: Utworzono
         internal_comment: Komentarz wewnętrzny
         updated: Zaktualizowano
-      explanation_html: 'Po wystąpieniu zdarzenia takiego jak utworzenie pakietu roboczego lub aktualizacja projektu OpenProject wyśle żądanie POST do skonfigurowanych punktów końcowych sieci. Zdarzenie jest często wysyłane po upływie [skonfigurowanego okresu agregacji](aggregation_path).
+      explanation_html: 'Po wystąpieniu zdarzenia takiego jak utworzenie pakietu roboczego lub aktualizacja projektu PrvisProjects wyśle żądanie POST do skonfigurowanych punktów końcowych sieci. Zdarzenie jest często wysyłane po upływie [skonfigurowanego okresu agregacji](aggregation_path).
 
         '
       form:
@@ -60,7 +60,7 @@ pl:
           selected: Tylko wybrane projekty
           title: Aktywne projekty
         secret:
-          description: 'W razie ustawienia ta wartość tajnego klucza jest używana przez OpenProject do podpisywania zawartości webhooka.
+          description: 'W razie ustawienia ta wartość tajnego klucza jest używana przez PrvisProjects do podpisywania zawartości webhooka.
 
             '
         selected_project_ids:

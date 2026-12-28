@@ -578,8 +578,8 @@ ms:
   placeholder_meeting_template_select_project_first: Select a project first
   placeholder_section_select_meeting_first: Meeting selection is required first
   plugin_openproject_meeting:
-    description: Modul ini menambah fungsi-fungsi ke OpenProject untuk menyokong mesyuarat projek. Mesyuarat boleh dijadualkan dengan memilih jemputan dari projek yang sama untuk mengambil bahagian dalam mesyuarat ini. Agenda boleh dicipta dan dihantar ke para jemputan. Selepas mesyuarat, hadirin boleh dipilih dan minit mesyuarat boleh dibuat berdasarkan agenda tersebut. Akhirnya, minit mesyuarat boleh dihantar ke semua hadirin dan jemputan.
-    name: Mesyuarat OpenProject
+    description: Modul ini menambah fungsi-fungsi ke PrvisProjects untuk menyokong mesyuarat projek. Mesyuarat boleh dijadualkan dengan memilih jemputan dari projek yang sama untuk mengambil bahagian dalam mesyuarat ini. Agenda boleh dicipta dan dihantar ke para jemputan. Selepas mesyuarat, hadirin boleh dipilih dan minit mesyuarat boleh dibuat berdasarkan agenda tersebut. Akhirnya, minit mesyuarat boleh dihantar ke semua hadirin dan jemputan.
+    name: Mesyuarat PrvisProjects
   project_module_meetings: Mesyuarat-mesyuarat
   recurring_meeting:
     actual_first_occurrence_mismatch_html: The first occurrence of this series will be %{first_occurrence}

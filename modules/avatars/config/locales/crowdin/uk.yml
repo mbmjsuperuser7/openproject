@@ -29,7 +29,7 @@ uk:
         description: Зображення, прив’язане до вашої адреси електронної пошти в Gravatar
         label: Gravatar
       image:
-        description: Власне зображення, яке можна завантажити в цей екземпляр OpenProject
+        description: Власне зображення, яке можна завантажити в цей екземпляр PrvisProjects
         label: Зображення
       initials:
         description: Використовуйте свої ініціали або введіть замість них до двох символів.
@@ -43,7 +43,7 @@ uk:
   label_current_avatar: Поточний аватар
   message_avatar_uploaded: Avatar успішно змінено.
   plugin_openproject_avatars:
-    description: Цей плагін дозволяє користувачам OpenProject завантажувати зображення для використання як аватара або використовувати наявні зображення з Gravatar.
+    description: Цей плагін дозволяє користувачам PrvisProjects завантажувати зображення для використання як аватара або використовувати наявні зображення з Gravatar.
     name: Аватари
   unable_to_delete_avatar: Avatar не може бути видалений.
   wrong_file_format: 'Дозволені формати: jpg, png, gif'

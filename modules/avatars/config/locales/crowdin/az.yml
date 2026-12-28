@@ -43,7 +43,7 @@ az:
   label_current_avatar: Cari avatar
   message_avatar_uploaded: Avatar uğurla dəyişdirildi
   plugin_openproject_avatars:
-    description: Bu plagin OpenProject istifadəçilərinə avatar kimi istifadə edilmək üçün şəkil yükləməyə və ya Gravatar-dan qeydə alınmış şəkillərdən istifadə etməyə imkan verir.
+    description: Bu plagin PrvisProjects istifadəçilərinə avatar kimi istifadə edilmək üçün şəkil yükləməyə və ya Gravatar-dan qeydə alınmış şəkillərdən istifadə etməyə imkan verir.
     name: Avatarlar
   unable_to_delete_avatar: Avatar silinmədi.
   wrong_file_format: İcazə verilən formatlar jpg, png, gif-dir

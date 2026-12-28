@@ -23,4 +23,4 @@ el:
   label_job_status_plural: Job statuses
   plugin_openproject_job_status:
     description: Κατάλογος και κατάσταση των εργασιών παρασκηνίου.
-    name: OpenProject Κατάσταση εργασίας
+    name: PrvisProjects Κατάσταση εργασίας

@@ -83,7 +83,7 @@ pt-PT:
         '
       options: Opções
       request_backup: Solicitar cópia de segurança
-      title: Cópia de segurança do OpenProject
+      title: Cópia de segurança do PrvisProjects
     baseline:
       apply: Aplicar
       clear: Limpar
@@ -704,7 +704,7 @@ pt-PT:
           lists_basic: Aqui pode criar várias listas (colunas) no seu quadro ágil.
           lists_kanban: Aqui pode criar várias listas (colunas) no seu quadro. Esta funcionalidade permite criar, por exemplo, um <b>quadro Kanban</b>.
           overview: Selecione <b>quadros</b> para mudar a vista e gerir o seu projeto através da vista de painéis Agile.
-        help_menu: O menu Ajuda (?) fornece <b>recursos adicionais de ajuda</b>. Aqui pode encontrar um guia do utilizador, vídeos de ajuda úteis e muito mais. <br> Aproveite o seu trabalho com o OpenProject!
+        help_menu: O menu Ajuda (?) fornece <b>recursos adicionais de ajuda</b>. Aqui pode encontrar um guia do utilizador, vídeos de ajuda úteis e muito mais. <br> Aproveite o seu trabalho com o PrvisProjects!
         members: Convide novos <b>membros</b> para participarem no seu projeto.
         quick_add_button: Clique no ícone mais (+) no menu de navegação para <b>criar um novo projeto</b> ou <b>convidar colegas</b>.
         sidebar_arrow: Utilize a seta de retorno no canto superior esquerdo para regressar ao <b>menu principal</b> do projeto.

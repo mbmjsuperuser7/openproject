@@ -62,22 +62,22 @@ pt-BR:
   label_github_webhook_secret: Segredo do webhook
   notice_deploy_target_created: Alvo de implantação criado
   notice_deploy_target_destroyed: Alvo de implantação excluído
-  permission_introspection: Leia a versão principal do OpenProject em execução e construa o SHA.
+  permission_introspection: Leia a versão principal do PrvisProjects em execução e construa o SHA.
   permission_show_github_content: Exibir conteúdo GitHub
   plugin_openproject_github_integration:
-    description: Integra o OpenProject e o GitHub para um melhor fluxo de trabalho
-    name: Integração do OpenProject GitHub
+    description: Integra o PrvisProjects e o GitHub para um melhor fluxo de trabalho
+    name: Integração do PrvisProjects GitHub
   project_module_github: GitHub
-  text_deploy_target_api_key_info: 'Uma [chave de API](docs_url) do OpenProject vinculada a um usuário com permissão global para introspecção.
+  text_deploy_target_api_key_info: 'Uma [chave de API](docs_url) do PrvisProjects vinculada a um usuário com permissão global para introspecção.
 
     '
-  text_deploy_target_type_info: 'Até o momento, damos suporte apenas ao OpenProject em si.
+  text_deploy_target_type_info: 'Até o momento, damos suporte apenas ao PrvisProjects em si.
 
     '
-  text_github_comment_user_info: 'O usuário do OpenProject cuja chave de API deve ser usada para autenticar requisições de webhook recebidas. Quando definido, requisições autenticadas com credenciais de qualquer outro usuário são rejeitadas. Este usuário também publica comentários automatizados do estado da implantação em pacotes de trabalho. O padrão é o usuário do sistema quando não for definido.
+  text_github_comment_user_info: 'O usuário do PrvisProjects cuja chave de API deve ser usada para autenticar requisições de webhook recebidas. Quando definido, requisições autenticadas com credenciais de qualquer outro usuário são rejeitadas. Este usuário também publica comentários automatizados do estado da implantação em pacotes de trabalho. O padrão é o usuário do sistema quando não for definido.
 
     '
-  text_github_webhook_secret_info: 'Um token secreto compartilhado com o GitHub ao configurar o webhook. Quando definido, o OpenProject verifica o cabeçalho X-Hub-Signature-256 em cada solicitação recebida, rejeitando cargas úteis que não correspondam. Deixe em branco para ignorar a verificação (não recomendado).
+  text_github_webhook_secret_info: 'Um token secreto compartilhado com o GitHub ao configurar o webhook. Quando definido, o PrvisProjects verifica o cabeçalho X-Hub-Signature-256 em cada solicitação recebida, rejeitando cargas úteis que não correspondam. Deixe em branco para ignorar a verificação (não recomendado).
 
     '
   text_github_webhook_secret_missing_warning: 'Nenhum segredo de webhook está configurado. Qualquer requisição ao endpoint de webhook do GitHub será aceita sem verificação, o que pode permitir que agentes não autorizados falsifiquem eventos. É altamente recomendado definir um segredo.

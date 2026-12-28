@@ -39,7 +39,7 @@ vi:
           403: 'Không thể tải lên tệp của bạn (%{fileName}) do hạn chế của hệ thống. Vui lòng liên hệ với quản trị viên của bạn để biết thêm thông tin.
 
             '
-          413: 'Tệp của bạn (%{fileName}) lớn hơn tệp mà OpenProject có thể tải lên %{storageType}. Bạn có thể tải trực tiếp lên %{storageType} trước rồi liên kết tệp.
+          413: 'Tệp của bạn (%{fileName}) lớn hơn tệp mà PrvisProjects có thể tải lên %{storageType}. Bạn có thể tải trực tiếp lên %{storageType} trước rồi liên kết tệp.
 
             '
           507: 'Tệp của bạn (%{fileName}) lớn hơn hạn mức bộ nhớ cho phép. Hãy liên hệ với quản trị viên của bạn để sửa đổi hạn ngạch này.
@@ -49,7 +49,7 @@ vi:
 
             '
           detail:
-            nextcloud: 'Vui lòng kiểm tra xem phiên bản mới nhất của Ứng dụng Nextcloud "Tích hợp OpenProject" đã được cài đặt chưa và liên hệ với quản trị viên của bạn để biết thêm thông tin.
+            nextcloud: 'Vui lòng kiểm tra xem phiên bản mới nhất của Ứng dụng Nextcloud "Tích hợp PrvisProjects" đã được cài đặt chưa và liên hệ với quản trị viên của bạn để biết thêm thông tin.
 
               '
       files:

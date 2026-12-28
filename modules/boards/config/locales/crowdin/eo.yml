@@ -47,5 +47,5 @@ eo:
   permission_show_board_views: Vidi panelojn
   plugin_openproject_boards:
     description: Provides board views.
-    name: OpenProject-tabuloj
+    name: PrvisProjects-tabuloj
   project_module_board_view: Tabuloj

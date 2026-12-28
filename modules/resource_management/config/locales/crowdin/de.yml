@@ -93,7 +93,7 @@ de:
   permission_view_resource_planners_explanation: Ermöglicht Benutzern den Zugang zu Ressourcenplanern. Sie können damit eigenen Ressourcenplaner erstellen, verwalten und öffentliche Ressourcenplaner einsehen. Es erlaubt Benutzern nicht, die von anderen Benutzern erstellten Ressourcenplaner, die nicht öffentlich freigegeben sind, einzusehen.
   plugin_openproject_resource_management:
     description: Bietet Ressourcenmanagement und Kapazitätsplanung.
-    name: OpenProject Ressourcenmanagement
+    name: PrvisProjects Ressourcenmanagement
   project_module_resource_management: Ressourcenmanagement
   resource_management:
     action:

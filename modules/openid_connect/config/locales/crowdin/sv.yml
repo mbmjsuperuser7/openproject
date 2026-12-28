@@ -107,7 +107,7 @@ sv:
       tenant_html: Ersätt standardklientorganisationen med din egen om det är tillämpligt. Se <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">detta</a>.
     menu_title: OpenID leverantörer
     providers:
-      client_details_description: Konfigurationsinformation för OpenProject som OIDC-klient
+      client_details_description: Konfigurationsinformation för PrvisProjects som OIDC-klient
       custom:
         name: Anpassad
       google:
@@ -131,12 +131,12 @@ sv:
       notice_created: En ny OpenID-leverantör har skapats.
       plural: OpenID leverantörer
       section_texts:
-        attribute_mapping: Konfigurera mappningen av attribut mellan OpenProject och OpenID Connect-leverantören.
+        attribute_mapping: Konfigurera mappningen av attribut mellan PrvisProjects och OpenID Connect-leverantören.
         claims: Begär ytterligare anspråk för ID-token eller userinfo-svaret.
         configuration: Konfigurationsinformation för OpenID Connect-leverantören
         configuration_metadata: Informationen har fyllts i i förväg med hjälp av den angivna identifieringsslutpunkten. I de flesta fall behöver den inte redigeras.
         display_name: Visningsnamnet som är synligt för användarna.
-        group_mapping: Mappa gruppnamn som tillhandahålls av identitetsleverantören till grupper i OpenProject.
+        group_mapping: Mappa gruppnamn som tillhandahålls av identitetsleverantören till grupper i PrvisProjects.
         metadata: Fyll i konfigurationen i förväg med hjälp av en URL till en OpenID Connect-identifieringsslutpunkt
         metadata_form_banner: Om identifieringsslutpunkten redigeras kan befintliga förifyllda metadatavärden skrivas över.
         metadata_form_description: Om identitetsleverantören har en URL till en identifieringsslutpunkt kan du använda den nedan för att fylla i konfigurationen i förväg.
@@ -146,7 +146,7 @@ sv:
           backchannel_logout_url: URL för backchannel-utloggning
       singular: OpenID leverantör
       upsell:
-        description: Anslut OpenProject till en OpenID Connect-identitetsleverantör
+        description: Anslut PrvisProjects till en OpenID Connect-identitetsleverantör
         title: Enkel inloggning (SSO) med OpenID Connect
     setting_instructions:
       limit_self_registration: 'Om den är aktiverad kan användare endast registrera sig med hjälp av den här leverantören om inställningen för självregistrering tillåter det.
@@ -157,8 +157,8 @@ sv:
       metadata_none: Jag har inte den här informationen
       metadata_url: Jag har en URL till en identifieringsslutpunkt
   plugin_openproject_openid_connect:
-    description: Lägger till leverantörer för OmniAuths OpenID Connect-strategi i OpenProject.
-    name: OpenProject OpenID Connect
+    description: Lägger till leverantörer för OmniAuths OpenID Connect-strategi i PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Ta bort leverantören från listan över tillgängliga leverantörer.

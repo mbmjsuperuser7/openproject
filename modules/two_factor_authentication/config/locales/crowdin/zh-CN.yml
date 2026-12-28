@@ -46,8 +46,8 @@ zh-CN:
   notice_developer_strategy_otp: 开发人员策略生成了以下一次性密码：%{token}（通道：%{channel}）
   notice_phone_number_format: 请按以下格式输入号码：+XX XXXXXXXX。
   plugin_openproject_two_factor_authentication:
-    description: 该 OpenProject 插件基于 TOTP 标准通过使用一次性密码（如 Google Authenticator）或通过短信或语音呼叫发送到用户的手机，对用户进行双因子认证。
-    name: OpenProject 双因子认证
+    description: 该 PrvisProjects 插件基于 TOTP 标准通过使用一次性密码（如 Google Authenticator）或通过短信或语音呼叫发送到用户的手机，对用户进行双因子认证。
+    name: PrvisProjects 双因子认证
   text_otp_not_receive: 其他验证方法
   text_send_otp_again: 通过下列方式重新发送一次性密码：
   two_factor_authentication:

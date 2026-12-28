@@ -43,7 +43,7 @@ ms:
   label_current_avatar: Avatar semasa
   message_avatar_uploaded: Avatar berjaya ditukar.
   plugin_openproject_avatars:
-    description: Plugin ini membolehkan pengguna OpenProject untuk memuat naik gambar untuk dijadikan sebagai avatar, atau menggunakan imej berdaftar dari Gravatar.
+    description: Plugin ini membolehkan pengguna PrvisProjects untuk memuat naik gambar untuk dijadikan sebagai avatar, atau menggunakan imej berdaftar dari Gravatar.
     name: Avatar
   unable_to_delete_avatar: Avatar tidak berjaya dipadam.
   wrong_file_format: Format yang dibenarkan adalah jpg, png, gif

@@ -29,7 +29,7 @@ zh-CN:
   ee:
     upsell:
       ldap_departments:
-        description: 将您的 LDAP 组织单元结构映射到 OpenProject 部门层次结构中，并自动同步部门成员。
+        description: 将您的 LDAP 组织单元结构映射到 PrvisProjects 部门层次结构中，并自动同步部门成员。
         title: LDAP 部门同步
   ldap_departments:
     label_menu_item: LDAP 部门同步
@@ -50,7 +50,7 @@ zh-CN:
     synchronized_trees:
       add_new: 添加 LDAP 部门同步
       blankslate:
-        description: 设置同步，将您的 LDAP 组织单元结构映射到 OpenProject 部门层次结构中。
+        description: 设置同步，将您的 LDAP 组织单元结构映射到 PrvisProjects 部门层次结构中。
         heading: 没有 LDAP 部门同步
       destroy:
         confirmation_message:
@@ -72,13 +72,13 @@ zh-CN:
           structure: 组织单元
           users: 用户
         structure_filter_string_text: RFC4515 LDAP 筛选器，用于识别组织单元条目。
-        sync_users_text: '如果启用，则在基础 DN 下找到的所有用户也会在 OpenProject 中创建。否则，只会将现有帐户分配给部门。
+        sync_users_text: '如果启用，则在基础 DN 下找到的所有用户也会在 PrvisProjects 中创建。否则，只会将现有帐户分配给部门。
 
           '
         user_filter_string_text: '用于识别用户条目的可选 RFC4515 LDAP 筛选器。留空可使用连接筛选器，如果未设置任何筛选器，则使用通用人员筛选器。
 
           '
-      help_text: '此模块会将 LDAP 目录的组织单元 (OU) 结构映射到 OpenProject 部门层次结构中。配置的基础 DN 下的每个 OU 都成为一个部门，用户会被指定至其所在 OU 的部门。部门通过 cron 作业定期同步。
+      help_text: '此模块会将 LDAP 目录的组织单元 (OU) 结构映射到 PrvisProjects 部门层次结构中。配置的基础 DN 下的每个 OU 都成为一个部门，用户会被指定至其所在 OU 的部门。部门通过 cron 作业定期同步。
 
         '
       no_results: 尚未配置 LDAP 部门同步。
@@ -86,5 +86,5 @@ zh-CN:
       singular: LDAP 部门同步
       synchronization_started: 已开始在后台同步。同步完成后，部门将显示出来。
   plugin_openproject_ldap_departments:
-    description: 将 LDAP 组织单元与 OpenProject 部门进行同步。
-    name: OpenProject LDAP 部门
+    description: 将 LDAP 组织单元与 PrvisProjects 部门进行同步。
+    name: PrvisProjects LDAP 部门

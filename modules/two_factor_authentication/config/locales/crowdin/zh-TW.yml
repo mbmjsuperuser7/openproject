@@ -46,8 +46,8 @@ zh-TW:
   notice_developer_strategy_otp: '開發者策略生成了以下一次性密碼: %{token} (通道: %{channel})'
   notice_phone_number_format: '請輸入以下格式的號碼: + XX XXXXXXXX。'
   plugin_openproject_two_factor_authentication:
-    description: 此 OpenProject 外掛程式使用一次性密碼為使用者提供兩階段驗證，可透過 TOTP 標準（例如 Google Authenticator），或以簡訊、語音電話傳送至使用者手機。
-    name: OpenProject 兩階段驗證
+    description: 此 PrvisProjects 外掛程式使用一次性密碼為使用者提供兩階段驗證，可透過 TOTP 標準（例如 Google Authenticator），或以簡訊、語音電話傳送至使用者手機。
+    name: PrvisProjects 兩階段驗證
   text_otp_not_receive: 其他驗證方法
   text_send_otp_again: '通過以下操作，重新發送一次性密碼:'
   two_factor_authentication:

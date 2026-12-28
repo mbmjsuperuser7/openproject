@@ -526,8 +526,8 @@ pt-BR:
   permission_start_complete_sprint: Iniciar/concluir sprint
   permission_view_sprints: Ver sprints
   plugin_openproject_backlogs:
-    description: Este módulo acrescenta recursos que permitem que as equipes ágeis trabalhem com o OpenProject em projetos Scrum.
-    name: Backlogs OpenProject
+    description: Este módulo acrescenta recursos que permitem que as equipes ágeis trabalhem com o PrvisProjects em projetos Scrum.
+    name: Backlogs PrvisProjects
   project_module_backlogs: Backlogs
   projects:
     copy:

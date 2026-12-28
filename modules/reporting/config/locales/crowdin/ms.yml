@@ -107,8 +107,8 @@ ms:
   permission_save_cost_reports: Simpan laporan kos umum
   permission_save_private_cost_reports: Simpan laporan kos peribadi
   plugin_openproject_reporting:
-    description: Plugin ini membenarkan untuk mencipta laporan kos tersuai dengan penyaring dan pengumpulan yang dibuat oleh plugin Masa dan kos OpenProject.
-    name: Pelaporan OpenProject
+    description: Plugin ini membenarkan untuk mencipta laporan kos tersuai dengan penyaring dan pengumpulan yang dibuat oleh plugin Masa dan kos PrvisProjects.
+    name: Pelaporan PrvisProjects
   reporting:
     group_by:
       selected_columns: Kolum terpilih

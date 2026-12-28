@@ -93,7 +93,7 @@ sv:
   permission_view_resource_planners_explanation: Tillåter användare att komma åt resursplanerare. De kan skapa och hantera sina egna resursplanerare och visa offentliga resursplanerare. Det tillåter inte användare att visa resursplanerare som skapats av andra användare och inte delas offentligt.
   plugin_openproject_resource_management:
     description: Tillhandahåller resurshantering och kapacitetsplanering.
-    name: OpenProject resurshantering
+    name: PrvisProjects resurshantering
   project_module_resource_management: Resurshantering
   resource_management:
     action:

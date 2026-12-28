@@ -17,7 +17,7 @@ pl:
           attributes:
             base:
               project_already_linked: Projekt jest już powiązany z projektem SquashTM.
-              squashtm_project_not_found: Projekt SquashTM %{squashtm_project_id} nie istnieje lub nie jest widoczny dla konta SquashTM używanego przez OpenProject.
+              squashtm_project_not_found: Projekt SquashTM %{squashtm_project_id} nie istnieje lub nie jest widoczny dla konta SquashTM używanego przez PrvisProjects.
               squashtm_project_unavailable: Nie udało się zweryfikować projektu SquashTM %{squashtm_project_id}, ponieważ nie można osiągnąć serwera SquashTM. Spróbuj ponownie później.
               squashtm_server_not_configured: Nie skonfigurowano serwera SquashTM. Skontaktuj się z administratorem wystąpienia.
               work_packages_linked:
@@ -29,7 +29,7 @@ pl:
           attributes:
             base:
               api_token_rejected: Serwer SquashTM odrzucił token API.
-              base_url_cannot_be_connected_to: Serwer SquashTM pod adresem %{url} jest nieosiągalny. Upewnij się, że serwer działa i jest osiągalny z OpenProject.
+              base_url_cannot_be_connected_to: Serwer SquashTM pod adresem %{url} jest nieosiągalny. Upewnij się, że serwer działa i jest osiągalny z PrvisProjects.
               base_url_invalid: Adres URL SquashTM %{url} jest nieprawidłowy.
               base_url_not_squashtm: Odpowiedź serwera pod adresem %{url} nie jest typowa dla serwera SquashTM. Sprawdź, czy adres URL zawiera ścieżkę kontekstu SquashTM (na przykład https://squashtm.example.com/squash).
               base_url_request_timed_out: Serwer SquashTM pod adresem %{url} nie odpowiedział na czas. Upewnij się, że serwer jest osiągalny i nie jest przeciążony.
@@ -42,7 +42,7 @@ pl:
           attributes:
             base:
               squashtm_project_not_linked: Ten projekt nie jest powiązany z projektem SquashTM.
-              squashtm_requirement_not_found: Wymaganie SquashTM %{squashtm_requirement_id} nie istnieje lub nie jest widoczne dla konta SquashTM używanego przez OpenProject.
+              squashtm_requirement_not_found: Wymaganie SquashTM %{squashtm_requirement_id} nie istnieje lub nie jest widoczne dla konta SquashTM używanego przez PrvisProjects.
               squashtm_requirement_not_in_linked_project: Wymaganie SquashTM %{squashtm_requirement_id} nie należy do projektu SquashTM powiązanego z tym projektem.
               squashtm_requirement_unavailable: Nie udało się zweryfikować wymagania SquashTM %{squashtm_requirement_id}, ponieważ serwer SquashTM jest nieosiągalny. Spróbuj ponownie później.
               squashtm_server_not_configured: Nie skonfigurowano serwera SquashTM. Skontaktuj się z administratorem wystąpienia.
@@ -66,13 +66,13 @@ pl:
         heading: Usunąć konfigurację serwera SquashTM?
         title: Usuń serwer SquashTM
       server_form:
-        api_token_caption: Osobisty token interfejsu API konta SquashTM używanego przez OpenProject. Wszystkie dane, które to konto może odczytać w SquashTM, mogą być wyświetlane w OpenProject.
+        api_token_caption: Osobisty token interfejsu API konta SquashTM używanego przez PrvisProjects. Wszystkie dane, które to konto może odczytać w SquashTM, mogą być wyświetlane w PrvisProjects.
         api_token_caption_stored: Token jest zapisany. Pozostaw to pole puste, aby go zachować lub wprowadź nowy token, aby go zastąpić.
         base_url_caption: Adres serwera SquashTM wraz ze ścieżką kontekstu.
       servers:
         show:
-          description: Połącz OpenProject z serwerem SquashTM, aby wyświetlać w pakietach roboczych przypadki testowe, ich wykonania i wyniki.
-          linked_html: OpenProject jest powiązany z serwerem SquashTM pod adresem %{url}.
+          description: Połącz PrvisProjects z serwerem SquashTM, aby wyświetlać w pakietach roboczych przypadki testowe, ich wykonania i wyniki.
+          linked_html: PrvisProjects jest powiązany z serwerem SquashTM pod adresem %{url}.
           test_connection: Sprawdź połączenie
           testing_connection: Sprawdzanie połączenia...
           title: SquashTM
@@ -124,7 +124,7 @@ pl:
           many: i jeszcze %{count} pakietów roboczych
           other: i jeszcze %{count} pakietu roboczego
       project_link_form:
-        squashtm_project_caption: Lista zawiera tylko projekty widoczne dla konta SquashTM używanego przez OpenProject.
+        squashtm_project_caption: Lista zawiera tylko projekty widoczne dla konta SquashTM używanego przez PrvisProjects.
         squashtm_project_prompt: Wybierz projekt SquashTM
       project_links:
         destroy:
@@ -133,9 +133,9 @@ pl:
           description: Powiąż ten projekt z projektem SquashTM, aby wyświetlać w pakietach roboczych przypadki testowe z tego projektu SquashTM, ich wykonania i wyniki.
           not_linked: Ten projekt nie jest powiązany z projektem SquashTM.
       status_banner_component:
-        linked_project_missing: Powiązany projekt SquashTM %{name} nie jest już widoczny w SquashTM. Być może projekt został usunięty lub konto SquashTM używane przez OpenProject utraciło do niego dostęp.
+        linked_project_missing: Powiązany projekt SquashTM %{name} nie jest już widoczny w SquashTM. Być może projekt został usunięty lub konto SquashTM używane przez PrvisProjects utraciło do niego dostęp.
         projects_unavailable: Nie udało się załadować projektów SquashTM, ponieważ serwer SquashTM jest nieosiągalny. Spróbuj ponownie później lub skontaktuj się z administratorem wystąpienia.
-        server_not_configured: Nie skonfigurowano serwera SquashTM dla tego wystąpienia OpenProject. Aby skonfigurować integrację SquashTM, skontaktuj się z administratorem wystąpienia.
+        server_not_configured: Nie skonfigurowano serwera SquashTM dla tego wystąpienia PrvisProjects. Aby skonfigurować integrację SquashTM, skontaktuj się z administratorem wystąpienia.
     requirement_statuses:
       approved: Zatwierdzone
       obsolete: Przestarzałe
@@ -154,13 +154,13 @@ pl:
           description: Żaden przypadek testowy w SquashTM nie weryfikuje jeszcze tego wymagania.
           title: Brak przypadków testowych
         requirement: Wymaganie
-        requirement_missing: Powiązane wymaganie SquashTM nie jest już widoczne w SquashTM. Być może wymaganie zostało usunięte lub konto SquashTM używane przez OpenProject utraciło do niego dostęp.
+        requirement_missing: Powiązane wymaganie SquashTM nie jest już widoczne w SquashTM. Być może wymaganie zostało usunięte lub konto SquashTM używane przez PrvisProjects utraciło do niego dostęp.
         test_cases: Przypadki testowe
         unavailable: Nie udało się załadować przypadków testowych, ponieważ serwer SquashTM jest nieosiągalny. Spróbuj ponownie później.
       no_server_component:
-        admin_description: Nie skonfigurowano serwera SquashTM dla tego wystąpienia OpenProject. Skonfiguruj serwer w panelu administracyjnym, aby wyświetlać tutaj wyniki testów SquashTM.
+        admin_description: Nie skonfigurowano serwera SquashTM dla tego wystąpienia PrvisProjects. Skonfiguruj serwer w panelu administracyjnym, aby wyświetlać tutaj wyniki testów SquashTM.
         configure: Skonfiguruj SquashTM
-        description: Nie skonfigurowano serwera SquashTM dla tego wystąpienia OpenProject. Aby skonfigurować integrację SquashTM, skontaktuj się z administratorem wystąpienia.
+        description: Nie skonfigurowano serwera SquashTM dla tego wystąpienia PrvisProjects. Aby skonfigurować integrację SquashTM, skontaktuj się z administratorem wystąpienia.
         heading: SquashTM jest niedostępny
       not_linked_component:
         blankslate:

@@ -9,7 +9,7 @@ cs:
   export_to_excel: Exportovat XLS
   plugin_openproject_xls_export:
     description: Exportovat seznamy problémů jako tabulky Excel (.xls).
-    name: Export OpenProject XLS
+    name: Export PrvisProjects XLS
   print_with_description: Tisk náhledu s popisem
   sentence_separator_or: nebo
   xls_export:

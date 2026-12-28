@@ -105,7 +105,7 @@ zh-TW:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID 提供商
     providers:
-      client_details_description: OpenProject 作為 OIDC 用戶端的細節設定
+      client_details_description: PrvisProjects 作為 OIDC 用戶端的細節設定
       custom:
         name: 自訂
       google:
@@ -129,12 +129,12 @@ zh-TW:
       notice_created: 新的 OpenID 提供者已成功建立。
       plural: OpenID 提供商
       section_texts:
-        attribute_mapping: 設定 OpenProject 與 OpenID Connect 提供者之間的屬性對應。
+        attribute_mapping: 設定 PrvisProjects 與 OpenID Connect 提供者之間的屬性對應。
         claims: 要求 ID 令牌 或 使用者資訊回應額外聲明。
         configuration: OpenID Connect 提供者的組態詳細資訊
         configuration_metadata: 資訊已使用提供的發現端點預先填入。在大多數情況下，它們不需要編輯。
         display_name: 使用者可見的顯示名稱。
-        group_mapping: 將身份提供者提供的群組名稱對應到 OpenProject 中的群組。
+        group_mapping: 將身份提供者提供的群組名稱對應到 PrvisProjects 中的群組。
         metadata: 使用 OpenID Connect 發現端點 URL 預先填寫設定
         metadata_form_banner: 編輯發現端點可能會覆寫現有預先填入的後置資料值。
         metadata_form_description: 如果您的身分提供者有發現端點 URL。請在下面使用它來預先填寫設定。
@@ -144,7 +144,7 @@ zh-TW:
           backchannel_logout_url: 後端登出通知 URL
       singular: OpenID 提供商
       upsell:
-        description: 將 OpenProject 連接到 OpenID connect 身分提供者
+        description: 將 PrvisProjects 連接到 OpenID connect 身分提供者
         title: 使用 OpenID 連線的單一登入 (SSO)
     setting_instructions:
       limit_self_registration: '如果啟用，使用者只能在允許自行註冊情況下，使用此提供者進行註冊。
@@ -155,8 +155,8 @@ zh-TW:
       metadata_none: 我沒有這些資訊
       metadata_url: 我有發現一個端點 URL
   plugin_openproject_openid_connect:
-    description: 新增 OmniAuth OpenID 連線部署提供商至 OpenProject。
-    name: OpenProject OpenID 連接
+    description: 新增 OmniAuth OpenID 連線部署提供商至 PrvisProjects。
+    name: PrvisProjects OpenID 連接
   provider:
     delete_warning:
       delete_result_1: 從可用提供者清單中移除提供者。

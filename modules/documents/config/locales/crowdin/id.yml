@@ -162,6 +162,6 @@ id:
   permission_manage_documents: Kelola dokumen
   permission_view_documents: Lihat dokumen
   plugin_openproject_documents:
-    description: Plugin OpenProject untuk memungkinkan pembuatan dokumen dalam proyek.
-    name: Dokumen OpenProject
+    description: Plugin PrvisProjects untuk memungkinkan pembuatan dokumen dalam proyek.
+    name: Dokumen PrvisProjects
   project_module_documents: Dokumen

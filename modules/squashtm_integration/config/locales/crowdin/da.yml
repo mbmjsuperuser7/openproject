@@ -17,7 +17,7 @@ da:
           attributes:
             base:
               project_already_linked: Projektet er allerede linket til et SquashTM-projekt.
-              squashtm_project_not_found: SquashTM-projektet %{squashtm_project_id} findes ikke eller er ikke synligt for den SquashTM-konto, som OpenProject bruger.
+              squashtm_project_not_found: SquashTM-projektet %{squashtm_project_id} findes ikke eller er ikke synligt for den SquashTM-konto, som PrvisProjects bruger.
               squashtm_project_unavailable: SquashTM-projektet %{squashtm_project_id} kunne ikke kontrolleres, fordi SquashTM-serveren ikke kan nås. Prøv igen senere.
               squashtm_server_not_configured: Der er ikke konfigureret nogen SquashTM-server. Kontakt administratoren af installationen.
               work_packages_linked:
@@ -27,7 +27,7 @@ da:
           attributes:
             base:
               api_token_rejected: SquashTM-serveren afviste API-tokenet.
-              base_url_cannot_be_connected_to: SquashTM-serveren på %{url} kunne ikke nås. Sørg for, at den kører og kan nås fra OpenProject.
+              base_url_cannot_be_connected_to: SquashTM-serveren på %{url} kunne ikke nås. Sørg for, at den kører og kan nås fra PrvisProjects.
               base_url_invalid: SquashTM-URL'en %{url} er ikke en gyldig URL.
               base_url_not_squashtm: Serveren på %{url} svarede ikke som en SquashTM-server. Tjek, at URL'en indeholder SquashTM's kontekststi (fx https://squashtm.example.com/squash).
               base_url_request_timed_out: SquashTM-serveren på %{url} svarede ikke i tide. Sørg for, at den kan nås og ikke er overbelastet.
@@ -40,7 +40,7 @@ da:
           attributes:
             base:
               squashtm_project_not_linked: Projektet er ikke linket til et SquashTM-projekt.
-              squashtm_requirement_not_found: SquashTM-kravet %{squashtm_requirement_id} findes ikke eller er ikke synligt for den SquashTM-konto, som OpenProject bruger.
+              squashtm_requirement_not_found: SquashTM-kravet %{squashtm_requirement_id} findes ikke eller er ikke synligt for den SquashTM-konto, som PrvisProjects bruger.
               squashtm_requirement_not_in_linked_project: SquashTM-kravet %{squashtm_requirement_id} hører ikke til det SquashTM-projekt, der er linket til dette projekt.
               squashtm_requirement_unavailable: SquashTM-kravet %{squashtm_requirement_id} kunne ikke kontrolleres, fordi SquashTM-serveren ikke kan nås. Prøv igen senere.
               squashtm_server_not_configured: Der er ikke konfigureret nogen SquashTM-server. Kontakt administratoren af installationen.
@@ -64,13 +64,13 @@ da:
         heading: Vil du slette konfigurationen af SquashTM-serveren?
         title: Slet SquashTM-server
       server_form:
-        api_token_caption: Et personligt API-token til den SquashTM-konto, som OpenProject bruger. Alt, hvad kontoen kan læse i SquashTM, kan vises i OpenProject.
+        api_token_caption: Et personligt API-token til den SquashTM-konto, som PrvisProjects bruger. Alt, hvad kontoen kan læse i SquashTM, kan vises i PrvisProjects.
         api_token_caption_stored: Der er gemt et token. Lad feltet stå tomt for at beholde det, eller angiv et nyt token for at erstatte det.
         base_url_caption: Adressen på SquashTM-serveren inklusive dens kontekststi.
       servers:
         show:
-          description: Forbind OpenProject med en SquashTM-server for at vise testcases, kørsler og resultater på arbejdspakker.
-          linked_html: OpenProject er forbundet med SquashTM-serveren på %{url}.
+          description: Forbind PrvisProjects med en SquashTM-server for at vise testcases, kørsler og resultater på arbejdspakker.
+          linked_html: PrvisProjects er forbundet med SquashTM-serveren på %{url}.
           test_connection: Test forbindelse
           testing_connection: Tester forbindelsen ...
           title: SquashTM
@@ -116,7 +116,7 @@ da:
           one: og 1 arbejdspakke mere
           other: og %{count} arbejdspakker mere
       project_link_form:
-        squashtm_project_caption: Kun projekter, der er synlige for den SquashTM-konto, som OpenProject bruger, vises.
+        squashtm_project_caption: Kun projekter, der er synlige for den SquashTM-konto, som PrvisProjects bruger, vises.
         squashtm_project_prompt: Vælg et SquashTM-projekt
       project_links:
         destroy:
@@ -125,9 +125,9 @@ da:
           description: Link projektet til et SquashTM-projekt for at vise dets testcases, kørsler og resultater på arbejdspakker.
           not_linked: Projektet er ikke linket til et SquashTM-projekt.
       status_banner_component:
-        linked_project_missing: Det linkede SquashTM-projekt %{name} er ikke længere synligt i SquashTM. Det kan være slettet, eller den SquashTM-konto, som OpenProject bruger, kan have mistet adgangen til det.
+        linked_project_missing: Det linkede SquashTM-projekt %{name} er ikke længere synligt i SquashTM. Det kan være slettet, eller den SquashTM-konto, som PrvisProjects bruger, kan have mistet adgangen til det.
         projects_unavailable: SquashTM-projekterne kunne ikke indlæses, fordi SquashTM-serveren ikke kan nås. Prøv igen senere, eller kontakt administratoren af installationen.
-        server_not_configured: Der er ikke konfigureret nogen SquashTM-server for denne OpenProject-installation. Kontakt administratoren af installationen for at få opsat SquashTM-integrationen.
+        server_not_configured: Der er ikke konfigureret nogen SquashTM-server for denne PrvisProjects-installation. Kontakt administratoren af installationen for at få opsat SquashTM-integrationen.
     requirement_statuses:
       approved: Godkendt
       obsolete: Forældet
@@ -146,13 +146,13 @@ da:
           description: Der er endnu ingen testcase i SquashTM, der verificerer kravet.
           title: Ingen testcases
         requirement: Krav
-        requirement_missing: Det linkede SquashTM-krav er ikke længere synligt i SquashTM. Det kan være slettet, eller den SquashTM-konto, som OpenProject bruger, kan have mistet adgangen til det.
+        requirement_missing: Det linkede SquashTM-krav er ikke længere synligt i SquashTM. Det kan være slettet, eller den SquashTM-konto, som PrvisProjects bruger, kan have mistet adgangen til det.
         test_cases: Testcases
         unavailable: Testcasene kunne ikke indlæses, fordi SquashTM-serveren ikke kan nås. Prøv igen senere.
       no_server_component:
-        admin_description: Der er ikke konfigureret nogen SquashTM-server for denne OpenProject-installation. Konfigurer en i administrationen for at vise testresultater fra SquashTM her.
+        admin_description: Der er ikke konfigureret nogen SquashTM-server for denne PrvisProjects-installation. Konfigurer en i administrationen for at vise testresultater fra SquashTM her.
         configure: Konfigurer SquashTM
-        description: Der er ikke konfigureret nogen SquashTM-server for denne OpenProject-installation. Kontakt administratoren af installationen for at få opsat SquashTM-integrationen.
+        description: Der er ikke konfigureret nogen SquashTM-server for denne PrvisProjects-installation. Kontakt administratoren af installationen for at få opsat SquashTM-integrationen.
         heading: SquashTM er ikke tilgængelig
       not_linked_component:
         blankslate:

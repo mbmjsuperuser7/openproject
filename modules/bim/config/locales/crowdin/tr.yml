@@ -145,9 +145,9 @@ tr:
   oauth:
     scopes:
       bcf_v2_1: Access to the BCF v2.1 API
-      bcf_v2_1_text: Uygulama, sizin adınıza işlem yapmak için OpenProject BCF API v2.1'e tam okuma ve yazma erişimi alacaktır.
+      bcf_v2_1_text: Uygulama, sizin adınıza işlem yapmak için PrvisProjects BCF API v2.1'e tam okuma ve yazma erişimi alacaktır.
       explanations_admin:
-        bcf_v2_1: Application will receive full read & write access to the OpenProject BCF API v2.1 to perform actions on the user's behalf.
+        bcf_v2_1: Application will receive full read & write access to the PrvisProjects BCF API v2.1 to perform actions on the user's behalf.
   permission_delete_bcf: BCF sorunlarını sil
   permission_manage_bcf: BCF sorunlarını içe aktarın ve yönetin
   permission_manage_bcf_explanation: |
@@ -158,8 +158,8 @@ tr:
   permission_view_ifc_models: IFC modellerini görüntüle
   permission_view_linked_issues: BCF sorunlarını görüntüleyin
   plugin_openproject_bim:
-    description: BIM ve BCF özelliğini kazandıran OpenProject eklentisi.
-    name: OpenProject BIM ve BCF özelliği
+    description: BIM ve BCF özelliğini kazandıran PrvisProjects eklentisi.
+    name: PrvisProjects BIM ve BCF özelliği
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: IFC modelleri

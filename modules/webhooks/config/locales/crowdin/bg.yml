@@ -21,8 +21,8 @@ bg:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Осигурява приставка API, за поддръжка на OpenProject веб-куки, за по-добра интеграция на трети страни.
-    name: OpenProject уеб-куки
+    description: Осигурява приставка API, за поддръжка на PrvisProjects веб-куки, за по-добра интеграция на трети страни.
+    name: PrvisProjects уеб-куки
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ bg:
         created: Създадено
         internal_comment: Internal comment
         updated: Updated
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -56,7 +56,7 @@ bg:
           selected: Само избрани проекти
           title: Активирани проекти
         secret:
-          description: 'If set, this secret value is used by OpenProject to sign the webhook payload.
+          description: 'If set, this secret value is used by PrvisProjects to sign the webhook payload.
 
             '
         selected_project_ids:

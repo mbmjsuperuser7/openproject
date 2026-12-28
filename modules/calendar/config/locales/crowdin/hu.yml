@@ -8,5 +8,5 @@ hu:
   permission_view_calendar: Naptár bejegyzések megtekintése
   plugin_openproject_calendar:
     description: Tábla nézeteket biztosít.
-    name: OpenProject naptár
+    name: PrvisProjects naptár
   project_module_calendar_view: Naptárak

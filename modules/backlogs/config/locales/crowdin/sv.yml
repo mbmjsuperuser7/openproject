@@ -526,8 +526,8 @@ sv:
   permission_start_complete_sprint: Starta/slutför sprint
   permission_view_sprints: Visa sprintar
   plugin_openproject_backlogs:
-    description: Modulen lägger till funktioner som gör det möjligt för agila team att arbeta med OpenProject i Scrum-projekt.
-    name: Backloggar för OpenProject
+    description: Modulen lägger till funktioner som gör det möjligt för agila team att arbeta med PrvisProjects i Scrum-projekt.
+    name: Backloggar för PrvisProjects
   project_module_backlogs: Backloggar
   projects:
     copy:

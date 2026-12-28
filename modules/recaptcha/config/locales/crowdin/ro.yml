@@ -2,13 +2,13 @@
 ro:
   plugin_openproject_recaptcha:
     description: This module provides recaptcha checks during login.
-    name: OpenProject ReCaptcha
+    name: PrvisProjects ReCaptcha
   recaptcha:
     button_please_wait: Te rog să aștepți...
     error_captcha: Contul dvs. nu a putut fi verificat. Vă rugăm să contactați un administrator.
     label_recaptcha: reCAPTCHA
     settings:
-      captcha_description_html: 'reCAPTCHA este un serviciu gratuit al Google care poate fi activat pentru instanța dvs. OpenProject. Dacă este activat, un formular captcha va fi randat la autentificare pentru toți utilizatorii care nu au verificat încă un captcha. <br/> Vă rugăm să consultați următorul link pentru mai multe detalii despre reCAPTCHA și versiunile lor, și cum să creați saiturile web și cheile secrete: %{recaptcha_link} <br/> HCaptcha este o alternativă fără Google, pe care o puteți folosi dacă nu doriți să utilizați reCAPTCHA. Vezi acest link pentru mai multe informații: %{hcaptcha_link} <br/> Cloudflare TurnstileTM este o altă alternativă care este mai convenabilă pentru utilizatori, oferind în același timp același nivel de securitate. Pentru informații suplimentare, consultați acest link-ul: %{turnstile_link}
+      captcha_description_html: 'reCAPTCHA este un serviciu gratuit al Google care poate fi activat pentru instanța dvs. PrvisProjects. Dacă este activat, un formular captcha va fi randat la autentificare pentru toți utilizatorii care nu au verificat încă un captcha. <br/> Vă rugăm să consultați următorul link pentru mai multe detalii despre reCAPTCHA și versiunile lor, și cum să creați saiturile web și cheile secrete: %{recaptcha_link} <br/> HCaptcha este o alternativă fără Google, pe care o puteți folosi dacă nu doriți să utilizați reCAPTCHA. Vezi acest link pentru mai multe informații: %{hcaptcha_link} <br/> Cloudflare TurnstileTM este o altă alternativă care este mai convenabilă pentru utilizatori, oferind în același timp același nivel de securitate. Pentru informații suplimentare, consultați acest link-ul: %{turnstile_link}
 
         '
       response_limit: Limita de răspuns pentru HCaptcha

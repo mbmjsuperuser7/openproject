@@ -19,8 +19,8 @@ ja:
       webhooks/webhook:
         other: Webhooks
   plugin_openproject_webhooks:
-    description: より良いサードパーティの統合のためにOpenProjectのWebhookをサポートするプラグイン API を提供します。
-    name: OpenProject Webhooks
+    description: より良いサードパーティの統合のためにPrvisProjectsのWebhookをサポートするプラグイン API を提供します。
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ ja:
         created: 作成日時
         internal_comment: 内部コメント
         updated: 更新しました
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -54,7 +54,7 @@ ja:
           selected: 選択したプロジェクトのみ
           title: 有効なプロジェクト
         secret:
-          description: '設定されている場合、OpenProjectによってこのシークレットの値がWebhookペイロードに署名するために使用されます。
+          description: '設定されている場合、PrvisProjectsによってこのシークレットの値がWebhookペイロードに署名するために使用されます。
 
             '
         selected_project_ids:

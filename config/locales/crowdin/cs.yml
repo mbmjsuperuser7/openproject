@@ -611,7 +611,7 @@ cs:
         empty: nemůže být prázdné.
         enterprise_plan_required: vyžaduje alespoň %{plan_name}.
         error_conflict: Informace mezitím aktualizoval alespoň jeden další uživatel.
-        error_enterprise_only: "%{action} is only available in the OpenProject Enterprise edition."
+        error_enterprise_only: "%{action} is only available in the PrvisProjects Enterprise edition."
         error_not_found: nenalezeno
         error_readonly: se pokusil být napsán, ale není zapisovatelný.
         error_unauthorized: není přístupný.
@@ -663,7 +663,7 @@ cs:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: musí být menší než nebo rovno maximální délce.
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: je již použito.
@@ -922,7 +922,7 @@ cs:
         repository:
           invalid_url: není platná URL nebo cesta k úložišti.
           must_not_be_ssh: nesmí být SSH url.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: není adresář.
           not_available: Prodejce SCM není k dispozici
           not_whitelisted: není povoleno konfigurací.
@@ -1718,15 +1718,15 @@ cs:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1742,13 +1742,13 @@ cs:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Barevné téma
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: Vlastní
       colors:
         accent-color: Odstín
@@ -1815,7 +1815,7 @@ cs:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc alokátor paměti
@@ -1833,7 +1833,7 @@ cs:
         title: Beta verze - Vyzkoušejte si ji!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1861,7 +1861,7 @@ cs:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -2011,7 +2011,7 @@ cs:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -2125,7 +2125,7 @@ cs:
               button_continue: Pokračovat
               button_select: Vybrat projekty
               button_select_projects: Select projects to import
-              caption: Vyberte, co chcete importovat do OpenProjectu
+              caption: Vyberte, co chcete importovat do PrvisProjectsu
               caption_done: Dokončeno
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2265,11 +2265,11 @@ cs:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Resources
         resources_submit: Update resources
-        tools_description: OpenProject implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
+        tools_description: PrvisProjects implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
         tools_heading: Tools
         tools_submit: Update tools
       multi_update:
@@ -2353,19 +2353,19 @@ cs:
       edit:
         label_delete_scim_client: Delete SCIM client
       form:
-        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in OpenProject.
-        authentication_method_description_html: This is how the SCIM client authenticates at OpenProject. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
+        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in PrvisProjects.
+        authentication_method_description_html: This is how the SCIM client authenticates at PrvisProjects. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
         description: Please refer to our [documentation on configuring SCIM clients](docs_url) for more information on these configuration options.
         jwt_sub_description: For example, for Keycloak, this is the UUID of the service account  associated with the SCIM client. Consult [our documentation](docs_url) to learn how to find  the subject claim for your use case.
         name_description: Choose a name that will help other admins better understand why this client was configured.
       index:
-        description: SCIM clients configured here are able to interact with OpenProject SCIM server API to provision, update, and deprovision user accounts and groups.
+        description: SCIM clients configured here are able to interact with PrvisProjects SCIM server API to provision, update, and deprovision user accounts and groups.
         label_create_button: Add SCIM client
       new:
         title: New SCIM client
       revoke_static_token_dialog_component:
         confirm_button: Zrušit
-        description: The SCIM client that uses this token will no longer be able to access OpenProject's SCIM server API.
+        description: The SCIM client that uses this token will no longer be able to access PrvisProjects's SCIM server API.
         heading: Opravdu chcete zrušit tento token?
         title: Odvolat statický token
       table_component:
@@ -2374,7 +2374,7 @@ cs:
           title: No SCIM clients configured yet
         user_count: Uživatelé
       token_list_component:
-        description: The tokens you generate here can be passed by a SCIM client to access the OpenProject SCIM API.
+        description: The tokens you generate here can be passed by a SCIM client to access the PrvisProjects SCIM API.
         heading: Tokeny
         label_add_token: Token
         label_aria_add_token: Přidat token
@@ -2450,7 +2450,7 @@ cs:
             many: "... %{count} more projects"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2792,7 +2792,7 @@ cs:
     work_package_id: Pracovní balíček
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Přihlášení a registrace
@@ -2817,7 +2817,7 @@ cs:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2845,7 +2845,7 @@ cs:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: Vytvořit záložní token
       heading_reset: Resetovat záložní token
-      implications: 'Povolení záloh umožní každému uživateli s požadovaným oprávněním a tímto záložním tokenem stáhnout zálohu obsahující všechna data této OpenProject instalace. To zahrnuje údaje všech ostatních uživatelů.
+      implications: 'Povolení záloh umožní každému uživateli s požadovaným oprávněním a tímto záložním tokenem stáhnout zálohu obsahující všechna data této PrvisProjects instalace. To zahrnuje údaje všech ostatních uživatelů.
 
         '
       info: 'Budete muset vygenerovat token zálohy, abyste mohli vytvořit zálohu. Pokaždé, když chcete požádat o zálohu, budete muset tento token poskytnout.  Pro zakázání záloh tomuto uživateli můžete odstranit token zálohy
@@ -3189,7 +3189,7 @@ cs:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: No role assignment
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Nejprve je nutné vybrat pracovní balíček nebo projekt
     project_specific_values:
@@ -3545,7 +3545,7 @@ cs:
       already_retrieved: 'Váš zkušební Enterprise token byl již načten. Zkontrolujte prosím své e-maily, zda je token přiložen. Pokud potřebujete nový, obraťte se na náš tým podpory.
 
         '
-      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of OpenProject Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
+      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of PrvisProjects Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
 
         '
       confirmation_subline: 'Zkontrolujte prosím svou doručenou poštu a postupujte podle kroků, abyste zahájili 14-denní bezplatnou zkušební verzi.
@@ -3554,13 +3554,13 @@ cs:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: The token will be valid for your currently configured host name.
       not_found: Požádali jste o zkušební token, ale tento požadavek již není k dispozici. Zkuste to prosím znovu.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Znovu požádat
       resend_action: Znovu odeslat potvrzovací e‑mail
       successfully_saved: Váš zkušební Enterprise token byl úspěšně načten.
       token_sent: Enterprise token vyžádán
       wait_for_confirmation: Poslali jsme vám e-mail s žádostí o potvrzení vaší adresy, abyste mohli získat zkušební token.
-      welcome_description: Získejte rychlý přehled o řízení projektu a týmové spolupráci s OpenProject Enterprise edion.
+      welcome_description: Získejte rychlý přehled o řízení projektu a týmové spolupráci s PrvisProjects Enterprise edion.
       welcome_title: Stručný přehled funkcí
     upsell:
       already_have_token: 'Už máte token? Přidejte jej pomocí níže uvedeného tlačítka a přejděte na rezervovaný plán Enterprise.
@@ -3577,7 +3577,7 @@ cs:
         premium_features: Doplňky Enterprise Edice
         premium_features_text: Agile desky, vlastní téma a logo, grafy, inteligentní pracovní postupy s vlastními akcemi, fulltextové vyhledávání příloh pracovního balíčku a vícenásobný výběr vlastních polí.
         professional_support: Profesionální podpora
-        professional_support_text: Získejte spolehlivou, vysoce profesionální podporu od seniorních podpůrných inženýrů s odbornými znalostmi o používání OpenProject.
+        professional_support_text: Získejte spolehlivou, vysoce profesionální podporu od seniorních podpůrných inženýrů s odbornými znalostmi o používání PrvisProjects.
       buy_now_button: Koupit nyní
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3591,7 +3591,7 @@ cs:
       customize_life_cycle:
         description: Create and organize different project phases than the ones provided by PM2 project cycle planning.
       define_custom_style:
-        description: Přizpůsobte si instalaci OpenProject vlastním logem a barvami.
+        description: Přizpůsobte si instalaci PrvisProjects vlastním logem a barvami.
         more_info: 'Poznámka: použité logo bude veřejně přístupné.'
         title: Vlastní barevný motiv a logo
       edit_attribute_groups:
@@ -3601,7 +3601,7 @@ cs:
           related: Add a table of related work packages
           rename: Rename attribute sections
       hide_banner: Skrýt tento banner
-      homescreen_description: 'Plán Enterprise rozšiřuje komunitní edici OpenProject o další [Enterprise doplňky](enterprise_url) a profesionální podporu, což je ideální pro organizace provozující OpenProject v kritickém prostředí.
+      homescreen_description: 'Plán Enterprise rozšiřuje komunitní edici PrvisProjects o další [Enterprise doplňky](enterprise_url) a profesionální podporu, což je ideální pro organizace provozující PrvisProjects v kritickém prostředí.
 
         '
       homescreen_subline: Upgradováním také podpoříte projekt s otevřeným zdrojovým kódem.
@@ -3617,7 +3617,7 @@ cs:
         description: Enable seamless and secure authentication for your Nextcloud storage with Single Sign-On. Simplify access management and enhance user convenience.
         title: Jednotné přihlášení (SSO) pro úložiště Nextcloud
       placeholder_users:
-        description: 'Placeholder uživatelé jsou způsob, jak přiřadit pracovní balíčky uživatelům, kteří nejsou součástí vašeho projektu. Mohou být užiteční v řadě scénářů; například, pokud potřebujete sledovat úkoly u zdroje, který ještě nejsou pojmenovány nebo dostupné, nebo pokud nechcete této osobě umožnit přístup k OpenProject ale stále chcete sledovat úkoly, které jim byly přiděleny.
+        description: 'Placeholder uživatelé jsou způsob, jak přiřadit pracovní balíčky uživatelům, kteří nejsou součástí vašeho projektu. Mohou být užiteční v řadě scénářů; například, pokud potřebujete sledovat úkoly u zdroje, který ještě nejsou pojmenovány nebo dostupné, nebo pokud nechcete této osobě umožnit přístup k PrvisProjects ale stále chcete sledovat úkoly, které jim byly přiděleny.
 
           '
         title: Placeholder uživatel
@@ -3636,7 +3636,7 @@ cs:
       readonly_work_packages:
         description: Mark work packages as read-only for specific statuses.
       scim_api:
-        description: Automatizujte správu uživatelů v OpenProject pomocí integrace externích služeb identit, jako je Microsoft Entra nebo Keycloak, prostřednictvím našeho SCIM Server API. K dispozici od plánu Enterprise.
+        description: Automatizujte správu uživatelů v PrvisProjects pomocí integrace externích služeb identit, jako je Microsoft Entra nebo Keycloak, prostřednictvím našeho SCIM Server API. K dispozici od plánu Enterprise.
         title: Klienti SCIM
       sso_auth_providers:
         description: Enable users to log in via external SSO providers using SAML or OpenID Connect for seamless access and integration with existing identity systems.
@@ -3648,7 +3648,7 @@ cs:
       trial_text: Tato funkce je zahrnuta v aktivní zkušební verzi Enterprise.
       unlimited: Bez omezení
       virus_scanning:
-        description: Zajistěte, aby nahrané soubory v OpenProjectu byly před zpřístupněním ostatním uživatelům zkontrolovány na přítomnost virů.
+        description: Zajistěte, aby nahrané soubory v PrvisProjectsu byly před zpřístupněním ostatním uživatelům zkontrolovány na přítomnost virů.
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3692,7 +3692,7 @@ cs:
   error_check_user_and_role: Vyberte uživatele a roli.
   error_code: Chyba %{code}
   error_color_could_not_be_saved: Barvu nelze uložit
-  error_cookie_missing: OpenProject cookie chybí. Ujistěte se, že jsou soubory cookie povoleny, protože aplikace nebude správně fungovat.
+  error_cookie_missing: PrvisProjects cookie chybí. Ujistěte se, že jsou soubory cookie povoleny, protože aplikace nebude správně fungovat.
   error_custom_option_not_found: Nastavení neexistuje.
   error_enterprise_activation_user_limit: Váš účet nebyl aktivován (dosažen limit počtu uživatelů). Prosím obraťte se na správce pro získání přístupu.
   error_enterprise_plan_needed: K provedení této akce potřebujete podnikový plán %{plan}.
@@ -3706,7 +3706,7 @@ cs:
   error_journal_attribute_not_present: Deník neobsahuje atribut %{attribute}.
   error_menu_item_not_created: Nelze přidat položku menu
   error_menu_item_not_saved: Menu item could not be saved
-  error_migrations_are_pending: Vaše instalace OpenProject čeká na migraci databáze. Pravděpodobně jste při poslední aktualizaci zmeškali migrace. Pro správnou aktualizaci vaší instalace prosím zkontrolujte průvodce aktualizací.
+  error_migrations_are_pending: Vaše instalace PrvisProjects čeká na migraci databáze. Pravděpodobně jste při poslední aktualizaci zmeškali migrace. Pro správnou aktualizaci vaší instalace prosím zkontrolujte průvodce aktualizací.
   error_migrations_visit_upgrade_guides: Navštivte prosím naši dokumentaci průvodce aktualizací
   error_must_be_project_member: musí být členem projektu
   error_no_default_work_package_status: Žádný výchozí stav pracovního balíčku není definovaný. Prosím zkontrolujte konfiguraci (v "Administrace -> Stav pracovního balíčku").
@@ -3774,7 +3774,7 @@ cs:
   export:
     demo:
       button_text: Generovat ukázkové PDF
-      footer: Vygenerováno OpenProjectem
+      footer: Vygenerováno PrvisProjectsem
       heading: Ukázkové PDF
     dialog:
       columns:
@@ -3869,8 +3869,8 @@ cs:
   external_link_warning:
     continue_button: Continue to external website
     continue_message: Are you sure you want to proceed to the following external link?
-    title: Leaving OpenProject
-    warning_message: You are about to leave OpenProject and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
+    title: Leaving PrvisProjects
+    warning_message: You are about to leave PrvisProjects and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
   extraction:
     available:
       catdoc: Catdoc k dispozici (volitelné)
@@ -4142,7 +4142,7 @@ cs:
       projects: Nejnovější projekty v systému
       users: Poslední registrovaní uživatelé v této instalaci.
     blocks:
-      community: OpenProject komunita
+      community: PrvisProjects komunita
       new_features:
         '18_0':
           new_features_list:
@@ -4155,7 +4155,7 @@ cs:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -4171,7 +4171,7 @@ cs:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -4183,7 +4183,7 @@ cs:
       upsell:
         title: Upgradovat na Enterprise Edici
     links:
-      blog: OpenProject blog
+      blog: PrvisProjects blog
       faq: FAQ - často kladené dotazy
       forums: Komunitní fórum
       glossary: Slovník pojmů
@@ -4287,7 +4287,7 @@ cs:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Výpočet průběhu byl aktualizován
       status_changed: Stav '%{status_name}'
-      system_update: 'Aktualizace systémem OpenProject:'
+      system_update: 'Aktualizace systémem PrvisProjects:'
       total_percent_complete_mode_changed_to_simple_average: Výpočet % úplných celků nyní na základě jednoduchého průměru pouze % úplných hodnot.
       total_percent_complete_mode_changed_to_work_weighted_average: Výpočet % úplných celků nyní vážený Prací.
       type_changed: Status updated
@@ -4455,7 +4455,7 @@ cs:
   label_custom_field_plural: Vlastní pole
   label_custom_pdf_export_settings: Vlastní nastavení exportu PDF
   label_custom_style: Design
-  label_custom_style_description: Vyberte si, jak bude OpenProject vypadat pomocí motivů, zvolte si výchozí barvy, které chcete v aplikaci používat, a jak budou vypadat exporty.
+  label_custom_style_description: Vyberte si, jak bude PrvisProjects vypadat pomocí motivů, zvolte si výchozí barvy, které chcete v aplikaci používat, a jak budou vypadat exporty.
   label_custom_touch_icon: Vlastní ikona dotyku
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Nástěnka
@@ -4482,7 +4482,7 @@ cs:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organizace
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Sestupně
@@ -4749,7 +4749,7 @@ cs:
   label_open_menu: Otevřít nabídku
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: otevřené
-  label_openproject_website: Webové stránky OpenProject
+  label_openproject_website: Webové stránky PrvisProjects
   label_operator_all: není prázdný
   label_operator_equals_all: je (AND)
   label_operator_equals_or: je (OR)
@@ -5118,25 +5118,25 @@ cs:
   label_zen_mode: Zen mód
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Volitelně: Atribut klíč v LDAP, který <strong>pokud je přítomen</strong> , označí uživatele OpenProject admin. Nechte prázdné, pokud máte pochybnosti.'
+      admin_map_html: 'Volitelně: Atribut klíč v LDAP, který <strong>pokud je přítomen</strong> , označí uživatele PrvisProjects admin. Nechte prázdné, pokud máte pochybnosti.'
       base_dn: |
-        Zadejte základní DN podstromu v LDAP chcete, aby OpenProject hledal uživatele a skupiny.
-        OpenProject bude filtrovat pouze pro zadaná uživatelská jména v tomto podstromku.
+        Zadejte základní DN podstromu v LDAP chcete, aby PrvisProjects hledal uživatele a skupiny.
+        PrvisProjects bude filtrovat pouze pro zadaná uživatelská jména v tomto podstromku.
         Příklad: ou=users,dc=example,dc=com
       filter_string: |
         Přidejte volitelný filtr RFC4515, který se použije na výsledky vrácené pro uživatele filtrované v LDAP.
-        Toto lze použít k omezení sady uživatelů, kteří jsou nalezeni v OpenProject pro ověřování a synchronizaci skupin.
+        Toto lze použít k omezení sady uživatelů, kteří jsou nalezeni v PrvisProjects pro ověřování a synchronizaci skupin.
       filter_string_concat: |
-        OpenProject bude vždy filtrovat přihlašovací atribut, který poskytuje uživatel pro identifikaci záznamu. Pokud zde zadáte filtr,
+        PrvisProjects bude vždy filtrovat přihlašovací atribut, který poskytuje uživatel pro identifikaci záznamu. Pokud zde zadáte filtr,
         bude spojen s AND. Ve výchozím nastavení se jako filtr použije catch-all (objectClass=*).
-      generic_map: Klíč atributů v LDAP, který je namapován k atributu OpenProject `%{attribute}`
+      generic_map: Klíč atributů v LDAP, který je namapován k atributu PrvisProjects `%{attribute}`
       host: LDAP název hostitele nebo IP adresa
       login_map: Atribut klíč v LDAP, který se používá k identifikaci jedinečného přihlášení uživatele. Obvykle se jedná o `uid` nebo `samAccountName`.
       name: Rozhodčí název spojení LDAP
       onthefly_register: |
-        Pokud zaškrtnete toto políčko, OpenProject automaticky vytvoří nové uživatele z jejich LDAP položek
-        při prvním ověření OpenProject.
-        Ponechte toto nezaškrtnuté pro povolení pouze existujících účtů v OpenProject pro ověření pomocí LDAP!
+        Pokud zaškrtnete toto políčko, PrvisProjects automaticky vytvoří nové uživatele z jejich LDAP položek
+        při prvním ověření PrvisProjects.
+        Ponechte toto nezaškrtnuté pro povolení pouze existujících účtů v PrvisProjects pro ověření pomocí LDAP!
       system_user_dn_html: |
         Enter the DN of the system user used for read-only access.
         <br>
@@ -5151,7 +5151,7 @@ cs:
     sync_failed: 'Nepodařilo se synchronizovat z LDAP: %{message}.'
     system_account: Systémový účet
     system_account_legend: |
-      OpenProject vyžaduje přístup pouze pro čtení prostřednictvím systémového účtu pro vyhledávání uživatelů a skupin ve stromu LDAP.
+      PrvisProjects vyžaduje přístup pouze pro čtení prostřednictvím systémového účtu pro vyhledávání uživatelů a skupin ve stromu LDAP.
       Zadejte prosím přístupové údaje pro tohoto systémového uživatele v následující sekci.
     technical_warning: |
       This LDAP form requires technical knowledge of your LDAP / Active Directory setup.
@@ -5174,8 +5174,8 @@ cs:
         '
     user_settings: Mapování atributů
     user_settings_legend: |
-      Následující pole se týkají toho, jak jsou uživatelé vytvářeni v OpenProject ze záznamů LDAP a
-      jaké atributy LDAP se používají k definování atributů uživatele OpenProject (mapování atributů).
+      Následující pole se týkají toho, jak jsou uživatelé vytvářeni v PrvisProjects ze záznamů LDAP a
+      jaké atributy LDAP se používají k definování atributů uživatele PrvisProjects (mapování atributů).
   link: odkaz
   links:
     configuration_guide: Konfigurační manuál
@@ -5280,7 +5280,7 @@ cs:
       created_at: 'Vytvořeno v %{timestamp} uživatelem %{user} '
       login_to_see_all: Přihlaste se pro zobrazení všech notifikací.
       mentioned: Byli jste <b>zmíněni v komentáři</b>
-      mentioned_by: "%{user} vás zmínil v komentáři OpenProject"
+      mentioned_by: "%{user} vás zmínil v komentáři PrvisProjects"
       more_to_see:
         one: There is %{count} more work package with notifications.
         few: There are %{count} more work packages with notifications.
@@ -5310,20 +5310,20 @@ cs:
   mail_body_backup_token_info: Předchozí token již není platný.
   mail_body_backup_token_reset_admin_info: Záložní token pro uživatele '%{user}' byl resetován.
   mail_body_backup_token_reset_user_info: Váš záložní token byl resetován.
-  mail_body_backup_token_warning: Pokud jste to nebyl Vy, přihlaste se okamžitě do OpenProject a resetujte jej .
+  mail_body_backup_token_warning: Pokud jste to nebyl Vy, přihlaste se okamžitě do PrvisProjects a resetujte jej .
   mail_body_backup_waiting_period: Nový token bude povolen za %{hours} hodin.
   mail_body_group_reminder: '%{count} pracovních balíčků, které jsou přiřazeny ke skupině "%{group}", má termín splatnosti během následujících %{days} dnů:'
-  mail_body_incoming_email_error: E-mail odeslaný na OpenProject nelze zpracovat
+  mail_body_incoming_email_error: E-mail odeslaný na PrvisProjects nelze zpracovat
   mail_body_incoming_email_error_in_reply_to: V %{received_at} %{from_email} napsal/a
   mail_body_incoming_email_error_logs: Protokoly
   mail_body_lost_password: 'Pro změnu vašeho hesla klikněte na následující odkaz:'
   mail_body_register: 'Vítejte v %{app_title}. Aktivujte svůj účet kliknutím na tento odkaz:'
-  mail_body_register_closing: 'Team OpenProject '
+  mail_body_register_closing: 'Team PrvisProjects '
   mail_body_register_ending: S pozdravem,
-  mail_body_register_header_title: Pozvánka do projektu OpenProject
+  mail_body_register_header_title: Pozvánka do projektu PrvisProjects
   mail_body_register_links_html: |
     Prohlédněte si prosím náš YouTube kanál (%{youtube_link}), kde poskytneme webinář (%{webinar_link})
-    a videa "Začínáme" (%{get_started_link}), abychom učinili vaše první kroky v OpenProject co nejjednodušší.
+    a videa "Začínáme" (%{get_started_link}), abychom učinili vaše první kroky v PrvisProjects co nejjednodušší.
     <br />
     Pokud máte nějaké další dotazy, podívejte se do dokumentace (%{documentation_link}) nebo kontaktujte svého správce.
   mail_body_register_user: Vážený %{name},
@@ -5358,14 +5358,14 @@ cs:
   mail_subject_account_activation_request: Žádost o aktivaci účtu %{value}
   mail_subject_backup_ready: Vaše záloha je připravena
   mail_subject_backup_token_reset: Resetovat token zálohy
-  mail_subject_incoming_email_error: E-mail odeslaný na OpenProject nelze zpracovat
+  mail_subject_incoming_email_error: E-mail odeslaný na PrvisProjects nelze zpracovat
   mail_subject_lost_password: Vaše heslo %{value}
   mail_subject_register: Aktivace vašeho účtu %{value}
   mail_subject_wiki_content_added: "'%{id}' wiki stránka byla přidána"
   mail_subject_wiki_content_updated: "'%{id}' wiki stránka byla aktualizována"
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Upgrade plánu plateb ([here](upgrade_url))
@@ -5374,7 +5374,7 @@ cs:
     subject: Dosažen limit aktivace uživatelů
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Adresa URL serveru
   members:
     columns:
@@ -5515,7 +5515,7 @@ cs:
   my_account:
     access_tokens:
       access_tokens: Přístupové tokeny
-      description: Poskytovatelské tokeny vydává OpenProject a umožňuje tím přístup ostatním aplikacím. Klientské tokeny jsou vydávány jinými aplikacemi a umožňují OpenProjectu přistup k nim.
+      description: Poskytovatelské tokeny vydává PrvisProjects a umožňuje tím přístup ostatním aplikacím. Klientské tokeny jsou vydávány jinými aplikacemi a umožňují PrvisProjectsu přistup k nim.
       expired_on: Expired on %{date}
       headers:
         action: Akce
@@ -5525,7 +5525,7 @@ cs:
         blank_title: Žádný token iCalendar
         disabled_text: iCalendar odběr není administrátorem povolen. Pro použití této funkce kontaktujte svého správce.
         table_title: tokeny iCalendar
-        text_hint_link: Tokeny iCalendar umožňují uživatelům [přihlásit se k odběru kalendářů OpenProject](docs_url) a zobrazovat tím aktuální informace o pracovních balíčcích v externích kalendářových klientech.
+        text_hint_link: Tokeny iCalendar umožňují uživatelům [přihlásit se k odběru kalendářů PrvisProjects](docs_url) a zobrazovat tím aktuální informace o pracovních balíčcích v externích kalendářových klientech.
         title: iCalendar
       indefinite_expiration: Nikdy
       no_results:
@@ -5547,7 +5547,7 @@ cs:
         remove_token: Opravdu chcete odstranit tento token? Budete se muset znovu přihlásit do %{integration}.
         removed: Klientský token OAuth byl úspěšně odebrán
         table_title: Klientské tokeny OAuth
-        text_hint: Klientské tokeny OAuth umožňují této instanci OpenProject připojit se k externím aplikacím, jako jsou například úložiště souborů.
+        text_hint: Klientské tokeny OAuth umožňují této instanci PrvisProjects připojit se k externím aplikacím, jako jsou například úložiště souborů.
         title: OAuth
         unknown_integration: Neznámý
       simple_revoke_confirmation: Opravdu chcete zrušit tento token?
@@ -5565,7 +5565,7 @@ cs:
         disabled_text: API tokeny nejsou administrátorem povoleny. Pro použití této funkce kontaktujte svého správce.
         static_token_name: API token
         table_title: API tokeny
-        text_hint: OAuth tokeny umožňují aplikacím třetích stran spojení s touto instancí OpenProject.
+        text_hint: OAuth tokeny umožňují aplikacím třetích stran spojení s touto instancí PrvisProjects.
         title: API
       token/rss:
         add_button: RSS token
@@ -5574,7 +5574,7 @@ cs:
         disabled_text: RSS tokeny nejsou administrátorem povoleny. Pro použití této funkce kontaktujte svého správce.
         static_token_name: RSS token
         table_title: RSS tokeny
-        text_hint: RSS tokeny umožňují uživatelům sledovat nejnovější změny v této OpenProject instanci přes externí RSS čtečku.
+        text_hint: RSS tokeny umožňují uživatelům sledovat nejnovější změny v této PrvisProjects instanci přes externí RSS čtečku.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5657,7 +5657,7 @@ cs:
       no_results_content_text: Přidat příspěvek
       no_results_title_text: V současné době neexistují žádné zprávy k zobrazení.
   no_results_title_text: Momentálně zde není nic k zobrazení.
-  noscript_description: Musíte aktivovat JavaScript pro použití OpenProject!
+  noscript_description: Musíte aktivovat JavaScript pro použití PrvisProjects!
   noscript_heading: Javascript zakázán
   noscript_learn_more: Více informací
   note: Poznámka
@@ -5683,7 +5683,7 @@ cs:
   notice_account_updated: Účet byl úspěšně změněn.
   notice_account_wrong_password: Chybné heslo
   notice_activation_failed: Účet nemohl být aktivován.
-  notice_attachment_migration_wiki_page: 'Tato stránka byla generována automaticky během aktualizace OpenProject. Obsahuje všechny přílohy dříve přidružené k %{container_type} "%{container_name}".
+  notice_attachment_migration_wiki_page: 'Tato stránka byla generována automaticky během aktualizace PrvisProjects. Obsahuje všechny přílohy dříve přidružené k %{container_type} "%{container_name}".
 
     '
   notice_auth_stage_error: Ověřovací fáze "%{stage}" selhala.
@@ -5798,7 +5798,7 @@ cs:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5814,18 +5814,18 @@ cs:
       cancel: Zrušit a zamítnout autorizaci.
       prompt_html: Autorizovat <strong>%{application_name}</strong> k použití vašeho účtu <em>%{login}</em>?
       title: Autorizovat %{application_name}
-      wants_to_access_html: 'Tato aplikace požaduje přístup k vašemu OpenProject účtu. <br/> <strong>Požádala o následující oprávnění:</strong>
+      wants_to_access_html: 'Tato aplikace požaduje přístup k vašemu PrvisProjects účtu. <br/> <strong>Požádala o následující oprávnění:</strong>
 
         '
     authorization_error: Došlo k chybě autorizace.
     client_credentials: Uživatel používaný pro pověření klienta
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: Přihlašovací údaje klienta jsou nastaveny na
     client_credentials_impersonation_warning: 'Poznámka: Klienti používající tok ''Klientské přihlašovací údaje'' v této aplikaci budou mít práva tohoto uživatele'
     client_id: ID klienta
-    client_secret_notice: 'Toto je jediná doba, kdy můžeme vytisknout klientské tajemství, prosím všimněte si jej a udržte ho v bezpečí. S ním by mělo být zacházeno jako s heslem a OpenProject jej nemůže získat později.
+    client_secret_notice: 'Toto je jediná doba, kdy můžeme vytisknout klientské tajemství, prosím všimněte si jej a udržte ho v bezpečí. S ním by mělo být zacházeno jako s heslem a PrvisProjects jej nemůže získat později.
 
       '
     confirm_revoke_my_application:
@@ -5848,17 +5848,17 @@ cs:
     my_registered_applications: Registrované OAuth aplikace
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Aplikace získá plný přístup ke čtení a zápisu do OpenProject API, aby mohla provádět akce vaším jménem.
+      api_v3_text: Aplikace získá plný přístup ke čtení a zápisu do PrvisProjects API, aby mohla provádět akce vaším jménem.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 autorizace byla neúspěšná
       oauth_client_not_found: Klient OAuth2 nebyl nalezen v koncovém bodě 'callback' (redirect_uri).
-      oauth_client_not_found_explanation: 'Tato chyba se objeví po aktualizaci klient_id a klient_tajného v OpenProject, ale neaktualizovali pole ''Vrátit URI'' v OAuth2.
+      oauth_client_not_found_explanation: 'Tato chyba se objeví po aktualizaci klient_id a klient_tajného v PrvisProjects, ale neaktualizovali pole ''Vrátit URI'' v OAuth2.
 
         '
       oauth_code_not_present: OAuth2 'code' nebyl nalezen v koncovém bodě 'callback' (redirect_uri).
@@ -5871,12 +5871,12 @@ cs:
       oauth_returned_json_error: OAuth2 vrátil chybu JSON
       oauth_returned_standard_error: OAuth2 vrátil interní chybu
       oauth_state_not_present: OAuth2 'state' nebylo nalezeno v koncovém bodě 'callback' (redirect_uri).
-      oauth_state_not_present_explanation: 'The ''state'' is used to indicate to OpenProject where to continue after a successful OAuth2 authorization. A missing ''state'' is an internal error that may appear during setup. Please contact your system administrator.
+      oauth_state_not_present_explanation: 'The ''state'' is used to indicate to PrvisProjects where to continue after a successful OAuth2 authorization. A missing ''state'' is an internal error that may appear during setup. Please contact your system administrator.
 
         '
       rack_oauth2:
         client_secret_invalid: Tajný klíč klienta je neplatný (klient_secret_invalid)
-        invalid_client: Autorizační server OAuth2 nerozpozná OpenProject (invalid_client).
+        invalid_client: Autorizační server OAuth2 nerozpozná PrvisProjects (invalid_client).
         invalid_grant: Autorizační server OAuth2 vás žádá, abyste znovu autorizovali (invalid_grant).
         invalid_request: 'OAuth2 Authorization Server odpověděl s ''invalid_request''. Tato chyba se objeví, pokud se pokoušíte vícenásobně autorizovat nebo v případě technických problémů.
 
@@ -5903,7 +5903,7 @@ cs:
   onboarding:
     heading_getting_started: Získejte přehled
     select_language: Vyberte prosím svůj jazyk
-    text_getting_started_description: Získejte rychlý přehled o řízení projektu a spolupráci týmu s OpenProject. Toto video můžete restartovat z nabídky nápovědy.
+    text_getting_started_description: Získejte rychlý přehled o řízení projektu a spolupráci týmu s PrvisProjects. Toto video můžete restartovat z nabídky nápovědy.
     welcome: Vítejte v %{app_title}
   op_dry_validation:
     errors:
@@ -6150,7 +6150,7 @@ cs:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: Zobrazit revize repozitáře v OpenProject
+  permission_view_changesets: Zobrazit revize repozitáře v PrvisProjects
   permission_view_commit_author_statistics: Zobrazit statistiky autora commitu
   permission_view_dashboards: Zobrazit dashboardy
   permission_view_internal_comments: Zobrazit interní komentáře
@@ -6198,10 +6198,10 @@ cs:
     default: "-"
     templated_hint: Automaticky generováno pomocí typu %{type}
   plugin_openproject_auth_plugins:
-    description: Integration of OmniAuth strategy providers for authentication in OpenProject.
-    name: OpenProject Auth pluginy
+    description: Integration of OmniAuth strategy providers for authentication in PrvisProjects.
+    name: PrvisProjects Auth pluginy
   plugin_openproject_auth_saml:
-    description: Přidá poskytovatele SAML OmniAuth do OpenProject
+    description: Přidá poskytovatele SAML OmniAuth do PrvisProjects
     name: OmniAuth SAML / Single-Sign On
   portfolio:
     count:
@@ -6619,7 +6619,7 @@ cs:
     delete_sucessful: Repozitář byl odstraněn.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6634,8 +6634,8 @@ cs:
       filesystem_access_failed: 'Došlo k chybě při přístupu k repozitáři v souborovém systému: %{message}'
       managed_delete: Nelze odstranit spravovaný repozitář.
       managed_delete_local: 'Nelze odstranit místní úložiště v souborovém systému na ''%{path}'': %{error_message}'
-      not_manageable: Tento dodavatel repozitáře nemůže být spravován OpenProject.
-      path_permission_failed: 'Nastala chyba při vytváření následující cesty: %{path}. Ujistěte se, že OpenProject může zapisovat do této složky.'
+      not_manageable: Tento dodavatel repozitáře nemůže být spravován PrvisProjects.
+      path_permission_failed: 'Nastala chyba při vytváření následující cesty: %{path}. Ujistěte se, že PrvisProjects může zapisovat do této složky.'
       remote_call_failed: 'Volání spravovaného vzdáleného zařízení selhalo zprávou ''%{message}'' (kód: %{code})'
       remote_invalid_response: Od spravovaného dálkového ovladače byla přijata neplatná odpověď.
       remote_save_failed: Nelze uložit repozitář s parametry načtené z dálkového ovladače.
@@ -6646,11 +6646,11 @@ cs:
         managed_url: Toto je URL spravovaného (lokálního) úložiště Git.
         path: Zadejte cestu k lokálnímu Git repozitáři ( např., %{example_path} ). Můžete také použít vzdálené repozitáře, které jsou klonovány na místní kopii pomocí hodnoty začínající http(s):// nebo file://.
         path_encoding: 'Přepsat kódování Gitu (výchozí: UTF-8)'
-      local_introduction: Pokud máte existující lokální Git repozitář, můžete jej propojit s OpenProject pro přístup do aplikace.
+      local_introduction: Pokud máte existující lokální Git repozitář, můžete jej propojit s PrvisProjects pro přístup do aplikace.
       local_title: Propojit existující místní Git repozitář
       local_url: Lokální URL
-      managed_introduction: Nechat OpenProject automaticky vytvářet a integrovat místní Git repozitář.
-      managed_title: Git repositář začleněn do OpenProject
+      managed_introduction: Nechat PrvisProjects automaticky vytvářet a integrovat místní Git repozitář.
+      managed_title: Git repositář začleněn do PrvisProjects
       managed_url: Spravovaná URL
       path: Cesta k repozitáři Git
       path_encoding: Kódování trasy
@@ -6663,7 +6663,7 @@ cs:
     scm_types:
       existing: Odkaz na existující repozitář
       local: Propojit existující místní úložiště
-      managed: Vytvořit nový repositář v OpenProject
+      managed: Vytvořit nový repositář v PrvisProjects
     scm_vendor: Systém řízení zdrojů
     settings:
       automatic_managed_repos: Automatické vytváření spravovaných úložišť
@@ -6671,7 +6671,7 @@ cs:
       automatic_managed_repos_text: Nastavením dodavatele zde nově vytvořené projekty automaticky obdrží spravovaný repositář tohoto dodavatele.
     storage:
       not_available: Pro tento repositář není k dispozici spotřeba úložiště disku.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: Přejít na stránku nastavení
       setup_documentation_details: 'Pokud potřebujete pomoci s nastavením nového úložiště souborů, prosím zkonzultujte dokumentaci: '
       setup_documentation_details_link_text: File storages setup
@@ -6680,7 +6680,7 @@ cs:
         Uchovávejte poslední požadované informace o úložišti po dobu N minut.
         Při počítání požadovaného místa na disku v úložišti může být nákladné, zvýšit tuto hodnotu, aby se snížil vliv na výkon.
     subversion:
-      existing_introduction: Pokud máte existující repozitář s podverzí, můžete jej propojit s OpenProject pro přístup do aplikace.
+      existing_introduction: Pokud máte existující repozitář s podverzí, můžete jej propojit s PrvisProjects pro přístup do aplikace.
       existing_title: Existující repozitář Subversion
       existing_url: Existující URL
       instructions:
@@ -6688,8 +6688,8 @@ cs:
         url: |-
           Zadejte adresu URL úložiště. Může se zaměřit na lokální repositář (počínaje %{local_proto} ), nebo na vzdálený repositář.
           Jsou podporovány následující schémata URL:
-      managed_introduction: Nechat OpenProject automaticky vytvářet a integrovat místní úložiště podverzí.
-      managed_title: Repozitář subverzí začleněn do OpenProject
+      managed_introduction: Nechat PrvisProjects automaticky vytvářet a integrovat místní úložiště podverzí.
+      managed_title: Repozitář subverzí začleněn do PrvisProjects
       managed_url: Spravovaná URL
       password: Heslo repozitáře
       username: Uživatelské jméno repositáře
@@ -6782,12 +6782,12 @@ cs:
   setting_antivirus_scan_action: Akce s infikovaným souborem
   setting_antivirus_scan_mode: Režim skenování
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: Povolit CORS
   setting_apiv3_cors_origins: API V3 Cross-Origin Resource Sharing (CORS) povolené počátky
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Sdílení zdrojů Cross-Origin (CORS)
@@ -7024,7 +7024,7 @@ cs:
       modes:
         clamav_host_html: Zadejte název hostitele a port démona clamd oddělený dvojtečkou. např. %{example}
         clamav_socket_html: Zadejte soket démona clamd, např. %{example}.
-        description_html: 'Vyberte režim, ve kterém by měla fungovat integrace antivirového scanneru. <br/> <ul> <li><strong>%{disabled_option}</strong>: Nahrané soubory nejsou naskenovány pro viry.</li> <li><strong>%{socket_option}</strong>: Nastavili jste ClamAV na stejném serveru jako OpenProject a scan daemon clamd běží na pozadí</li> <li><strong>%{host_option}</strong>: Vysíláte soubory do externího hostitele pro skenování virů.</li> </ul>
+        description_html: 'Vyberte režim, ve kterém by měla fungovat integrace antivirového scanneru. <br/> <ul> <li><strong>%{disabled_option}</strong>: Nahrané soubory nejsou naskenovány pro viry.</li> <li><strong>%{socket_option}</strong>: Nastavili jste ClamAV na stejném serveru jako PrvisProjects a scan daemon clamd běží na pozadí</li> <li><strong>%{host_option}</strong>: Vysíláte soubory do externího hostitele pro skenování virů.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -7060,7 +7060,7 @@ cs:
 
         '
       registration: Registrace
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: Jednotné přihlášení (SSO)
@@ -7077,8 +7077,8 @@ cs:
       not_writable: Nastavení není dostupné a může být změněno pouze systémovým správcem.
     experimental:
       feature_flags: Značky funkcí
-      save_confirmation: Pozor! Riziko ztráty dat! Aktivujte experimentální funkce, pokud vám nevadí rozbít instalaci OpenProject a ztratit všechna data.
-      warning_toast: Příznaky funkcí jsou nastavení, která aktivují funkce, které jsou stále ve vývoji. Používají se pouze pro testovací účely. Nikdy nebudou aktivovány v instalacích OpenProject s významnými daty. Tyto funkce pravděpodobně naruší vaše data. Použijte je na vlastní riziko.
+      save_confirmation: Pozor! Riziko ztráty dat! Aktivujte experimentální funkce, pokud vám nevadí rozbít instalaci PrvisProjects a ztratit všechna data.
+      warning_toast: Příznaky funkcí jsou nastavení, která aktivují funkce, které jsou stále ve vývoji. Používají se pouze pro testovací účely. Nikdy nebudou aktivovány v instalacích PrvisProjects s významnými daty. Tyto funkce pravděpodobně naruší vaše data. Použijte je na vlastní riziko.
     general: Obecné
     highlighting:
       mode_long:
@@ -7088,7 +7088,7 @@ cs:
         status: Celý řádek podle stavu
         type: Celý řádek podle typu
     icalendar:
-      enable_subscriptions_text_html: Umožňuje uživatelům s nezbytnými oprávněními přihlásit se do OpenProject kalendářů a získat přístup k informacím o pracovním balíčku prostřednictvím externího klienta kalendáře. <strong>Poznámka:</strong> Před povolením si prosím přečtěte <a href="%{link}" target="_blank">podrobnosti o odběru</a>.
+      enable_subscriptions_text_html: Umožňuje uživatelům s nezbytnými oprávněními přihlásit se do PrvisProjects kalendářů a získat přístup k informacím o pracovním balíčku prostřednictvím externího klienta kalendáře. <strong>Poznámka:</strong> Před povolením si prosím přečtěte <a href="%{link}" target="_blank">podrobnosti o odběru</a>.
     language_name_being_default: "%{language_name} (výchozí)"
     notifications:
       delay_minutes_explanation: Odesílání e-mailu může být pozdrženo, aby bylo uživatelům s nakonfigurovaným v oznámení aplikace před odesláním pošty potvrzeno oznámení. Uživatelé, kteří si přečtou oznámení v aplikaci, nedostanou e-mail pro již přečtené oznámení.
@@ -7123,14 +7123,14 @@ cs:
               label: Boční panel
     project_initiation_request:
       blankslate:
-        description: OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
+        description: PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
         title: Initiation request not enabled
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Disable project initiation request
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -7363,7 +7363,7 @@ cs:
     array:
       sentence_connector: a
       skip_last_comma: nepravda
-  text_access_token_hint: Přístupové tokeny vám umožňují udělit externím aplikacím přístup ke zdrojům v OpenProject.
+  text_access_token_hint: Přístupové tokeny vám umožňují udělit externím aplikacím přístup ke zdrojům v PrvisProjects.
   text_analyze: 'Další analýza: %{subject}'
   text_are_you_sure: Jste si jisti?
   text_are_you_sure_continue: Jste si jisti, že chcete pokračovat?
@@ -7456,14 +7456,14 @@ cs:
   text_length_between: Délka mezi %{min} a %{max} znaky.
   text_line_separated: Více hodnot povoleno (jeden řádek pro každou hodnotu).
   text_load_default_configuration: Nahrát výchozí konfiguraci
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Neexistují žádné přístupové tokeny, které by mohly být nakonfigurovány.
   text_no_configuration_data: |-
     Role, typy, stavy úkolů ani průběh práce nebyly zatím nakonfigurovány.
     Je silně doporučeno nahrát výchozí konfiguraci. Poté si můžete vše upravit.
   text_no_notes: Pro tento pracovní balíček nejsou k dispozici žádné komentáře.
   text_no_roles_defined: Nebyly definovány žádné role.
-  text_notice_security_badge_displayed_html: 'Poznámka: Pokud je povoleno, bude zobrazen odznak se stavem instalace v <a href="%{information_panel_path}">%{information_panel_label}</a> administrativním panelu, a na domovské stránce. Zobrazuje se pouze administrátorům. <br/> Odznak zkontroluje vaši aktuální verzi OpenProject proti oficiální databázi OpenProject release, aby vás upozornil na jakékoliv aktualizace nebo známá slabá místa. Pro více informací o tom, co kontrola stanoví, jaké údaje jsou potřebné k poskytnutí dostupných aktualizací, a jak tuto kontrolu zakázat, navštivte <a href="%{more_info_url}">konfigurační dokumentaci</a>.
+  text_notice_security_badge_displayed_html: 'Poznámka: Pokud je povoleno, bude zobrazen odznak se stavem instalace v <a href="%{information_panel_path}">%{information_panel_label}</a> administrativním panelu, a na domovské stránce. Zobrazuje se pouze administrátorům. <br/> Odznak zkontroluje vaši aktuální verzi PrvisProjects proti oficiální databázi PrvisProjects release, aby vás upozornil na jakékoliv aktualizace nebo známá slabá místa. Pro více informací o tom, co kontrola stanoví, jaké údaje jsou potřebné k poskytnutí dostupných aktualizací, a jak tuto kontrolu zakázat, navštivte <a href="%{more_info_url}">konfigurační dokumentaci</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Poznámka: Zobrazení více než 100 položek na stránku může zvýšit dobu načítání stránky.'
@@ -7486,8 +7486,8 @@ cs:
   text_regexp_multiline: 'regex je použit v režimu více řádků. např.: ^---\s+'
   text_rename_wiki_page: Přejmenovat wiki stránku
   text_repository_usernames_mapping: |-
-    Vyberte nebo aktualizujte mapovaný uživatel OpenProject ke každému uživatelskému jménu nalezenému v protokolu repozitáře.
-    Uživatelé se stejným OpenProject a repozitářovým jménem nebo e-mailem jsou automaticky mapováni.
+    Vyberte nebo aktualizujte mapovaný uživatel PrvisProjects ke každému uživatelskému jménu nalezenému v protokolu repozitáře.
+    Uživatelé se stejným PrvisProjects a repozitářovým jménem nebo e-mailem jsou automaticky mapováni.
   text_setup_mail_configuration: Nastavení Vašeho poskytovatele emaiu
   text_status_changed_by_changeset: Aplikováno v sadě změn %{value}.
   text_table_difference_description: V této tabulce je zobrazeno jediné %{entries} . Rozdíl mezi dvěma položkami můžete zobrazit prvním výběrem zaškrtávacích polí v tabulce. Při kliknutí na tlačítko níže jsou rozdíly zobrazeny.
@@ -8007,7 +8007,7 @@ cs:
     all: vše
     assign_random_password: Přiřadit náhodné heslo (odesláno uživateli e-mailem)
     authentication_provider: Zprostředkovatel ověřování
-    authentication_settings_disabled_due_to_external_authentication: 'Tento uživatel se ověřuje prostřednictvím externího poskytovatele ověření, takže v OpenProject není žádné heslo, které by se mělo změnit.
+    authentication_settings_disabled_due_to_external_authentication: 'Tento uživatel se ověřuje prostřednictvím externího poskytovatele ověření, takže v PrvisProjects není žádné heslo, které by se mělo změnit.
 
       '
     authorization_rejected: Nejste oprávněn se přihlásit.
@@ -8207,7 +8207,7 @@ cs:
 
         '
       title: Neshoda nastavení HTTPS
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

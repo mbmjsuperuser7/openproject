@@ -83,7 +83,7 @@ ms:
         '
       options: Pilihan
       request_backup: Minta sandaran
-      title: Sandaran OpenProject
+      title: Sandaran PrvisProjects
     baseline:
       apply: Gunakan
       clear: Kosongkan
@@ -703,7 +703,7 @@ ms:
           lists_basic: Disini anda boleh mencipta pelbagai senarai (kolum) dalam board agile anda.
           lists_kanban: Disini anda boleh mencipta pelbagai senarai (kolum) dalam board anda. Fitur ini membenarkan anda untuk mencipta, sebagai contoh, <b>board Kanban</b>.
           overview: Pilih <b>board</b> untuk tukar paparan dan uruskan projek anda menggunakan paparan board agile.
-        help_menu: Menu Bantuan (?) menyediakan <b>sumber bantuan tambahan</b>. Di sini anda akan menjumpai panduan pengguna, video panduan dan lebih lagi. <br> Nikmati kerja anda di OpenProject!
+        help_menu: Menu Bantuan (?) menyediakan <b>sumber bantuan tambahan</b>. Di sini anda akan menjumpai panduan pengguna, video panduan dan lebih lagi. <br> Nikmati kerja anda di PrvisProjects!
         members: Jemput <b>ahli</b> baharu untuk sertai projek anda.
         quick_add_button: Klik ikon tambah (+) dalam navigasi pengepala untuk <b>cipta projek baharu</b> atau untuk <b>jemput rakan sekerja</b>.
         sidebar_arrow: Guna anak panah kembali di sudut kiri atas untuk kembali ke <b>menu utama</b> projek.

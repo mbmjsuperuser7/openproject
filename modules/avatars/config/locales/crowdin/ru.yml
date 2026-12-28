@@ -45,7 +45,7 @@ ru:
   label_current_avatar: Текущий аватар
   message_avatar_uploaded: Аватар успешно загружен.
   plugin_openproject_avatars:
-    description: Этот плагин позволяет пользователям OpenProject загрузить изображение, которое будет использоваться в качестве аватара или использовать зарегистрированные изображения с Gravatar.
+    description: Этот плагин позволяет пользователям PrvisProjects загрузить изображение, которое будет использоваться в качестве аватара или использовать зарегистрированные изображения с Gravatar.
     name: Аватары
   unable_to_delete_avatar: Аватар не может быть удалён.
   wrong_file_format: 'Допустимые форматы: jpg, png, gif'

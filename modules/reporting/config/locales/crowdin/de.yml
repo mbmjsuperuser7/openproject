@@ -111,7 +111,7 @@ de:
   permission_save_private_cost_reports: Speichern persönlicher Kostenauswertungen
   plugin_openproject_reporting:
     description: Dieses Plugin ermöglicht die Erstellung benutzerdefinierter Kostenberichte mit Filtern und Gruppierungen
-    name: OpenProject Berichterstattung
+    name: PrvisProjects Berichterstattung
   reporting:
     group_by:
       selected_columns: Ausgewählte Spalten

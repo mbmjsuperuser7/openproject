@@ -8,5 +8,5 @@ mn:
   permission_view_calendar: Хуанли харах
   plugin_openproject_calendar:
     description: Хуанли харах боломжийг олгодог.
-    name: OpenProject Хуанли
+    name: PrvisProjects Хуанли
   project_module_calendar_view: Хуанли

@@ -21,8 +21,8 @@ fi:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Provides a plug-in API to support OpenProject webhooks for better 3rd party integration.
-    name: OpenProject Webhooks
+    description: Provides a plug-in API to support PrvisProjects webhooks for better 3rd party integration.
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ fi:
         created: Luotu
         internal_comment: Internal comment
         updated: Päivitetty
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -56,7 +56,7 @@ fi:
           selected: Selected projects only
           title: Enabled projects
         secret:
-          description: 'If set, this secret value is used by OpenProject to sign the webhook payload.
+          description: 'If set, this secret value is used by PrvisProjects to sign the webhook payload.
 
             '
         selected_project_ids:

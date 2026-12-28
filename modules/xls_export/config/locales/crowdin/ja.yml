@@ -9,7 +9,7 @@ ja:
   export_to_excel: XLS をエクスポート
   plugin_openproject_xls_export:
     description: 課題リストを Excel スプレッドシート(.xls)としてエクスポートします。
-    name: OpenProject XLSエクスポート
+    name: PrvisProjects XLSエクスポート
   print_with_description: 説明付きの印刷プレビュー
   sentence_separator_or: または
   xls_export:

@@ -33,7 +33,7 @@ pl:
           branches_and_commits: Wszystkie gałęzie i zmiany otrzymane od tego dostawcy oraz ich linki do pakietów roboczych.
           issues: Wszystkie problemy otrzymane od tego dostawcy oraz ich linki do pakietów roboczych.
           merge_requests: Wszystkie żądania scalenia i potoki otrzymane od tego dostawcy oraz ich linki do pakietów roboczych.
-        description_html: 'Dostawca repozytoriów %{provider} zostanie usunięty wraz z wszystkimi danymi otrzymanymi od niego przez OpenProject. Obejmuje to:'
+        description_html: 'Dostawca repozytoriów %{provider} zostanie usunięty wraz z wszystkimi danymi otrzymanymi od niego przez PrvisProjects. Obejmuje to:'
         heading: Czy trwale usunąć tego dostawcę repozytoriów?
         title: Usuń dostawcę repozytoriów
       gitlab_integration:
@@ -76,7 +76,7 @@ pl:
           description_pending: Nie wybrano jeszcze użytkownika webhooka.
           description_user: Webhooki należy wysyłać przy użyciu klucza interfejsu API %{name}.
           edit: Edytuj użytkownika webhooka
-          form_description: Użytkownik OpenProject, którego klucz interfejsu API służy do uwierzytelniania żądań webhooków. Użytkownik ten publikuje również zautomatyzowane komentarze do pakietów roboczych i wymaga uprawnień do ich przeglądania oraz komentowania.
+          form_description: Użytkownik PrvisProjects, którego klucz interfejsu API służy do uwierzytelniania żądań webhooków. Użytkownik ten publikuje również zautomatyzowane komentarze do pakietów roboczych i wymaga uprawnień do ich przeglądania oraz komentowania.
           title: Użytkownik webhooka
       table:
         blank_description: Dodaj dostawcę repozytoriów, aby wyświetlać jego aktywność w pakietach roboczych.

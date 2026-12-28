@@ -9,7 +9,7 @@ hy:
   export_to_excel: Արտահանել XLS
   plugin_openproject_xls_export:
     description: Արտահանել աշխատանքային փաթեթների ցուցակները որպես Excel աղյուսակներ (.xls)։
-    name: OpenProject-ի XLS արտահանում
+    name: PrvisProjects-ի XLS արտահանում
   print_with_description: Տպման նախադիտում նկարագրությամբ
   sentence_separator_or: կամ
   xls_export:

@@ -25,8 +25,8 @@ uk:
         many: Вебхуки
         other: Вебхуки
   plugin_openproject_webhooks:
-    description: Надає плагіну API для підтримки вебгуків OpenProject для кращої інтеграції сторонніх розробників.
-    name: Вебгуки OpenProject
+    description: Надає плагіну API для підтримки вебгуків PrvisProjects для кращої інтеграції сторонніх розробників.
+    name: Вебгуки PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -38,7 +38,7 @@ uk:
         created: Створено
         internal_comment: Внутрішній коментар
         updated: Оновлено
-      explanation_html: 'У разі такої події, як створення пакета робіт або оновлення проєкту, OpenProject надсилає POST-запит налаштованим кінцевим точкам мережі. Здебільшого подія надсилається після того, як мине [налаштований період агрегації](aggregation_path).
+      explanation_html: 'У разі такої події, як створення пакета робіт або оновлення проєкту, PrvisProjects надсилає POST-запит налаштованим кінцевим точкам мережі. Здебільшого подія надсилається після того, як мине [налаштований період агрегації](aggregation_path).
 
         '
       form:

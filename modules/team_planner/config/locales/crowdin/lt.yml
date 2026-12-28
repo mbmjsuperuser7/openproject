@@ -11,7 +11,7 @@ lt:
   permission_view_team_planner: Žiūrėti komandos planą
   plugin_openproject_team_planner:
     description: Teikia komandų planavimo vaizdus.
-    name: OpenProject komandų planuotojas
+    name: PrvisProjects komandų planuotojas
   project_module_team_planner_view: Komandos planai
   team_planner:
     label_assignees: Paskirtieji

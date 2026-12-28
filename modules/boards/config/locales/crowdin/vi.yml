@@ -46,5 +46,5 @@ vi:
   permission_show_board_views: Xem bảng
   plugin_openproject_boards:
     description: Cung cấp chế độ xem bảng.
-    name: Ban OpenProject
+    name: Ban PrvisProjects
   project_module_board_view: bảng

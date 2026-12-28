@@ -87,7 +87,7 @@ id:
   permission_view_resource_planners_explanation: Allows users to access resource planners. It allows them to create and manage their own resource planners and view public resource planners. It does not allow users to view resource planners created by other users that are not shared publicly.
   plugin_openproject_resource_management:
     description: Provides resource management and capacity planning.
-    name: OpenProject Resource Management
+    name: PrvisProjects Resource Management
   project_module_resource_management: Resource management
   resource_management:
     action:

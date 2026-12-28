@@ -105,7 +105,7 @@ ja:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID プロバイダー
     providers:
-      client_details_description: OIDCクライアントとしてのOpenProjectの設定詳細
+      client_details_description: OIDCクライアントとしてのPrvisProjectsの設定詳細
       custom:
         name: カスタム
       google:
@@ -129,12 +129,12 @@ ja:
       notice_created: A new OpenID provider was successfully created.
       plural: OpenID プロバイダー
       section_texts:
-        attribute_mapping: OpenProject と OpenID Connect プロバイダ間の属性のマッピングを設定します。
+        attribute_mapping: PrvisProjects と OpenID Connect プロバイダ間の属性のマッピングを設定します。
         claims: ID トークンまたは userinfo レスポンスの追加クレームを要求する。
         configuration: OpenID Connectプロバイダーの設定詳細
         configuration_metadata: 情報は、提供されたディスカバリー・エンドポイントを使用して事前に入力されている。ほとんどの場合、編集の必要はありません。
         display_name: ユーザーに見える表示名。
-        group_mapping: ID プロバイダが提供するグループ名を OpenProject のグループにマップします。
+        group_mapping: ID プロバイダが提供するグループ名を PrvisProjects のグループにマップします。
         metadata: OpenID Connectディスカバリー・エンドポイントURLを使用したプリフィル設定
         metadata_form_banner: ディスカバリーエンドポイントを編集すると、事前に入力された既存のメタデータ値が上書きされる場合があります。
         metadata_form_description: IDプロバイダがディスカバリ・エンドポイントURLを持っている場合。以下を使用して設定を事前に入力します。
@@ -144,7 +144,7 @@ ja:
           backchannel_logout_url: バックチャンネルのログアウトURL
       singular: OpenID プロバイダー
       upsell:
-        description: OpenProjectをOpenIDコネクトIDプロバイダに接続する
+        description: PrvisProjectsをOpenIDコネクトIDプロバイダに接続する
         title: OpenID connectによるシングルサインオン(SSO)
     setting_instructions:
       limit_self_registration: '有効にした場合、ユーザーは自己登録設定が許可されている場合にのみ、このプロバイダを使用して登録することができます。
@@ -155,8 +155,8 @@ ja:
       metadata_none: 私はこの情報を持っていない
       metadata_url: 私はディスカバリーエンドポイントURLを持っています
   plugin_openproject_openid_connect:
-    description: OmniAuth OpenID Connect ストラテジープロバイダを OpenProject に追加します。
-    name: OpenProject OpenID 連携
+    description: OmniAuth OpenID Connect ストラテジープロバイダを PrvisProjects に追加します。
+    name: PrvisProjects OpenID 連携
   provider:
     delete_warning:
       delete_result_1: 利用可能なプロバイダのリストからプロバイダを削除します。

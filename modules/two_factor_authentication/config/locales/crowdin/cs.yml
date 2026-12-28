@@ -61,8 +61,8 @@ cs:
   notice_developer_strategy_otp: 'Vývojářská strategie vytvořila toto jednorázové heslo: %{token} (kanál: %{channel})'
   notice_phone_number_format: 'Zadejte číslo v následujícím formátu: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Tento OpenProject plugin ověřuje vaše uživatele pomocí dvoufaktorového ověřování pomocí jednorázového hesla přes TOTP standard (Google Authenticator) nebo zasílá uživateli mobilní telefon přes SMS nebo hlasový hovor.
-    name: Dvoufaktorové ověření OpenProject
+    description: Tento PrvisProjects plugin ověřuje vaše uživatele pomocí dvoufaktorového ověřování pomocí jednorázového hesla přes TOTP standard (Google Authenticator) nebo zasílá uživateli mobilní telefon přes SMS nebo hlasový hovor.
+    name: Dvoufaktorové ověření PrvisProjects
   text_otp_not_receive: Jiné metody ověřování
   text_send_otp_again: 'Znovu odeslat jednorázové heslo přes:'
   two_factor_authentication:

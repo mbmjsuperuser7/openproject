@@ -43,7 +43,7 @@ it:
   label_current_avatar: Avatar attuale
   message_avatar_uploaded: Avatar cambiato correttamente.
   plugin_openproject_avatars:
-    description: Questo plugin consente agli utenti di OpenProject di caricare un'immagine da usare come avatar o utilizzare immagini registrate da Gravatar.
+    description: Questo plugin consente agli utenti di PrvisProjects di caricare un'immagine da usare come avatar o utilizzare immagini registrate da Gravatar.
     name: Avatars
   unable_to_delete_avatar: L'avatar non può essere eliminato.
   wrong_file_format: I formati consentiti sono jpg, png, gif

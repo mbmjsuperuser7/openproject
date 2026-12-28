@@ -111,7 +111,7 @@ ru:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: Провайдеры OpenID
     providers:
-      client_details_description: Информация о настройке OpenProject в качестве клиента OIDC
+      client_details_description: Информация о настройке PrvisProjects в качестве клиента OIDC
       custom:
         name: Пользовательский
       google:
@@ -135,12 +135,12 @@ ru:
       notice_created: Новый провайдер OpenID был успешно создан.
       plural: Провайдеры OpenID
       section_texts:
-        attribute_mapping: Настройте сопоставление атрибутов между OpenProject и провайдером OpenID Connect.
+        attribute_mapping: Настройте сопоставление атрибутов между PrvisProjects и провайдером OpenID Connect.
         claims: Запросите дополнительные требования к ID-токену или ответу userinfo.
         configuration: Подробности конфигурации провайдера OpenID Connect
         configuration_metadata: Эта информация была предварительно заполнена с использованием URL обнаружения. В большинстве случаев она не требует редактирования.
         display_name: Отображаемое имя, видимое пользователям.
-        group_mapping: Сопоставьте имена групп, предоставленные поставщиком идентификационных данных, с группами в OpenProject.
+        group_mapping: Сопоставьте имена групп, предоставленные поставщиком идентификационных данных, с группами в PrvisProjects.
         metadata: Предварительно заполните конфигурацию, используя URL обнаружения OpenID Connect
         metadata_form_banner: Редактирование URL может перезаписать ранее заполненные значения метаданных.
         metadata_form_description: Если ваш поставщик идентификации имеет URL обнаружения. Используйте его ниже для предварительного заполнения.
@@ -150,7 +150,7 @@ ru:
           backchannel_logout_url: URL-адрес выхода из обратного канала
       singular: Провайдер OpenID
       upsell:
-        description: Подключить OpenProject к провайдеру идентификации OpenID connect
+        description: Подключить PrvisProjects к провайдеру идентификации OpenID connect
         title: Single Sign-On (SSO) с подключением OpenID
     setting_instructions:
       limit_self_registration: 'Если эта опция включена, пользователи могут регистрироваться с помощью этого провайдера только в том случае, если настройка саморегистрации позволяет это сделать.
@@ -161,8 +161,8 @@ ru:
       metadata_none: У меня нет этой информации
       metadata_url: У меня есть URL конечной точки обнаружения
   plugin_openproject_openid_connect:
-    description: Добавлена стратегия OmniAuth OpenID Connect для OpenProject.
-    name: OpenProject OpenID Подключение
+    description: Добавлена стратегия OmniAuth OpenID Connect для PrvisProjects.
+    name: PrvisProjects OpenID Подключение
   provider:
     delete_warning:
       delete_result_1: Удалить провайдера из списка доступных провайдеров.

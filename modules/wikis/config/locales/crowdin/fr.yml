@@ -60,8 +60,8 @@ fr:
         general_info_form_component:
           provider_description: Veuillez vous assurer que vous disposez des privilèges d'administration dans votre instance XWiki avant de procéder à l'installation.
         oauth_application_form_component:
-          application_id: ID de l'application OAuth OpenProject
-          application_secret: Secret de l'application OAuth OpenProject
+          application_id: ID de l'application OAuth PrvisProjects
+          application_secret: Secret de l'application OAuth PrvisProjects
         oauth_client_form_component:
           client_id: ID du client OAuth du wiki
           client_secret: Secret du client OAuth du wiki
@@ -77,14 +77,14 @@ fr:
           title: Bilan de santé
       internal_provider_form:
         checkbox_caption: Autoriser les projets à utiliser les wikis de projet en complément des fournisseurs de wiki externes
-        checkbox_label: Activer les wikis de projet OpenProject
+        checkbox_label: Activer les wikis de projet PrvisProjects
       internal_wiki_provider:
         show:
           description: Choisissez d'activer ou de désactiver les wikis de projet
       oauth_application_info_component:
         confirm_replace_oauth_application: Cette action réinitialisera les identifiants OAuth actuels. Après confirmation, vous devrez saisir à nouveau les identifiants dans votre instance XWiki et tous les utilisateurs devront renouveler leur autorisation. Voulez-vous vraiment continuer ?
         label_oauth_client_id: ID client OAuth
-        replace_oauth_application: Remplacer l'application OpenProject OAuth
+        replace_oauth_application: Remplacer l'application PrvisProjects OAuth
       oauth_client_info_component:
         confirm_replace_oauth_client: Cette action réinitialisera les identifiants OAuth XWiki actuels. Tous les utilisateurs devront renouveler leur autorisation auprès de XWiki. Voulez-vous vraiment continuer ?
         label_oauth_client_id: ID client OAuth
@@ -106,7 +106,7 @@ fr:
         no_results_description: Ajouter un fournisseur de wiki pour le voir ici.
         no_results_title: Vous n'avez pas encore de fournisseur de wiki.
       wiki_providers:
-        index_description: Ajoutez un service wiki externe pour lier les lots de travaux à des pages wiki existantes ou en créer de nouvelles directement à partir d'OpenProject.
+        index_description: Ajoutez un service wiki externe pour lier les lots de travaux à des pages wiki existantes ou en créer de nouvelles directement à partir d'PrvisProjects.
         label_add_new: Ajouter un nouveau fournisseur de wiki
         label_edit: Modifier le fournisseur XWiki
         label_new_provider: Nouveau fournisseur XWiki
@@ -116,7 +116,7 @@ fr:
         new_provider_html: Lisez notre documentation sur [la configuration d'une intégration XWiki](docs_url) pour en savoir plus.
         successful_setup: Le fournisseur de wiki a été configuré avec succès !
         oauth:
-          openproject_oauth: OAuth OpenProject
+          openproject_oauth: OAuth PrvisProjects
           redirect_uri: URI de redirection
           redirect_uri_caption: Copiez cette valeur dans le champ URI de redirection de l'enregistrement de votre client OIDC XWiki.
         sections:
@@ -125,13 +125,13 @@ fr:
         url_caption: Veuillez ajouter l'adresse d'hôte de votre plateforme wiki, y compris le https://. Elle ne doit pas dépasser 255 caractères.
         xwiki:
           oauth:
-            openproject_oauth_description: Autoriser XWiki à accéder aux données d'OpenProject via OAuth.
+            openproject_oauth_description: Autoriser XWiki à accéder aux données d'PrvisProjects via OAuth.
             provider_oauth: OAuth du wiki
             provider_oauth_configuration: Copiez ces valeurs dans le [client de connexion XWiki OIDC](xwiki_oidc_link).
-            provider_oauth_description: Autoriser OpenProject à accéder aux données XWiki via OAuth.
-          openproject_oauth_description: Autoriser XWiki à accéder aux données d'OpenProject via OAuth.
+            provider_oauth_description: Autoriser PrvisProjects à accéder aux données XWiki via OAuth.
+          openproject_oauth_description: Autoriser XWiki à accéder aux données d'PrvisProjects via OAuth.
           xwiki_oauth: XWiki OAuth
-          xwiki_oauth_description: Autoriser OpenProject à accéder aux données XWiki via OAuth.
+          xwiki_oauth_description: Autoriser PrvisProjects à accéder aux données XWiki via OAuth.
     buttons:
       connect_account: Connectez votre compte %{provider}
       done_continue: Terminé, continuer
@@ -162,12 +162,12 @@ fr:
         provider_configured: Configuration terminée
         universal_id_known: Fournisseur reconnu
       errors:
-        connection_error: OpenProject n'a pas pu se connecter au fournisseur de wiki.
+        connection_error: PrvisProjects n'a pas pu se connecter au fournisseur de wiki.
         not_configured: La connexion n'a pas pu être validée. Veuillez d'abord terminer la configuration.
-        uid_mismatch: L'identifiant universel communiqué par le fournisseur de wiki ne correspond pas à celui enregistré par OpenProject lors de la configuration.
-        xwiki_oauth_connection_error: OpenProject n'a pas pu se connecter à l'instance XWiki configurée.
+        uid_mismatch: L'identifiant universel communiqué par le fournisseur de wiki ne correspond pas à celui enregistré par PrvisProjects lors de la configuration.
+        xwiki_oauth_connection_error: PrvisProjects n'a pas pu se connecter à l'instance XWiki configurée.
         xwiki_oauth_request_error: Une erreur inattendue s'est produite lors de la tentative de communication avec l'instance XWiki.
-        xwiki_oauth_token_missing: OpenProject ne peut pas tester les échanges entre l'utilisateur et XWiki, car l'utilisateur n'a pas encore connecté son compte XWiki.
+        xwiki_oauth_token_missing: PrvisProjects ne peut pas tester les échanges entre l'utilisateur et XWiki, car l'utilisateur n'a pas encore connecté son compte XWiki.
         xwiki_oauth_unauthorized: Le jeton d'utilisateur n'a pas été reconnu par XWiki.
     index:
       column_last_edited: Dernière modification
@@ -192,12 +192,12 @@ fr:
     instructions:
       xwiki:
         integration: Administration de XWiki
-        oauth_application_details_html: La valeur du secret client ne sera plus accessible après la fermeture de cette fenêtre. Veuillez copier ces valeurs dans les [paramètres de l'intégration XWiki OpenProject](xwiki_admin_link).
+        oauth_application_details_html: La valeur du secret client ne sera plus accessible après la fermeture de cette fenêtre. Veuillez copier ces valeurs dans les [paramètres de l'intégration XWiki PrvisProjects](xwiki_admin_link).
     link_existing_wiki_page_dialog:
       title: Ajouter une page wiki existante
     oauth_login_component:
       connect_button: Connecter le compte %{provider}
-      description: Connectez-vous à %{provider} pour voir et gérer les pages wiki liées à cette instance d'OpenProject.
+      description: Connectez-vous à %{provider} pour voir et gérer les pages wiki liées à cette instance d'PrvisProjects.
       heading: Non connecté à %{provider}
     page_link_component:
       add_to_related_pages: Ajouter aux pages associées
@@ -222,11 +222,11 @@ fr:
       project_internal_wiki_component:
         blankslate_description: Pour cette instance, les wikis de projet sont désactivés au niveau global et ne peuvent donc pas être activés projet par projet. Veuillez demander à votre administrateur d'activer les wikis au niveau global dans les paramètres d'administration.
         blankslate_title: Les wikis de projet sont désactivés au niveau global
-        caption: Cela permet d'activer les fonctionnalités wiki natives pour ce projet. Les membres pourront créer et consulter des pages wiki stockées dans OpenProject.
-        enable: Activer le wiki OpenProject pour ce projet
+        caption: Cela permet d'activer les fonctionnalités wiki natives pour ce projet. Les membres pourront créer et consulter des pages wiki stockées dans PrvisProjects.
+        enable: Activer le wiki PrvisProjects pour ce projet
     provider_types:
       internal:
-        name: OpenProject
+        name: PrvisProjects
       xwiki:
         name: XWiki
     relation_page_links_component:
@@ -236,7 +236,7 @@ fr:
       link_new: Nouvelle page wiki
     upsell:
       xwiki:
-        description: Connectez XWiki à OpenProject pour synchroniser votre documentation et votre travail, créer des liens entre les pages, suivre les références et tout gérer depuis un seul et même endroit.
+        description: Connectez XWiki à PrvisProjects pour synchroniser votre documentation et votre travail, créer des liens entre les pages, suivre les références et tout gérer depuis un seul et même endroit.
         title: Intégration de XWiki
     work_package_wikis_tab_component:
       inline_page_links: Mentionné dans la description

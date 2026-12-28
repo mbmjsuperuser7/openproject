@@ -190,7 +190,7 @@
                 options:
                   name: Komme i gang
                   text: |
-                    Vi er glade for at du ble med! Vi foreslår å prøve noen ting for å komme i gang i OpenProject.
+                    Vi er glade for at du ble med! Vi foreslår å prøve noen ting for å komme i gang i PrvisProjects.
 
                     Oppdag de viktigste funksjonene med vår [Guided Tour]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@
                 options:
                   name: Komme i gang
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -509,9 +509,9 @@
             item_0:
               group_name: Tasks
       welcome:
-        title: Velkommen til OpenProject!
+        title: Velkommen til PrvisProjects!
         text: |
-          OpenProject er den ledende programvaren for prosjektstyring med åpen kildekode. Det støtter klassisk, dynamisk og hybrid prosjektstyring og gir deg full kontroll over dine data.
+          PrvisProjects er den ledende programvaren for prosjektstyring med åpen kildekode. Det støtter klassisk, dynamisk og hybrid prosjektstyring og gir deg full kontroll over dine data.
 
           Kjernefunksjoner og bruk kasser:
 

@@ -190,7 +190,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Estem contents que t'hagis decidit per OpenProject! Et suggerim que provis algunes coses per començar amb OpenProject.
+                    Estem contents que t'hagis decidit per PrvisProjects! Et suggerim que provis algunes coses per començar amb PrvisProjects.
 
                     Descobreix les funcions més importants amb el nostre [Tour guiat]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir OpenProject.
+                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir PrvisProjects.
 
                     _Proveu els passos següents:_
 
@@ -508,9 +508,9 @@ ca:
             item_0:
               group_name: Tasques
       welcome:
-        title: Benvingut a OpenProject!
+        title: Benvingut a PrvisProjects!
         text: |
-          OpenProject és el programari de gestió de projectes de codi obert líder. Admet la gestió de projectes clàssica, àgil i híbrida, i us dona un control total sobre les vostres dades.
+          PrvisProjects és el programari de gestió de projectes de codi obert líder. Admet la gestió de projectes clàssica, àgil i híbrida, i us dona un control total sobre les vostres dades.
 
           Funcionalitats principals i casos d'ús:
 

@@ -609,7 +609,7 @@ hy:
         empty: չի կարող դատարկ լինել։
         enterprise_plan_required: պահանջում է առնվազն %{plan_name}։
         error_conflict: Այս ընթացքում տեղեկությունը թարմացվել է առնվազն մեկ այլ օգտատիրոջ կողմից։
-        error_enterprise_only: "%{action}-ը հասանելի է միայն OpenProject Enterprise edition-ում։"
+        error_enterprise_only: "%{action}-ը հասանելի է միայն PrvisProjects Enterprise edition-ում։"
         error_not_found: չի գտնվել։
         error_readonly: փորձ է արվել գրել, սակայն գրելի չէ։
         error_unauthorized: հասանելիությունը թույլատրված չէ։
@@ -661,7 +661,7 @@ hy:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: պետք է փոքր կամ հավասար լինի առավելագույն երկարությանը։
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: խախտում է այս OpenProject համակարգի SSRF քաղաքականությունը։
+        ssrf_filtered: խախտում է այս PrvisProjects համակարգի SSRF քաղաքականությունը։
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: հակասում է այս ամսաթվի համար գործող համակարգային ոչ աշխատանքային օրվան։
         taken: արդեն զբաղված է։
@@ -918,7 +918,7 @@ hy:
         repository:
           invalid_url: վավեր պահոցի URL կամ ուղի չէ։
           must_not_be_ssh: չպետք է լինի SSH url։
-          must_not_point_to_openproject_directory: չպետք է ուղղորդի OpenProject-ի կողմից կառավարվող պահոցի պանակին։
+          must_not_point_to_openproject_directory: չպետք է ուղղորդի PrvisProjects-ի կողմից կառավարվող պահոցի պանակին։
           no_directory: պանակ չէ։
           not_available: SCM մատակարարը հասանելի չէ
           not_whitelisted: թույլատրված չէ կազմաձևմամբ։
@@ -1496,15 +1496,15 @@ hy:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1520,13 +1520,13 @@ hy:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Գունային թեմա
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Հատուկ)"
       colors:
         accent-color: Ակցենտ
@@ -1593,7 +1593,7 @@ hy:
     import:
       title: Ներմուծել
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc հիշողության բաշխիչ
@@ -1611,7 +1611,7 @@ hy:
         title: Բետա - Փորձեք այն։
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Կազմաձևեք Jira հոսթ՝ Jira-ից այս OpenProject համակարգ տարրերի ներմուծումը սկսելու համար։
+        description: Կազմաձևեք Jira հոսթ՝ Jira-ից այս PrvisProjects համակարգ տարրերի ներմուծումը սկսելու համար։
         title: Դեռ Jira հոսթեր կազմաձևված չեն
       client:
         401_error: Jira API-ն վերադարձրել է 401 սխալ։ Ձեր նույնականացման թոքենի ժամկետը հնարավոր է լրացած լինի կամ այն չունենա անհրաժեշտ թույլտվությունները։ Խնդրում ենք համոզվել, որ թոքենը պատկանում է Jira-ի ադմինիստրատորին։
@@ -1639,7 +1639,7 @@ hy:
         cannot_delete_with_imports: Հնարավոր չէ ջնջել առկա ներմուծումներ ունեցող Jira հոսթը
         custom_field_creation_failed: Չհաջողվեց ստեղծել '%{name}' հատուկ դաշտը՝ %{message}
         semantic_identifiers_must_be_enabled:
-          description: Jira-ն օգտագործում է խնդիրների նույնացուցիչներ, որոնք բաղկացած են նախագծի բանալիից և հերթական համարից (PRJ-123)։ OpenProject-ը նույնպես աջակցում է դրանց, սակայն այն պետք է միացվի [այստեղ](link)։
+          description: Jira-ն օգտագործում է խնդիրների նույնացուցիչներ, որոնք բաղկացած են նախագծի բանալիից և հերթական համարից (PRJ-123)։ PrvisProjects-ը նույնպես աջակցում է դրանց, սակայն այն պետք է միացվի [այստեղ](link)։
           title: Նախագծի հիմքով իմաստային նույնացուցիչները պետք է միացված լինեն։
       form:
         auth_method:
@@ -1789,7 +1789,7 @@ hy:
           import_dialog:
             confirm: Հասկանում եմ և ունեմ պահուստային պատճեն
             confirm_button: Սկսել ներմուծումը
-            description: 'Ներմուծումները փոխում են Ձեր OpenProject-ի կազմաձևումը։ Ներմուծումից հետո Դուք հնարավորություն կունենաք վերանայել փոփոխությունները։ Վերանայման ընթացքում Դուք ունեք ներմուծումը հետարկելու կամ հաստատելու ընտրանք։ Ներմուծումը հաստատելուց հետո հետարկումն այլևս հնարավոր չի լինի։ Հետևաբար, խնդրում ենք նախքան շարունակելը համոզվել, որ ունեք [Ձեր OpenProject համակարգի պահուստային պատճենը](link)։
+            description: 'Ներմուծումները փոխում են Ձեր PrvisProjects-ի կազմաձևումը։ Ներմուծումից հետո Դուք հնարավորություն կունենաք վերանայել փոփոխությունները։ Վերանայման ընթացքում Դուք ունեք ներմուծումը հետարկելու կամ հաստատելու ընտրանք։ Ներմուծումը հաստատելուց հետո հետարկումն այլևս հնարավոր չի լինի։ Հետևաբար, խնդրում ենք նախքան շարունակելը համոզվել, որ ունեք [Ձեր PrvisProjects համակարգի պահուստային պատճենը](link)։
 
               '
             title: Խնդրում ենք համոզվել, որ ունեք պահուստային պատճեն։
@@ -1887,7 +1887,7 @@ hy:
               button_continue: Շարունակել
               button_select: Ընտրել նախագծերը
               button_select_projects: Ընտրել ներմուծվող նախագծերը
-              caption: Ընտրեք, թե ինչ եք ցանկանում ներմուծել OpenProject-ում
+              caption: Ընտրեք, թե ինչ եք ցանկանում ներմուծել PrvisProjects-ում
               caption_done: Ավարտված
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2021,11 +2021,11 @@ hy:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: Model Context Protocol-ը թույլ է տալիս AI գործակալներին իրենց օգտատերերին տրամադրել այս OpenProject համակարգի կողմից բացահայտված գործիքներ և ռեսուրսներ։ Այս հնարավորությունը դեռ բետա փուլում է։
-        resources_description: OpenProject-ն իրականացնում է հետևյալ ռեսուրսները։ Յուրաքանչյուրը կարելի է միացնել, վերանվանել և նկարագրել Ձեր ցանկությամբ։ Լրացուցիչ տեղեկությունների համար խնդրում ենք դիմել [MCP ռեսուրսների վերաբերյալ փաստաթղթերին](docs_url)։
+        description: Model Context Protocol-ը թույլ է տալիս AI գործակալներին իրենց օգտատերերին տրամադրել այս PrvisProjects համակարգի կողմից բացահայտված գործիքներ և ռեսուրսներ։ Այս հնարավորությունը դեռ բետա փուլում է։
+        resources_description: PrvisProjects-ն իրականացնում է հետևյալ ռեսուրսները։ Յուրաքանչյուրը կարելի է միացնել, վերանվանել և նկարագրել Ձեր ցանկությամբ։ Լրացուցիչ տեղեկությունների համար խնդրում ենք դիմել [MCP ռեսուրսների վերաբերյալ փաստաթղթերին](docs_url)։
         resources_heading: Ռեսուրսներ
         resources_submit: Թարմացնել ռեսուրսները
-        tools_description: OpenProject-ն իրականացնում է հետևյալ գործիքները։ Յուրաքանչյուրը կարելի է միացնել, վերանվանել և նկարագրել Ձեր ցանկությամբ։ Լրացուցիչ տեղեկությունների համար խնդրում ենք դիմել [MCP գործիքների վերաբերյալ փաստաթղթերին](docs_url)։
+        tools_description: PrvisProjects-ն իրականացնում է հետևյալ գործիքները։ Յուրաքանչյուրը կարելի է միացնել, վերանվանել և նկարագրել Ձեր ցանկությամբ։ Լրացուցիչ տեղեկությունների համար խնդրում ենք դիմել [MCP գործիքների վերաբերյալ փաստաթղթերին](docs_url)։
         tools_heading: Գործիքներ
         tools_submit: Թարմացնել գործիքները
       multi_update:
@@ -2107,19 +2107,19 @@ hy:
       edit:
         label_delete_scim_client: Ջնջել SCIM հաճախորդը
       form:
-        auth_provider_description: Սա այն ծառայությունն է, որը SCIM մատակարարի կողմից ավելացված օգտատերերը կօգտագործեն OpenProject-ում նույնականացվելու համար։
-        authentication_method_description_html: Այս կերպ SCIM հաճախորդը նույնականացվում է OpenProject-ում։ Խնդրում ենք համոզվել, որ OAuth թոքենները ներառում են <code>scim_v2</code> շրջանակը։
+        auth_provider_description: Սա այն ծառայությունն է, որը SCIM մատակարարի կողմից ավելացված օգտատերերը կօգտագործեն PrvisProjects-ում նույնականացվելու համար։
+        authentication_method_description_html: Այս կերպ SCIM հաճախորդը նույնականացվում է PrvisProjects-ում։ Խնդրում ենք համոզվել, որ OAuth թոքենները ներառում են <code>scim_v2</code> շրջանակը։
         description: Այս կազմաձևման տարբերակների մասին լրացուցիչ տեղեկությունների համար խնդրում ենք դիմել [SCIM հաճախորդների կազմաձևման վերաբերյալ մեր փաստաթղթերին](docs_url)։
         jwt_sub_description: Օրինակ՝ Keycloak-ի դեպքում սա SCIM հաճախորդին առնչվող սպասարկման հաշվի UUID-ն է։ Ձեր դեպքի համար սուբյեկտի պնդումը գտնելու եղանակին ծանոթանալու համար դիմեք [մեր փաստաթղթերին](docs_url)։
         name_description: Ընտրեք անուն, որը կօգնի այլ ադմինիստրատորներին ավելի լավ հասկանալ, թե ինչու է այս հաճախորդը կազմաձևվել։
       index:
-        description: Այստեղ կազմաձևված SCIM հաճախորդները կարող են փոխգործակցել OpenProject-ի SCIM սերվերի API-ի հետ՝ օգտատերերի հաշիվներ և խմբեր ստեղծելու, թարմացնելու և հեռացնելու համար։
+        description: Այստեղ կազմաձևված SCIM հաճախորդները կարող են փոխգործակցել PrvisProjects-ի SCIM սերվերի API-ի հետ՝ օգտատերերի հաշիվներ և խմբեր ստեղծելու, թարմացնելու և հեռացնելու համար։
         label_create_button: Ավելացնել SCIM հաճախորդ
       new:
         title: Նոր SCIM հաճախորդ
       revoke_static_token_dialog_component:
         confirm_button: Հետ կանչել
-        description: Այս թոքենն օգտագործող SCIM հաճախորդն այլևս չի կարողանա մուտք գործել OpenProject-ի SCIM սերվերի API-ին։
+        description: Այս թոքենն օգտագործող SCIM հաճախորդն այլևս չի կարողանա մուտք գործել PrvisProjects-ի SCIM սերվերի API-ին։
         heading: Համոզվա՞ծ եք, որ ցանկանում եք հետ կանչել այս թոքենը։
         title: Հետ կանչել ստատիկ թոքենը
       table_component:
@@ -2128,7 +2128,7 @@ hy:
           title: Դեռ ոչ մի SCIM հաճախորդ կազմաձևված չէ
         user_count: Օգտատերեր
       token_list_component:
-        description: Այստեղ Ձեր ստեղծած թոքենները SCIM հաճախորդը կարող է փոխանցել՝ OpenProject-ի SCIM API-ին մուտք գործելու համար։
+        description: Այստեղ Ձեր ստեղծած թոքենները SCIM հաճախորդը կարող է փոխանցել՝ PrvisProjects-ի SCIM API-ին մուտք գործելու համար։
         heading: Թոքեններ
         label_add_token: Թոքեն
         label_aria_add_token: Ավելացնել թոքեն
@@ -2202,7 +2202,7 @@ hy:
             one: "... %{count} more project"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: "%{project_count} նախագծի առկա նույնացուցիչները չեն համապատասխանում նախագծի հիմքով իմաստային նույնացուցիչների պահանջներին։ OpenProject-ը կարող է ավտոմատ կերպով թարմացնել դրանք այնպես, որ դրանք վավեր լինեն ինչպես ստորև բերված օրինակներում։ Սեղմեք 'Փոխարկել նույնացուցիչները'՝ բոլոր նախագծերի նույնացուցիչներն այս կերպ թարմացնելու և նախագծի հիմքով իմաստային նույնացուցիչները միացնելու համար։\n"
+          existing_identifiers_notice: "%{project_count} նախագծի առկա նույնացուցիչները չեն համապատասխանում նախագծի հիմքով իմաստային նույնացուցիչների պահանջներին։ PrvisProjects-ը կարող է ավտոմատ կերպով թարմացնել դրանք այնպես, որ դրանք վավեր լինեն ինչպես ստորև բերված օրինակներում։ Սեղմեք 'Փոխարկել նույնացուցիչները'՝ բոլոր նախագծերի նույնացուցիչներն այս կերպ թարմացնելու և նախագծի հիմքով իմաստային նույնացուցիչները միացնելու համար։\n"
         box_header:
           label_autofixed_suggestion: Ապագա նույնացուցիչ
           label_example_work_package_id: Աշխատանքային փաթեթի ID-ի օրինակ
@@ -2536,7 +2536,7 @@ hy:
     work_package_id: Աշխատանքային փաթեթ
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Մուտք և գրանցում
@@ -2561,7 +2561,7 @@ hy:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2589,7 +2589,7 @@ hy:
       checkbox_confirmation_reset: Հասկանում եմ, որ առկա պահուստավորման թոքենն անվավեր կդառնա
       heading_create: Ստեղծել պահուստավորման թոքեն
       heading_reset: Վերակայել պահուստավորման թոքենը
-      implications: 'Պահուստավորումների միացումը թույլ կտա անհրաժեշտ թույլտվություններ և այս պահուստավորման թոքենն ունեցող ցանկացած օգտատիրոջ ներբեռնել պահուստային պատճեն, որը պարունակում է OpenProject-ի այս տեղակայման բոլոր տվյալները։ Այդ թվում՝ մյուս բոլոր օգտատերերի տվյալները։
+      implications: 'Պահուստավորումների միացումը թույլ կտա անհրաժեշտ թույլտվություններ և այս պահուստավորման թոքենն ունեցող ցանկացած օգտատիրոջ ներբեռնել պահուստային պատճեն, որը պարունակում է PrvisProjects-ի այս տեղակայման բոլոր տվյալները։ Այդ թվում՝ մյուս բոլոր օգտատերերի տվյալները։
 
         '
       info: 'Պահուստային պատճեն ստեղծելու համար Ձեզ անհրաժեշտ կլինի գեներացնել պահուստավորման թոքեն։ Ամեն անգամ պահուստային պատճեն պահանջելիս պետք է տրամադրեք այս թոքենը։ Կարող եք ջնջել պահուստավորման թոքենը՝ այս օգտատիրոջ համար պահուստավորումն անջատելու համար։
@@ -2933,7 +2933,7 @@ hy:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: Առանց դերի նշանակման
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Նախ անհրաժեշտ է ընտրել աշխատանքային փաթեթ կամ նախագիծ
     project_specific_values:
@@ -3247,20 +3247,20 @@ hy:
       already_retrieved: 'Ձեր փորձնական Enterprise թոքենն արդեն ստացվել է։ Խնդրում ենք ստուգել Ձեր էլ. նամակները՝ կցված թոքենը գտնելու համար։ Եթե Ձեզ նոր թոքեն է անհրաժեշտ, խնդրում ենք դիմել մեր աջակցության թիմին։
 
         '
-      confirmation_info: "%{date}-ին մենք %{email} հասցեին ուղարկել ենք էլ. նամակ՝ OpenProject Enterprise-ի անվճար փորձարկումը սկսելու համար անհրաժեշտ ողջ տեղեկությամբ։ Խնդրում ենք ստուգել Ձեր մուտքային արկղը և սեղմել տրամադրված հաստատման հղումը՝ Ձեր 14-օրյա անվճար փորձարկումը սկսելու համար։\n"
+      confirmation_info: "%{date}-ին մենք %{email} հասցեին ուղարկել ենք էլ. նամակ՝ PrvisProjects Enterprise-ի անվճար փորձարկումը սկսելու համար անհրաժեշտ ողջ տեղեկությամբ։ Խնդրում ենք ստուգել Ձեր մուտքային արկղը և սեղմել տրամադրված հաստատման հղումը՝ Ձեր 14-օրյա անվճար փորձարկումը սկսելու համար։\n"
       confirmation_subline: 'Խնդրում ենք ստուգել Ձեր մուտքային արկղը և հետևել քայլերին՝ Ձեր 14-օրյա անվճար փորձարկումը սկսելու համար։
 
         '
       consent: Ես համաձայն եմ [ծառայությունների պայմանների](tos_url) և [գաղտնիության քաղաքականության](privacy_url) հետ։
       domain_caption: Թոքենը վավեր կլինի Ձեր ներկայումս կազմաձևված հոսթի անվան համար։
       not_found: Դուք հայցել եք փորձնական թոքեն, սակայն այդ հարցումն այլևս հասանելի չէ։ Խնդրում ենք փորձել կրկին։
-      receive_newsletter: Ես ցանկանում եմ ստանալ OpenProject-ի [տեղեկագիրը](newsletter_url)։
+      receive_newsletter: Ես ցանկանում եմ ստանալ PrvisProjects-ի [տեղեկագիրը](newsletter_url)։
       request_again: Կրկին հայցել
       resend_action: Կրկին ուղարկել հաստատման նամակը
       successfully_saved: Ձեր փորձնական Enterprise թոքենը հաջողությամբ ստացվել է։
       token_sent: Փորձնական թոքենը հայցվել է
       wait_for_confirmation: Մենք Ձեզ ուղարկել ենք էլ. նամակ՝ Ձեր հասցեն հաստատելու համար, որպեսզի կարողանաք ստանալ փորձնական թոքեն։
-      welcome_description: Ստացեք նախագծերի կառավարման և թիմային համագործակցության արագ ակնարկ OpenProject Enterprise edition-ի հետ։
+      welcome_description: Ստացեք նախագծերի կառավարման և թիմային համագործակցության արագ ակնարկ PrvisProjects Enterprise edition-ի հետ։
       welcome_title: Հնարավորությունների արագ ակնարկ
     upsell:
       already_have_token: 'Արդեն ունե՞ք թոքեն։ Ավելացրեք այն ստորև բերված կոճակի միջոցով՝ պատվիրված Enterprise փաթեթին անցնելու համար։
@@ -3277,7 +3277,7 @@ hy:
         premium_features: Enterprise հավելումներ
         premium_features_text: Ճկուն տախտակներ, հատուկ թեմա և լոգո, գծապատկերներ, հատուկ գործողություններով խելացի աշխատանքային հոսքեր, աշխատանքային փաթեթների կցորդների ամբողջական տեքստի որոնում և բազմակի ընտրության հատուկ դաշտեր։
         professional_support: Մասնագիտական աջակցություն
-        professional_support_text: Ստացեք հուսալի, անհատականացված աջակցություն աջակցման ծառայության ավագ ինժեներներից, որոնք փորձագիտական գիտելիքներ ունեն բիզնեսի համար կրիտիկական միջավայրերում OpenProject-ի շահագործման վերաբերյալ։
+        professional_support_text: Ստացեք հուսալի, անհատականացված աջակցություն աջակցման ծառայության ավագ ինժեներներից, որոնք փորձագիտական գիտելիքներ ունեն բիզնեսի համար կրիտիկական միջավայրերում PrvisProjects-ի շահագործման վերաբերյալ։
       buy_now_button: Գնել հիմա
       calculated_values:
         description: Հաշվարկվող արժեքները թույլ են տալիս Ձեզ ստեղծել մաթեմատիկական բանաձևի վրա հիմնված հատկանիշ՝ օգտագործելով թվային արժեքներ, նախագծի այլ հատկանիշներ և հատուկ դաշտեր։
@@ -3291,7 +3291,7 @@ hy:
       customize_life_cycle:
         description: Ստեղծեք և կազմակերպեք նախագծի փուլեր, որոնք տարբերվում են PM2 նախագծի ցիկլի պլանավորման կողմից տրամադրվածներից։
       define_custom_style:
-        description: Հարմարեցրեք Ձեր OpenProject-ի տեղակայումը սեփական լոգոյով և գույներով։
+        description: Հարմարեցրեք Ձեր PrvisProjects-ի տեղակայումը սեփական լոգոյով և գույներով։
         more_info: Նշում՝ օգտագործվող լոգոն հանրությանը հասանելի կլինի։
         title: Հատուկ գունային թեմա և լոգո
       edit_attribute_groups:
@@ -3301,7 +3301,7 @@ hy:
           related: Ավելացնել կապակցված աշխատանքային փաթեթների աղյուսակ
           rename: Վերանվանել հատկանիշների բաժինները
       hide_banner: Թաքցնել այս ազդագիրը
-      homescreen_description: 'Enterprise փաթեթներն ընդլայնում են OpenProject-ի Community edition-ը լրացուցիչ [Enterprise հավելումներով](enterprise_url) և մասնագիտական աջակցությամբ, ինչն իդեալական է OpenProject-ը կրիտիկական նշանակության միջավայրում շահագործող կազմակերպությունների համար։
+      homescreen_description: 'Enterprise փաթեթներն ընդլայնում են PrvisProjects-ի Community edition-ը լրացուցիչ [Enterprise հավելումներով](enterprise_url) և մասնագիտական աջակցությամբ, ինչն իդեալական է PrvisProjects-ը կրիտիկական նշանակության միջավայրում շահագործող կազմակերպությունների համար։
 
         '
       homescreen_subline: Փաթեթը բարելավելով՝ Դուք նաև կաջակցեք բաց կոդով նախագծին։
@@ -3317,7 +3317,7 @@ hy:
         description: Ապահովեք Ձեր Nextcloud պահեստի անխափան և ապահով նույնականացումը Single Sign-On-ի միջոցով։ Պարզեցրեք հասանելիության կառավարումը և բարձրացրեք օգտատերերի հարմարավետությունը։
         title: Single Sign-On Nextcloud պահեստի համար
       placeholder_users:
-        description: 'Տեղապահ օգտատերերը միջոց են աշխատանքային փաթեթներ նշանակելու այն օգտատերերին, որոնք Ձեր նախագծի մասը չեն։ Դրանք կարող են օգտակար լինել մի շարք դեպքերում; օրինակ, եթե Ձեզ անհրաժեշտ է հետագծել առաջադրանքներ այն ռեսուրսի համար, որը դեռ նշանակված կամ հասանելի չէ, կամ եթե չեք ցանկանում այդ անձին տալ OpenProject-ի հասանելիություն, բայց ցանկանում եք հետագծել իրեն նշանակված առաջադրանքները։
+        description: 'Տեղապահ օգտատերերը միջոց են աշխատանքային փաթեթներ նշանակելու այն օգտատերերին, որոնք Ձեր նախագծի մասը չեն։ Դրանք կարող են օգտակար լինել մի շարք դեպքերում; օրինակ, եթե Ձեզ անհրաժեշտ է հետագծել առաջադրանքներ այն ռեսուրսի համար, որը դեռ նշանակված կամ հասանելի չէ, կամ եթե չեք ցանկանում այդ անձին տալ PrvisProjects-ի հասանելիություն, բայց ցանկանում եք հետագծել իրեն նշանակված առաջադրանքները։
 
           '
         title: Տեղապահ օգտատերեր
@@ -3336,7 +3336,7 @@ hy:
       readonly_work_packages:
         description: Նշեք աշխատանքային փաթեթները որպես միայն ընթերցելի որոշակի կարգավիճակների համար։
       scim_api:
-        description: Ավտոմատացրեք օգտատերերի կառավարումը OpenProject-ում՝ մեր SCIM Server API-ի միջոցով անխափան ինտեգրելով արտաքին ինքնության ծառայությունները, ինչպիսիք են Microsoft Entra-ն կամ Keycloak-ը։ Հասանելի է Enterprise corporate փաթեթից սկսած։
+        description: Ավտոմատացրեք օգտատերերի կառավարումը PrvisProjects-ում՝ մեր SCIM Server API-ի միջոցով անխափան ինտեգրելով արտաքին ինքնության ծառայությունները, ինչպիսիք են Microsoft Entra-ն կամ Keycloak-ը։ Հասանելի է Enterprise corporate փաթեթից սկսած։
         title: SCIM հաճախորդներ
       sso_auth_providers:
         description: Հնարավորություն տվեք օգտատերերին մտնել արտաքին SSO մատակարարների միջոցով՝ օգտագործելով SAML կամ OpenID Connect և ապահովելով անխափան հասանելիություն ու ինտեգրում առկա ինքնության համակարգերի հետ։
@@ -3348,7 +3348,7 @@ hy:
       trial_text: Այս հնարավորությունը ներառված է Ձեր ակտիվ Enterprise փորձաշրջանում։
       unlimited: Անսահմանափակ
       virus_scanning:
-        description: Ապահովեք, որ OpenProject-ում վերբեռնված նիշքերը վիրուսների առկայության համար ստուգվեն նախքան այլ օգտատերերին հասանելի դառնալը։
+        description: Ապահովեք, որ PrvisProjects-ում վերբեռնված նիշքերը վիրուսների առկայության համար ստուգվեն նախքան այլ օգտատերերին հասանելի դառնալը։
       weighted_item_lists:
         description: Կշռված տարրերի ցանկերը թույլ են տալիս Ձեզ ստեղծել ցանկ, որի տարրերին կապակցված են թվային արժեքներ։
       work_package_sharing:
@@ -3392,7 +3392,7 @@ hy:
   error_check_user_and_role: Խնդրում ենք ընտրել օգտատեր և դեր։
   error_code: Սխալ %{code}
   error_color_could_not_be_saved: Գույնը չհաջողվեց պահպանել
-  error_cookie_missing: OpenProject-ի cookie-ն բացակայում է։ Խնդրում ենք համոզվել, որ cookie-ները միացված են, քանի որ առանց դրանց այս հավելվածը պատշաճ չի աշխատի։
+  error_cookie_missing: PrvisProjects-ի cookie-ն բացակայում է։ Խնդրում ենք համոզվել, որ cookie-ները միացված են, քանի որ առանց դրանց այս հավելվածը պատշաճ չի աշխատի։
   error_custom_option_not_found: Ընտրանքը գոյություն չունի։
   error_enterprise_activation_user_limit: Ձեր հաշիվը չհաջողվեց ակտիվացնել (օգտատերերի սահմանաչափը սպառված է)։ Հասանելիություն ստանալու համար խնդրում ենք դիմել Ձեր ադմինիստրատորին։
   error_enterprise_plan_needed: Այս գործողությունը կատարելու համար Ձեզ անհրաժեշտ է %{plan} Enterprise փաթեթը։
@@ -3406,7 +3406,7 @@ hy:
   error_journal_attribute_not_present: Մատյանը չի պարունակում %{attribute} հատկանիշը։
   error_menu_item_not_created: Ընտրացանկի տարրը չհաջողվեց ավելացնել
   error_menu_item_not_saved: Ընտրացանկի տարրը չհաջողվեց պահպանել
-  error_migrations_are_pending: Ձեր OpenProject-ի տեղակայումն ունի տվյալների բազայի սպասող միգրացիաներ։ Հավանաբար Դուք բաց եք թողել միգրացիաների գործարկումը վերջին թարմացման ժամանակ։ Խնդրում ենք ստուգել թարմացման ուղեցույցը՝ Ձեր տեղակայումը պատշաճ կերպով թարմացնելու համար։
+  error_migrations_are_pending: Ձեր PrvisProjects-ի տեղակայումն ունի տվյալների բազայի սպասող միգրացիաներ։ Հավանաբար Դուք բաց եք թողել միգրացիաների գործարկումը վերջին թարմացման ժամանակ։ Խնդրում ենք ստուգել թարմացման ուղեցույցը՝ Ձեր տեղակայումը պատշաճ կերպով թարմացնելու համար։
   error_migrations_visit_upgrade_guides: Խնդրում ենք այցելել մեր թարմացման ուղեցույցի փաստաթղթերը
   error_must_be_project_member: պետք է լինի նախագծի անդամ
   error_no_default_work_package_status: Աշխատանքային փաթեթի կանխադրված կարգավիճակ սահմանված չէ։ Խնդրում ենք ստուգել Ձեր կազմաձևումը (անցեք "Ադմինիստրավորում -> Աշխատանքային փաթեթների կարգավիճակներ")։
@@ -3470,7 +3470,7 @@ hy:
   export:
     demo:
       button_text: Ստեղծել ցուցադրական PDF
-      footer: Ստեղծված է OpenProject-ի կողմից
+      footer: Ստեղծված է PrvisProjects-ի կողմից
       heading: Ցուցադրական PDF
     dialog:
       columns:
@@ -3565,8 +3565,8 @@ hy:
   external_link_warning:
     continue_button: Շարունակել դեպի արտաքին կայք
     continue_message: Համոզվա՞ծ եք, որ ցանկանում եք անցնել հետևյալ արտաքին հղմանը։
-    title: Հեռանում եք OpenProject-ից
-    warning_message: Դուք պատրաստվում եք հեռանալ OpenProject-ից և այցելել արտաքին կայք։ Խնդրում ենք հաշվի առնել, որ արտաքին կայքերը մեր վերահսկողության ներքո չեն և կարող են ունենալ գաղտնիության և անվտանգության այլ քաղաքականություններ։
+    title: Հեռանում եք PrvisProjects-ից
+    warning_message: Դուք պատրաստվում եք հեռանալ PrvisProjects-ից և այցելել արտաքին կայք։ Խնդրում ենք հաշվի առնել, որ արտաքին կայքերը մեր վերահսկողության ներքո չեն և կարող են ունենալ գաղտնիության և անվտանգության այլ քաղաքականություններ։
   extraction:
     available:
       catdoc: Catdoc-ը հասանելի է (ոչ պարտադիր)
@@ -3818,7 +3818,7 @@ hy:
       projects: Այս համակարգի ամենանոր տեսանելի նախագծերը։
       users: Այս համակարգում ամենավերջին գրանցված օգտատերերը։
     blocks:
-      community: OpenProject համայնք
+      community: PrvisProjects համայնք
       new_features:
         '18_0':
           new_features_list:
@@ -3831,7 +3831,7 @@ hy:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3847,7 +3847,7 @@ hy:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -3859,7 +3859,7 @@ hy:
       upsell:
         title: Անցնել Enterprise edition-ին
     links:
-      blog: OpenProject բլոգ
+      blog: PrvisProjects բլոգ
       faq: Հաճախ տրվող հարցեր
       forums: Համայնքի ֆորում
       glossary: Բառարան
@@ -3961,7 +3961,7 @@ hy:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Առաջընթացի հաշվարկը թարմացվել է
       status_changed: Կարգավիճակ '%{status_name}'
-      system_update: OpenProject-ի համակարգային թարմացում՝
+      system_update: PrvisProjects-ի համակարգային թարմացում՝
       total_percent_complete_mode_changed_to_simple_average: "«Կատարման %» ընդհանուր արժեքների հաշվարկն այժմ հիմնված է միայն «Կատարման %» արժեքների պարզ միջինի վրա։"
       total_percent_complete_mode_changed_to_work_weighted_average: "«Կատարման %» ընդհանուր արժեքների հաշվարկն այժմ կշռվում է ըստ «Աշխատանք» արժեքի։"
       type_changed: Status updated
@@ -4129,7 +4129,7 @@ hy:
   label_custom_field_plural: Հատուկ դաշտեր
   label_custom_pdf_export_settings: PDF արտահանման հատուկ կարգավորումներ
   label_custom_style: Ձևավորում
-  label_custom_style_description: Ընտրեք, թե ինչպիսի տեսք ունենա OpenProject-ը Ձեզ համար՝ թեմաների միջոցով, ընտրեք հավելվածում օգտագործվող Ձեր կանխադրված գույները և արտահանումների տեսքը։
+  label_custom_style_description: Ընտրեք, թե ինչպիսի տեսք ունենա PrvisProjects-ը Ձեզ համար՝ թեմաների միջոցով, ընտրեք հավելվածում օգտագործվող Ձեր կանխադրված գույները և արտահանումների տեսքը։
   label_custom_touch_icon: Հատուկ հպման պատկերակ
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Վահանակ
@@ -4156,7 +4156,7 @@ hy:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Կազմակերպություն
-  label_departments_description_html: 'Սահմանեք Ձեր ընկերության կառուցվածքը՝ հիերարխիկ կերպով ստեղծելով ստորաբաժանումներ և ենթաստորաբաժանումներ։ Սա թույլ է տալիս արտացոլել հաշվետվողականության կապերը և OpenProject-ում պահպանել Ձեր կազմակերպության հստակ ու կառուցվածքային պատկերը։ Կարող եք նաև ներմուծել առկա կազմակերպական կառուցվածքը [LDAP ստորաբաժանումների համաժամացման](ldap_docs_article) միջոցով։
+  label_departments_description_html: 'Սահմանեք Ձեր ընկերության կառուցվածքը՝ հիերարխիկ կերպով ստեղծելով ստորաբաժանումներ և ենթաստորաբաժանումներ։ Սա թույլ է տալիս արտացոլել հաշվետվողականության կապերը և PrvisProjects-ում պահպանել Ձեր կազմակերպության հստակ ու կառուցվածքային պատկերը։ Կարող եք նաև ներմուծել առկա կազմակերպական կառուցվածքը [LDAP ստորաբաժանումների համաժամացման](ldap_docs_article) միջոցով։
 
     '
   label_descending: Նվազման կարգով
@@ -4423,7 +4423,7 @@ hy:
   label_open_menu: Բացել ընտրացանկը
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: բաց
-  label_openproject_website: OpenProject-ի կայք
+  label_openproject_website: PrvisProjects-ի կայք
   label_operator_all: դատարկ չէ
   label_operator_equals_all: է (ԵՎ)
   label_operator_equals_or: է (ԿԱՄ)
@@ -4782,25 +4782,25 @@ hy:
   label_zen_mode: Զեն ռեժիմ
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: Ոչ պարտադիր՝ LDAP-ի հատկանիշի բանալին, որը <strong>առկայության դեպքում</strong> OpenProject-ի օգտատիրոջը նշում է որպես ադմինիստրատոր։ Կասկածի դեպքում թողեք դատարկ։
+      admin_map_html: Ոչ պարտադիր՝ LDAP-ի հատկանիշի բանալին, որը <strong>առկայության դեպքում</strong> PrvisProjects-ի օգտատիրոջը նշում է որպես ադմինիստրատոր։ Կասկածի դեպքում թողեք դատարկ։
       base_dn: |
-        Մուտքագրեք LDAP-ի այն ենթածառի Base DN-ը, որտեղ ցանկանում եք, որ OpenProject-ը որոնի օգտատերերին և խմբերին։
-        OpenProject-ը կզտի տրամադրված օգտանունները միայն այս ենթածառում։
+        Մուտքագրեք LDAP-ի այն ենթածառի Base DN-ը, որտեղ ցանկանում եք, որ PrvisProjects-ը որոնի օգտատերերին և խմբերին։
+        PrvisProjects-ը կզտի տրամադրված օգտանունները միայն այս ենթածառում։
         Օրինակ՝ ou=users,dc=example,dc=com
       filter_string: |
         Ավելացրեք ոչ պարտադիր RFC4515 զտիչ, որը կկիրառվի LDAP-ում զտված օգտատերերի համար վերադարձված արդյունքների վրա։
-        Այն կարող է օգտագործվել՝ սահմանափակելու օգտատերերի այն ցանկը, որոնք OpenProject-ի կողմից գտնվում են նույնականացման և խմբերի համաժամացման համար։
+        Այն կարող է օգտագործվել՝ սահմանափակելու օգտատերերի այն ցանկը, որոնք PrvisProjects-ի կողմից գտնվում են նույնականացման և խմբերի համաժամացման համար։
       filter_string_concat: |
-        OpenProject-ը գրառումը նույնականացնելու համար միշտ կզտի օգտատիրոջ տրամադրած մուտքի հատկանիշով։ Եթե այստեղ զտիչ նշեք,
+        PrvisProjects-ը գրառումը նույնականացնելու համար միշտ կզտի օգտատիրոջ տրամադրած մուտքի հատկանիշով։ Եթե այստեղ զտիչ նշեք,
         այն կմիացվի AND-ով։ Կանխադրված կարգով որպես զտիչ կօգտագործվի ընդհանրական (objectClass=*) զտիչը։
-      generic_map: LDAP-ի հատկանիշի բանալին, որը համապատասխանեցվում է OpenProject-ի `%{attribute}` հատկանիշին
+      generic_map: LDAP-ի հատկանիշի բանալին, որը համապատասխանեցվում է PrvisProjects-ի `%{attribute}` հատկանիշին
       host: LDAP հոսթի անուն կամ IP հասցե
       login_map: LDAP-ի հատկանիշի բանալին, որն օգտագործվում է օգտատիրոջ եզակի մուտքանունը նույնականացնելու համար։ Սովորաբար դա կլինի `uid` կամ `samAccountName`։
       name: LDAP կապի կամայական անվանում
       onthefly_register: |
-        Եթե նշեք այս վանդակը, OpenProject-ը ավտոմատ կերպով կստեղծի նոր օգտատերեր նրանց LDAP գրառումներից,
-        երբ նրանք առաջին անգամ նույնականացվեն OpenProject-ում։
-        Թողեք այս վանդակը չնշված, որպեսզի LDAP-ի միջոցով նույնականացվեն միայն OpenProject-ում առկա հաշիվները։
+        Եթե նշեք այս վանդակը, PrvisProjects-ը ավտոմատ կերպով կստեղծի նոր օգտատերեր նրանց LDAP գրառումներից,
+        երբ նրանք առաջին անգամ նույնականացվեն PrvisProjects-ում։
+        Թողեք այս վանդակը չնշված, որպեսզի LDAP-ի միջոցով նույնականացվեն միայն PrvisProjects-ում առկա հաշիվները։
       system_user_dn_html: |
         Մուտքագրեք միայն ընթերցելի մուտքի համար օգտագործվող համակարգային օգտատիրոջ DN-ը։
         <br>
@@ -4815,7 +4815,7 @@ hy:
     sync_failed: Չհաջողվեց համաժամացնել LDAP-ից՝ %{message}։
     system_account: Համակարգային հաշիվ
     system_account_legend: |
-      OpenProject-ը պահանջում է միայն ընթերցելի մուտք համակարգային հաշվի միջոցով՝ Ձեր LDAP ծառում օգտատերերին և խմբերին որոնելու համար։
+      PrvisProjects-ը պահանջում է միայն ընթերցելի մուտք համակարգային հաշվի միջոցով՝ Ձեր LDAP ծառում օգտատերերին և խմբերին որոնելու համար։
       Խնդրում ենք հետևյալ բաժնում նշել այդ համակարգային օգտատիրոջ կապակցման տվյալները։
     technical_warning: |
       Այս LDAP ձևը պահանջում է Ձեր LDAP / Active Directory կազմաձևման տեխնիկական իմացություն։
@@ -4838,8 +4838,8 @@ hy:
         '
     user_settings: Հատկանիշների համապատասխանեցում
     user_settings_legend: |
-      Հետևյալ դաշտերը վերաբերում են այն բանին, թե ինչպես են OpenProject-ում ստեղծվում օգտատերերը LDAP գրառումներից և
-      ինչ LDAP հատկանիշներ են օգտագործվում OpenProject-ի օգտատիրոջ հատկանիշները սահմանելու համար (հատկանիշների համապատասխանեցում)։
+      Հետևյալ դաշտերը վերաբերում են այն բանին, թե ինչպես են PrvisProjects-ում ստեղծվում օգտատերերը LDAP գրառումներից և
+      ինչ LDAP հատկանիշներ են օգտագործվում PrvisProjects-ի օգտատիրոջ հատկանիշները սահմանելու համար (հատկանիշների համապատասխանեցում)։
   link: հղում
   links:
     configuration_guide: Կազմաձևման ուղեցույց
@@ -4972,20 +4972,20 @@ hy:
   mail_body_backup_token_info: Նախորդ թոքենն այլևս վավեր չէ։
   mail_body_backup_token_reset_admin_info: "'%{user}' օգտատիրոջ պահուստավորման թոքենը վերակայվել է։"
   mail_body_backup_token_reset_user_info: Ձեր պահուստավորման թոքենը վերակայվել է։
-  mail_body_backup_token_warning: Եթե դա Դուք չեք եղել, անմիջապես մտեք OpenProject և կրկին վերակայեք այն։
+  mail_body_backup_token_warning: Եթե դա Դուք չեք եղել, անմիջապես մտեք PrvisProjects և կրկին վերակայեք այն։
   mail_body_backup_waiting_period: Նոր թոքենը կմիացվի %{hours} ժամ հետո։
   mail_body_group_reminder: '"%{group}" խմբին նշանակված %{count} աշխատանքային փաթեթի(ների) վերջնաժամկետը լրանում է առաջիկա %{days} օրվա ընթացքում՝'
-  mail_body_incoming_email_error: OpenProject-ին Ձեր ուղարկած էլ. նամակը հնարավոր չեղավ մշակել։
+  mail_body_incoming_email_error: PrvisProjects-ին Ձեր ուղարկած էլ. նամակը հնարավոր չեղավ մշակել։
   mail_body_incoming_email_error_in_reply_to: "%{received_at}-ին %{from_email}-ը գրել է"
   mail_body_incoming_email_error_logs: Մատյաններ
   mail_body_lost_password: Ձեր գաղտնաբառը փոխելու համար սեղմեք հետևյալ հղումը՝
   mail_body_register: Բարի գալուստ %{app_title}։ Ձեր հաշիվն ակտիվացնելու համար խնդրում ենք սեղմել այս հղումը՝
-  mail_body_register_closing: Ձեր OpenProject թիմը
+  mail_body_register_closing: Ձեր PrvisProjects թիմը
   mail_body_register_ending: Մնացեք կապի մեջ։ Հարգանքով,
   mail_body_register_header_title: Նախագծի անդամի հրավերի էլ. նամակ
   mail_body_register_links_html: |
     Կարող եք ազատորեն դիտել մեր youtube ալիքը (%{youtube_link}), որտեղ մենք տրամադրում ենք վեբինար (%{webinar_link})
-    և “Get started” տեսանյութեր (%{get_started_link})՝ OpenProject-ում Ձեր առաջին քայլերը հնարավորինս հեշտ դարձնելու համար։
+    և “Get started” տեսանյութեր (%{get_started_link})՝ PrvisProjects-ում Ձեր առաջին քայլերը հնարավորինս հեշտ դարձնելու համար։
     <br />
     Եթե ունեք լրացուցիչ հարցեր, դիմեք մեր փաստաթղթերին (%{documentation_link}) կամ կապվեք Ձեր ադմինիստրատորի հետ։
   mail_body_register_user: 'Հարգելի %{name}, '
@@ -5020,14 +5020,14 @@ hy:
   mail_subject_account_activation_request: "%{value} հաշվի ակտիվացման հայտ"
   mail_subject_backup_ready: Ձեր պահուստային պատճենը պատրաստ է
   mail_subject_backup_token_reset: Պահուստավորման թոքենի վերակայում
-  mail_subject_incoming_email_error: OpenProject-ին Ձեր ուղարկած էլ. նամակը հնարավոր չեղավ մշակել
+  mail_subject_incoming_email_error: PrvisProjects-ին Ձեր ուղարկած էլ. նամակը հնարավոր չեղավ մշակել
   mail_subject_lost_password: Ձեր %{value} գաղտնաբառը
   mail_subject_register: Ձեր %{value} հաշվի ակտիվացում
   mail_subject_wiki_content_added: "'%{id}' վիքի էջն ավելացվել է"
   mail_subject_wiki_content_updated: "'%{id}' վիքի էջը թարմացվել է"
   mail_user_activation_limit_reached:
     message_html: |
-      Նոր օգտատեր (%{email}) փորձել է հաշիվ ստեղծել Ձեր կառավարած OpenProject միջավայրում (%{host})։
+      Նոր օգտատեր (%{email}) փորձել է հաշիվ ստեղծել Ձեր կառավարած PrvisProjects միջավայրում (%{host})։
       Օգտատերը չի կարող ակտիվացնել իր հաշիվը, քանի որ օգտատերերի սահմանաչափը սպառվել է։
     steps:
       a: Բարելավեք Ձեր վճարային պլանը ([այստեղ](upgrade_url))
@@ -5036,7 +5036,7 @@ hy:
     subject: Օգտատերերի ակտիվացման սահմանաչափը սպառվել է
   mcp_configurations:
     server_url_component:
-      caption: URL, որով հասանելի կլինի OpenProject-ի MCP սերվերը։ Պահանջվում է MCP հաճախորդների կարգավորման համար։
+      caption: URL, որով հասանելի կլինի PrvisProjects-ի MCP սերվերը։ Պահանջվում է MCP հաճախորդների կարգավորման համար։
       label: Սերվերի URL
   members:
     columns:
@@ -5163,7 +5163,7 @@ hy:
   my_account:
     access_tokens:
       access_tokens: Մուտքի թոքեններ
-      description: Մատակարարի թոքենները տրվում են OpenProject-ի կողմից և թույլ են տալիս այլ հավելվածներին մուտք ունենալ դրան։ Հաճախորդի թոքենները տրվում են այլ հավելվածների կողմից և թույլ են տալիս OpenProject-ին մուտք ունենալ դրանց։
+      description: Մատակարարի թոքենները տրվում են PrvisProjects-ի կողմից և թույլ են տալիս այլ հավելվածներին մուտք ունենալ դրան։ Հաճախորդի թոքենները տրվում են այլ հավելվածների կողմից և թույլ են տալիս PrvisProjects-ին մուտք ունենալ դրանց։
       expired_on: Expired on %{date}
       headers:
         action: Գործողություն
@@ -5173,7 +5173,7 @@ hy:
         blank_title: iCalendar թոքեն չկա
         disabled_text: iCalendar բաժանորդագրությունները միացված չեն ադմինիստրատորի կողմից։ Այս գործառույթը օգտագործելու համար խնդրում ենք դիմել Ձեր ադմինիստրատորին։
         table_title: iCalendar թոքեններ
-        text_hint_link: iCalendar թոքենները թույլ են տալիս օգտատերերին [բաժանորդագրվել OpenProject-ի օրացույցներին](docs_url) և արտաքին հաճախորդներից դիտել աշխատանքային փաթեթների արդիական տեղեկությունները։
+        text_hint_link: iCalendar թոքենները թույլ են տալիս օգտատերերին [բաժանորդագրվել PrvisProjects-ի օրացույցներին](docs_url) և արտաքին հաճախորդներից դիտել աշխատանքային փաթեթների արդիական տեղեկությունները։
         title: iCalendar
       indefinite_expiration: Երբեք
       no_results:
@@ -5185,7 +5185,7 @@ hy:
         blank_title: OAuth հավելվածի թոքեն չկա
         last_refreshed_at: Վերջին թարմացումը
         table_title: OAuth հավելվածների թոքեններ
-        text_hint: OAuth հավելվածների թոքենները թույլ են տալիս երրորդ կողմի հավելվածներին միանալ այս OpenProject համակարգին։
+        text_hint: OAuth հավելվածների թոքենները թույլ են տալիս երրորդ կողմի հավելվածներին միանալ այս PrvisProjects համակարգին։
         title: OAuth
       oauth_client:
         blank_description: OAuth հաճախորդի թոքեններ դեռ չկան։
@@ -5195,7 +5195,7 @@ hy:
         remove_token: Իսկապե՞ս ցանկանում եք հեռացնել այս թոքենը։ Ձեզ անհրաժեշտ կլինի կրկին մտնել %{integration}-ում։
         removed: OAuth հաճախորդի թոքենը հաջողությամբ հեռացվել է
         table_title: OAuth հաճախորդի թոքեններ
-        text_hint: OAuth հաճախորդի թոքենները թույլ են տալիս այս OpenProject համակարգին միանալ արտաքին հավելվածների, օրինակ՝ նիշքերի պահեստների հետ։
+        text_hint: OAuth հաճախորդի թոքենները թույլ են տալիս այս PrvisProjects համակարգին միանալ արտաքին հավելվածների, օրինակ՝ նիշքերի պահեստների հետ։
         title: OAuth
         unknown_integration: Անհայտ
       simple_revoke_confirmation: Համոզվա՞ծ եք, որ ցանկանում եք հետ կանչել այս թոքենը։
@@ -5213,7 +5213,7 @@ hy:
         disabled_text: API թոքենները միացված չեն ադմինիստրատորի կողմից։ Այս գործառույթը օգտագործելու համար խնդրում ենք դիմել Ձեր ադմինիստրատորին։
         static_token_name: API թոքեն
         table_title: API թոքեններ
-        text_hint: API թոքենները թույլ են տալիս երրորդ կողմի հավելվածներին REST API-ների միջոցով հաղորդակցվել այս OpenProject համակարգի հետ։
+        text_hint: API թոքենները թույլ են տալիս երրորդ կողմի հավելվածներին REST API-ների միջոցով հաղորդակցվել այս PrvisProjects համակարգի հետ։
         title: API
       token/rss:
         add_button: RSS թոքեն
@@ -5222,7 +5222,7 @@ hy:
         disabled_text: RSS թոքենները միացված չեն ադմինիստրատորի կողմից։ Այս գործառույթը օգտագործելու համար խնդրում ենք դիմել Ձեր ադմինիստրատորին։
         static_token_name: RSS թոքեն
         table_title: RSS թոքեններ
-        text_hint: RSS թոքենները թույլ են տալիս օգտատերերին արտաքին RSS ընթերցիչի միջոցով հետևել այս OpenProject համակարգի վերջին փոփոխություններին։
+        text_hint: RSS թոքենները թույլ են տալիս օգտատերերին արտաքին RSS ընթերցիչի միջոցով հետևել այս PrvisProjects համակարգի վերջին փոփոխություններին։
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5305,7 +5305,7 @@ hy:
       no_results_content_text: Ավելացրեք նորություն
       no_results_title_text: Ներկայումս հաղորդելու նորություններ չկան։
   no_results_title_text: Ներկայումս ցուցադրելու ոչինչ չկա։
-  noscript_description: OpenProject-ն օգտագործելու համար անհրաժեշտ է ակտիվացնել JavaScript-ը։
+  noscript_description: PrvisProjects-ն օգտագործելու համար անհրաժեշտ է ակտիվացնել JavaScript-ը։
   noscript_heading: JavaScript-ն անջատված է
   noscript_learn_more: Իմանալ ավելին
   note: Նշում
@@ -5331,7 +5331,7 @@ hy:
   notice_account_updated: Հաշիվը հաջողությամբ թարմացվել է։
   notice_account_wrong_password: Սխալ գաղտնաբառ
   notice_activation_failed: Հաշիվը հնարավոր չէր ակտիվացնել։
-  notice_attachment_migration_wiki_page: 'Այս էջն ավտոմատ կերպով ստեղծվել է OpenProject-ի թարմացման ընթացքում։ Այն պարունակում է բոլոր կցորդները, որոնք նախկինում կապված են եղել "%{container_name}" %{container_type}-ի հետ։
+  notice_attachment_migration_wiki_page: 'Այս էջն ավտոմատ կերպով ստեղծվել է PrvisProjects-ի թարմացման ընթացքում։ Այն պարունակում է բոլոր կցորդները, որոնք նախկինում կապված են եղել "%{container_name}" %{container_type}-ի հետ։
 
     '
   notice_auth_stage_error: Նույնականացման '%{stage}' փուլը ձախողվեց։
@@ -5444,7 +5444,7 @@ hy:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5460,18 +5460,18 @@ hy:
       cancel: Չեղարկել և մերժել լիազորումը։
       prompt_html: Լիազորե՞լ <strong>%{application_name}</strong>-ին օգտագործելու Ձեր <em>%{login}</em> հաշիվը։
       title: Լիազորել %{application_name}-ին
-      wants_to_access_html: 'Այս հավելվածը հասանելիություն է հայցում Ձեր OpenProject հաշվին։ <br/> <strong>Այն հայցել է հետևյալ թույլտվությունները՝</strong>
+      wants_to_access_html: 'Այս հավելվածը հասանելիություն է հայցում Ձեր PrvisProjects հաշվին։ <br/> <strong>Այն հայցել է հետևյալ թույլտվությունները՝</strong>
 
         '
     authorization_error: Լիազորման սխալ է տեղի ունեցել։
     client_credentials: Հաճախորդի հավատարմագրերի համար օգտագործվող օգտատեր
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: Հաճախորդի հավատարմագրերի օգտատերը սահմանված է՝
     client_credentials_impersonation_warning: Նշում՝ այս հավելվածում 'Հաճախորդի հավատարմագրերի' հոսքն օգտագործող հաճախորդները կունենան այս օգտատիրոջ իրավունքները
     client_id: Հաճախորդի ID
-    client_secret_notice: 'Սա միակ անգամն է, երբ մենք կարող ենք ցուցադրել հաճախորդի գաղտնիքը, խնդրում ենք գրառել այն և պահել ապահով։ Այն պետք է դիտարկվի որպես գաղտնաբառ և հետագայում հնարավոր չէ ստանալ OpenProject-ից։
+    client_secret_notice: 'Սա միակ անգամն է, երբ մենք կարող ենք ցուցադրել հաճախորդի գաղտնիքը, խնդրում ենք գրառել այն և պահել ապահով։ Այն պետք է դիտարկվի որպես գաղտնաբառ և հետագայում հնարավոր չէ ստանալ PrvisProjects-ից։
 
       '
     confirm_revoke_my_application:
@@ -5492,17 +5492,17 @@ hy:
     my_registered_applications: Գրանցված OAuth հավելվածներ
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Հավելվածը կստանա OpenProject API v3-ի ընթերցման և գրելու ամբողջական հասանելիություն՝ Ձեր անունից գործողություններ կատարելու համար։
+      api_v3_text: Հավելվածը կստանա PrvisProjects API v3-ի ընթերցման և գրելու ամբողջական հասանելիություն՝ Ձեր անունից գործողություններ կատարելու համար։
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Հավելվածը կստանա մուտք դեպի OpenProject-ի MCP վերջնակետեր։ Դրանք APIv3-ի սահմանափակ ենթաբազմություն են, որը հարմարեցված է AI գործակալների հետ օգտագործման համար։
+      mcp_text: Հավելվածը կստանա մուտք դեպի PrvisProjects-ի MCP վերջնակետեր։ Դրանք APIv3-ի սահմանափակ ենթաբազմություն են, որը հարմարեցված է AI գործակալների հետ օգտագործման համար։
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 լիազորման թույլտվությունը ձախողվեց
       oauth_client_not_found: OAuth2 հաճախորդը չի գտնվել 'callback' վերջնակետում (redirect_uri)։
-      oauth_client_not_found_explanation: 'Այս սխալը հայտնվում է, երբ Դուք թարմացրել եք client_id-ն և client_secret-ը OpenProject-ում, սակայն չեք թարմացրել ''Return URI'' դաշտը OAuth2 մատակարարի մոտ։
+      oauth_client_not_found_explanation: 'Այս սխալը հայտնվում է, երբ Դուք թարմացրել եք client_id-ն և client_secret-ը PrvisProjects-ում, սակայն չեք թարմացրել ''Return URI'' դաշտը OAuth2 մատակարարի մոտ։
 
         '
       oauth_code_not_present: OAuth2 'code'-ը չի գտնվել 'callback' վերջնակետում (redirect_uri)։
@@ -5515,10 +5515,10 @@ hy:
       oauth_returned_json_error: OAuth2-ը վերադարձրել է JSON սխալ
       oauth_returned_standard_error: OAuth2-ը վերադարձրել է ներքին սխալ
       oauth_state_not_present: OAuth2 'state'-ը չի գտնվել 'callback' վերջնակետում (redirect_uri)։
-      oauth_state_not_present_explanation: "'state'-ն օգտագործվում է OpenProject-ին ցույց տալու համար, թե որտեղ շարունակել OAuth2-ի հաջող լիազորումից հետո։ Բացակայող 'state'-ը ներքին սխալ է, որը կարող է հայտնվել կարգավորման ընթացքում։ Խնդրում ենք դիմել Ձեր համակարգի ադմինիստրատորին։\n"
+      oauth_state_not_present_explanation: "'state'-ն օգտագործվում է PrvisProjects-ին ցույց տալու համար, թե որտեղ շարունակել OAuth2-ի հաջող լիազորումից հետո։ Բացակայող 'state'-ը ներքին սխալ է, որը կարող է հայտնվել կարգավորման ընթացքում։ Խնդրում ենք դիմել Ձեր համակարգի ադմինիստրատորին։\n"
       rack_oauth2:
         client_secret_invalid: Հաճախորդի գաղտնիքն անվավեր է (client_secret_invalid)
-        invalid_client: OAuth2 լիազորման սերվերը չի ճանաչում OpenProject-ը (invalid_client)։
+        invalid_client: OAuth2 լիազորման սերվերը չի ճանաչում PrvisProjects-ը (invalid_client)։
         invalid_grant: OAuth2 լիազորման սերվերը խնդրում է Ձեզ կրկին լիազորվել (invalid_grant)։
         invalid_request: 'OAuth2 լիազորման սերվերը պատասխանել է ''invalid_request''-ով։ Այս սխալը հայտնվում է, եթե Դուք փորձում եք լիազորվել մի քանի անգամ, կամ տեխնիկական խնդիրների դեպքում։
 
@@ -5545,7 +5545,7 @@ hy:
   onboarding:
     heading_getting_started: Ստացեք ընդհանուր պատկերացում
     select_language: Խնդրում ենք ընտրել Ձեր լեզուն
-    text_getting_started_description: Ստացեք արագ ընդհանուր պատկերացում OpenProject-ի միջոցով նախագծերի կառավարման և թիմային համագործակցության մասին։ Դուք կարող եք վերսկսել այս տեսանյութը օգնության ցանկից։
+    text_getting_started_description: Ստացեք արագ ընդհանուր պատկերացում PrvisProjects-ի միջոցով նախագծերի կառավարման և թիմային համագործակցության մասին։ Դուք կարող եք վերսկսել այս տեսանյութը օգնության ցանկից։
     welcome: Բարի գալուստ %{app_title}
   op_dry_validation:
     errors:
@@ -5792,7 +5792,7 @@ hy:
   permission_view_all_principals_explanation: 'Թույլ է տալիս օգտատերերին տեսնել համակարգի բոլոր օգտատերերին և խմբերը, նույնիսկ եթե նրանք որևէ միացած նախագծի կամ խմբի անդամ չեն։
 
     '
-  permission_view_changesets: Դիտել պահոցի ռևիզիաները OpenProject-ում
+  permission_view_changesets: Դիտել պահոցի ռևիզիաները PrvisProjects-ում
   permission_view_commit_author_statistics: Դիտել կոմիտների հեղինակների վիճակագրությունը
   permission_view_dashboards: Դիտել վահանակները
   permission_view_internal_comments: Դիտել ներքին մեկնաբանությունները
@@ -5840,10 +5840,10 @@ hy:
     default: "-"
     templated_hint: Ինքնաշխատ ստեղծված %{type} տեսակի միջոցով
   plugin_openproject_auth_plugins:
-    description: OmniAuth ռազմավարության մատակարարների ինտեգրացիա OpenProject-ում նույնականացման համար։
-    name: OpenProject-ի նույնականացման հավելումներ
+    description: OmniAuth ռազմավարության մատակարարների ինտեգրացիա PrvisProjects-ում նույնականացման համար։
+    name: PrvisProjects-ի նույնականացման հավելումներ
   plugin_openproject_auth_saml:
-    description: Ավելացնում է OmniAuth SAML մատակարարը OpenProject-ում
+    description: Ավելացնում է OmniAuth SAML մատակարարը PrvisProjects-ում
     name: OmniAuth SAML / Single-Sign On
   portfolio:
     count:
@@ -6251,7 +6251,7 @@ hy:
     delete_sucessful: Պահոցը ջնջվել է։
     destroy_dialog:
       description: "%{path} ուղում գտնվող %{repository_type} պահոցը և դրա ամբողջ պարունակությունը ընդմիշտ կջնջվեն։"
-      description_not_managed: "%{url} հասցեում գտնվող կապակցված %{repository_type}-ը կհեռացվի նախագծից։ Սա չի ջնջի այս պահոցի պարունակությունը, քանի որ այն չի կառավարվում OpenProject-ի կողմից։"
+      description_not_managed: "%{url} հասցեում գտնվող կապակցված %{repository_type}-ը կհեռացվի նախագծից։ Սա չի ջնջի այս պահոցի պարունակությունը, քանի որ այն չի կառավարվում PrvisProjects-ի կողմից։"
       heading: Ջնջե՞լ այս %{repository_type}-ը։
       heading_not_managed: Հեռացնե՞լ այս կապակցված %{repository_type}-ը։
       title: Ջնջել պահոցը
@@ -6266,8 +6266,8 @@ hy:
       filesystem_access_failed: Նիշքային համակարգում պահոցին դիմելիս սխալ տեղի ունեցավ՝ %{message}
       managed_delete: Հնարավոր չէ ջնջել կառավարվող պահոցը։
       managed_delete_local: Հնարավոր չէ ջնջել նիշքային համակարգում '%{path}' ուղում գտնվող տեղական պահոցը՝ %{error_message}
-      not_manageable: Այս պահոցի մատակարարը չի կարող կառավարվել OpenProject-ի կողմից։
-      path_permission_failed: Հետևյալ ուղին ստեղծելու փորձի ժամանակ սխալ տեղի ունեցավ՝ %{path}։ Խնդրում ենք համոզվել, որ OpenProject-ը կարող է գրել այդ պանակում։
+      not_manageable: Այս պահոցի մատակարարը չի կարող կառավարվել PrvisProjects-ի կողմից։
+      path_permission_failed: Հետևյալ ուղին ստեղծելու փորձի ժամանակ սխալ տեղի ունեցավ՝ %{path}։ Խնդրում ենք համոզվել, որ PrvisProjects-ը կարող է գրել այդ պանակում։
       remote_call_failed: Կառավարվող հեռավոր ծառայության կանչը ձախողվեց '%{message}' հաղորդագրությամբ (Կոդ՝ %{code})
       remote_invalid_response: Կառավարվող հեռավոր ծառայությունից ստացվել է անվավեր պատասխան։
       remote_save_failed: Հնարավոր չեղավ պահպանել պահոցը հեռավոր ծառայությունից ստացված պարամետրերով։
@@ -6278,11 +6278,11 @@ hy:
         managed_url: Սա կառավարվող (տեղական) Git պահոցի URL-ն է։
         path: Նշեք Ձեր տեղական Git պահոցի ուղին (օր.՝ %{example_path})։ Դուք կարող եք նաև օգտագործել հեռավոր պահոցներ, որոնք կկլոնավորվեն որպես տեղական պատճեն՝ օգտագործելով http(s):// կամ file://-ով սկսվող արժեք։
         path_encoding: Վերագրել Git-ի ուղու կոդավորումը (Կանխադրված՝ UTF-8)
-      local_introduction: Եթե ունեք առկա տեղական Git պահոց, կարող եք այն կապակցել OpenProject-ի հետ՝ հավելվածի ներսից դրան հասանելիություն ունենալու համար։
+      local_introduction: Եթե ունեք առկա տեղական Git պահոց, կարող եք այն կապակցել PrvisProjects-ի հետ՝ հավելվածի ներսից դրան հասանելիություն ունենալու համար։
       local_title: Կապակցել առկա տեղական Git պահոցը
       local_url: Տեղական URL
-      managed_introduction: Թույլ տվեք OpenProject-ին ավտոմատ կերպով ստեղծել և ինտեգրել տեղական Git պահոց։
-      managed_title: OpenProject-ում ինտեգրված Git պահոց
+      managed_introduction: Թույլ տվեք PrvisProjects-ին ավտոմատ կերպով ստեղծել և ինտեգրել տեղական Git պահոց։
+      managed_title: PrvisProjects-ում ինտեգրված Git պահոց
       managed_url: Կառավարվող URL
       path: Ուղի դեպի Git պահոց
       path_encoding: Ուղու կոդավորում
@@ -6295,7 +6295,7 @@ hy:
     scm_types:
       existing: Կապակցել առկա պահոցը
       local: Կապակցել առկա տեղական պահոցը
-      managed: Ստեղծել նոր պահոց OpenProject-ում
+      managed: Ստեղծել նոր պահոց PrvisProjects-ում
     scm_vendor: Ելակետային կոդի կառավարման համակարգ
     settings:
       automatic_managed_repos: Կառավարվող պահոցների ինքնաշխատ ստեղծում
@@ -6303,7 +6303,7 @@ hy:
       automatic_managed_repos_text: Այստեղ մատակարար նշելու դեպքում նոր ստեղծված նախագծերն ավտոմատ կերպով կստանան այս մատակարարի կառավարվող պահոց։
     storage:
       not_available: Սկավառակային տարածքի սպառումը հասանելի չէ այս պահոցի համար։
-      oauth_application_details_html: Հաճախորդի գաղտնիքի արժեքն այլևս հասանելի չի լինի այս պատուհանը փակելուց հետո։ Խնդրում ենք պատճենել այս արժեքները Nextcloud OpenProject Integration-ի կարգավորումներում՝
+      oauth_application_details_html: Հաճախորդի գաղտնիքի արժեքն այլևս հասանելի չի լինի այս պատուհանը փակելուց հետո։ Խնդրում ենք պատճենել այս արժեքները Nextcloud PrvisProjects Integration-ի կարգավորումներում՝
       oauth_application_details_link_text: Անցնել կարգավորումների էջ
       setup_documentation_details: 'Եթե Ձեզ օգնություն է անհրաժեշտ նոր նիշքերի պահեստ կազմաձևելու հարցում, խնդրում ենք ստուգել փաստաթղթերը՝ '
       setup_documentation_details_link_text: Նիշքերի պահեստների կարգավորում
@@ -6312,7 +6312,7 @@ hy:
         Պահել պահոցի պահանջվող սկավառակային տարածքի վերջին տեղեկությունը N րոպե։
         Քանի որ պահոցի պահանջվող սկավառակային տարածքի հաշվարկը կարող է ծախսատար լինել, մեծացրեք այս արժեքը՝ արտադրողականության վրա ազդեցությունը նվազեցնելու համար։
     subversion:
-      existing_introduction: Եթե ունեք առկա Subversion պահոց, կարող եք այն կապակցել OpenProject-ի հետ՝ հավելվածի ներսից դրան հասանելիություն ունենալու համար։
+      existing_introduction: Եթե ունեք առկա Subversion պահոց, կարող եք այն կապակցել PrvisProjects-ի հետ՝ հավելվածի ներսից դրան հասանելիություն ունենալու համար։
       existing_title: Առկա Subversion պահոց
       existing_url: Առկա URL
       instructions:
@@ -6320,8 +6320,8 @@ hy:
         url: |-
           Մուտքագրեք պահոցի URL-ը։ Այն կարող է ուղղված լինել կամ տեղական պահոցին (սկսվում է %{local_proto}-ով), կամ հեռավոր պահոցին։
           Աջակցվում են հետևյալ URL սխեմաները՝
-      managed_introduction: Թույլ տվեք OpenProject-ին ավտոմատ կերպով ստեղծել և ինտեգրել տեղական Subversion պահոց։
-      managed_title: OpenProject-ում ինտեգրված Subversion պահոց
+      managed_introduction: Թույլ տվեք PrvisProjects-ին ավտոմատ կերպով ստեղծել և ինտեգրել տեղական Subversion պահոց։
+      managed_title: PrvisProjects-ում ինտեգրված Subversion պահոց
       managed_url: Կառավարվող URL
       password: Պահոցի գաղտնաբառ
       username: Պահոցի օգտանուն
@@ -6402,12 +6402,12 @@ hy:
   setting_antivirus_scan_action: Վարակված նիշքի հետ գործողություն
   setting_antivirus_scan_mode: Սկանավորման ռեժիմ
   setting_api_tokens_enabled: Միացնել API թոքենները
-  setting_api_tokens_enabled_caption: 'Որոշեք՝ արդյոք օգտատերերը կարող են իրենց հաշվի կարգավորումներում ստեղծել անձնական API թոքեններ։ Այս թոքենները կարող են օգտագործվել OpenProject-ի տարբեր API-ներին, օրինակ՝ APIv3-ին և MCP-ին, մուտք գործելու համար։
+  setting_api_tokens_enabled_caption: 'Որոշեք՝ արդյոք օգտատերերը կարող են իրենց հաշվի կարգավորումներում ստեղծել անձնական API թոքեններ։ Այս թոքենները կարող են օգտագործվել PrvisProjects-ի տարբեր API-ներին, օրինակ՝ APIv3-ին և MCP-ին, մուտք գործելու համար։
 
     '
   setting_apiv3_cors_enabled: Միացնել CORS-ը
   setting_apiv3_cors_origins: API V3 Cross-Origin Resource Sharing (CORS) թույլատրելի ծագումներ
-  setting_apiv3_cors_origins_instructions_html: 'Եթե CORS-ը միացված է, սրանք այն ծագումներն են, որոնց թույլատրվում է դիմել OpenProject API-ին։ <br/> Ակնկալվող արժեքները նշելու եղանակի մասին խնդրում ենք տեսնել [Origin վերնագրի վերաբերյալ փաստաթղթերը](docs_url)։
+  setting_apiv3_cors_origins_instructions_html: 'Եթե CORS-ը միացված է, սրանք այն ծագումներն են, որոնց թույլատրվում է դիմել PrvisProjects API-ին։ <br/> Ակնկալվող արժեքները նշելու եղանակի մասին խնդրում ենք տեսնել [Origin վերնագրի վերաբերյալ փաստաթղթերը](docs_url)։
 
     '
   setting_apiv3_cors_title: Cross-Origin Resource Sharing (CORS)
@@ -6642,7 +6642,7 @@ hy:
       modes:
         clamav_host_html: Մուտքագրեք clamd դեմոնի հոսթի անունը և պորտը՝ բաժանված երկու կետով։ Օրինակ՝ %{example}
         clamav_socket_html: Մուտքագրեք clamd դեմոնի սոկետը, օրինակ՝ %{example}
-        description_html: 'Ընտրեք այն ռեժիմը, որով պետք է աշխատի հակավիրուսային սկաների ինտեգրումը։ <br/> <ul> <li><strong>%{disabled_option}</strong>՝ վերբեռնված նիշքերը վիրուսների առկայության համար չեն սկանավորվում։</li> <li><strong>%{socket_option}</strong>՝ Դուք ClamAV-ը տեղակայել եք OpenProject-ի հետ նույն սերվերում, և clamd սկանավորման դեմոնն աշխատում է ֆոնային ռեժիմում</li> <li><strong>%{host_option}</strong>՝ Դուք նիշքերը հոսքով փոխանցում եք արտաքին վիրուսների սկանավորման հոսթին։</li> </ul>
+        description_html: 'Ընտրեք այն ռեժիմը, որով պետք է աշխատի հակավիրուսային սկաների ինտեգրումը։ <br/> <ul> <li><strong>%{disabled_option}</strong>՝ վերբեռնված նիշքերը վիրուսների առկայության համար չեն սկանավորվում։</li> <li><strong>%{socket_option}</strong>՝ Դուք ClamAV-ը տեղակայել եք PrvisProjects-ի հետ նույն սերվերում, և clamd սկանավորման դեմոնն աշխատում է ֆոնային ռեժիմում</li> <li><strong>%{host_option}</strong>՝ Դուք նիշքերը հոսքով փոխանցում եք արտաքին վիրուսների սկանավորման հոսթին։</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6678,7 +6678,7 @@ hy:
 
         '
       registration: Գրանցում
-      remapping_existing_users_hint: 'Երբ միացված է, ցանկացած կազմաձևված ինքնության մատակարարին թույլ է տալիս մուտք գործել տալ առկա օգտատերերին՝ ըստ իրենց օգտանվան, նույնիսկ եթե օգտատերը երբեք չի մուտք գործել այդ մատակարարի միջոցով։ Սա կարող է օգտակար լինել OpenProject համակարգը նոր SSO մատակարարին տեղափոխելիս, սակայն խորհուրդ չի տրվում այնպիսի մատակարար օգտագործելիս, որին չեն վստահում Ձեր համակարգի բոլոր օգտատերերը։
+      remapping_existing_users_hint: 'Երբ միացված է, ցանկացած կազմաձևված ինքնության մատակարարին թույլ է տալիս մուտք գործել տալ առկա օգտատերերին՝ ըստ իրենց օգտանվան, նույնիսկ եթե օգտատերը երբեք չի մուտք գործել այդ մատակարարի միջոցով։ Սա կարող է օգտակար լինել PrvisProjects համակարգը նոր SSO մատակարարին տեղափոխելիս, սակայն խորհուրդ չի տրվում այնպիսի մատակարար օգտագործելիս, որին չեն վստահում Ձեր համակարգի բոլոր օգտատերերը։
 
         '
       sso: Single Sign-On (SSO)
@@ -6695,8 +6695,8 @@ hy:
       not_writable: Կարգավորումը գրառելի չէ և կարող է փոփոխվել միայն համակարգի ադմինիստրատորի կողմից։
     experimental:
       feature_flags: Գործառույթների դրոշակներ
-      save_confirmation: Ուշադրություն։ Տվյալների կորստի վտանգ։ Ակտիվացրեք փորձարարական գործառույթները միայն այն դեպքում, եթե դեմ չեք Ձեր OpenProject-ի տեղակայումը վնասելուն և դրա բոլոր տվյալները կորցնելուն։
-      warning_toast: Գործառույթների դրոշակները կարգավորումներ են, որոնք ակտիվացնում են դեռևս մշակման փուլում գտնվող գործառույթներ։ Դրանք պետք է օգտագործվեն միայն փորձարկման նպատակով։ Դրանք երբեք չպետք է ակտիվացվեն կարևոր տվյալներ պարունակող OpenProject-ի տեղակայումներում։ Այս գործառույթները մեծ հավանականությամբ կվնասեն Ձեր տվյալները։ Օգտագործեք դրանք Ձեր իսկ պատասխանատվությամբ։
+      save_confirmation: Ուշադրություն։ Տվյալների կորստի վտանգ։ Ակտիվացրեք փորձարարական գործառույթները միայն այն դեպքում, եթե դեմ չեք Ձեր PrvisProjects-ի տեղակայումը վնասելուն և դրա բոլոր տվյալները կորցնելուն։
+      warning_toast: Գործառույթների դրոշակները կարգավորումներ են, որոնք ակտիվացնում են դեռևս մշակման փուլում գտնվող գործառույթներ։ Դրանք պետք է օգտագործվեն միայն փորձարկման նպատակով։ Դրանք երբեք չպետք է ակտիվացվեն կարևոր տվյալներ պարունակող PrvisProjects-ի տեղակայումներում։ Այս գործառույթները մեծ հավանականությամբ կվնասեն Ձեր տվյալները։ Օգտագործեք դրանք Ձեր իսկ պատասխանատվությամբ։
     general: Ընդհանուր
     highlighting:
       mode_long:
@@ -6706,7 +6706,7 @@ hy:
         status: Ամբողջ տողն ըստ Կարգավիճակի
         type: Ամբողջ տողն ըստ Տեսակի
     icalendar:
-      enable_subscriptions_text_html: Թույլ է տալիս անհրաժեշտ թույլտվություններ ունեցող օգտատերերին բաժանորդագրվել OpenProject-ի օրացույցներին և արտաքին օրացույցի հաճախորդի միջոցով մուտք գործել աշխատանքային փաթեթների տեղեկություններ։ <strong>Նշում՝</strong> Խնդրում ենք նախքան սա միացնելը կարդալ <a href="%{link}" target="_blank">iCalendar բաժանորդագրությունների</a> մասին՝ հնարավոր անվտանգության ռիսկերը հասկանալու համար։
+      enable_subscriptions_text_html: Թույլ է տալիս անհրաժեշտ թույլտվություններ ունեցող օգտատերերին բաժանորդագրվել PrvisProjects-ի օրացույցներին և արտաքին օրացույցի հաճախորդի միջոցով մուտք գործել աշխատանքային փաթեթների տեղեկություններ։ <strong>Նշում՝</strong> Խնդրում ենք նախքան սա միացնելը կարդալ <a href="%{link}" target="_blank">iCalendar բաժանորդագրությունների</a> մասին՝ հնարավոր անվտանգության ռիսկերը հասկանալու համար։
     language_name_being_default: "%{language_name} (կանխադրված)"
     notifications:
       delay_minutes_explanation: Էլ. նամակների ուղարկումը կարող է հետաձգվել, որպեսզի հավելվածում ծանուցումներ կազմաձևած օգտատերերը հասցնեն հաստատել ծանուցումը հավելվածի ներսում՝ նախքան նամակի ուղարկվելը։ Հավելվածի ներսում ծանուցումը կարդացած օգտատերերն արդեն կարդացած ծանուցման համար էլ. նամակ չեն ստանա։
@@ -6741,14 +6741,14 @@ hy:
               label: Կողային վահանակ
     project_initiation_request:
       blankslate:
-        description: OpenProject-ը կարող է ստեղծել քայլ առ քայլ օգնական, որը կօգնի նախագծերի կառավարիչներին լրացնել նախագծի նախաձեռնման հայտը։ Դուք կարող եք ընտրել, թե նախագծի որ հատկանիշները պետք է ներառվեն և ինչ անել ելքային փաստաթղթի հետ։ Միացրեք այն այստեղ՝ օգնականի կազմաձևումը սկսելու համար։
+        description: PrvisProjects-ը կարող է ստեղծել քայլ առ քայլ օգնական, որը կօգնի նախագծերի կառավարիչներին լրացնել նախագծի նախաձեռնման հայտը։ Դուք կարող եք ընտրել, թե նախագծի որ հատկանիշները պետք է ներառվեն և ինչ անել ելքային փաստաթղթի հետ։ Միացրեք այն այստեղ՝ օգնականի կազմաձևումը սկսելու համար։
         title: Նախաձեռնման հայտը միացված չէ
       disable_dialog:
         checkbox_message: Հասկանում եմ, որ այս գործողությունն անշրջելի է
         confirmation_message: Նախաձեռնման հայտի օգնականն այլևս հասանելի չի լինի այս ձևանմուշի հիման վրա ստեղծված նոր նախագծերի համար։ Նախագծերի կառավարիչները և նախագծերի սեփականատերերը պետք է ձեռքով կազմաձևեն և լրացնեն համապատասխան տեղեկությունները Նախագծի ընդհանուր տեսքում։
         heading: Անջատե՞լ նախագծի այս նախաձեռնման հայտը։
         title: Անջատել նախագծի նախաձեռնման հայտը
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -6977,7 +6977,7 @@ hy:
     array:
       sentence_connector: և
       skip_last_comma: 'false'
-  text_access_token_hint: Մուտքի թոքենները թույլ են տալիս Ձեզ արտաքին հավելվածներին տրամադրել OpenProject-ի ռեսուրսների հասանելիությունը։
+  text_access_token_hint: Մուտքի թոքենները թույլ են տալիս Ձեզ արտաքին հավելվածներին տրամադրել PrvisProjects-ի ռեսուրսների հասանելիությունը։
   text_analyze: Հետագա վերլուծություն՝ %{subject}
   text_are_you_sure: Համոզվա՞ծ եք։
   text_are_you_sure_continue: Համոզվա՞ծ եք, որ ցանկանում եք շարունակել։
@@ -7070,14 +7070,14 @@ hy:
   text_length_between: Երկարությունը՝ %{min}-ից մինչև %{max} նիշ։
   text_line_separated: Թույլատրվում են բազմաթիվ արժեքներ (յուրաքանչյուր արժեքը՝ առանձին տողում)։
   text_load_default_configuration: Բեռնել կանխադրված կազմաձևումը
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Կազմաձևման ենթակա մուտքի թոքեններ չկան։
   text_no_configuration_data: |-
     Դերերը, տեսակները, աշխատանքային փաթեթների կարգավիճակները և աշխատանքային հոսքը դեռ կազմաձևված չեն։
     Խիստ խորհուրդ է տրվում բեռնել կանխադրված կազմաձևումը։ Բեռնելուց հետո Դուք կկարողանաք փոփոխել այն։
   text_no_notes: Այս աշխատանքային փաթեթի համար մեկնաբանություններ չկան։
   text_no_roles_defined: Սահմանված դերեր չկան։
-  text_notice_security_badge_displayed_html: 'Նշում՝ եթե միացված է, սա կցուցադրի Ձեր տեղակայման կարգավիճակի ազդագիրը <a href="%{information_panel_path}">%{information_panel_label}</a> ադմինիստրավորման վահանակում և գլխավոր էջում։ Այն ցուցադրվում է միայն ադմինիստրատորներին։ <br/> Ազդագիրը կստուգի Ձեր OpenProject-ի ընթացիկ տարբերակը OpenProject-ի թողարկումների պաշտոնական տվյալների բազայի հետ՝ Ձեզ ցանկացած թարմացման կամ հայտնի խոցելիության մասին ազդարարելու համար։ Ստուգման տրամադրած տեղեկությունների, հասանելի թարմացումները ցուցադրելու համար անհրաժեշտ տվյալների և այս ստուգումն անջատելու եղանակի մասին ավելին իմանալու համար խնդրում ենք այցելել <a href="%{more_info_url}">կազմաձևման փաստաթղթերը</a>։
+  text_notice_security_badge_displayed_html: 'Նշում՝ եթե միացված է, սա կցուցադրի Ձեր տեղակայման կարգավիճակի ազդագիրը <a href="%{information_panel_path}">%{information_panel_label}</a> ադմինիստրավորման վահանակում և գլխավոր էջում։ Այն ցուցադրվում է միայն ադմինիստրատորներին։ <br/> Ազդագիրը կստուգի Ձեր PrvisProjects-ի ընթացիկ տարբերակը PrvisProjects-ի թողարկումների պաշտոնական տվյալների բազայի հետ՝ Ձեզ ցանկացած թարմացման կամ հայտնի խոցելիության մասին ազդարարելու համար։ Ստուգման տրամադրած տեղեկությունների, հասանելի թարմացումները ցուցադրելու համար անհրաժեշտ տվյալների և այս ստուգումն անջատելու եղանակի մասին ավելին իմանալու համար խնդրում ենք այցելել <a href="%{more_info_url}">կազմաձևման փաստաթղթերը</a>։
 
     '
   text_notice_too_many_values_are_inperformant: Նշում՝ մեկ էջում ավելի քան 100 տարր ցուցադրելը կարող է մեծացնել էջի բեռնման ժամանակը։
@@ -7100,8 +7100,8 @@ hy:
   text_regexp_multiline: Կանոնավոր արտահայտությունը կիրառվում է բազմատող ռեժիմում։ Օր.՝ ^---\s+
   text_rename_wiki_page: Վերանվանել վիքի էջը
   text_repository_usernames_mapping: |-
-    Ընտրեք կամ թարմացրեք պահոցի մատյանում գտնված յուրաքանչյուր օգտանվանը համապատասխանեցված OpenProject-ի օգտատիրոջը։
-    OpenProject-ի և պահոցի նույն օգտանունը կամ էլ. փոստն ունեցող օգտատերերը համապատասխանեցվում են ավտոմատ։
+    Ընտրեք կամ թարմացրեք պահոցի մատյանում գտնված յուրաքանչյուր օգտանվանը համապատասխանեցված PrvisProjects-ի օգտատիրոջը։
+    PrvisProjects-ի և պահոցի նույն օգտանունը կամ էլ. փոստն ունեցող օգտատերերը համապատասխանեցվում են ավտոմատ։
   text_setup_mail_configuration: Կազմաձևեք Ձեր էլ. փոստի մատակարարը
   text_status_changed_by_changeset: Կիրառվել է %{value} փոփոխությունների խմբում։
   text_table_difference_description: Այս աղյուսակում ցուցադրված են առանձին %{entries}։ Դուք կարող եք դիտել ցանկացած երկու գրառման միջև տարբերությունը՝ նախ աղյուսակում ընտրելով համապատասխան նշատուփերը։ Աղյուսակի տակ գտնվող կոճակին սեղմելիս ցուցադրվում են տարբերությունները։
@@ -7613,7 +7613,7 @@ hy:
     all: բոլորը
     assign_random_password: Նշանակել պատահական գաղտնաբառ (ուղարկվում է օգտատերին էլ. փոստով)
     authentication_provider: Նույնականացման մատակարար
-    authentication_settings_disabled_due_to_external_authentication: 'Այս օգտատերը նույնականացվում է արտաքին նույնականացման մատակարարի միջոցով, ուստի OpenProject-ում փոփոխելու գաղտնաբառ չկա։
+    authentication_settings_disabled_due_to_external_authentication: 'Այս օգտատերը նույնականացվում է արտաքին նույնականացման մատակարարի միջոցով, ուստի PrvisProjects-ում փոփոխելու գաղտնաբառ չկա։
 
       '
     authorization_rejected: Ձեզ թույլատրված չէ մտնել։
@@ -7809,7 +7809,7 @@ hy:
 
         '
       title: HTTPS ռեժիմի կարգավորման անհամապատասխանություն
-  warning_imminent_user_limit_html: 'Դուք հրավիրել եք ավելի շատ օգտատերեր, քան աջակցվում է Ձեր ընթացիկ պլանով։ Հրավիրված օգտատերերը կարող են չկարողանալ միանալ Ձեր OpenProject միջավայրին։ Խնդրում ենք [բարելավել Ձեր պլանը](upgrade_url) կամ արգելափակել առկա օգտատերերին՝ հրավիրված և գրանցված օգտատերերին միանալու հնարավորություն տալու համար։
+  warning_imminent_user_limit_html: 'Դուք հրավիրել եք ավելի շատ օգտատերեր, քան աջակցվում է Ձեր ընթացիկ պլանով։ Հրավիրված օգտատերերը կարող են չկարողանալ միանալ Ձեր PrvisProjects միջավայրին։ Խնդրում ենք [բարելավել Ձեր պլանը](upgrade_url) կամ արգելափակել առկա օգտատերերին՝ հրավիրված և գրանցված օգտատերերին միանալու հնարավորություն տալու համար։
 
     '
   warning_protocol_mismatch_html: ''

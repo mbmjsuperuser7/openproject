@@ -71,7 +71,7 @@ sv:
         item_7:
           name: Konstruktionsingenjörer
       welcome:
-        title: Välkommen till OpenProjects BIM-utgåva!
+        title: Välkommen till PrvisProjectss BIM-utgåva!
         text: |
           Kolla in demoprojekten för att komma igång med några exempel.
 
@@ -120,7 +120,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vi är glada att du gick med! Vi föreslår att du provar några saker för att komma igång med OpenProject.
+                    Vi är glada att du gick med! Vi föreslår att du provar några saker för att komma igång med PrvisProjects.
 
                     Men innan du hoppar rakt in i det, bör du veta att detta exemplariska projekt är uppdelat i två olika projekt:
 
@@ -179,7 +179,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vi är glada att du gick med! Vi föreslår att du provar några saker för att komma igång i OpenProject.
+                    Vi är glada att du gick med! Vi föreslår att du provar några saker för att komma igång i PrvisProjects.
 
                     Här hittar du de klassiska rollerna, några arbetsflöden och arbetspaket för ditt byggprojekt.
 
@@ -433,7 +433,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med OpenProject.
+                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med PrvisProjects.
 
                     Detta demoprojekt erbjuder roller, arbetsflöden och arbetspaket som är specialiserade för BIM.
 
@@ -709,7 +709,7 @@ sv:
                 options:
                   name: Komma igång
                   text: |
-                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med OpenProject.
+                    Vi är glada att du är med! Vi föreslår att du provar några saker för att komma igång med PrvisProjects.
 
                     Detta demoprojekt visar funktioner för BCF-hantering.
 

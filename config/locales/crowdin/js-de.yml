@@ -83,7 +83,7 @@ de:
         '
       options: Optionen
       request_backup: Backup anfordern
-      title: Backup für OpenProject erstellen
+      title: Backup für PrvisProjects erstellen
     baseline:
       apply: Anwenden
       clear: Zurücksetzen
@@ -706,7 +706,7 @@ de:
           lists_basic: Hier können Sie mehrere Listen (Spalten) innerhalb Ihres agilen Boards erstellen.
           lists_kanban: Hier können Sie mehrere Listen (Spalten) innerhalb Ihres Boards erstellen. Mit dieser Funktion können Sie zum Beispiel ein <b>Kanban Board</b> erstellen.
           overview: Wählen Sie <b>Boards</b> aus, um eine andere Sicht auf Ihr Projekt zu erhalten und es in der agilen Board-Ansicht zu verwalten.
-        help_menu: Das Menü Hilfe (?) bietet <b>zusätzliche Hilfe-Ressourcen</b>. Hier finden Sie eine Benutzeranleitung, hilfreiche Videos und vieles mehr. <br> Viel Spaß bei Ihrer Arbeit mit OpenProject!
+        help_menu: Das Menü Hilfe (?) bietet <b>zusätzliche Hilfe-Ressourcen</b>. Hier finden Sie eine Benutzeranleitung, hilfreiche Videos und vieles mehr. <br> Viel Spaß bei Ihrer Arbeit mit PrvisProjects!
         members: Sie können hier neue <b>Mitglieder</b> zu Ihrem Projekt hinzufügen.
         quick_add_button: Klicken Sie auf das Plus (+) Symbol in der Navigationsleiste um <b>neue Projekte zu erzeugen</b> oder <b>MitarbeiterInnen einzuladen</b>.
         sidebar_arrow: Benutzen Sie den Pfeil in der oberen linken Ecke um zum <b>Hauptmenü</b> des Projekts zurückzukehren.

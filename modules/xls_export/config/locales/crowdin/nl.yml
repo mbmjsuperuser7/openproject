@@ -9,7 +9,7 @@ nl:
   export_to_excel: Exporteer XLS
   plugin_openproject_xls_export:
     description: Export issuelijsten als Excel spreadsheets (.xls).
-    name: OpenProject XLS export
+    name: PrvisProjects XLS export
   print_with_description: Print voorvertoning met beschrijving
   sentence_separator_or: of
   xls_export:

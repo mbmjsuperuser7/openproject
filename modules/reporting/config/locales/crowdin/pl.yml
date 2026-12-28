@@ -116,8 +116,8 @@ pl:
   permission_save_cost_reports: Zapisz publiczny raport kosztów
   permission_save_private_cost_reports: Zapisz prywatny raport kosztów
   plugin_openproject_reporting:
-    description: Ta wtyczka umożliwia tworzenie niestandardowych raportów kosztów z filtrowaniem i grupowaniem utworzonym przez wtyczkę OpenProject Czas i koszty.
-    name: Raportowanie OpenProject
+    description: Ta wtyczka umożliwia tworzenie niestandardowych raportów kosztów z filtrowaniem i grupowaniem utworzonym przez wtyczkę PrvisProjects Czas i koszty.
+    name: Raportowanie PrvisProjects
   reporting:
     group_by:
       selected_columns: Wybrane kolumny

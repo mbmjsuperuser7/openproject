@@ -588,8 +588,8 @@ es:
   placeholder_meeting_template_select_project_first: Primero selecciona un proyecto
   placeholder_section_select_meeting_first: Primero es necesario seleccionar la reunión
   plugin_openproject_meeting:
-    description: Este módulo añade funciones para soportar reuniones de proyecto a OpenProject. Se pueden programar reuniones seleccionando invitados del mismo proyecto para participar en la reunión. Una agenda puede ser creada y enviada a los invitados. Después de la reunión, los asistentes pueden ser seleccionados y las actas pueden ser creadas en base a la agenda. Por último, las actas pueden ser enviadas a todos los asistentes y invitados.
-    name: Reuniones de OpenProject
+    description: Este módulo añade funciones para soportar reuniones de proyecto a PrvisProjects. Se pueden programar reuniones seleccionando invitados del mismo proyecto para participar en la reunión. Una agenda puede ser creada y enviada a los invitados. Después de la reunión, los asistentes pueden ser seleccionados y las actas pueden ser creadas en base a la agenda. Por último, las actas pueden ser enviadas a todos los asistentes y invitados.
+    name: Reuniones de PrvisProjects
   project_module_meetings: Reuniones
   recurring_meeting:
     actual_first_occurrence_mismatch_html: La primera aparición de esta serie será %{first_occurrence}

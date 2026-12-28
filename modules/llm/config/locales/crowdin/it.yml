@@ -44,13 +44,13 @@ it:
         llm_connection:
           attributes:
             api_format:
-              not_supported: richiede credenziali che OpenProject non può memorizzare, come una chiave segreta separata o una regione.
+              not_supported: richiede credenziali che PrvisProjects non può memorizzare, come una chiave segreta separata o una regione.
             api_key:
               invalid_api_key: è stata rifiutata dal server LLM.
             base:
               singleton: Può essere attiva una sola connessione LLM.
             base_url:
-              cannot_be_connected_to: non è raggiungibile. Verifica che il server LLM sia in esecuzione e raggiungibile da OpenProject.
+              cannot_be_connected_to: non è raggiungibile. Verifica che il server LLM sia in esecuzione e raggiungibile da PrvisProjects.
               models_endpoint_missing: non fornisce un elenco di modelli a questo indirizzo, quindi non è stato possibile verificare nemmeno la chiave API. Verifica che l'URL includa il segmento della versione dell'API (ad esempio https://example.com/v1).
               not_openai_compatible: non ha restituito un elenco di modelli valido. Verifica che l'URL punti a un endpoint compatibile con l'API di OpenAI e includa il segmento della versione dell'API (ad esempio https://example.com/v1).
               request_timed_out: non ha risposto in tempo. Verifica che il server LLM sia raggiungibile e non sia sovraccarico.
@@ -146,10 +146,10 @@ it:
         not_indexing: Non è in corso alcuna indicizzazione per questo indice semantico.
         stopped: L'indicizzazione di "%{title}" è stata interrotta.
     llm_connections:
-      header_description: Collega OpenProject a un server LLM e consulta i modelli che offre.
+      header_description: Collega PrvisProjects a un server LLM e consulta i modelli che offre.
       delete_api_key:
         configured_from_env: Questa connessione è configurata tramite le variabili d'ambiente e non può essere modificata qui.
-        description: OpenProject non invierà più una chiave API con le richieste. Le funzionalità continueranno a funzionare solo se il server non richiede l'autenticazione. Puoi inserire una nuova chiave in qualsiasi momento.
+        description: PrvisProjects non invierà più una chiave API con le richieste. Le funzionalità continueranno a funzionare solo se il server non richiede l'autenticazione. Puoi inserire una nuova chiave in qualsiasi momento.
         heading: Rimuovere la chiave API memorizzata?
         menu_label: Rimuovi chiave API
         success: La chiave API è stata rimossa.
@@ -157,17 +157,17 @@ it:
       disabled_notice: Le funzionalità LLM sono disattivate per questa istanza. Attivale prima qui.
       disconnect:
         configured_from_env: Questa connessione è configurata tramite le variabili d'ambiente e non può essere modificata qui.
-        description: OpenProject smetterà di usare il server LLM. Le funzionalità di IA non saranno disponibili finché non verrà ristabilita la connessione.
+        description: PrvisProjects smetterà di usare il server LLM. Le funzionalità di IA non saranno disponibili finché non verrà ristabilita la connessione.
         heading: Disconnettersi dal server LLM?
         keeps_bindings: 'Il modello selezionato per ciascuna funzionalità verrà mantenuto: %{features}.'
         keeps_models: L'elenco dei modelli verrà mantenuto, inclusi quelli aggiunti manualmente.
         keeps_settings: L'endpoint e il formato API verranno mantenuti. Verrà rimossa solo la chiave API memorizzata.
         menu_label: Disconnetti
-        success: OpenProject si è disconnesso dal server LLM.
+        success: PrvisProjects si è disconnesso dal server LLM.
         title: Disconnetti
       form:
         api_format_caption: L'API supportata dal server. Scegli OpenAI per la maggior parte dei gateway e dei server gestiti in autonomia.
-        api_key_caption: La chiave con cui OpenProject si autentica. Lascia il campo vuoto se il server non richiede l'autenticazione.
+        api_key_caption: La chiave con cui PrvisProjects si autentica. Lascia il campo vuoto se il server non richiede l'autenticazione.
         api_key_caption_discarded: La chiave inserita non è stata salvata e non verrà mostrata di nuovo. Inseriscila di nuovo per salvarla oppure lascia il campo vuoto per mantenere la chiave memorizzata.
         api_key_caption_env: La chiave proviene dalle variabili d'ambiente.
         api_key_remove: Rimuovi chiave
@@ -177,7 +177,7 @@ it:
         env_pending: Questa connessione è configurata tramite variabili d'ambiente che non sono ancora state applicate. Il prossimo caricamento dei dati iniziali del database sostituirà i valori riportati di seguito e bloccherà le modifiche a questa pagina.
         label_connecting: Connessione al server LLM in corso…
         llm_features_enabled_caption: Se disattivi questa opzione, tutte le funzionalità di IA basate su LLM smettono di funzionare. Le impostazioni di connessione vengono mantenute.
-        server_description: Connetti OpenProject a un server che supporta l'API %{api_format} per consentire alle funzionalità di IA di usarlo. L'URL dell'host qui sotto determina a quale server connettersi.
+        server_description: Connetti PrvisProjects a un server che supporta l'API %{api_format} per consentire alle funzionalità di IA di usarlo. L'URL dell'host qui sotto determina a quale server connettersi.
         server_group: Server
       tabs:
         connection: Connessione
@@ -203,7 +203,7 @@ it:
       create_health_status_report:
         success: Le verifiche sono state eseguite.
       show:
-        blankslate_description: Esegui le verifiche per sapere se OpenProject può raggiungere il server LLM, se il server accetta la chiave API e se ogni funzionalità di IA dispone di un modello utilizzabile.
+        blankslate_description: Esegui le verifiche per sapere se PrvisProjects può raggiungere il server LLM, se il server accetta la chiave API e se ogni funzionalità di IA dispone di un modello utilizzabile.
         blankslate_heading: Questa connessione non è ancora stata verificata
         download: Scarica il rapporto
         last_check: 'Ultima verifica: %{datetime}.'
@@ -230,7 +230,7 @@ it:
         success: "%{model} è stato rimosso."
         title: Rimuovi modello
       edit:
-        description: Modifica il modo in cui OpenProject usa questo modello.
+        description: Modifica il modo in cui PrvisProjects usa questo modello.
       form:
         context_window: Finestra di contesto
         context_window_caption: Il numero di token accettato dal modello. Lascia il campo vuoto se non conosci il valore.
@@ -304,8 +304,8 @@ it:
       server: segnalato dal server
     features:
       description_assistant:
-        caption: Esegue le azioni sul testo richieste da chi usa OpenProject per le descrizioni dei pacchetti di lavoro, come la correzione, la riscrittura e la strutturazione del testo.
-        caption_with_link: Esegue le [azioni sul testo](text_actions_url) richieste da chi usa OpenProject per le descrizioni dei pacchetti di lavoro, come la correzione, la riscrittura e la strutturazione del testo.
+        caption: Esegue le azioni sul testo richieste da chi usa PrvisProjects per le descrizioni dei pacchetti di lavoro, come la correzione, la riscrittura e la strutturazione del testo.
+        caption_with_link: Esegue le [azioni sul testo](text_actions_url) richieste da chi usa PrvisProjects per le descrizioni dei pacchetti di lavoro, come la correzione, la riscrittura e la strutturazione del testo.
         label: Assistente per il testo
       semantic_search:
         caption: Indicizza le macro-attività per consentirne la ricerca in base al significato anziché alle parole chiave.
@@ -325,7 +325,7 @@ it:
         catalogue_stale_settings: Le impostazioni di connessione sono cambiate dopo l'ultimo aggiornamento dell'elenco dei modelli. Aggiorna i modelli nella scheda Modelli.
         chat_failed: Il server ha rifiutato una richiesta per %{model} con il codice di stato %{status}.
         connection_disabled: La connessione è configurata ma disattivata, quindi nessuna funzionalità la userà.
-        connection_error: Impossibile raggiungere il server. Verifica che sia in esecuzione e raggiungibile da OpenProject.
+        connection_error: Impossibile raggiungere il server. Verifica che sia in esecuzione e raggiungibile da PrvisProjects.
         default_model_missing: "%{model} non è più disponibile sul server."
         default_model_unset: Nella scheda Modelli non è stato selezionato alcun modello predefinito, quindi le funzionalità usano il modello che selezionano autonomamente.
         empty_completion: "%{model} ha risposto con un messaggio vuoto."
@@ -345,7 +345,7 @@ it:
         semantic_index_model_missing: L'indice semantico attivo "%{title}" è stato creato con %{model}, che non è più disponibile sul server. Attiva un altro indice semantico per continuare a cercare per significato.
         server_error: Il server ha risposto con il codice di stato %{status}.
         ssrf_filtered: L'endpoint si risolve in un indirizzo bloccato.
-        unsupported_api_format: "%{api_format} richiede credenziali che OpenProject non può memorizzare."
+        unsupported_api_format: "%{api_format} richiede credenziali che PrvisProjects non può memorizzare."
       features:
         active_semantic_index_intact: Il modello dell'indice semantico attivo è ancora disponibile
         bindings_resolvable: Ogni funzionalità dispone di un modello utilizzabile

@@ -9,7 +9,7 @@ vi:
   export_to_excel: Xuất sang  XLS
   plugin_openproject_xls_export:
     description: Xuất danh sách vấn đề dưới dạng bảng tính Excel (.xls).
-    name: Xuất khẩu OpenProject XLS
+    name: Xuất khẩu PrvisProjects XLS
   print_with_description: Xem trước bản in với mô tả
   sentence_separator_or: hoặc
   xls_export:

@@ -43,7 +43,7 @@ vi:
   label_current_avatar: Hình đại diện hiện tại
   message_avatar_uploaded: Hình đại diện đã thay đổi thành công
   plugin_openproject_avatars:
-    description: Plugin này cho phép người dùng OpenProject tải lên hình ảnh để sử dụng làm hình đại diện hoặc sử dụng hình ảnh đã đăng ký từ Gravatar.
+    description: Plugin này cho phép người dùng PrvisProjects tải lên hình ảnh để sử dụng làm hình đại diện hoặc sử dụng hình ảnh đã đăng ký từ Gravatar.
     name: hình đại diện
   unable_to_delete_avatar: Hình đại diện không thể bị xóa
   wrong_file_format: 'Định dạng ảnh được chấp nhận: jpg, png, gif'

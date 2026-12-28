@@ -588,8 +588,8 @@
   placeholder_meeting_template_select_project_first: Select a project first
   placeholder_section_select_meeting_first: Meeting selection is required first
   plugin_openproject_meeting:
-    description: Denne modulen legger til funksjoner som støtter prosjektmøter i OpenProject. Det er planlagt at møteplasser skal velge ut gjester fra det samme prosjektet for å delta på møtet. En dagsorden kan opprettes og sendes til de inviterte. Etter møtet kan deltakerne velges ut og referater kan opprettes basert på dagsorden. Til slutt kan referatene sendes til alle deltakere og inviterte.
-    name: OpenProject Møte
+    description: Denne modulen legger til funksjoner som støtter prosjektmøter i PrvisProjects. Det er planlagt at møteplasser skal velge ut gjester fra det samme prosjektet for å delta på møtet. En dagsorden kan opprettes og sendes til de inviterte. Etter møtet kan deltakerne velges ut og referater kan opprettes basert på dagsorden. Til slutt kan referatene sendes til alle deltakere og inviterte.
+    name: PrvisProjects Møte
   project_module_meetings: Møter
   recurring_meeting:
     actual_first_occurrence_mismatch_html: The first occurrence of this series will be %{first_occurrence}

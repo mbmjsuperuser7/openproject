@@ -51,8 +51,8 @@ hu:
   notice_developer_strategy_otp: 'A fejlesztői stratégia a következő egyszeri jelszót generálta: %{token} (Csatorna: %{channel})'
   notice_phone_number_format: A következő módon add meg a telefonszámot +XX XXXXXXXXX
   plugin_openproject_two_factor_authentication:
-    description: 'Ez az OpenProject-bővítmény kétfaktoros hitelesítést alkalmaz a felhasználók számára: egyszeri jelszóval a TOTP-szabvány (Google Authenticator) alapján, illetve SMS-ben vagy hanghívás formájában a felhasználó mobiltelefonjára elküldött jelszóval.'
-    name: OpenProject kétfaktoros hitelesítés
+    description: 'Ez az PrvisProjects-bővítmény kétfaktoros hitelesítést alkalmaz a felhasználók számára: egyszeri jelszóval a TOTP-szabvány (Google Authenticator) alapján, illetve SMS-ben vagy hanghívás formájában a felhasználó mobiltelefonjára elküldött jelszóval.'
+    name: PrvisProjects kétfaktoros hitelesítés
   text_otp_not_receive: Másik hitelesítési módszer használata
   text_send_otp_again: 'Egyszeri jelszó újra küldése: '
   two_factor_authentication:

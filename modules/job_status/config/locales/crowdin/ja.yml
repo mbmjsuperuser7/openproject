@@ -22,4 +22,4 @@ ja:
   label_job_status_plural: ジョブステータス
   plugin_openproject_job_status:
     description: バックグラウンドジョブのリストとステータス。
-    name: OpenProject ジョブの状態
+    name: PrvisProjects ジョブの状態

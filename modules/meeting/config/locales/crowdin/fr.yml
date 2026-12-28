@@ -588,8 +588,8 @@ fr:
   placeholder_meeting_template_select_project_first: Sélectionnez d'abord un projet
   placeholder_section_select_meeting_first: La sélection de la réunion est requise en premier lieu
   plugin_openproject_meeting:
-    description: Ce module ajoute à OpenProject des fonctionnalités de gestion des réunions de projet. Les réunions peuvent être planifiées en sélectionnant des invités du même projet pour y participer. Un ordre du jour peut être créé et envoyé aux invités. Après la réunion, les participants peuvent être sélectionnés et un compte rendu peut être créé à partir de l'ordre du jour. Enfin, le compte rendu peut être envoyé à tous les participants et invités.
-    name: Réunion OpenProject
+    description: Ce module ajoute à PrvisProjects des fonctionnalités de gestion des réunions de projet. Les réunions peuvent être planifiées en sélectionnant des invités du même projet pour y participer. Un ordre du jour peut être créé et envoyé aux invités. Après la réunion, les participants peuvent être sélectionnés et un compte rendu peut être créé à partir de l'ordre du jour. Enfin, le compte rendu peut être envoyé à tous les participants et invités.
+    name: Réunion PrvisProjects
   project_module_meetings: Réunions
   recurring_meeting:
     actual_first_occurrence_mismatch_html: La première occurrence de cette série sera %{first_occurrence}

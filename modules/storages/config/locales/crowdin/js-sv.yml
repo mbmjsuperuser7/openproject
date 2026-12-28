@@ -40,7 +40,7 @@ sv:
           403: 'Din fil (%{fileName}) kunde inte laddas upp på grund av systembegränsningar. Kontakta administratören för mer information.
 
             '
-          413: 'Din fil (%{fileName}) är större än vad OpenProject kan ladda upp till %{storageType}. Du kan ladda upp den direkt till %{storageType} först och sedan länka filen.
+          413: 'Din fil (%{fileName}) är större än vad PrvisProjects kan ladda upp till %{storageType}. Du kan ladda upp den direkt till %{storageType} först och sedan länka filen.
 
             '
           507: 'Din fil (%{fileName}) är större än vad lagringskvoten tillåter. Kontakta administratören för att ändra denna kvot.
@@ -50,7 +50,7 @@ sv:
 
             '
           detail:
-            nextcloud: 'Kontrollera att den senaste versionen av Nextcloud-appen "OpenProject Integration" är installerad och kontakta administratören för mer information.
+            nextcloud: 'Kontrollera att den senaste versionen av Nextcloud-appen "PrvisProjects Integration" är installerad och kontakta administratören för mer information.
 
               '
       files:

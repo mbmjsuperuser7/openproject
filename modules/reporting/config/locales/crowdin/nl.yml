@@ -110,8 +110,8 @@ nl:
   permission_save_cost_reports: Bewaar publiek kostenrapporten
   permission_save_private_cost_reports: Bewaar privé kostenrapporten
   plugin_openproject_reporting:
-    description: Deze plugin maakt het mogelijk om aangepaste kostenrapporten te maken met filtering en groepering gemaakt door de OpenProject Tijd en Kosten plugin.
-    name: OpenProject Rapportage
+    description: Deze plugin maakt het mogelijk om aangepaste kostenrapporten te maken met filtering en groepering gemaakt door de PrvisProjects Tijd en Kosten plugin.
+    name: PrvisProjects Rapportage
   reporting:
     group_by:
       selected_columns: Geselecteerde kolommen

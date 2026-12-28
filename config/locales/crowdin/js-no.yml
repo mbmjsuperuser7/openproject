@@ -83,7 +83,7 @@
         '
       options: Alternativer
       request_backup: Start sikkerhetskopi
-      title: Sikkerhetskopier OpenProject
+      title: Sikkerhetskopier PrvisProjects
     baseline:
       apply: Bruk
       clear: Nullstill
@@ -704,7 +704,7 @@
           lists_basic: Her kan du lage flere lister (kolonner) på din dynamiske tavle.
           lists_kanban: Her kan du opprette flere lister (kolonner) i tavlen. Denne funksjonen lar deg for eksempel opprette en <b>Kanban tavle</b>.
           overview: Velg <b>tavler</b> for å skift visningen og administrere prosjektet ved hjelp av den dynamiske tavlevisningen.
-        help_menu: Hjelpemenyen (?) gir <b>ytterligere hjelpemidler</b>. Her kan du finne en brukerveiledning, hjelpevideoer og mer. <br> Nyt ditt arbeid med OpenProject!
+        help_menu: Hjelpemenyen (?) gir <b>ytterligere hjelpemidler</b>. Her kan du finne en brukerveiledning, hjelpevideoer og mer. <br> Nyt ditt arbeid med PrvisProjects!
         members: Inviter nye <b>medlemmer</b> til å bli med i prosjektet ditt.
         quick_add_button: Klikk på plussikonet (+) i toppnavigasjonen til <b>opprette et nytt prosjekt</b> eller for å  <b>inviterer kolleger</b>.
         sidebar_arrow: Bruk returpilen i øvre venstre hjørne for å gå tilbake til prosjektets <b>hovedmeny</b>.

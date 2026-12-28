@@ -47,5 +47,5 @@ da:
   permission_show_board_views: Vis tavler
   plugin_openproject_boards:
     description: Giver tavlevisninger.
-    name: OpenProject-tavler
+    name: PrvisProjects-tavler
   project_module_board_view: Tavler

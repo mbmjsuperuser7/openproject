@@ -31,7 +31,7 @@ ca:
   ee:
     upsell:
       ldap_departments:
-        description: Repliqueu l'estructura d'unitats organitzatives de l'LDAP a la jerarquia de departaments d'OpenProject i mantingueu sincronitzats automàticament els membres dels departaments.
+        description: Repliqueu l'estructura d'unitats organitzatives de l'LDAP a la jerarquia de departaments d'PrvisProjects i mantingueu sincronitzats automàticament els membres dels departaments.
         title: Sincronització de departaments LDAP
   ldap_departments:
     label_menu_item: Sincronització de departaments LDAP
@@ -52,7 +52,7 @@ ca:
     synchronized_trees:
       add_new: Afegeix una sincronització de departaments LDAP
       blankslate:
-        description: Configureu una sincronització per replicar l'estructura d'unitats organitzatives de l'LDAP a la jerarquia de departaments d'OpenProject.
+        description: Configureu una sincronització per replicar l'estructura d'unitats organitzatives de l'LDAP a la jerarquia de departaments d'PrvisProjects.
         heading: No hi ha sincronitzacions de departaments LDAP
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ ca:
           structure: Unitats organitzatives
           users: Usuaris
         structure_filter_string_text: Filtre LDAP RFC4515 que identifica les entrades d'unitats organitzatives.
-        sync_users_text: 'Si s''activa, els usuaris que es trobin per sota del DN base també es creen a OpenProject. Altrament, només s''assignen als departaments els comptes existents.
+        sync_users_text: 'Si s''activa, els usuaris que es trobin per sota del DN base també es creen a PrvisProjects. Altrament, només s''assignen als departaments els comptes existents.
 
           '
         user_filter_string_text: 'Filtre LDAP RFC4515 opcional que identifica les entrades d''usuari. Deixeu-ho en blanc per fer servir el filtre de la connexió o, si no n''hi ha cap, un filtre genèric de persones.
 
           '
-      help_text: 'Aquest mòdul replica l''estructura d''unitats organitzatives (OU) del vostre directori LDAP a la jerarquia de departaments d''OpenProject. Cada OU per sota del DN base configurat es converteix en un departament, i els usuaris s''assignen al departament de l''OU on es troben. Els departaments se sincronitzen periòdicament mitjançant una tasca cron.
+      help_text: 'Aquest mòdul replica l''estructura d''unitats organitzatives (OU) del vostre directori LDAP a la jerarquia de departaments d''PrvisProjects. Cada OU per sota del DN base configurat es converteix en un departament, i els usuaris s''assignen al departament de l''OU on es troben. Els departaments se sincronitzen periòdicament mitjançant una tasca cron.
 
         '
       no_results: Encara no hi ha cap sincronització de departaments LDAP configurada.
@@ -89,5 +89,5 @@ ca:
       singular: Sincronització de departaments LDAP
       synchronization_started: La sincronització s'ha iniciat en segon pla. Els departaments apareixeran quan acabi.
   plugin_openproject_ldap_departments:
-    description: Sincronització de les unitats organitzatives de l'LDAP amb els departaments d'OpenProject.
-    name: Departaments LDAP d'OpenProject
+    description: Sincronització de les unitats organitzatives de l'LDAP amb els departaments d'PrvisProjects.
+    name: Departaments LDAP d'PrvisProjects

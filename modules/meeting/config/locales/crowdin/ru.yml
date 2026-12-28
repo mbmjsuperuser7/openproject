@@ -613,7 +613,7 @@ ru:
   placeholder_section_select_meeting_first: Сначала необходимо выбрать совещание
   plugin_openproject_meeting:
     description: Этот модуль добавляет поддержку совещаний в проектах. Совещания могут быть запланированы, выбрав приглашенных из того же проекта. Повестка дня может быть создана и отправлена приглашенным лицам. После совещания можно выбрать участников и создать протокол на основе повестки дня. Протокол может быть отправлен всем участникам и приглашенным.
-    name: Совещание OpenProject
+    name: Совещание PrvisProjects
   project_module_meetings: Совещания
   recurring_meeting:
     actual_first_occurrence_mismatch_html: Первое мероприятие этой серии состоится %{first_occurrence}

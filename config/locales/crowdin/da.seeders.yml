@@ -190,7 +190,7 @@ da:
                 options:
                   name: Kom godt i gang
                   text: |
-                    Vi er glade for, at du er med! Vi foreslår, at du prøver et par ting for at komme i gang med OpenProject.
+                    Vi er glade for, at du er med! Vi foreslår, at du prøver et par ting for at komme i gang med PrvisProjects.
 
                     Lær de vigtigste funktioner at kende med vores [rundvisning]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ da:
                 options:
                   name: Kom godt i gang
                   text: |
-                    Vi er glade for, at du er med! Vi foreslår, at du prøver et par ting for at komme i gang med OpenProject.
+                    Vi er glade for, at du er med! Vi foreslår, at du prøver et par ting for at komme i gang med PrvisProjects.
 
                     _Prøv følgende trin:_
 
@@ -510,9 +510,9 @@ da:
             item_0:
               group_name: Opgaver
       welcome:
-        title: Velkommen til OpenProject!
+        title: Velkommen til PrvisProjects!
         text: |
-          OpenProject er det førende open source-program til projektstyring. Det understøtter klassisk, agil og hybrid projektstyring og giver dig fuld kontrol over dine data.
+          PrvisProjects er det førende open source-program til projektstyring. Det understøtter klassisk, agil og hybrid projektstyring og giver dig fuld kontrol over dine data.
 
           Kernefunktioner og anvendelser:
 

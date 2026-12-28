@@ -22,4 +22,4 @@ ms:
   label_job_status_plural: Status pekerjaan
   plugin_openproject_job_status:
     description: Senarai dan status latar belakang pekerjaan.
-    name: Status Pekerjaan OpenProject
+    name: Status Pekerjaan PrvisProjects

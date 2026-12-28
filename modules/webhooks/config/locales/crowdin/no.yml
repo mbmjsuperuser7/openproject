@@ -21,8 +21,8 @@
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Gir en plug-in API for å støtte OpenProject webhooks for bedre 3dje parts integrasjon.
-    name: OpenProject Webhooks
+    description: Gir en plug-in API for å støtte PrvisProjects webhooks for bedre 3dje parts integrasjon.
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@
         created: Opprettet
         internal_comment: Internal comment
         updated: Oppdatert
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -56,7 +56,7 @@
           selected: Bare valgte prosjekter
           title: Aktiverte prosjekter
         secret:
-          description: 'Hvis angitt, brukes denne hemmelige verdien av OpenProject for å signere webhook-nyttelasten.
+          description: 'Hvis angitt, brukes denne hemmelige verdien av PrvisProjects for å signere webhook-nyttelasten.
 
             '
         selected_project_ids:

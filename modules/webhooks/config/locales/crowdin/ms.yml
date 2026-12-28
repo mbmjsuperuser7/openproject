@@ -19,8 +19,8 @@ ms:
       webhooks/webhook:
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Menyediakan API plug-in untuk menyokong webhook OpenProject untuk integrasi pihak ketiga yang lebih baik.
-    name: Webhook OpenProject
+    description: Menyediakan API plug-in untuk menyokong webhook PrvisProjects untuk integrasi pihak ketiga yang lebih baik.
+    name: Webhook PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ ms:
         created: Dicipta
         internal_comment: Internal comment
         updated: Telah dikemas kini
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -54,7 +54,7 @@ ms:
           selected: Projek yang dipilih sahaja
           title: Projek yang didayakan
         secret:
-          description: 'Jika ditetapkan, nilai rahsia ini digunakan oleh OpenProject untuk menandatangani muatan webhook.
+          description: 'Jika ditetapkan, nilai rahsia ini digunakan oleh PrvisProjects untuk menandatangani muatan webhook.
 
             '
         selected_project_ids:

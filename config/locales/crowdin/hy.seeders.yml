@@ -190,7 +190,7 @@ hy:
                 options:
                   name: Ինչպես սկսել
                   text: |
-                    Ուրախ ենք, որ միացել եք։ Առաջարկում ենք փորձել մի քանի բան՝ OpenProject-ում աշխատանքը սկսելու համար։
+                    Ուրախ ենք, որ միացել եք։ Առաջարկում ենք փորձել մի քանի բան՝ PrvisProjects-ում աշխատանքը սկսելու համար։
 
                     Բացահայտեք ամենակարևոր հնարավորությունները մեր [Ուղղորդված շրջայցի]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true) օգնությամբ։
 
@@ -320,7 +320,7 @@ hy:
                 options:
                   name: Ինչպես սկսել
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ hy:
             item_0:
               group_name: Առաջադրանքներ
       welcome:
-        title: Բարի գալուստ OpenProject
+        title: Բարի գալուստ PrvisProjects
         text: |
-          OpenProject-ը նախագծերի կառավարման առաջատար բաց ելակետային կոդով ծրագրաշար է։ Այն աջակցում է դասական, ճկուն, ինչպես նաև հիբրիդային նախագծերի կառավարմանը և Ձեզ տալիս է Ձեր տվյալների լիարժեք վերահսկողություն։
+          PrvisProjects-ը նախագծերի կառավարման առաջատար բաց ելակետային կոդով ծրագրաշար է։ Այն աջակցում է դասական, ճկուն, ինչպես նաև հիբրիդային նախագծերի կառավարմանը և Ձեզ տալիս է Ձեր տվյալների լիարժեք վերահսկողություն։
 
           Հիմնական հնարավորությունները և կիրառման դեպքերը՝
 

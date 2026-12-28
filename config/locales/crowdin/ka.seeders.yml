@@ -190,7 +190,7 @@ ka:
                 options:
                   name: Getting started
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     Discover the most important features with our [Guided Tour]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ ka:
                 options:
                   name: Getting started
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ ka:
             item_0:
               group_name: Tasks
       welcome:
-        title: Welcome to OpenProject!
+        title: Welcome to PrvisProjects!
         text: |
-          OpenProject is the leading open source project management software. It supports classic, agile as well as hybrid project management and gives you full control over your data.
+          PrvisProjects is the leading open source project management software. It supports classic, agile as well as hybrid project management and gives you full control over your data.
 
           Core features and use cases:
 

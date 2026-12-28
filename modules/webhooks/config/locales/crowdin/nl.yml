@@ -21,8 +21,8 @@ nl:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Biedt een plug-in API om OpenProject webhooks te ondersteunen voor een betere integratie van derden.
-    name: OpenProject Webhooks
+    description: Biedt een plug-in API om PrvisProjects webhooks te ondersteunen voor een betere integratie van derden.
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ nl:
         created: Gemaakt
         internal_comment: Internal comment
         updated: Bijgewerkt
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -56,7 +56,7 @@ nl:
           selected: Alleen geselecteerde projecten
           title: Ingeschakelde projecten
         secret:
-          description: 'Indien ingesteld, wordt deze geheime waarde gebruikt door OpenProject om de webhook payload te ondertekenen.
+          description: 'Indien ingesteld, wordt deze geheime waarde gebruikt door PrvisProjects om de webhook payload te ondertekenen.
 
             '
         selected_project_ids:

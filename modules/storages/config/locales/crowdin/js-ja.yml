@@ -39,7 +39,7 @@ ja:
           403: 'あなたのファイル(%{fileName})はシステムの制限によりアップロードできませんでした。管理者にお問い合わせください。
 
             '
-          413: 'あなたのファイル (%{fileName}) は、OpenProject が %{storageType}にアップロードできるサイズより大きいです。まず %{storageType} に直接アップロードして、それからファイルをリンクしてください。
+          413: 'あなたのファイル (%{fileName}) は、PrvisProjects が %{storageType}にアップロードできるサイズより大きいです。まず %{storageType} に直接アップロードして、それからファイルをリンクしてください。
 
             '
           507: 'ファイル (%{fileName}) の容量がストレージ・クォータの許容量を超えています。管理者に連絡して、このクォータを変更してください。
@@ -49,7 +49,7 @@ ja:
 
             '
           detail:
-            nextcloud: '最新版のNextcloudアプリ「OpenProject Integration」がインストールされていることを確認し、管理者にお問い合わせください。
+            nextcloud: '最新版のNextcloudアプリ「PrvisProjects Integration」がインストールされていることを確認し、管理者にお問い合わせください。
 
               '
       files:

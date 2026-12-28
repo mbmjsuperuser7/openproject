@@ -47,5 +47,5 @@ ca:
   permission_show_board_views: Veure els taulells
   plugin_openproject_boards:
     description: Proporciona vistes de tauler.
-    name: Taulers d'OpenProject
+    name: Taulers d'PrvisProjects
   project_module_board_view: Taulells

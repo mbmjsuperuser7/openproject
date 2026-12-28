@@ -609,7 +609,7 @@ zh-CN:
         empty: 不能为空。
         enterprise_plan_required: 至少需要 %{plan_name}。
         error_conflict: 在此期间，至少有一位其他用户更新了信息。
-        error_enterprise_only: "%{action}仅在 OpenProject 企业版中可用。"
+        error_enterprise_only: "%{action}仅在 PrvisProjects 企业版中可用。"
         error_not_found: 未找到。
         error_readonly: 曾尝试被写入，但不可写。
         error_unauthorized: 无法访问。
@@ -661,7 +661,7 @@ zh-CN:
         replacement_workflow_required: 必须先选择一个替换工作流，然后才能删除此工作流。
         smaller_than_or_equal_to_max_length: 必须小于或等于最大长度。
         smaller_than_or_equal_to_max_value: 必须小于或等于最大值。
-        ssrf_filtered: 违反了此 OpenProject 实例的 SSRF 政策。
+        ssrf_filtered: 违反了此 PrvisProjects 实例的 SSRF 政策。
         status_transition_invalid: 无效，因为当前用户的角色不存在从旧状态到新状态的有效过渡。
         system_wide_non_working_day_exists: 与此日期现有的系统范围非工作日冲突。
         taken: 已经采取。
@@ -917,7 +917,7 @@ zh-CN:
         repository:
           invalid_url: 不是有效的存储库 URL 或路径。
           must_not_be_ssh: 不能是 SSH url。
-          must_not_point_to_openproject_directory: 不得指向 OpenProject 管理的仓库目录。
+          must_not_point_to_openproject_directory: 不得指向 PrvisProjects 管理的仓库目录。
           no_directory: 不是一个目录。
           not_available: SCM提供商不可用
           not_whitelisted: 配置所不允许的。
@@ -1386,15 +1386,15 @@ zh-CN:
     custom_styles:
       branding:
         desktop:
-          description: 默认情况下使用 OpenProject 徽标，但如果您上传新徽标，主题将自动更改为自定义主题。为了获得更好的效果，建议使用透明徽标。
+          description: 默认情况下使用 PrvisProjects 徽标，但如果您上传新徽标，主题将自动更改为自定义主题。为了获得更好的效果，建议使用透明徽标。
           title: 自定义桌面版徽标
         favicon:
           field: 网站图标
           field_description: 图像应为透明背景的 32x32px PNG 格式。
           title: 自定义图标
-          title_description: 这是浏览器中页面标题旁边显示的小图标。默认情况下使用 OpenProject 网站图标，但如果您上传新的网站图标，主题将自动更改为自定义主题。
+          title_description: 这是浏览器中页面标题旁边显示的小图标。默认情况下使用 PrvisProjects 网站图标，但如果您上传新的网站图标，主题将自动更改为自定义主题。
         mobile:
-          description: 默认情况下，移动浏览器版本使用 OpenProject 徽标，原生移动应用不会因该更改而更新。为了获得更好的效果，建议使用透明徽标。
+          description: 默认情况下，移动浏览器版本使用 PrvisProjects 徽标，原生移动应用不会因该更改而更新。为了获得更好的效果，建议使用透明徽标。
           title: 自定义移动版徽标
         modes:
           dark:
@@ -1410,13 +1410,13 @@ zh-CN:
           field: 触摸图标
           field_description: 图像应为 180x180px 的 PNG 格式，并带有彩色背景，以免出现对比度问题。
           title: 自定义触摸图标
-          title_description: 这是在平板电脑或手机主屏幕上添加书签时显示的图标。默认情况下使用 OpenProject 触摸图标，但如果您上传新的触摸图标，主题将自动更改为自定义主题。
+          title_description: 这是在平板电脑或手机主屏幕上添加书签时显示的图标。默认情况下使用 PrvisProjects 触摸图标，但如果您上传新的触摸图标，主题将自动更改为自定义主题。
       color_groups:
         base_colors: 基本色
         main_menu: 主侧边菜单
         top_header_colors: 顶部标题颜色
       color_theme: 主题颜色
-      color_theme_caption: 使用默认的 OpenProject 主题之一，或者选择“自定义主题”，使用您自己的颜色创建自有主题。
+      color_theme_caption: 使用默认的 PrvisProjects 主题之一，或者选择“自定义主题”，使用您自己的颜色创建自有主题。
       color_theme_custom: "（自定义）"
       colors:
         accent-color: 强调色
@@ -1483,7 +1483,7 @@ zh-CN:
     import:
       title: 导入
     info:
-      database_deprecation_html: '从 OpenProject 16.0 开始，使用 OpenProject 需要 PostgreSQL 16。您的安装仍可在当前数据库下正常运行，但预计在未来的版本中会出现不兼容情况。<br/>我们已准备好[所有安装方式的升级指南](upgrade_guide)。您可以随时按照指南在下一次发布之前执行升级。
+      database_deprecation_html: '从 PrvisProjects 16.0 开始，使用 PrvisProjects 需要 PostgreSQL 16。您的安装仍可在当前数据库下正常运行，但预计在未来的版本中会出现不兼容情况。<br/>我们已准备好[所有安装方式的升级指南](upgrade_guide)。您可以随时按照指南在下一次发布之前执行升级。
 
         '
     jemalloc_allocator: 使用 jemalloc 内存分配器
@@ -1501,7 +1501,7 @@ zh-CN:
         title: 测试版 - 试试吧！
       basic_auth_password_deleted: 已成功删除基本身份验证密码。
       blank:
-        description: 配置 Jira 主机，以开始将 Jira 中的条目导入此 OpenProject 实例。
+        description: 配置 Jira 主机，以开始将 Jira 中的条目导入此 PrvisProjects 实例。
         title: 尚未配置 Jira 主机
       client:
         401_error: Jira API 返回 401 错误。您的身份验证令牌可能已过期或缺少所需权限。请确保该令牌属于 Jira 管理员。
@@ -1529,7 +1529,7 @@ zh-CN:
         cannot_delete_with_imports: 无法删除具有现有导入的 Jira 主机
         custom_field_creation_failed: 无法创建自定义字段 '%{name}'：%{message}
         semantic_identifiers_must_be_enabled:
-          description: Jira 使用由项目密钥和序列号组成的问题标识符 (PRJ-123)。OpenProject 也支持该标识符，但需要在[此处](link)启用。
+          description: Jira 使用由项目密钥和序列号组成的问题标识符 (PRJ-123)。PrvisProjects 也支持该标识符，但需要在[此处](link)启用。
           title: 必须启用基于项目的语义标识符。
       form:
         auth_method:
@@ -1679,7 +1679,7 @@ zh-CN:
           import_dialog:
             confirm: 我了解并已经备份
             confirm_button: 开始导入
-            description: '导入会更改您的 OpenProject 配置。导入后，您将有机会审查更改。在审查过程中，您可以选择恢复或批准导入。批准导入后，将不再能恢复。在继续操作之前，请确保您有[OpenProject 实例的备份](link)。
+            description: '导入会更改您的 PrvisProjects 配置。导入后，您将有机会审查更改。在审查过程中，您可以选择恢复或批准导入。批准导入后，将不再能恢复。在继续操作之前，请确保您有[PrvisProjects 实例的备份](link)。
 
               '
             title: 请确保您有备份！
@@ -1769,7 +1769,7 @@ zh-CN:
               button_continue: 继续
               button_select: 选择项目
               button_select_projects: 选择要导入的项目
-              caption: 选择要导入 OpenProject 的内容
+              caption: 选择要导入 PrvisProjects 的内容
               caption_done: 已完成
               caption_done_description:
                 other: "%{count} 个项目被选作范围"
@@ -1900,11 +1900,11 @@ zh-CN:
           title: 没有标签与您的搜索匹配
     mcp_configurations:
       index:
-        description: Model Context Protocol 允许 AI 智能体向其用户提供此 OpenProject 实例所公开的工具和资源。此功能仍处于测试阶段。
-        resources_description: OpenProject 实现了以下资源。每种工具都可以根据需要启用、重命名和描述。有关详情，请参阅[关于 MCP 资源的文档](docs_url)。
+        description: Model Context Protocol 允许 AI 智能体向其用户提供此 PrvisProjects 实例所公开的工具和资源。此功能仍处于测试阶段。
+        resources_description: PrvisProjects 实现了以下资源。每种工具都可以根据需要启用、重命名和描述。有关详情，请参阅[关于 MCP 资源的文档](docs_url)。
         resources_heading: 资源
         resources_submit: 更新资源
-        tools_description: OpenProject 实现了以下工具。每种工具都可以根据需要启用、重命名和描述。有关详情，请参阅[关于 MCP 工具的文档](docs_url)。
+        tools_description: PrvisProjects 实现了以下工具。每种工具都可以根据需要启用、重命名和描述。有关详情，请参阅[关于 MCP 工具的文档](docs_url)。
         tools_heading: 工具
         tools_submit: 更新工具
       multi_update:
@@ -1985,19 +1985,19 @@ zh-CN:
       edit:
         label_delete_scim_client: 删除 SCIM 客户端
       form:
-        auth_provider_description: 这是 SCIM 提供商添加的用户在 OpenProject 中进行身份验证时将使用的服务。
-        authentication_method_description_html: 这是 SCIM 客户端在 OpenProject 上进行身份验证的方式。请确保 OAuth 令牌包括 <code>scim_v2</code> 作用域。
+        auth_provider_description: 这是 SCIM 提供商添加的用户在 PrvisProjects 中进行身份验证时将使用的服务。
+        authentication_method_description_html: 这是 SCIM 客户端在 PrvisProjects 上进行身份验证的方式。请确保 OAuth 令牌包括 <code>scim_v2</code> 作用域。
         description: 关于这些配置选项的更多信息，请参阅我们的[SCIM 客户端配置文档](docs_url)。
         jwt_sub_description: 例如，对于 Keycloak，这是与 SCIM 客户端相关联的服务账户的 UUID。要了解如何找到您的用例的主体声明，请查阅[我们的文档](docs_url)。
         name_description: 选择一个名称，帮助其他管理员更好地理解配置此客户端的原因。
       index:
-        description: 此处配置的 SCIM 客户端能够与 OpenProject SCIM 服务器 API 交互，以提供、更新和取消提供用户帐户和群组。
+        description: 此处配置的 SCIM 客户端能够与 PrvisProjects SCIM 服务器 API 交互，以提供、更新和取消提供用户帐户和群组。
         label_create_button: 添加 SCIM 客户端
       new:
         title: 新增 SCIM 客户端
       revoke_static_token_dialog_component:
         confirm_button: 撤销
-        description: 使用此令牌的 SCIM 客户端将无法再访问 OpenProject 的 SCIM 服务器 API。
+        description: 使用此令牌的 SCIM 客户端将无法再访问 PrvisProjects 的 SCIM 服务器 API。
         heading: 确定要撤销此令牌吗？
         title: 撤销静态令牌
       table_component:
@@ -2006,7 +2006,7 @@ zh-CN:
           title: 尚未配置 SCIM 客户端
         user_count: 用户
       token_list_component:
-        description: 您在此处生成的令牌可以通过 SCIM 客户端传递以访问 OpenProject SCIM API。
+        description: 您在此处生成的令牌可以通过 SCIM 客户端传递以访问 PrvisProjects SCIM API。
         heading: 令牌
         label_add_token: 令牌
         label_aria_add_token: 添加令牌
@@ -2079,7 +2079,7 @@ zh-CN:
           remaining_projects:
             other: "…其他 %{count} 个项目"
         banner:
-          existing_identifiers_notice: "%{project_count} 个项目的现有标识符不符合基于项目的语义标识符要求。OpenProject 可以自动更新这些标识符，使其成为如下例中所示的有效格式。点击“自转换标识符”，以这种方式更新所有项目的标识符，并启用基于项目的语义标识符。\n"
+          existing_identifiers_notice: "%{project_count} 个项目的现有标识符不符合基于项目的语义标识符要求。PrvisProjects 可以自动更新这些标识符，使其成为如下例中所示的有效格式。点击“自转换标识符”，以这种方式更新所有项目的标识符，并启用基于项目的语义标识符。\n"
         box_header:
           label_autofixed_suggestion: 未来标识符
           label_example_work_package_id: 示例工作包 ID
@@ -2414,7 +2414,7 @@ zh-CN:
     work_package_id: 工作包
   authentication:
     instructions:
-      additional_form_action_urls: '仅当登录因身份提供商将浏览器重定向到其他服务器而失败时，才使用此项。每行输入一个 URL，例如浏览器控制台显示为已阻止的地址。在登录期间，OpenProject 允许重定向到这些 URL 的主机。
+      additional_form_action_urls: '仅当登录因身份提供商将浏览器重定向到其他服务器而失败时，才使用此项。每行输入一个 URL，例如浏览器控制台显示为已阻止的地址。在登录期间，PrvisProjects 允许重定向到这些 URL 的主机。
 
         '
     login_and_registration: 登录和注册
@@ -2439,7 +2439,7 @@ zh-CN:
       button:
         button_label: 按钮标签
         label: 按下按钮
-      more_coming: OpenProject 很快将添加更多触发器类型。
+      more_coming: PrvisProjects 很快将添加更多触发器类型。
       name: 触发器
   background_jobs:
     status:
@@ -2465,7 +2465,7 @@ zh-CN:
       checkbox_confirmation_reset: 我明白，现有备份令牌将会失效
       heading_create: 创建备份令牌
       heading_reset: 重置备份令牌
-      implications: '启用备份将允许具有所需权限和此备份令牌的任何用户下载包含此 OpenProject 安装的所有数据的备份。这包括所有其他用户的数据。
+      implications: '启用备份将允许具有所需权限和此备份令牌的任何用户下载包含此 PrvisProjects 安装的所有数据的备份。这包括所有其他用户的数据。
 
         '
       info: '您需要生成备份令牌才能创建备份。每次您要请求备份时，都必须提供此令牌。您可以删除备份令牌以禁用此用户的备份。
@@ -2809,7 +2809,7 @@ zh-CN:
     no_results_title_text: 目前没有自定义字段。
     no_role_assigment: 无角色指定
     overview:
-      description: 在 OpenProject 中，您可以向工作包、用户个人资料甚至时间日志条目添加自定义字段。这些设置已移至各自的分区：
+      description: 在 PrvisProjects 中，您可以向工作包、用户个人资料甚至时间日志条目添加自定义字段。这些设置已移至各自的分区：
       heading: 设置已移动
     placeholder_version_select: 需要先选择工作包或项目
     project_specific_values:
@@ -3102,7 +3102,7 @@ zh-CN:
       already_retrieved: '您的试用 Enterprise 令牌已被检索。请检查您的电子邮件，查看是否已附上令牌。如果您需要一个新令牌，请联系我们的支持团队。
 
         '
-      confirmation_info: '我们在 %{date} 向您的 %{email} 发送了一封电子邮件，其中包含开始 OpenProject Enterprise 版免费试用需要的所有信息。请检查您的收件箱并点击提供的确认链接以开始您的 14 天免费试用。
+      confirmation_info: '我们在 %{date} 向您的 %{email} 发送了一封电子邮件，其中包含开始 PrvisProjects Enterprise 版免费试用需要的所有信息。请检查您的收件箱并点击提供的确认链接以开始您的 14 天免费试用。
 
         '
       confirmation_subline: '请检查您的收件箱，并按照步骤开始 14 天免费试用。
@@ -3111,13 +3111,13 @@ zh-CN:
       consent: 我同意[服务条款](tos_url)和[隐私政策](privacy_url)。
       domain_caption: 该令牌将对您当前配置的主机名有效。
       not_found: 您已申请试用令牌，但该申请已不再可用。请重试。
-      receive_newsletter: 我希望接收 OpenProject [简报](newsletter_url)。
+      receive_newsletter: 我希望接收 PrvisProjects [简报](newsletter_url)。
       request_again: 再次申请
       resend_action: 重新发送确认电子邮件
       successfully_saved: 您的试用 Enterprise 令牌已成功检索。
       token_sent: 已申请试用令牌
       wait_for_confirmation: 我们向您发送了一封电子邮件来确认地址，以便检索试用令牌。
-      welcome_description: 快速了解 OpenProject Enterprise 版的项目管理和团队协作。
+      welcome_description: 快速了解 PrvisProjects Enterprise 版的项目管理和团队协作。
       welcome_title: 快速功能概览
     upsell:
       already_have_token: '已经有令牌？使用下方按钮添加以升级到预订的企业版方案。
@@ -3134,7 +3134,7 @@ zh-CN:
         premium_features: Enterprise 附加组件
         premium_features_text: 敏捷面板、自定义主题与徽标、图表、包含自定义操作的智能工作流、工作包附件全文搜索和多选自定义字段。
         professional_support: 专业支持
-        professional_support_text: 获取高级支持工程师提供的可靠的个性化支持，他们拥有在关键业务环境中运行 OpenProject 的专业知识。
+        professional_support_text: 获取高级支持工程师提供的可靠的个性化支持，他们拥有在关键业务环境中运行 PrvisProjects 的专业知识。
       buy_now_button: 立即购买
       calculated_values:
         description: 计算值功能允许您使用数值及其他项目属性、自定义字段，创建基于数学公式的属性。
@@ -3148,7 +3148,7 @@ zh-CN:
       customize_life_cycle:
         description: 创建和组织与PM2项目周期规划不同的项目阶段。
       define_custom_style:
-        description: 使用您自己的 Logo 和颜色来自定义 OpenProject 安装。
+        description: 使用您自己的 Logo 和颜色来自定义 PrvisProjects 安装。
         more_info: 注：使用的 Logo 将可公开访问。
         title: 自定义颜色主题和 Logo
       edit_attribute_groups:
@@ -3158,7 +3158,7 @@ zh-CN:
           related: 添加一个相关工作包表
           rename: 重命名特性分区
       hide_banner: 隐藏此广告
-      homescreen_description: '企业计划通过额外的[企业附加组件](enterprise_url) 和专业支持扩展了OpenProject社区版，是在关键任务环境中运行OpenProject的组织的理想选择。
+      homescreen_description: '企业计划通过额外的[企业附加组件](enterprise_url) 和专业支持扩展了PrvisProjects社区版，是在关键任务环境中运行PrvisProjects的组织的理想选择。
 
         '
       homescreen_subline: 通过升级，您也将支持一个开源项目。
@@ -3174,7 +3174,7 @@ zh-CN:
         description: 使用单点登录为您的 Nextcloud 存储启用无缝且安全的身份验证。简化访问管理并提升用户便利性。
         title: Nextcloud存储的单点登录(SSO)
       placeholder_users:
-        description: '占位符用户是一种将工作包分配给不属于您项目的用户的方法。它们在一系列场景中十分有用；例如，如果您需要跟踪尚未命名或可用资源的任务，或者如果您不想让该人员访问 OpenProject 但仍希望跟踪分配给他们的任务。
+        description: '占位符用户是一种将工作包分配给不属于您项目的用户的方法。它们在一系列场景中十分有用；例如，如果您需要跟踪尚未命名或可用资源的任务，或者如果您不想让该人员访问 PrvisProjects 但仍希望跟踪分配给他们的任务。
 
           '
         title: 占位符用户
@@ -3193,7 +3193,7 @@ zh-CN:
       readonly_work_packages:
         description: 标记工作包为只读的特定状态。
       scim_api:
-        description: 通过我们的 SCIM 服务器 API 无缝集成外部身份服务（例如，Microsoft Entra 或 Keycloak），在 OpenProject 中自动执行用户管理。该功能现已在 Enterprise 公司方案中提供。
+        description: 通过我们的 SCIM 服务器 API 无缝集成外部身份服务（例如，Microsoft Entra 或 Keycloak），在 PrvisProjects 中自动执行用户管理。该功能现已在 Enterprise 公司方案中提供。
         title: SCIM 客户端
       sso_auth_providers:
         description: 允许用户使用 SAML 或 OpenID Connect 通过外部 SSO 提供商登录，以实现无缝访问，并与现有身份系统集成。
@@ -3205,7 +3205,7 @@ zh-CN:
       trial_text: 此功能包含在您的有效 Enterprise 试用版中。
       unlimited: 无限制
       virus_scanning:
-        description: 确保在 OpenProject 中上传的文件在被其他用户访问之前进行病毒扫描。
+        description: 确保在 PrvisProjects 中上传的文件在被其他用户访问之前进行病毒扫描。
       weighted_item_lists:
         description: 加权项目列表允许您创建带有关联数值的列表。
       work_package_sharing:
@@ -3249,7 +3249,7 @@ zh-CN:
   error_check_user_and_role: 请选择用户和角色。
   error_code: 错误 %{code}
   error_color_could_not_be_saved: 无法保存颜色
-  error_cookie_missing: OpenProject cookie 丢失。请确保已启用 cookie，因为如果不启用，此应用程序将无法正常运行。
+  error_cookie_missing: PrvisProjects cookie 丢失。请确保已启用 cookie，因为如果不启用，此应用程序将无法正常运行。
   error_custom_option_not_found: 选项不存在。
   error_enterprise_activation_user_limit: 无法激活您的帐户 (已达到用户限制)。请与管理员联系以获取访问权限。
   error_enterprise_plan_needed: 您需要 %{plan}企业版方案才能执行此操作。
@@ -3263,7 +3263,7 @@ zh-CN:
   error_journal_attribute_not_present: 日志不包含 %{attribute} 属性。
   error_menu_item_not_created: 不能添加菜单项
   error_menu_item_not_saved: 不能保存菜单项
-  error_migrations_are_pending: 您的 OpenProject 安装具有待定的数据库迁移。您可能在上次升级时错过了迁移。请查阅升级指南，正确升级您的安装。
+  error_migrations_are_pending: 您的 PrvisProjects 安装具有待定的数据库迁移。您可能在上次升级时错过了迁移。请查阅升级指南，正确升级您的安装。
   error_migrations_visit_upgrade_guides: 请访问我们的升级指南文档
   error_must_be_project_member: 必须是项目成员
   error_no_default_work_package_status: 没有定义默认的工作包状态。请检查您的配置 （转到"管理-> 工作包状态"）。
@@ -3325,7 +3325,7 @@ zh-CN:
   export:
     demo:
       button_text: 生成演示 PDF
-      footer: 由 OpenProject 生成
+      footer: 由 PrvisProjects 生成
       heading: 演示 PDF
     dialog:
       columns:
@@ -3420,8 +3420,8 @@ zh-CN:
   external_link_warning:
     continue_button: 继续访问外部网站
     continue_message: 确定要继续访问以下外部链接吗？
-    title: 离开 OpenProject
-    warning_message: 您即将离开 OpenProject 并访问外部网站。请注意，外部网站不受我们的管控，可能采用不同的隐私和安全政策。
+    title: 离开 PrvisProjects
+    warning_message: 您即将离开 PrvisProjects 并访问外部网站。请注意，外部网站不受我们的管控，可能采用不同的隐私和安全政策。
   extraction:
     available:
       catdoc: Catdoc 可用 (可选)
@@ -3659,11 +3659,11 @@ zh-CN:
       favorite_projects:
         no_results: 您没有收藏的项目
         no_results_subtext: 通过项目概览或项目列表添加一个或多个项目作为收藏项目。
-      no_visible_projects: 这个 OpenProject 中没有可见的项目。
-      projects: 此 OpenProject 实例中的最新可见项目。
-      users: 此 OpenProject 实例中的最新注册用户。
+      no_visible_projects: 这个 PrvisProjects 中没有可见的项目。
+      projects: 此 PrvisProjects 实例中的最新可见项目。
+      users: 此 PrvisProjects 实例中的最新注册用户。
     blocks:
-      community: OpenProject 社区
+      community: PrvisProjects 社区
       new_features:
         '18_0':
           new_features_list:
@@ -3676,7 +3676,7 @@ zh-CN:
               title: 敏捷报告
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: 直接在 OpenProject 中审校、重写和组织文本结构（专业版方案）。
+              description: 直接在 PrvisProjects 中审校、重写和组织文本结构（专业版方案）。
               title: AI 文本助手
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3692,7 +3692,7 @@ zh-CN:
               title: 增强的无障碍功能
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: 将外部 AI 助手关联到 OpenProject。
+              description: 将外部 AI 助手关联到 PrvisProjects。
               title: 面向社区发布的 MCP 服务器
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: '此版本包含多项新功能和改进，例如：
@@ -3704,7 +3704,7 @@ zh-CN:
       upsell:
         title: 升级到企业版
     links:
-      blog: OpenProject 博客
+      blog: PrvisProjects 博客
       faq: 常见问题
       forums: 社区论坛
       glossary: 术语表
@@ -3805,7 +3805,7 @@ zh-CN:
       meeting_outcome_recorded_html: "<strong>已添加为会议</strong> %{meeting_title_information} 中的结果"
       progress_mode_changed_to_status_based: 更新进度计算
       status_changed: 状态 '%{status_name}'
-      system_update: OpenProject 系统更新：
+      system_update: PrvisProjects 系统更新：
       total_percent_complete_mode_changed_to_simple_average: 完成% 总数的计算现在仅基于完成% 值的简单平均值。
       total_percent_complete_mode_changed_to_work_weighted_average: 现在按工作加权计算的 完成% 总数。
       type_changed: Status updated
@@ -3973,7 +3973,7 @@ zh-CN:
   label_custom_field_plural: 自定义字段
   label_custom_pdf_export_settings: 自定义 PDF 导出设置
   label_custom_style: 设计
-  label_custom_style_description: 选择主题来定制OpenProject的外观，选择应用中的默认颜色以及导出的样式。
+  label_custom_style_description: 选择主题来定制PrvisProjects的外观，选择应用中的默认颜色以及导出的样式。
   label_custom_touch_icon: 自定义触摸图标
   label_custom_value_no_longer_available: "（值不再可用）"
   label_dashboard: 仪表板
@@ -4000,7 +4000,7 @@ zh-CN:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "（已删除的版本）"
   label_departments: 组织
-  label_departments_description_html: '通过按层级创建部门和子部门来定义公司结构。这样可以反映汇报关系，并在 OpenProject 中保持清晰、结构分明的组织概览。您还可以通过 [LDAP 部门同步](ldap_docs_article)导入现有组织结构。
+  label_departments_description_html: '通过按层级创建部门和子部门来定义公司结构。这样可以反映汇报关系，并在 PrvisProjects 中保持清晰、结构分明的组织概览。您还可以通过 [LDAP 部门同步](ldap_docs_article)导入现有组织结构。
 
     '
   label_descending: 降序
@@ -4267,7 +4267,7 @@ zh-CN:
   label_open_menu: 打开菜单
   label_open_work_packages: 未完成（待办 + 进行中）
   label_open_work_packages_plural: 打开
-  label_openproject_website: OpenProject 网站
+  label_openproject_website: PrvisProjects 网站
   label_operator_all: 不为空
   label_operator_equals_all: 是 (AND)
   label_operator_equals_or: 是 (OR)
@@ -4621,24 +4621,24 @@ zh-CN:
   label_zen_mode: 极简模式
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 可选：LDAP 中将 OpenProject 用户标记为管理员的属性键（<strong>如存在</strong>）。如有疑问，请留空。
+      admin_map_html: 可选：LDAP 中将 PrvisProjects 用户标记为管理员的属性键（<strong>如存在</strong>）。如有疑问，请留空。
       base_dn: |
-        输入 LDAP 中您希望 OpenProject 查找用户和组的子树的基础 DN。
-        OpenProject 将仅在此子树中筛选提供的用户名。
+        输入 LDAP 中您希望 PrvisProjects 查找用户和组的子树的基础 DN。
+        PrvisProjects 将仅在此子树中筛选提供的用户名。
         示例：ou=users,dc=example,dc=com
       filter_string: |
         添加一个可选的 RFC4515 筛选器以应用于为 LDAP 中的筛选用户返回的结果。
-        这可以用于限制 OpenProject 为身份验证和组同步找到的用户集。
-      filter_string_concat: 'OpenProject 将始终筛选用户提供的登录属性来识别记录。如果您在这里提供筛选器，它将与 AND 串联。默认情况下，将使用“全部捕获”(objectClass=*) 作为筛选器。
+        这可以用于限制 PrvisProjects 为身份验证和组同步找到的用户集。
+      filter_string_concat: 'PrvisProjects 将始终筛选用户提供的登录属性来识别记录。如果您在这里提供筛选器，它将与 AND 串联。默认情况下，将使用“全部捕获”(objectClass=*) 作为筛选器。
 
         '
-      generic_map: LDAP 中用于映射到 OpenProject `%{attribute}` 属性的属性键
+      generic_map: LDAP 中用于映射到 PrvisProjects `%{attribute}` 属性的属性键
       host: LDAP 主机名或 IP 地址
       login_map: LDAP 中用于识别唯一用户登录名的属性键。通常是 `uid` 或 `samAccountName`。
       name: LDAP 连接的任意名称
       onthefly_register: |
-        如果选中此框，OpenProject 将在新用户首次向 OpenProject 验证身份时从其 LDAP 条目创建这些用户。
-        不选中此框则会仅允许 OpenProject 中的现有帐户通过 LDAP 验证身份！
+        如果选中此框，PrvisProjects 将在新用户首次向 PrvisProjects 验证身份时从其 LDAP 条目创建这些用户。
+        不选中此框则会仅允许 PrvisProjects 中的现有帐户通过 LDAP 验证身份！
       system_user_dn_html: |
         输入用于只读访问的系统用户 DN。
         <br>
@@ -4653,7 +4653,7 @@ zh-CN:
     sync_failed: 无法从 LDAP 同步：%{message}。
     system_account: 系统帐户
     system_account_legend: |
-      OpenProject 需要通过系统帐户获取只读权限来查找您的 LDAP 树中的用户和组。
+      PrvisProjects 需要通过系统帐户获取只读权限来查找您的 LDAP 树中的用户和组。
       请在下一部分中为该系统用户指定绑定凭据。
     technical_warning: |
       此 LDAP 表单需要 LDAP / Active Directory 设置方面的技术知识。
@@ -4675,7 +4675,7 @@ zh-CN:
 
         '
     user_settings: 属性映射
-    user_settings_legend: '以下字段与在 OpenProject 中从 LDAP 条目创建用户的方式有关并决定用于定义 OpenProject 用户属性的 LDAP 属性（属性映射）。
+    user_settings_legend: '以下字段与在 PrvisProjects 中从 LDAP 条目创建用户的方式有关并决定用于定义 PrvisProjects 用户属性的 LDAP 属性（属性映射）。
 
       '
   link: 链接
@@ -4807,19 +4807,19 @@ zh-CN:
   mail_body_backup_token_info: 之前的令牌不再有效。
   mail_body_backup_token_reset_admin_info: 用户“%{user}”的备份令牌已重置。
   mail_body_backup_token_reset_user_info: 您的备份令牌已重置。
-  mail_body_backup_token_warning: 如果不是您在操作，请立即登录 OpenProject 并重置。
+  mail_body_backup_token_warning: 如果不是您在操作，请立即登录 PrvisProjects 并重置。
   mail_body_backup_waiting_period: 新令牌将在 %{hours} 小时后启用。
   mail_body_group_reminder: "%{count} 个分配给组“%{group}”的工作包将在 %{days} 天后到期："
-  mail_body_incoming_email_error: 无法处理您发送给 OpenProject 的电子邮件。
+  mail_body_incoming_email_error: 无法处理您发送给 PrvisProjects 的电子邮件。
   mail_body_incoming_email_error_in_reply_to: "%{from_email} 在 %{received_at} 撰写"
   mail_body_incoming_email_error_logs: 日志
   mail_body_lost_password: 若要更改你的密码，请单击下面的链接：
   mail_body_register: 欢迎使用 %{app_title}。请点击此链接激活您的帐户：
-  mail_body_register_closing: 您的 OpenProject 团队
+  mail_body_register_closing: 您的 PrvisProjects 团队
   mail_body_register_ending: 保持联系！谨致问候，
   mail_body_register_header_title: 项目成员邀请电子邮件
   mail_body_register_links_html: |
-    请随时浏览我们的 youtube 频道 (%{youtube_link})，在这里我们提供了网络研讨会 (%{webinar_link}) 和“入门”视频 (%{get_started_link})，让您在 OpenProject 中尽可能轻松地迈出第一步。
+    请随时浏览我们的 youtube 频道 (%{youtube_link})，在这里我们提供了网络研讨会 (%{webinar_link}) 和“入门”视频 (%{get_started_link})，让您在 PrvisProjects 中尽可能轻松地迈出第一步。
     <br />
     如果您有任何其他疑问，请参阅我们的文档 (%{documentation_link}) 或与您的管理员联系。
   mail_body_register_user: "%{name}，您好："
@@ -4854,14 +4854,14 @@ zh-CN:
   mail_subject_account_activation_request: "%{value} 帐户激活请求"
   mail_subject_backup_ready: 您的备份已就绪
   mail_subject_backup_token_reset: 备份令牌重置
-  mail_subject_incoming_email_error: 无法处理您发送给 OpenProject 的电子邮件
+  mail_subject_incoming_email_error: 无法处理您发送给 PrvisProjects 的电子邮件
   mail_subject_lost_password: 你的 %{value} 密码
   mail_subject_register: 您的%{value}帐户激活
   mail_subject_wiki_content_added: "'%{id}' 维基页面已添加"
   mail_subject_wiki_content_updated: "'%{id}' 维基页面已更新"
   mail_user_activation_limit_reached:
     message_html: |
-      新用户 (%{email}) 试图在您管理的 OpenProject 环境 (%{host}) 上创建帐户。
+      新用户 (%{email}) 试图在您管理的 PrvisProjects 环境 (%{host}) 上创建帐户。
       由于已达到用户限制，此用户无法激活其帐户。
     steps:
       a: "([在这里](upgrade_url)) 升级付款计划"
@@ -4870,7 +4870,7 @@ zh-CN:
     subject: 已达到用户激活限制
   mcp_configurations:
     server_url_component:
-      caption: 可以访问 OpenProject MCP 服务器的 URL。设置 MCP 客户端时需要使用。
+      caption: 可以访问 PrvisProjects MCP 服务器的 URL。设置 MCP 客户端时需要使用。
       label: 服务器 URL
   members:
     columns:
@@ -4990,7 +4990,7 @@ zh-CN:
   my_account:
     access_tokens:
       access_tokens: 访问令牌
-      description: 提供商令牌由 OpenProject 签发，允许其他应用程序访问。客户端令牌由其他应用程序签发，允许 OpenProject 对其进行访问。
+      description: 提供商令牌由 PrvisProjects 签发，允许其他应用程序访问。客户端令牌由其他应用程序签发，允许 PrvisProjects 对其进行访问。
       expired_on: 已于 %{date} 到期
       headers:
         action: 操作
@@ -5000,7 +5000,7 @@ zh-CN:
         blank_title: 没有 iCalendar 令牌
         disabled_text: 管理员未启用 iCalendar 订阅。请联系管理员以使用此功能。
         table_title: iCalendar 令牌
-        text_hint_link: iCalendar 令牌允许用户[订阅OpenProject日历](docs_url)，并查看来自外部客户端的最新工作包信息。
+        text_hint_link: iCalendar 令牌允许用户[订阅PrvisProjects日历](docs_url)，并查看来自外部客户端的最新工作包信息。
         title: iCalendar
       indefinite_expiration: 永不
       no_results:
@@ -5012,7 +5012,7 @@ zh-CN:
         blank_title: 没有 OAuth 应用程序令牌
         last_refreshed_at: 最后刷新时间
         table_title: OAuth 应用程序令牌
-        text_hint: OAuth 应用程序令牌允许第三方应用程序与此 OpenProject 实例关联。
+        text_hint: OAuth 应用程序令牌允许第三方应用程序与此 PrvisProjects 实例关联。
         title: OAuth
       oauth_client:
         blank_description: 目前还没有 OAuth 客户端令牌。
@@ -5022,7 +5022,7 @@ zh-CN:
         remove_token: 是否确实要移除此令牌？您需要再次登录 %{integration}。
         removed: OAuth 客户端令牌已成功移除
         table_title: OAuth 客户端令牌
-        text_hint: OAuth 客户端令牌允许此 OpenProject 实例与文件存储等外部应用程序关联。
+        text_hint: OAuth 客户端令牌允许此 PrvisProjects 实例与文件存储等外部应用程序关联。
         title: OAuth
         unknown_integration: 未知
       simple_revoke_confirmation: 确定要撤销此令牌吗？
@@ -5040,7 +5040,7 @@ zh-CN:
         disabled_text: 管理员未启用 API 令牌。请联系管理员以使用此功能。
         static_token_name: API 令牌
         table_title: API 令牌
-        text_hint: API 令牌允许第三方应用程序通过 REST API 与此 OpenProject 实例通信。
+        text_hint: API 令牌允许第三方应用程序通过 REST API 与此 PrvisProjects 实例通信。
         title: API
       token/rss:
         add_button: RSS 令牌
@@ -5049,7 +5049,7 @@ zh-CN:
         disabled_text: 管理员未启用 RSS 令牌。请联系管理员以使用此功能。
         static_token_name: RSS 令牌
         table_title: RSS 令牌
-        text_hint: RSS 令牌允许用户通过外部 RSS 阅读器了解此 OpenProject 实例中的最新变化。
+        text_hint: RSS 令牌允许用户通过外部 RSS 阅读器了解此 PrvisProjects 实例中的最新变化。
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5132,7 +5132,7 @@ zh-CN:
       no_results_content_text: 添加新闻项
       no_results_title_text: 目前没有消息报告。
   no_results_title_text: 当前没有可显示的内容。
-  noscript_description: 您需要激活JavaScript才能使用 OpenProject！
+  noscript_description: 您需要激活JavaScript才能使用 PrvisProjects！
   noscript_heading: JavaScript 被禁用
   noscript_learn_more: 了解更多信息
   note: 请注意
@@ -5158,7 +5158,7 @@ zh-CN:
   notice_account_updated: 帐户已成功更新。
   notice_account_wrong_password: 密码错误
   notice_activation_failed: 无法激活该帐户。
-  notice_attachment_migration_wiki_page: '此页是在更新 OpenProject 时自动生成。它包含以前与 %{container_type} "%{container_name}" 关联的所有附件。
+  notice_attachment_migration_wiki_page: '此页是在更新 PrvisProjects 时自动生成。它包含以前与 %{container_type} "%{container_name}" 关联的所有附件。
 
     '
   notice_auth_stage_error: 身份验证阶段“%{stage}”失败。
@@ -5274,7 +5274,7 @@ zh-CN:
         confidential: 检查应用程序是否能够对客户端密钥保密。原生移动应用和单页应用通常无法做到这一点，而 Web 应用程序可以。
         enabled: 启用此应用程序，允许其获取访问令牌。
         name: 应用程序的名称。此名称将在授权时显示给用户。
-        page_description: OAuth 允许其他应用程序与 OpenProject 集成，并代表您的用户获取访问令牌。
+        page_description: OAuth 允许其他应用程序与 PrvisProjects 集成，并代表您的用户获取访问令牌。
         redirect_uri_html: '授权用户可重定向到的允许 URL。每行一个条目。如果您的应用程序不需要重定向 URL，请使用以下 URL：
 
           '
@@ -5290,18 +5290,18 @@ zh-CN:
       cancel: 取消并拒绝授权。
       prompt_html: 授权 <strong>%{application_name}</strong> 使用您的帐户 <em>%{login}</em>？
       title: 授权 %{application_name}
-      wants_to_access_html: '此应用程序请求访问您的 OpenProject 帐户。<br/> <strong>它请求了以下权限：</strong>
+      wants_to_access_html: '此应用程序请求访问您的 PrvisProjects 帐户。<br/> <strong>它请求了以下权限：</strong>
 
         '
     authorization_error: 发生了验证错误。
     client_credentials: 用于客户端凭据的用户
-    client_credentials_impersonation: '默认情况下，OpenProject 通过[授权码流](authorization_code)提供 OAuth 2.0 授权。您可以选择启用[客户端凭据流](client_credentials)，但必须提供一个用户，将代表该用户执行请求。
+    client_credentials_impersonation: '默认情况下，PrvisProjects 通过[授权码流](authorization_code)提供 OAuth 2.0 授权。您可以选择启用[客户端凭据流](client_credentials)，但必须提供一个用户，将代表该用户执行请求。
 
       '
     client_credentials_impersonation_set_to: 设置的目标客户端凭据用户
     client_credentials_impersonation_warning: 注：在此应用程序中使用“客户端凭据”流的客户端将具有此用户的权限。
     client_id: 客户端 ID
-    client_secret_notice: '这是我们唯一可以打印客户端密钥的时间，请记下密钥并保证它的安全。密钥应被视为密码，并且之后无法通过 OpenProject 检索。
+    client_secret_notice: '这是我们唯一可以打印客户端密钥的时间，请记下密钥并保证它的安全。密钥应被视为密码，并且之后无法通过 PrvisProjects 检索。
 
       '
     confirm_revoke_my_application:
@@ -5321,17 +5321,17 @@ zh-CN:
     my_registered_applications: 已注册的 OAuth 应用程序
     scopes:
       api_v3: 访问 APIv3
-      api_v3_text: 应用程序将获得 OpenProject API v3 的完全读写访问权限来代表您执行操作。
+      api_v3_text: 应用程序将获得 PrvisProjects API v3 的完全读写访问权限来代表您执行操作。
       explanations_admin:
-        api_v3: 应用程序将获得对 OpenProject API v3 的完全读写访问权限，以代表用户执行操作。
-        mcp: 应用程序将获得 OpenProject MCP 端点的访问权限。它们是 APIv3 的一个有限子集，专为与 AI 智能体配合使用而设计。
+        api_v3: 应用程序将获得对 PrvisProjects API v3 的完全读写访问权限，以代表用户执行操作。
+        mcp: 应用程序将获得 PrvisProjects MCP 端点的访问权限。它们是 APIv3 的一个有限子集，专为与 AI 智能体配合使用而设计。
       mcp: 访问 Model Context Protocol
-      mcp_text: 应用程序将获得 OpenProject MCP 端点的访问权限。它们是 APIv3 的一个有限子集，专为与 AI 智能体配合使用而设计。
+      mcp_text: 应用程序将获得 PrvisProjects MCP 端点的访问权限。它们是 APIv3 的一个有限子集，专为与 AI 智能体配合使用而设计。
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 授权授予失败
       oauth_client_not_found: 在 'callback' 端点 (redirect_uri) 中找不到 OAuth2 客户端。
-      oauth_client_not_found_explanation: '此错误在您更新 OpenProject 中的 client_id 和 client_secret，但尚未更新 OAuth2 提供程序中的 ''Return URI'' 字段后出现。
+      oauth_client_not_found_explanation: '此错误在您更新 PrvisProjects 中的 client_id 和 client_secret，但尚未更新 OAuth2 提供程序中的 ''Return URI'' 字段后出现。
 
         '
       oauth_code_not_present: 在 'callback' 端点 (redirect_uri) 中找不到 OAuth2 'code'。
@@ -5344,10 +5344,10 @@ zh-CN:
       oauth_returned_json_error: OAuth2 返回 JSON 错误
       oauth_returned_standard_error: OAuth2 返回内部错误
       oauth_state_not_present: 在 'callback' 端点 (redirect_uri) 中找不到 OAuth2 'state'。
-      oauth_state_not_present_explanation: "'state' 用于向 OpenProject 指示在成功 OAuth2 授权后从哪里继续。缺少 'state' 是安装过程中可能出现的内部错误。请联系您的系统管理员。\n"
+      oauth_state_not_present_explanation: "'state' 用于向 PrvisProjects 指示在成功 OAuth2 授权后从哪里继续。缺少 'state' 是安装过程中可能出现的内部错误。请联系您的系统管理员。\n"
       rack_oauth2:
         client_secret_invalid: 客户端密钥无效 (client_secret_invalid)
-        invalid_client: OAuth2 授权服务器无法识别 OpenProject (invalid_client)。
+        invalid_client: OAuth2 授权服务器无法识别 PrvisProjects (invalid_client)。
         invalid_grant: OAuth2 授权服务器要求您重新授权 (invalid_grant)。
         invalid_request: 'OAuth2 授权服务器以 ''invalid_request'' 响应。如果您尝试多次授权或者出现技术问题，则会出现此错误。
 
@@ -5374,7 +5374,7 @@ zh-CN:
   onboarding:
     heading_getting_started: 概览
     select_language: 请选择您的语言
-    text_getting_started_description: 快速了解 OpenProject 的项目管理和团队协作。您可以从帮助菜单重新启动此视频。
+    text_getting_started_description: 快速了解 PrvisProjects 的项目管理和团队协作。您可以从帮助菜单重新启动此视频。
     welcome: 欢迎使用 %{app_title}
   op_dry_validation:
     errors:
@@ -5621,7 +5621,7 @@ zh-CN:
   permission_view_all_principals_explanation: '允许用户在系统中查看所有用户和组，即使他们不是任何加入的项目或组的成员。
 
     '
-  permission_view_changesets: 查看 OpenProject 存储库修订
+  permission_view_changesets: 查看 PrvisProjects 存储库修订
   permission_view_commit_author_statistics: 查看提交作者统计信息
   permission_view_dashboards: 查看仪表板
   permission_view_internal_comments: 查看内部评论
@@ -5669,10 +5669,10 @@ zh-CN:
     default: "-"
     templated_hint: 通过“%{type}”类型自动生成
   plugin_openproject_auth_plugins:
-    description: 在 OpenProject 中集成 OmniAuth 策略提供程序以进行身份验证。
-    name: OpenProject 认证插件
+    description: 在 PrvisProjects 中集成 OmniAuth 策略提供程序以进行身份验证。
+    name: PrvisProjects 认证插件
   plugin_openproject_auth_saml:
-    description: 将 OmniAuth SAML 身份提供程序添加到 OpenProject
+    description: 将 OmniAuth SAML 身份提供程序添加到 PrvisProjects
     name: OmniAuth SAML / SSO单点登录
   portfolio:
     count:
@@ -6069,7 +6069,7 @@ zh-CN:
     delete_sucessful: 存储库已被删除。
     destroy_dialog:
       description: 位于 %{path} 的 %{repository_type} 仓库及其所有内容将被永久删除。
-      description_not_managed: 位于 %{url} 的关联 %{repository_type} 将从项目中移除。注意：这不会删除此仓库的内容，它不由 OpenProject 托管。
+      description_not_managed: 位于 %{url} 的关联 %{repository_type} 将从项目中移除。注意：这不会删除此仓库的内容，它不由 PrvisProjects 托管。
       heading: 是否删除此 %{repository_type}？
       heading_not_managed: 是否移除此关联的 %{repository_type}？
       title: 删除仓库
@@ -6084,8 +6084,8 @@ zh-CN:
       filesystem_access_failed: '访问文件系统中的存储库时出错: %{message}'
       managed_delete: 无法删除托管的存储库。
       managed_delete_local: '无法删除 ''%{path}'' 在文件系统上的本地存储库: %{error_message}'
-      not_manageable: 该存储库提供商无法被 OpenProject 托管。
-      path_permission_failed: 在创建目录： %{path} 时发生错误。请确定 OpenProject 对该目录有可写权限。
+      not_manageable: 该存储库提供商无法被 PrvisProjects 托管。
+      path_permission_failed: 在创建目录： %{path} 时发生错误。请确定 PrvisProjects 对该目录有可写权限。
       remote_call_failed: '调用托管的远程失败消息"%{message}"(代码: %{code})'
       remote_invalid_response: 从托管远程收到无效的响应。
       remote_save_failed: 不能从远程数据库中检索的参数保存存储库。
@@ -6096,11 +6096,11 @@ zh-CN:
         managed_url: 这是托管 (本地) 的 Git 存储库的 URL。
         path: 指定本地 Git 存储库的路径 (例如, %{example_path})。您也可以使用以http(s):// 或file://开始的数值复制到本地副本的远程存储库。
         path_encoding: '重写 Git 路径编码 (默认: UTF-8)'
-      local_introduction: 如果您已有本地 Git 存储库，可以将其链接到 OpenProject 来访问。
+      local_introduction: 如果您已有本地 Git 存储库，可以将其链接到 PrvisProjects 来访问。
       local_title: 链接现有的本地 Git 存储库
       local_url: 本地URL
-      managed_introduction: 让 OpenProject 创建并自动集成一个本地 Git 存储库。
-      managed_title: Git 存储库集成到 OpenProject
+      managed_introduction: 让 PrvisProjects 创建并自动集成一个本地 Git 存储库。
+      managed_title: Git 存储库集成到 PrvisProjects
       managed_url: 托管的 URL
       path: Git 存储库路径
       path_encoding: 路径编码
@@ -6113,7 +6113,7 @@ zh-CN:
     scm_types:
       existing: 链接现有的存储库
       local: 链接现有的本地存储库
-      managed: 在 OpenProject 中创建新的存储库
+      managed: 在 PrvisProjects 中创建新的存储库
     scm_vendor: 源代码、文件版本控制系统
     settings:
       automatic_managed_repos: 自动创建的托管存储库
@@ -6121,21 +6121,21 @@ zh-CN:
       automatic_managed_repos_text: 在这里通过设置提供商，新创建的项目将自动接收此提供商托管的存储库。
     storage:
       not_available: 磁盘存储开销不可用于此存储库。
-      oauth_application_details_html: 关闭此窗口后，将无法再次访问客户端密钥值。请将这些值复制到 Nextcloud OpenProject 集成设置中：
+      oauth_application_details_html: 关闭此窗口后，将无法再次访问客户端密钥值。请将这些值复制到 Nextcloud PrvisProjects 集成设置中：
       oauth_application_details_link_text: 转到设置页面
       setup_documentation_details: 如果您在配置新文件存储方面需要帮助，请查看文档：
       setup_documentation_details_link_text: 文件存储设置
       show_warning_details: 要使用此文件存储，请记得在每个所需项目的项目设置中激活模块和特定存储。
       update_timeout: 在 N 分钟内保留存储库最后所需的磁盘空间信息。由于计算存储库所需的磁盘空间可能增加系统开销，增加该值可以减少性能影响。
     subversion:
-      existing_introduction: 如果您已有本地 Git 存储库，可以将其链接到 OpenProject 来访问。
+      existing_introduction: 如果您已有本地 Git 存储库，可以将其链接到 PrvisProjects 来访问。
       existing_title: 现有的 Subversion 存储库
       existing_url: 现在的URL
       instructions:
         managed_url: 这是托管的 (本地) Subversion 存储库的 URL。
         url: '输入存储库 URL。这可能既指向本地存储库 (以 %{local_proto} 开头) ，或者是一个远程存储库。下面的 URL 方案是被支持的:'
-      managed_introduction: 让 OpenProject 创建和自动集成一个Subversion本地存储库。
-      managed_title: Subversion 存储库集成到 OpenProject
+      managed_introduction: 让 PrvisProjects 创建和自动集成一个Subversion本地存储库。
+      managed_title: Subversion 存储库集成到 PrvisProjects
       managed_url: 托管的 URL
       password: 存储库密码
       username: 存储库用户名
@@ -6210,12 +6210,12 @@ zh-CN:
   setting_antivirus_scan_action: 受感染文件的操作
   setting_antivirus_scan_mode: 扫描模式
   setting_api_tokens_enabled: 启用 API 令牌
-  setting_api_tokens_enabled_caption: '决定用户是否可以在帐户设置中创建个人 API 令牌。这些令牌可用于访问 OpenProject 的不同 API，如 APIv3 和 MCP。
+  setting_api_tokens_enabled_caption: '决定用户是否可以在帐户设置中创建个人 API 令牌。这些令牌可用于访问 PrvisProjects 的不同 API，如 APIv3 和 MCP。
 
     '
   setting_apiv3_cors_enabled: 启用 CORS
   setting_apiv3_cors_origins: API v3 跨域资源共享 (CORS) 允许的域
-  setting_apiv3_cors_origins_instructions_html: '如果启用了 CORS ，则允许这些源访问 OpenProject API。<br/>请查看[有关源标头的文档](docs_url)，了解如何指定预期值。
+  setting_apiv3_cors_origins_instructions_html: '如果启用了 CORS ，则允许这些源访问 PrvisProjects API。<br/>请查看[有关源标头的文档](docs_url)，了解如何指定预期值。
 
     '
   setting_apiv3_cors_title: 跨源资源共享 (CORS)
@@ -6452,7 +6452,7 @@ zh-CN:
       modes:
         clamav_host_html: 输入 clamd 守护进程的主机名和端口，用冒号分隔。例如：%{example}。
         clamav_socket_html: 输入 clamd 守护进程的套接字，例如：%{example}
-        description_html: '选择防病毒扫描程序集成的运行模式。<br/> <ul> <li><strong>%{disabled_option}</strong>：不对上传的文件进行病毒扫描。</li> <li><strong>%{socket_option}</strong>：您已经在与 OpenProject 相同的服务器上设置了 ClamAV，并且扫描守护程序 clamd 正在后台运行。</li> <li><strong>%{host_option}</strong>：您正在将文件流式传输到外部病毒扫描主机。</li> </ul>
+        description_html: '选择防病毒扫描程序集成的运行模式。<br/> <ul> <li><strong>%{disabled_option}</strong>：不对上传的文件进行病毒扫描。</li> <li><strong>%{socket_option}</strong>：您已经在与 PrvisProjects 相同的服务器上设置了 ClamAV，并且扫描守护程序 clamd 正在后台运行。</li> <li><strong>%{host_option}</strong>：您正在将文件流式传输到外部病毒扫描主机。</li> </ul>
 
           '
       remaining_quarantined_files_html: '病毒扫描已禁用。仍有 %{file_count} 个文件处于隔离中。要审查隔离的文件，请访问此链接：%{link}
@@ -6488,7 +6488,7 @@ zh-CN:
 
         '
       registration: 注册
-      remapping_existing_users_hint: '如果启用，则允许任何已配置的身份提供商基于用户名登录现有用户，即使用户此前从未通过该提供商登录过。在将 OpenProject 实例迁移到新的 SSO 提供商时，此功能会有一定的帮助，但如果使用的提供商并未受到您的实例所有用户的信任，则不建议启用。
+      remapping_existing_users_hint: '如果启用，则允许任何已配置的身份提供商基于用户名登录现有用户，即使用户此前从未通过该提供商登录过。在将 PrvisProjects 实例迁移到新的 SSO 提供商时，此功能会有一定的帮助，但如果使用的提供商并未受到您的实例所有用户的信任，则不建议启用。
 
         '
       sso: 单点登录（SSO）
@@ -6505,8 +6505,8 @@ zh-CN:
       not_writable: 该设置不可写，只能由系统管理员更改。
     experimental:
       feature_flags: 功能标志
-      save_confirmation: 注意！数据存在丢失风险！只有在您不介意破坏 OpenProject 安装并丢失其所有数据的情况下，才激活实验性功能。
-      warning_toast: 功能标志是激活仍在开发中的功能的设置。它们只能用于测试目的。切勿在拥有重要数据的 OpenProject 安装中激活它们。这些功能很可能会破坏您的数据。请自行承担使用它们所带来的风险。
+      save_confirmation: 注意！数据存在丢失风险！只有在您不介意破坏 PrvisProjects 安装并丢失其所有数据的情况下，才激活实验性功能。
+      warning_toast: 功能标志是激活仍在开发中的功能的设置。它们只能用于测试目的。切勿在拥有重要数据的 PrvisProjects 安装中激活它们。这些功能很可能会破坏您的数据。请自行承担使用它们所带来的风险。
     general: 通用
     highlighting:
       mode_long:
@@ -6516,7 +6516,7 @@ zh-CN:
         status: 整行按状态
         type: 整行按类型
     icalendar:
-      enable_subscriptions_text_html: 允许具有必要权限的用户通过外部日历客户端订阅 OpenProject 日历并访问工作包信息。<strong>注意</strong>：在启用此功能之前，请阅读关于 <a href="%{link}" target="_blank">iCalendar 订阅</a>的信息以了解潜在的安全风险。
+      enable_subscriptions_text_html: 允许具有必要权限的用户通过外部日历客户端订阅 PrvisProjects 日历并访问工作包信息。<strong>注意</strong>：在启用此功能之前，请阅读关于 <a href="%{link}" target="_blank">iCalendar 订阅</a>的信息以了解潜在的安全风险。
     language_name_being_default: "%{language_name}（默认）"
     notifications:
       delay_minutes_explanation: 电子邮件发送可以延迟，以使应用通知中配置的用户能够在邮件发出之前确认应用程序中的通知。在应用程序中阅读过通知的用户不会接收到已阅读通知的电子邮件。
@@ -6551,14 +6551,14 @@ zh-CN:
               label: 侧面板
     project_initiation_request:
       blankslate:
-        description: OpenProject 可以生成一个分步向导，帮助项目经理填写项目启动请求。您可以选择应包含哪些项目特性以及如何处理输出文档。请在此处启用以开始配置向导。
+        description: PrvisProjects 可以生成一个分步向导，帮助项目经理填写项目启动请求。您可以选择应包含哪些项目特性以及如何处理输出文档。请在此处启用以开始配置向导。
         title: 启动请求未启用
       disable_dialog:
         checkbox_message: 我明白此操作无法撤消
         confirmation_message: 基于此模板的新项目将无法再使用启动请求向导。项目经理和项目所有者需要在项目概览中手动配置和填写相关信息。
         heading: 是否禁用此项目启动请求？
         title: 禁用项目启动请求
-      header_description: 'OpenProject 可以生成分步向导，帮助项目经理填写项目启动请求。您可以选择应包含哪些项目属性，并最终生成 PDF 制品。
+      header_description: 'PrvisProjects 可以生成分步向导，帮助项目经理填写项目启动请求。您可以选择应包含哪些项目属性，并最终生成 PDF 制品。
 
         '
       name:
@@ -6784,7 +6784,7 @@ zh-CN:
     array:
       sentence_connector: 和
       skip_last_comma: 非
-  text_access_token_hint: 访问令牌允许你授予外部应用程序对 OpenProject 资源的访问权限。
+  text_access_token_hint: 访问令牌允许你授予外部应用程序对 PrvisProjects 资源的访问权限。
   text_analyze: 进一步分析： %{subject}
   text_are_you_sure: 是否确定？
   text_are_you_sure_continue: 确定要继续吗？
@@ -6877,14 +6877,14 @@ zh-CN:
   text_length_between: 长度介于 %{min} 和 %{max} 个字符。
   text_line_separated: 允许有多个值 （每行一个值）。
   text_load_default_configuration: 加载默认配置
-  text_markdown_login_required: 请登录或发送 X-OpenProject-API-Key 标头以阅读此文档。
+  text_markdown_login_required: 请登录或发送 X-PrvisProjects-API-Key 标头以阅读此文档。
   text_no_access_tokens_configurable: 没有可配置的访问令牌。
   text_no_configuration_data: |-
     角色、类型、工作包状态和工作流尚未配置。
     强烈建议加载默认配置。之后您可以再进行修改。
   text_no_notes: 没有注释可用于此工作包。
   text_no_roles_defined: 没有定义的角色。
-  text_notice_security_badge_displayed_html: '注：如果启用，这会在 <a href="%{information_panel_path}">%{information_panel_label}</a> 管理面板中和首页上显示一个包含您的安装状态的徽章。徽章仅向管理员显示。<br/>徽章将根据官方的 OpenProject 版本数据库检查您当前的 OpenProject 版本，提醒您是否存在任何更新或已知漏洞。如需详细了解检查可以提供哪些信息，需要哪些数据来提供可用更新，以及如何禁用此检查，请访问<a href="%{more_info_url}">配置文档</a>。
+  text_notice_security_badge_displayed_html: '注：如果启用，这会在 <a href="%{information_panel_path}">%{information_panel_label}</a> 管理面板中和首页上显示一个包含您的安装状态的徽章。徽章仅向管理员显示。<br/>徽章将根据官方的 PrvisProjects 版本数据库检查您当前的 PrvisProjects 版本，提醒您是否存在任何更新或已知漏洞。如需详细了解检查可以提供哪些信息，需要哪些数据来提供可用更新，以及如何禁用此检查，请访问<a href="%{more_info_url}">配置文档</a>。
 
     '
   text_notice_too_many_values_are_inperformant: 注意： 每个页面显示超过 100 个项目会增加页面加载时间。
@@ -6907,8 +6907,8 @@ zh-CN:
   text_regexp_multiline: 以多行模式应用正则表达式，如 ^---\s+
   text_rename_wiki_page: 重命名 Wiki 页面
   text_repository_usernames_mapping: |-
-    选择或更新每个在存储库日志中发现的用户名所映射到的 OpenProject 用户。
-    使用相同 OpenProject 和存储库用户名或电子邮件的用户已被自动映射。
+    选择或更新每个在存储库日志中发现的用户名所映射到的 PrvisProjects 用户。
+    使用相同 PrvisProjects 和存储库用户名或电子邮件的用户已被自动映射。
   text_setup_mail_configuration: 配置您的电子邮件提供商
   text_status_changed_by_changeset: 被实施在更改集 %{value} 中。
   text_table_difference_description: 此表单展现了单个%{entries}。您可以先选择多选框，再点击表单下方的按钮来比较两项之间的差异。
@@ -7416,7 +7416,7 @@ zh-CN:
     all: 所有
     assign_random_password: 分配随机密码 (通过电子邮件发送给用户)
     authentication_provider: 身份认证提供程序
-    authentication_settings_disabled_due_to_external_authentication: '该用户通过外部身份验证提供程序进行身份验证，因此在 OpenProject 中没有密码可供更改。
+    authentication_settings_disabled_due_to_external_authentication: '该用户通过外部身份验证提供程序进行身份验证，因此在 PrvisProjects 中没有密码可供更改。
 
       '
     authorization_rejected: 你不允许登录。
@@ -7610,7 +7610,7 @@ zh-CN:
 
         '
       title: HTTPS 模式设置不匹配
-  warning_imminent_user_limit_html: '您邀请的用户数超过了当前方案支持的用户数。受邀用户可能无法加入您的 OpenProject 环境。请[升级您的方案](upgrade_url)或阻止现有用户，以允许受邀用户和注册用户加入。
+  warning_imminent_user_limit_html: '您邀请的用户数超过了当前方案支持的用户数。受邀用户可能无法加入您的 PrvisProjects 环境。请[升级您的方案](upgrade_url)或阻止现有用户，以允许受邀用户和注册用户加入。
 
     '
   warning_protocol_mismatch_html: ''

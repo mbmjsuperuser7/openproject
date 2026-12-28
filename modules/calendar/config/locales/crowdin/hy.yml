@@ -8,5 +8,5 @@ hy:
   permission_view_calendar: Դիտել օրացույցները
   plugin_openproject_calendar:
     description: Ապահովում է օրացույցի տեսքեր։
-    name: OpenProject-ի օրացույց
+    name: PrvisProjects-ի օրացույց
   project_module_calendar_view: Օրացույցներ

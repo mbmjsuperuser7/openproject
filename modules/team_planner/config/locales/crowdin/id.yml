@@ -11,7 +11,7 @@ id:
   permission_view_team_planner: Lihat rencana tim
   plugin_openproject_team_planner:
     description: Menyediakan tampilan perencanaan tim.
-    name: Perencana Tim OpenProject
+    name: Perencana Tim PrvisProjects
   project_module_team_planner_view: Rencana tim
   team_planner:
     label_assignees: Penerima tugas

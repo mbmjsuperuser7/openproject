@@ -27,7 +27,7 @@ ja:
   ee:
     upsell:
       ldap_groups:
-        description: LDAP グループを OpenProject グループと同期して、ユーザーを管理し、権限を変更し、グループ間のユーザー管理を容易にします。
+        description: LDAP グループを PrvisProjects グループと同期して、ユーザーを管理し、権限を変更し、グループ間のユーザー管理を容易にします。
         title: LDAP グループの同期
   ldap_groups:
     label_group_key: LDAP グループ フィルターキー
@@ -35,22 +35,22 @@ ja:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: LDAPグループ名属性
-      name_attribute_text: フィルタによって作成されたときに OpenProject グループに名前を付けるために使用されるLDAP属性
+      name_attribute_text: フィルタによって作成されたときに PrvisProjects グループに名前を付けるために使用されるLDAP属性
     synchronized_filters:
       add_new: 同期LDAPフィルタを追加
       destroy:
         confirmation: 続行すると、同期フィルター %{name} とそれを通して作成されたすべてのグループ %{groups_count} が削除されます。
         heading: Remove synchronized filter %{name}?
-        removed_groups: '警告: 以下のグループを OpenProject から削除し、すべてのプロジェクトから削除します!'
+        removed_groups: '警告: 以下のグループを PrvisProjects から削除し、すべてのプロジェクトから削除します!'
         title: 同期されたフィルター %{name} を削除
         verification_html: Enter the filter name %{name} to verify the deletion.
       form:
         base_dn_text: 'このフィルタに使用する検索ベース DN を入力します。選択したLDAP接続のベースのDNの下にある必要があります。 接続のベース DN を再利用するには、このオプションを空にしてください。
 
           '
-        filter_string_text: OpenProject と同期するための LDAP グループを返すRFC4515 LDAP フィルタを入力します。
-        group_name_attribute_text: OpenProject グループ名の設定に使用する LDAP グループの属性を入力します。
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        filter_string_text: PrvisProjects と同期するための LDAP グループを返すRFC4515 LDAP フィルタを入力します。
+        group_name_attribute_text: PrvisProjects グループ名の設定に使用する LDAP グループの属性を入力します。
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -64,19 +64,19 @@ ja:
       destroy:
         confirmation: 続行すると、同期済グループ %{name} と、それを通じて同期された %{users_count} ユーザーがすべて削除されます。
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: 同期済グループ %{name} を削除
       form:
         auth_source_text: 使用するLDAP接続を選択します。
         dn_text: グループの完全な DN をLDAP に入力します。
-        group_text: LDAP グループのメンバーを同期する既存の OpenProject グループを選択
-        sync_users_text: 'このオプションを有効にすると、検索されたユーザーも自動的に OpenProject に作成されます。 これがなければ、OpenProject 内の既存のアカウントのみがグループに追加されます。
+        group_text: LDAP グループのメンバーを同期する既存の PrvisProjects グループを選択
+        sync_users_text: 'このオプションを有効にすると、検索されたユーザーも自動的に PrvisProjects に作成されます。 これがなければ、PrvisProjects 内の既存のアカウントのみがグループに追加されます。
 
           '
       help_text_html: |
-        This module allows you to set up a synchronization between LDAP and OpenProject groups.
+        This module allows you to set up a synchronization between LDAP and PrvisProjects groups.
         <br/>
-        By default, OpenProject uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
+        By default, PrvisProjects uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
         This requires the <em>memberOf</em> attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
         <br/>
         If your LDAP server does not maintain <em>memberOf</em> on user entries (e.g. it uses <em>groupOfUniqueNames</em> with <em>uniqueMember</em>),
@@ -92,4 +92,4 @@ ja:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: LDAP グループメンバシップの同期。
-    name: OpenProject LDAP グループ
+    name: PrvisProjects LDAP グループ

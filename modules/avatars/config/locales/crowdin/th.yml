@@ -43,7 +43,7 @@ th:
   label_current_avatar: รูปปัจจุบัน
   message_avatar_uploaded: เปลี่ยนรูปโปรไฟล์แล้ว
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: รูปโปรไฟล์
   unable_to_delete_avatar: ไม่สามารถลบรูปโปรไฟล์ได้
   wrong_file_format: อนุญาติให้ใช้รูปภาพนามสุกล .jpg, .png, .gif

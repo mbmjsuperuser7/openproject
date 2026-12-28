@@ -107,7 +107,7 @@ da:
       tenant_html: Erstat standard-tenanten med jeres egen, hvis det er relevant. Se <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">her</a>.
     menu_title: OpenID-udbydere
     providers:
-      client_details_description: Konfigurationsoplysninger for OpenProject som OIDC-klient
+      client_details_description: Konfigurationsoplysninger for PrvisProjects som OIDC-klient
       custom:
         name: Brugerdefineret
       google:
@@ -131,12 +131,12 @@ da:
       notice_created: Der er oprettet en ny OpenID-udbyder.
       plural: OpenID-udbydere
       section_texts:
-        attribute_mapping: Konfigurer tilknytningen af attributter mellem OpenProject og OpenID Connect-udbyderen.
+        attribute_mapping: Konfigurer tilknytningen af attributter mellem PrvisProjects og OpenID Connect-udbyderen.
         claims: Anmod om flere claims til ID-tokenet eller userinfo-svaret.
         configuration: Konfigurationsoplysninger for OpenID Connect-udbyderen
         configuration_metadata: Oplysningerne er udfyldt på forhånd ud fra det angivne discovery-endepunkt. I de fleste tilfælde skal de ikke redigeres.
         display_name: Det visningsnavn, brugerne ser.
-        group_mapping: Knyt de gruppenavne, identitetsudbyderen leverer, til grupper i OpenProject.
+        group_mapping: Knyt de gruppenavne, identitetsudbyderen leverer, til grupper i PrvisProjects.
         metadata: Udfyld konfigurationen på forhånd med URL'en til et discovery-endepunkt for OpenID Connect
         metadata_form_banner: Hvis du redigerer discovery-endepunktet, kan eksisterende metadataværdier, der er udfyldt på forhånd, blive overskrevet.
         metadata_form_description: Hvis din identitetsudbyder har en URL til et discovery-endepunkt, så brug den nedenfor til at udfylde konfigurationen på forhånd.
@@ -146,7 +146,7 @@ da:
           backchannel_logout_url: URL til backchannel-logud
       singular: OpenID-udbyder
       upsell:
-        description: Forbind OpenProject med en OpenID Connect-identitetsudbyder
+        description: Forbind PrvisProjects med en OpenID Connect-identitetsudbyder
         title: Single sign-on (SSO) med OpenID Connect
     setting_instructions:
       limit_self_registration: 'Når indstillingen er slået til, kan brugere kun registrere sig via denne udbyder, hvis indstillingen for selvregistrering tillader det.
@@ -157,8 +157,8 @@ da:
       metadata_none: Jeg har ikke disse oplysninger
       metadata_url: Jeg har en URL til et discovery-endepunkt
   plugin_openproject_openid_connect:
-    description: Tilføjer udbydere af OmniAuth OpenID Connect-strategien til OpenProject.
-    name: OpenProject OpenID Connect
+    description: Tilføjer udbydere af OmniAuth OpenID Connect-strategien til PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Fjerne udbyderen fra listen over tilgængelige udbydere.

@@ -60,8 +60,8 @@ sv:
         general_info_form_component:
           provider_description: Kontrollera att du har administratörsbehörighet i din XWiki-instans innan du påbörjar konfigurationen.
         oauth_application_form_component:
-          application_id: OpenProject OAuth-program-ID
-          application_secret: OpenProject OAuth-programhemlighet
+          application_id: PrvisProjects OAuth-program-ID
+          application_secret: PrvisProjects OAuth-programhemlighet
         oauth_client_form_component:
           client_id: Wiki OAuth-klient-ID
           client_secret: Wiki OAuth-klienthemlighet
@@ -77,14 +77,14 @@ sv:
           title: Hälsorapport
       internal_provider_form:
         checkbox_caption: Tillåt projekt att använda projekt-Wikis tillsammans med externa Wiki-leverantörer
-        checkbox_label: Aktivera OpenProject-projekt-Wikis
+        checkbox_label: Aktivera PrvisProjects-projekt-Wikis
       internal_wiki_provider:
         show:
           description: Välj om projekt-Wikis ska aktiveras eller inaktiveras
       oauth_application_info_component:
         confirm_replace_oauth_application: Den här åtgärden återställer de aktuella OAuth-uppgifterna. Efter bekräftelse måste du ange uppgifterna igen i din XWiki-instans och alla användare måste auktorisera på nytt. Är du säker på att du vill fortsätta?
         label_oauth_client_id: OAuth-klient-ID
-        replace_oauth_application: Ersätt OpenProject OAuth-program
+        replace_oauth_application: Ersätt PrvisProjects OAuth-program
       oauth_client_info_component:
         confirm_replace_oauth_client: Den här åtgärden återställer de aktuella XWiki OAuth-uppgifterna. Alla användare måste auktorisera på nytt mot XWiki. Är du säker på att du vill fortsätta?
         label_oauth_client_id: OAuth-klient-ID
@@ -106,7 +106,7 @@ sv:
         no_results_description: Lägg till en Wiki-leverantör för att se dem här.
         no_results_title: Du har ännu inga Wiki-leverantörer konfigurerade.
       wiki_providers:
-        index_description: Lägg till en extern Wiki-tjänst för att länka arbetspaket till befintliga Wiki-sidor eller skapa nya direkt från OpenProject.
+        index_description: Lägg till en extern Wiki-tjänst för att länka arbetspaket till befintliga Wiki-sidor eller skapa nya direkt från PrvisProjects.
         label_add_new: Lägg till ny Wiki-leverantör
         label_edit: Redigera XWiki-leverantör
         label_new_provider: Ny XWiki-leverantör
@@ -116,7 +116,7 @@ sv:
         new_provider_html: Läs vår dokumentation om [konfiguration av en XWiki-integration](docs_url) för mer information.
         successful_setup: Wiki-leverantören har konfigurerats!
         oauth:
-          openproject_oauth: OpenProject OAuth
+          openproject_oauth: PrvisProjects OAuth
           redirect_uri: Omdirigerings-URI
           redirect_uri_caption: Kopiera det här värdet till fältet för omdirigerings-URI i registreringen av din XWiki OIDC-klient.
         sections:
@@ -125,13 +125,13 @@ sv:
         url_caption: Värdadressen till din Wiki-plattform inklusive https://. Den får inte vara längre än 255 tecken.
         xwiki:
           oauth:
-            openproject_oauth_description: Tillåt XWiki att komma åt OpenProject-data med ett OAuth-program.
+            openproject_oauth_description: Tillåt XWiki att komma åt PrvisProjects-data med ett OAuth-program.
             provider_oauth: Wiki OAuth
             provider_oauth_configuration: Kopiera dessa värden till [XWiki OIDC Connection-klienten](xwiki_oidc_link).
-            provider_oauth_description: Tillåt OpenProject att komma åt XWiki-data med OAuth.
-          openproject_oauth_description: Tillåt XWiki att komma åt OpenProject-data med OAuth.
+            provider_oauth_description: Tillåt PrvisProjects att komma åt XWiki-data med OAuth.
+          openproject_oauth_description: Tillåt XWiki att komma åt PrvisProjects-data med OAuth.
           xwiki_oauth: XWiki OAuth
-          xwiki_oauth_description: Tillåt OpenProject att komma åt XWiki-data med OAuth.
+          xwiki_oauth_description: Tillåt PrvisProjects att komma åt XWiki-data med OAuth.
     buttons:
       connect_account: Anslut %{provider}-konto
       done_continue: Klar, fortsätt
@@ -162,12 +162,12 @@ sv:
         provider_configured: Konfigurationen är slutförd
         universal_id_known: Leverantören identifierades
       errors:
-        connection_error: OpenProject kunde inte ansluta till Wiki-leverantören.
+        connection_error: PrvisProjects kunde inte ansluta till Wiki-leverantören.
         not_configured: Anslutningen kunde inte valideras. Slutför konfigurationen först.
-        uid_mismatch: Den universella identifierare som Wiki-leverantören rapporterade matchar inte identifieraren som OpenProject registrerade under konfigurationen.
-        xwiki_oauth_connection_error: OpenProject kunde inte ansluta till den konfigurerade XWiki-instansen.
+        uid_mismatch: Den universella identifierare som Wiki-leverantören rapporterade matchar inte identifieraren som PrvisProjects registrerade under konfigurationen.
+        xwiki_oauth_connection_error: PrvisProjects kunde inte ansluta till den konfigurerade XWiki-instansen.
         xwiki_oauth_request_error: Ett oväntat fel inträffade vid kommunikationen med XWiki-instansen.
-        xwiki_oauth_token_missing: OpenProject kan inte testa kommunikationen på användarnivå med XWiki eftersom användaren ännu inte har anslutit sitt XWiki-konto.
+        xwiki_oauth_token_missing: PrvisProjects kan inte testa kommunikationen på användarnivå med XWiki eftersom användaren ännu inte har anslutit sitt XWiki-konto.
         xwiki_oauth_unauthorized: Användartoken kändes inte igen av XWiki.
     index:
       column_last_edited: Senast redigerad
@@ -192,12 +192,12 @@ sv:
     instructions:
       xwiki:
         integration: XWiki-administration
-        oauth_application_details_html: Värdet för klienthemligheten kommer inte att vara tillgängligt igen när du stänger det här fönstret. Kopiera dessa värden till [inställningarna för XWiki OpenProject Integration](xwiki_admin_link).
+        oauth_application_details_html: Värdet för klienthemligheten kommer inte att vara tillgängligt igen när du stänger det här fönstret. Kopiera dessa värden till [inställningarna för XWiki PrvisProjects Integration](xwiki_admin_link).
     link_existing_wiki_page_dialog:
       title: Lägg till befintlig Wiki-sida
     oauth_login_component:
       connect_button: Anslut %{provider}-konto
-      description: Logga in på %{provider} för att visa och hantera relaterade Wiki-sidor från den här OpenProject-instansen.
+      description: Logga in på %{provider} för att visa och hantera relaterade Wiki-sidor från den här PrvisProjects-instansen.
       heading: Inte ansluten till %{provider}
     page_link_component:
       add_to_related_pages: Lägg till bland relaterade sidor
@@ -222,11 +222,11 @@ sv:
       project_internal_wiki_component:
         blankslate_description: Projekt-Wikis är globalt inaktiverade för den här instansen och kan därför inte aktiveras per projekt. Be administratören att aktivera globala Wikis i administrationsinställningarna.
         blankslate_title: Projekt-Wikis är globalt inaktiverade
-        caption: Detta aktiverar den inbyggda Wiki-funktionen för projektet. Medlemmar kan skapa och läsa Wiki-sidor som lagras i OpenProject.
-        enable: Aktivera OpenProject-Wiki för det här projektet
+        caption: Detta aktiverar den inbyggda Wiki-funktionen för projektet. Medlemmar kan skapa och läsa Wiki-sidor som lagras i PrvisProjects.
+        enable: Aktivera PrvisProjects-Wiki för det här projektet
     provider_types:
       internal:
-        name: OpenProject
+        name: PrvisProjects
       xwiki:
         name: XWiki
     relation_page_links_component:
@@ -236,7 +236,7 @@ sv:
       link_new: Ny Wiki-sida
     upsell:
       xwiki:
-        description: Anslut XWiki till OpenProject och håll dokumentation och arbete synkroniserade, länka sidor, spåra referenser och hantera allt på ett ställe.
+        description: Anslut XWiki till PrvisProjects och håll dokumentation och arbete synkroniserade, länka sidor, spåra referenser och hantera allt på ett ställe.
         title: XWiki-integration
     work_package_wikis_tab_component:
       inline_page_links: Omnämnd i beskrivning

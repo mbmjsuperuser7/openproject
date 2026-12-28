@@ -11,7 +11,7 @@ ru:
   permission_view_team_planner: Просмотр планировщика команды
   plugin_openproject_team_planner:
     description: Предоставляет представления командного планирования.
-    name: Планировщик команды OpenProject
+    name: Планировщик команды PrvisProjects
   project_module_team_planner_view: Командные планировщики
   team_planner:
     label_assignees: Исполнители

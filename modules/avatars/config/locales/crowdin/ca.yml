@@ -43,7 +43,7 @@ ca:
   label_current_avatar: Avatar actual
   message_avatar_uploaded: L'avatar s'ha canviat correctament.
   plugin_openproject_avatars:
-    description: Aquest connector permet als usuaris d'OpenProject pujar una imatge per utilitzar-la com a avatar o fer servir imatges registrades a Gravatar.
+    description: Aquest connector permet als usuaris d'PrvisProjects pujar una imatge per utilitzar-la com a avatar o fer servir imatges registrades a Gravatar.
     name: Avatars
   unable_to_delete_avatar: No s'ha pogut suprimir l'avatar.
   wrong_file_format: 'Els formats permesos són jpg, png, gif '

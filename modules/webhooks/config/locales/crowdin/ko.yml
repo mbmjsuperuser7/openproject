@@ -19,8 +19,8 @@ ko:
       webhooks/webhook:
         other: Webhook
   plugin_openproject_webhooks:
-    description: 개선된 타사 통합을 위해 OpenProject Webhook을 지원하는 플러그인 API를 제공합니다.
-    name: OpenProject Webhook
+    description: 개선된 타사 통합을 위해 PrvisProjects Webhook을 지원하는 플러그인 API를 제공합니다.
+    name: PrvisProjects Webhook
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ ko:
         created: 생성됨
         internal_comment: 내부 코멘트
         updated: 업데이트됨
-      explanation_html: '작업 패키지 생성 또는 프로젝트 업데이트 등의 이벤트가 발생하면 OpenProject는 구성된 웹 엔드포인트에 POST 요청을 보냅니다. 종종, [구성된 집계 기간](aggregation_path)이 지난 후에 이벤트가 전송됩니다.
+      explanation_html: '작업 패키지 생성 또는 프로젝트 업데이트 등의 이벤트가 발생하면 PrvisProjects는 구성된 웹 엔드포인트에 POST 요청을 보냅니다. 종종, [구성된 집계 기간](aggregation_path)이 지난 후에 이벤트가 전송됩니다.
 
         '
       form:
@@ -54,7 +54,7 @@ ko:
           selected: 선택한 프로젝트만
           title: 활성화 된 프로젝트
         secret:
-          description: '설정한 경우 이 비밀번호 값은 OpenProject에 의해 Webhook 페이로드에 서명하는 데 사용됩니다.
+          description: '설정한 경우 이 비밀번호 값은 PrvisProjects에 의해 Webhook 페이로드에 서명하는 데 사용됩니다.
 
             '
         selected_project_ids:

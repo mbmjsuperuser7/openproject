@@ -44,13 +44,13 @@ de:
         llm_connection:
           attributes:
             api_format:
-              not_supported: erfordert Zugangsdaten, die OpenProject nicht speichern kann, etwa einen separaten geheimen Schlüssel oder eine Region.
+              not_supported: erfordert Zugangsdaten, die PrvisProjects nicht speichern kann, etwa einen separaten geheimen Schlüssel oder eine Region.
             api_key:
               invalid_api_key: wurde vom LLM-Server abgelehnt.
             base:
               singleton: Es kann nur eine LLM-Verbindung aktiv sein.
             base_url:
-              cannot_be_connected_to: konnte nicht erreicht werden. Bitte stellen Sie sicher, dass der LLM-Server läuft und von OpenProject aus erreichbar ist.
+              cannot_be_connected_to: konnte nicht erreicht werden. Bitte stellen Sie sicher, dass der LLM-Server läuft und von PrvisProjects aus erreichbar ist.
               models_endpoint_missing: stellt unter dieser Adresse keine Modellliste bereit, daher konnte auch der API-Schlüssel nicht überprüft werden. Bitte überprüfen Sie die URL, insbesondere ob sie das API-Versionssegment enthält (zum Beispiel https://example.com/v1).
               not_openai_compatible: hat keine gültige Modellliste zurückgegeben. Bitte stellen Sie sicher, dass die URL auf einen OpenAI-API-kompatiblen Endpunkt verweist, einschließlich des API-Versionssegments (zum Beispiel https://example.com/v1).
               request_timed_out: hat nicht rechtzeitig geantwortet. Bitte stellen Sie sicher, dass der LLM-Server erreichbar und nicht überlastet ist.
@@ -146,10 +146,10 @@ de:
         not_indexing: Dieser semantische Index wird gerade nicht indiziert.
         stopped: Die Indizierung von „%{title}“ wurde gestoppt.
     llm_connections:
-      header_description: Verbinden Sie OpenProject mit einem LLM-Server und überprüfen Sie die angebotenen Modelle.
+      header_description: Verbinden Sie PrvisProjects mit einem LLM-Server und überprüfen Sie die angebotenen Modelle.
       delete_api_key:
         configured_from_env: Diese Verbindung wird über die Umgebung konfiguriert und kann hier nicht geändert werden.
-        description: OpenProject sendet bei seinen Anfragen keinen API-Schlüssel mehr. Die Funktionen arbeiten nur weiter, wenn der Server keine Authentifizierung erfordert. Sie können jederzeit einen neuen Schlüssel eingeben.
+        description: PrvisProjects sendet bei seinen Anfragen keinen API-Schlüssel mehr. Die Funktionen arbeiten nur weiter, wenn der Server keine Authentifizierung erfordert. Sie können jederzeit einen neuen Schlüssel eingeben.
         heading: Gespeicherten API-Schlüssel löschen?
         menu_label: API-Schlüssel entfernen
         success: Der API-Schlüssel wurde entfernt.
@@ -157,17 +157,17 @@ de:
       disabled_notice: Die LLM-Funktionen sind für diese Instanz deaktiviert. Aktivieren Sie sie zuerst hier.
       disconnect:
         configured_from_env: Diese Verbindung wird über die Umgebung konfiguriert und kann hier nicht geändert werden.
-        description: OpenProject verwendet den LLM-Server nicht mehr. KI-Funktionen sind nicht verfügbar, bis Sie die Verbindung wiederherstellen.
+        description: PrvisProjects verwendet den LLM-Server nicht mehr. KI-Funktionen sind nicht verfügbar, bis Sie die Verbindung wiederherstellen.
         heading: Verbindung zum LLM-Server trennen?
         keeps_bindings: 'Das für jede Funktion gewählte Modell bleibt erhalten: %{features}.'
         keeps_models: Die Modellliste bleibt erhalten, einschließlich aller manuell hinzugefügten Modelle.
         keeps_settings: Endpunkt und API-Format bleiben erhalten. Nur der gespeicherte API-Schlüssel wird entfernt.
         menu_label: Trennen
-        success: OpenProject hat die Verbindung zum LLM-Server getrennt.
+        success: PrvisProjects hat die Verbindung zum LLM-Server getrennt.
         title: Trennen
       form:
         api_format_caption: Die API, die der Server unterstützt. Wählen Sie „OpenAI“ für die meisten Gateways und selbst gehosteten Server.
-        api_key_caption: Der Schlüssel, mit dem sich OpenProject beim Server authentifiziert. Lassen Sie das Feld leer, wenn der Server keine Authentifizierung erfordert.
+        api_key_caption: Der Schlüssel, mit dem sich PrvisProjects beim Server authentifiziert. Lassen Sie das Feld leer, wenn der Server keine Authentifizierung erfordert.
         api_key_caption_discarded: Der eingegebene Schlüssel wurde nicht gespeichert und wird nicht erneut angezeigt. Geben Sie ihn noch einmal ein, um ihn zu speichern, oder lassen Sie das Feld leer, um den gespeicherten Schlüssel beizubehalten.
         api_key_caption_env: Der Schlüssel stammt aus der Umgebung.
         api_key_remove: Schlüssel entfernen
@@ -177,7 +177,7 @@ de:
         env_pending: Diese Verbindung wird über Umgebungsvariablen konfiguriert, die aber noch nicht übernommen wurden. Beim nächsten Seeding der Datenbank werden die folgenden Werte ersetzt und diese Seite wird gesperrt.
         label_connecting: LLM-Server wird kontaktiert…
         llm_features_enabled_caption: Wenn deaktiviert, funktionieren keine LLM-gestützten KI-Funktionen mehr. Die Verbindungseinstellungen bleiben erhalten.
-        server_description: Verbinden Sie OpenProject mit einem Server, der das API-Format „%{api_format}“ unterstützt, damit KI-Funktionen ihn nutzen können. Welcher Server das ist, legt die folgende Host-URL fest.
+        server_description: Verbinden Sie PrvisProjects mit einem Server, der das API-Format „%{api_format}“ unterstützt, damit KI-Funktionen ihn nutzen können. Welcher Server das ist, legt die folgende Host-URL fest.
         server_group: Server
       tabs:
         connection: Verbindung
@@ -203,7 +203,7 @@ de:
       create_health_status_report:
         success: Die Überprüfungen wurden ausgeführt.
       show:
-        blankslate_description: Führen Sie die Überprüfungen aus, um festzustellen, ob OpenProject den LLM-Server erreichen kann, ob dieser den API-Schlüssel akzeptiert und ob jede KI-Funktion über ein nutzbares Modell verfügt.
+        blankslate_description: Führen Sie die Überprüfungen aus, um festzustellen, ob PrvisProjects den LLM-Server erreichen kann, ob dieser den API-Schlüssel akzeptiert und ob jede KI-Funktion über ein nutzbares Modell verfügt.
         blankslate_heading: Diese Verbindung wurde noch nicht überprüft
         download: Bericht herunterladen
         last_check: 'Zuletzt überprüft: %{datetime}.'
@@ -230,7 +230,7 @@ de:
         success: "%{model} wurde entfernt."
         title: Modell entfernen
       edit:
-        description: Bearbeiten, wie OpenProject dieses Modell verwendet.
+        description: Bearbeiten, wie PrvisProjects dieses Modell verwendet.
       form:
         context_window: Kontextfenster
         context_window_caption: Wie viele Token dieses Modell akzeptiert. Leer lassen, wenn Sie es nicht wissen.
@@ -325,7 +325,7 @@ de:
         catalogue_stale_settings: Die Verbindungseinstellungen wurden nach der letzten Aktualisierung der Modellliste geändert. Aktualisieren Sie die Modelle im Tab „Modelle“.
         chat_failed: Der Server hat eine Anfrage für %{model} mit dem Status %{status} abgelehnt.
         connection_disabled: Die Verbindung ist konfiguriert, aber deaktiviert, daher wird sie von keiner Funktion verwendet.
-        connection_error: Der Server konnte nicht erreicht werden. Bitte stellen Sie sicher, dass er läuft und von OpenProject aus erreichbar ist.
+        connection_error: Der Server konnte nicht erreicht werden. Bitte stellen Sie sicher, dass er läuft und von PrvisProjects aus erreichbar ist.
         default_model_missing: "%{model} wird vom Server nicht mehr angeboten."
         default_model_unset: Im Tab „Modelle“ wurde kein Standardmodell ausgewählt, daher greifen die Funktionen auf ihre eigene Auswahl zurück.
         empty_completion: "%{model} hat mit einer leeren Nachricht geantwortet."
@@ -345,7 +345,7 @@ de:
         semantic_index_model_missing: Der aktive semantische Index „%{title}“ wurde mit %{model} erstellt, das der Server nicht mehr anbietet. Aktivieren Sie einen anderen semantischen Index, damit die Suche nach Bedeutung weiterhin funktioniert.
         server_error: Der Server hat mit dem Status %{status} geantwortet.
         ssrf_filtered: Der Endpunkt wird zu einer blockierten Adresse aufgelöst.
-        unsupported_api_format: "%{api_format} erfordert Zugangsdaten, die OpenProject nicht speichern kann."
+        unsupported_api_format: "%{api_format} erfordert Zugangsdaten, die PrvisProjects nicht speichern kann."
       features:
         active_semantic_index_intact: Das Modell des aktiven semantischen Index ist noch verfügbar
         bindings_resolvable: Jede Funktion hat ein nutzbares Modell

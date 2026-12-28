@@ -23,4 +23,4 @@ hy:
   label_job_status_plural: Աշխատանքների կարգավիճակներ
   plugin_openproject_job_status:
     description: Ֆոնային աշխատանքների ցուցակ և կարգավիճակ։
-    name: OpenProject-ի աշխատանքի կարգավիճակ
+    name: PrvisProjects-ի աշխատանքի կարգավիճակ

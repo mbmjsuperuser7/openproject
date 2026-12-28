@@ -21,8 +21,8 @@ es:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Proporciona una API plug-in para soportar webhooks de OpenProject para una mejor integración de terceros.
-    name: Webhooks de OpenProject
+    description: Proporciona una API plug-in para soportar webhooks de PrvisProjects para una mejor integración de terceros.
+    name: Webhooks de PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ es:
         created: Creado
         internal_comment: Comentario interno
         updated: Actualizado
-      explanation_html: 'Al producirse un evento como la creación de un paquete de trabajo o una actualización en un proyecto, OpenProject enviará una solicitud POST a los puntos finales web configurados. A menudo, el evento se envía una vez transcurrido el [periodo de agregación configurado](aggregation_path).
+      explanation_html: 'Al producirse un evento como la creación de un paquete de trabajo o una actualización en un proyecto, PrvisProjects enviará una solicitud POST a los puntos finales web configurados. A menudo, el evento se envía una vez transcurrido el [periodo de agregación configurado](aggregation_path).
 
         '
       form:
@@ -56,7 +56,7 @@ es:
           selected: Solo los proyectos seleccionados
           title: Proyectos habilitados
         secret:
-          description: 'Si se establece el valor secreto, OpenProject se usará para firmar la carga del webhook.
+          description: 'Si se establece el valor secreto, PrvisProjects se usará para firmar la carga del webhook.
 
             '
         selected_project_ids:

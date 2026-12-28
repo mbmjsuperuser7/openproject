@@ -576,7 +576,7 @@ vi:
   placeholder_meeting_template_select_project_first: Select a project first
   placeholder_section_select_meeting_first: Lựa chọn cuộc họp là bắt buộc trước tiên
   plugin_openproject_meeting:
-    description: Mô-đun này bổ sung thêm các chức năng hỗ trợ các cuộc họp dự án cho OpenProject. Các cuộc họp có thể được lên lịch bằng cách chọn những người được mời từ cùng một dự án để tham gia cuộc họp. Một chương trình nghị sự có thể được tạo và gửi cho những người được mời. Sau cuộc họp, người tham dự có thể được chọn và biên bản có thể được tạo dựa trên chương trình nghị sự. Cuối cùng, biên bản có thể được gửi đến tất cả những người tham dự và những người được mời.
+    description: Mô-đun này bổ sung thêm các chức năng hỗ trợ các cuộc họp dự án cho PrvisProjects. Các cuộc họp có thể được lên lịch bằng cách chọn những người được mời từ cùng một dự án để tham gia cuộc họp. Một chương trình nghị sự có thể được tạo và gửi cho những người được mời. Sau cuộc họp, người tham dự có thể được chọn và biên bản có thể được tạo dựa trên chương trình nghị sự. Cuối cùng, biên bản có thể được gửi đến tất cả những người tham dự và những người được mời.
     name: Cuộc họp dự án mở
   project_module_meetings: các cuộc họp
   recurring_meeting:

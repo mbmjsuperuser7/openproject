@@ -615,7 +615,7 @@ hu:
         empty: nem lehet üres.
         enterprise_plan_required: requires at least the %{plan_name}.
         error_conflict: Az adatokat frissítette egy másik felhasználó időközben.
-        error_enterprise_only: "%{action} is only available in the OpenProject Enterprise edition."
+        error_enterprise_only: "%{action} is only available in the PrvisProjects Enterprise edition."
         error_not_found: not found.
         error_readonly: írása megkísérelve, de nem írható.
         error_unauthorized: lehet, hogy nem érhető el.
@@ -669,7 +669,7 @@ hu:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: a maximális hossznak kisebbnek vagy egyenlőnek kell lennie.
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: már foglalt.
@@ -944,7 +944,7 @@ hu:
         repository:
           invalid_url: nem érvényes tároló URL vagy útvonal.
           must_not_be_ssh: nem lehet SSH url.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: nem egy könyvtár.
           not_available: SCM szolgáltató nem elérhető
           not_whitelisted: a konfiguráció nem engedélyezi.
@@ -1530,15 +1530,15 @@ hu:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1554,13 +1554,13 @@ hu:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Színséma
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Egyéni)"
       colors:
         accent-color: Kiemelőszín
@@ -1627,7 +1627,7 @@ hu:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc memory allocator
@@ -1645,7 +1645,7 @@ hu:
         title: Béta – Próbáld ki!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1673,7 +1673,7 @@ hu:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -1823,7 +1823,7 @@ hu:
           import_dialog:
             confirm: Megértettem, és van biztonsági másolatom
             confirm_button: Importálás indítása
-            description: 'Az importálás módosítja az OpenProject konfigurációját. Az importálás után lehetősége lesz áttekinteni a változásokat. Az áttekintés során dönthet úgy, hogy visszavonja vagy jóváhagyja az importálást. A jóváhagyás után a visszavonás már nem lehetséges. Ezért kérjük, győződjön meg arról, hogy rendelkezik [az OpenProject-példányáról készült biztonsági másolattal](link), mielőtt továbbhaladna.
+            description: 'Az importálás módosítja az PrvisProjects konfigurációját. Az importálás után lehetősége lesz áttekinteni a változásokat. Az áttekintés során dönthet úgy, hogy visszavonja vagy jóváhagyja az importálást. A jóváhagyás után a visszavonás már nem lehetséges. Ezért kérjük, győződjön meg arról, hogy rendelkezik [az PrvisProjects-példányáról készült biztonsági másolattal](link), mielőtt továbbhaladna.
 
               '
             title: Kérjük, győződjön meg róla, hogy van biztonsági másolata!
@@ -1921,7 +1921,7 @@ hu:
               button_continue: Folytatás
               button_select: Select projects
               button_select_projects: Select projects to import
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Kész
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2055,11 +2055,11 @@ hu:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: A modellkontextus-protokoll lehetővé teszi az AI-ügynökök számára, hogy felhasználóiknak az adott OpenProject-példány által elérhetővé tett eszközöket és erőforrásokat biztosítsák. Ez a funkció még béta állapotban van.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: A modellkontextus-protokoll lehetővé teszi az AI-ügynökök számára, hogy felhasználóiknak az adott PrvisProjects-példány által elérhetővé tett eszközöket és erőforrásokat biztosítsák. Ez a funkció még béta állapotban van.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Erőforrások
         resources_submit: Források frissítése
-        tools_description: Az OpenProject a következő eszközöket támogatja. Mindegyiket tetszés szerint engedélyezheti, átnevezheti és leírhatja. További információkért kérjük, olvassa el az [MCP-eszközökről szóló dokumentációt](docs_url).
+        tools_description: Az PrvisProjects a következő eszközöket támogatja. Mindegyiket tetszés szerint engedélyezheti, átnevezheti és leírhatja. További információkért kérjük, olvassa el az [MCP-eszközökről szóló dokumentációt](docs_url).
         tools_heading: Eszközök
         tools_submit: Frissítő eszközök
       multi_update:
@@ -2141,19 +2141,19 @@ hu:
       edit:
         label_delete_scim_client: Delete SCIM client
       form:
-        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in OpenProject.
-        authentication_method_description_html: This is how the SCIM client authenticates at OpenProject. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
+        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in PrvisProjects.
+        authentication_method_description_html: This is how the SCIM client authenticates at PrvisProjects. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
         description: Please refer to our [documentation on configuring SCIM clients](docs_url) for more information on these configuration options.
         jwt_sub_description: For example, for Keycloak, this is the UUID of the service account  associated with the SCIM client. Consult [our documentation](docs_url) to learn how to find  the subject claim for your use case.
         name_description: Choose a name that will help other admins better understand why this client was configured.
       index:
-        description: SCIM clients configured here are able to interact with OpenProject SCIM server API to provision, update, and deprovision user accounts and groups.
+        description: SCIM clients configured here are able to interact with PrvisProjects SCIM server API to provision, update, and deprovision user accounts and groups.
         label_create_button: Add SCIM client
       new:
         title: New SCIM client
       revoke_static_token_dialog_component:
         confirm_button: Visszavonás
-        description: The SCIM client that uses this token will no longer be able to access OpenProject's SCIM server API.
+        description: The SCIM client that uses this token will no longer be able to access PrvisProjects's SCIM server API.
         heading: Are you sure you want to revoke this token?
         title: Revoke static token
       table_component:
@@ -2162,7 +2162,7 @@ hu:
           title: No SCIM clients configured yet
         user_count: Felhasználók
       token_list_component:
-        description: The tokens you generate here can be passed by a SCIM client to access the OpenProject SCIM API.
+        description: The tokens you generate here can be passed by a SCIM client to access the PrvisProjects SCIM API.
         heading: Tokens
         label_add_token: Token
         label_aria_add_token: Add token
@@ -2236,7 +2236,7 @@ hu:
             one: "... %{count} more project"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2576,7 +2576,7 @@ hu:
     work_package_id: Feladatcsoport
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Login and registration
@@ -2601,7 +2601,7 @@ hu:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2631,7 +2631,7 @@ hu:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: Visszaállítási kulcs létrehozása
       heading_reset: Visszaállítási kulcs törlése
-      implications: 'A biztonsági mentések engedélyezésével a szükséges jogosultságokkal és ezzel a biztonsági mentési jogkivonattal rendelkező felhasználók letölthetnek egy biztonsági másolatot, amely tartalmazza az OpenProject telepítés összes adatát. Ez magában foglalja az összes többi felhasználó adatait.
+      implications: 'A biztonsági mentések engedélyezésével a szükséges jogosultságokkal és ezzel a biztonsági mentési jogkivonattal rendelkező felhasználók letölthetnek egy biztonsági másolatot, amely tartalmazza az PrvisProjects telepítés összes adatát. Ez magában foglalja az összes többi felhasználó adatait.
 
         '
       info: 'A biztonsági mentés létrehozásához biztonsági másolatot kell generálnia. Minden alkalommal, amikor biztonsági másolatot szeretne kérni, meg kell adnia ezt a tokent. A biztonsági mentés törlésével letilthatja a biztonsági mentést ennél a felhasználónál.
@@ -2975,7 +2975,7 @@ hu:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: No role assignment
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Work package or project selection is required first
     project_specific_values:
@@ -3299,7 +3299,7 @@ hu:
       already_retrieved: 'Your trial enterprise token was already retrieved. Please check your emails for the token being attached. Please reach out to our support team if you need a new one.
 
         '
-      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of OpenProject Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
+      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of PrvisProjects Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
 
         '
       confirmation_subline: 'Please, check your inbox and follow the steps to start your 14-day free trial.
@@ -3308,13 +3308,13 @@ hu:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: The token will be valid for your currently configured host name.
       not_found: You have requested a trial token, but that request is no longer available. Please try again.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Request again
       resend_action: Resend confirmation email
       successfully_saved: Your trial enterprise token has been successfully retrieved.
       token_sent: Trial token requested
       wait_for_confirmation: We sent you an email to confirm your address in order to retrieve a trial token.
-      welcome_description: Get a quick overview of project management and team collaboration with OpenProject Enterprise edition.
+      welcome_description: Get a quick overview of project management and team collaboration with PrvisProjects Enterprise edition.
       welcome_title: Quick feature overview
     upsell:
       already_have_token: 'Already have a token? Add it using the button below to upgrade to the booked Enterprise plan.
@@ -3333,7 +3333,7 @@ hu:
         premium_features: Enterprise add-ons
         premium_features_text: Agilis táblák, egyedi téma és embléma, grafikonok, intelligens munkafolyamatok egyéni műveletekkel, teljes szövegű keresés a munkacsomag mellékletekhez és több kiválasztott egyéni mező.
         professional_support: Szakmai támogatás
-        professional_support_text: Megbízható támogatást kaphat a vezető támogató mérnököktől, akik szakértő ismeretekkel rendelkeznek az OpenProject futtatásáról üzleti szempontból kritikus környezetben.
+        professional_support_text: Megbízható támogatást kaphat a vezető támogató mérnököktől, akik szakértő ismeretekkel rendelkeznek az PrvisProjects futtatásáról üzleti szempontból kritikus környezetben.
       buy_now_button: Buy now
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3347,7 +3347,7 @@ hu:
       customize_life_cycle:
         description: Create and organize different project phases than the ones provided by PM2 project cycle planning.
       define_custom_style:
-        description: Testreszabhatja OpenProject telepítését saját logójával és színeivel.
+        description: Testreszabhatja PrvisProjects telepítését saját logójával és színeivel.
         more_info: 'Megjegyzés: a használt logó nyilvánosan elérhető lesz.'
         title: Custom color theme and logo
       edit_attribute_groups:
@@ -3357,7 +3357,7 @@ hu:
           related: Add a table of related work packages
           rename: Az attribútumszakaszok átnevezése
       hide_banner: Hide this banner
-      homescreen_description: 'Enterprise plans extend the Community edition of OpenProject with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running OpenProject in a mission-critical environment.
+      homescreen_description: 'Enterprise plans extend the Community edition of PrvisProjects with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running PrvisProjects in a mission-critical environment.
 
         '
       homescreen_subline: By upgrading, you will also be supporting an open source project.
@@ -3373,7 +3373,7 @@ hu:
         description: Enable seamless and secure authentication for your Nextcloud storage with Single Sign-On. Simplify access management and enhance user convenience.
         title: Single Sign-On for Nextcloud Storage
       placeholder_users:
-        description: 'Placeholder users are a way to assign work packages to users who are not part of your project. They can be useful in a range of scenarios; for example, if you need to track tasks for a resource that is not yet named or available, or if you don’t want to give that person access to OpenProject but still want to track tasks assigned to them.
+        description: 'Placeholder users are a way to assign work packages to users who are not part of your project. They can be useful in a range of scenarios; for example, if you need to track tasks for a resource that is not yet named or available, or if you don’t want to give that person access to PrvisProjects but still want to track tasks assigned to them.
 
           '
         title: Teszt felhasználók
@@ -3392,7 +3392,7 @@ hu:
       readonly_work_packages:
         description: Mark work packages as read-only for specific statuses.
       scim_api:
-        description: Automatizálja a felhasználókezelést az OpenProjectben úgy, hogy a SCIM Server API-n keresztül zökkenőmentesen integrálja a külső identitáskezelő szolgáltatásokat, például a Microsoft Entrát vagy a Keycloakot. Az Enterprise vállalati csomagtól elérhető.
+        description: Automatizálja a felhasználókezelést az PrvisProjectsben úgy, hogy a SCIM Server API-n keresztül zökkenőmentesen integrálja a külső identitáskezelő szolgáltatásokat, például a Microsoft Entrát vagy a Keycloakot. Az Enterprise vállalati csomagtól elérhető.
         title: SCIM clients
       sso_auth_providers:
         description: Enable users to log in via external SSO providers using SAML or OpenID Connect for seamless access and integration with existing identity systems.
@@ -3404,7 +3404,7 @@ hu:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: Korlátlan
       virus_scanning:
-        description: Ensure uploaded files in OpenProject are scanned for viruses before being accessible by other users.
+        description: Ensure uploaded files in PrvisProjects are scanned for viruses before being accessible by other users.
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3448,7 +3448,7 @@ hu:
   error_check_user_and_role: Légy szíves válassz felhasználót és szerepkört
   error_code: 'Hibakód: %{code}'
   error_color_could_not_be_saved: A szín nem menthető
-  error_cookie_missing: Hiányzó OpenProject cookie. Ellenőrizze, hogy böngészőjében a cookie-k használata engedélyezve van, mert anélkül ez az alkalmazás nem tud megfelelően működni.
+  error_cookie_missing: Hiányzó PrvisProjects cookie. Ellenőrizze, hogy böngészőjében a cookie-k használata engedélyezve van, mert anélkül ez az alkalmazás nem tud megfelelően működni.
   error_custom_option_not_found: A beállítás nem létezik.
   error_enterprise_activation_user_limit: Fiókját nem lehet aktiválni (elérte a felhasználói korlátot). Kérjük, lépjen kapcsolatba rendszergazdájával a hozzáféréshez.
   error_enterprise_plan_needed: You need the %{plan} enterprise plan to perform this action.
@@ -3530,7 +3530,7 @@ hu:
   export:
     demo:
       button_text: Generate Demo PDF
-      footer: Generated by OpenProject
+      footer: Generated by PrvisProjects
       heading: Demo PDF
     dialog:
       columns:
@@ -3625,8 +3625,8 @@ hu:
   external_link_warning:
     continue_button: Continue to external website
     continue_message: Are you sure you want to proceed to the following external link?
-    title: Leaving OpenProject
-    warning_message: You are about to leave OpenProject and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
+    title: Leaving PrvisProjects
+    warning_message: You are about to leave PrvisProjects and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
   extraction:
     available:
       catdoc: Catdoc elérhető (opcionális)
@@ -3878,7 +3878,7 @@ hu:
       projects: Legújabb projektek ebben az esetben.
       users: Legújabb regisztrált felhasználók ebben az esetben.
     blocks:
-      community: OpenProject Közösség
+      community: PrvisProjects Közösség
       new_features:
         '18_0':
           new_features_list:
@@ -3891,7 +3891,7 @@ hu:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3907,7 +3907,7 @@ hu:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -3919,7 +3919,7 @@ hu:
       upsell:
         title: Váltás Vállalati Verzióra
     links:
-      blog: OpenProject blog
+      blog: PrvisProjects blog
       faq: GY. I. K.
       forums: Közösségi fórum
       glossary: Szószedet
@@ -4021,7 +4021,7 @@ hu:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Progress calculation updated
       status_changed: Status '%{status_name}'
-      system_update: 'OpenProject rendszerfrissítés:'
+      system_update: 'PrvisProjects rendszerfrissítés:'
       total_percent_complete_mode_changed_to_simple_average: Calculation of % Complete totals now based on a simple average of only % Complete values.
       total_percent_complete_mode_changed_to_work_weighted_average: Calculation of % Complete totals now weighted by Work.
       type_changed: Status updated
@@ -4189,7 +4189,7 @@ hu:
   label_custom_field_plural: Választható mezők
   label_custom_pdf_export_settings: Custom PDF export settings
   label_custom_style: Kinézet
-  label_custom_style_description: Choose how OpenProject looks to you with themes, select your default colors to use in the app and how exports look like.
+  label_custom_style_description: Choose how PrvisProjects looks to you with themes, select your default colors to use in the app and how exports look like.
   label_custom_touch_icon: Egyedi "touch-icon"
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Vezérlőpult
@@ -4216,7 +4216,7 @@ hu:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Csökkenő
@@ -4483,7 +4483,7 @@ hu:
   label_open_menu: Menü megnyitása
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: nyitott
-  label_openproject_website: OpenProject honlap
+  label_openproject_website: PrvisProjects honlap
   label_operator_all: is not empty
   label_operator_equals_all: is (AND)
   label_operator_equals_or: is (OR)
@@ -4842,25 +4842,25 @@ hu:
   label_zen_mode: Zen mode
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Opcionális: Az LDAP attribútumkulcsa, amely a <strong> ha van </strong> jelöli az OpenProject felhasználó adminisztrátorát. Hagyja üresen ha kétséges.'
+      admin_map_html: 'Opcionális: Az LDAP attribútumkulcsa, amely a <strong> ha van </strong> jelöli az PrvisProjects felhasználó adminisztrátorát. Hagyja üresen ha kétséges.'
       base_dn: |
-        Írja be annak az alrésznek az alap DN-jét az LDAP-ban, amelyben az OpenProject felhasználókat és csoportokat szeretne keresni.
-        Az OpenProject csak ebben a részfában biztosítja a megadott felhasználóneveket.
+        Írja be annak az alrésznek az alap DN-jét az LDAP-ban, amelyben az PrvisProjects felhasználókat és csoportokat szeretne keresni.
+        Az PrvisProjects csak ebben a részfában biztosítja a megadott felhasználóneveket.
         Példa: ou = felhasználók, dc = példa, dc = com
       filter_string: |
         Adjon hozzá egy opcionális RFC4515 szűrőt az LDAP -ban szűrt felhasználók számára visszaadott eredményekhez.
-        Ezzel korlátozhatja az OpenProject által hitelesítésre és csoportszinkronizálásra talált felhasználók körét.
+        Ezzel korlátozhatja az PrvisProjects által hitelesítésre és csoportszinkronizálásra talált felhasználók körét.
       filter_string_concat: |
-        Az OpenProject mindig szűri a felhasználó által megadott bejelentkezési attribútumot a rekord azonosítására. Ha itt megad egy szűrőt,
+        Az PrvisProjects mindig szűri a felhasználó által megadott bejelentkezési attribútumot a rekord azonosítására. Ha itt megad egy szűrőt,
         ÉS -sel lesz összekapcsolva. Alapértelmezés szerint a mindenre kiterjedő (objectClass =*) lesz szűrő.
-      generic_map: Az LDAP attribútumkulcsa, amely az OpenProject %{attribute} attribútumhoz van leképezve
+      generic_map: Az LDAP attribútumkulcsa, amely az PrvisProjects %{attribute} attribútumhoz van leképezve
       host: LDAP Kiszolgáló neve vagy IP címe
       login_map: Az LDAP attribútumkulcsa, amelyet az egyedi felhasználói bejelentkezés azonosítására használnak. Ez általában `uid` vagy` samAccountName`.
       name: Az LDAP kapcsolat tetszőleges neve
       onthefly_register: |
-        Ha bejelöli ezt a négyzetet, az OpenProject automatikusan új felhasználókat hoz létre az LDAP bejegyzéseikből
-        amikor először hitelesítenek az OpenProject segítségével.
-        Ha ezt nem jelöli, akkor az OpenProject már létező fiókjai csak az LDAP segítségével hitelesíthetők!
+        Ha bejelöli ezt a négyzetet, az PrvisProjects automatikusan új felhasználókat hoz létre az LDAP bejegyzéseikből
+        amikor először hitelesítenek az PrvisProjects segítségével.
+        Ha ezt nem jelöli, akkor az PrvisProjects már létező fiókjai csak az LDAP segítségével hitelesíthetők!
       system_user_dn_html: |
         Enter the DN of the system user used for read-only access.
         <br>
@@ -4875,7 +4875,7 @@ hu:
     sync_failed: 'Sikertelen szinkronizálás az LDAP-ból: %{message}.'
     system_account: Rendszer fiók
     system_account_legend: |
-      Az OpenProject csak olvasható hozzáférést igényel egy rendszerfiókon keresztül az LDAP-fában lévő felhasználók és csoportok kereséséhez.
+      Az PrvisProjects csak olvasható hozzáférést igényel egy rendszerfiókon keresztül az LDAP-fában lévő felhasználók és csoportok kereséséhez.
       A következő szakaszban adja meg a rendszerfelhasználó bind hitelesítő adatait.
     technical_warning: |
       This LDAP form requires technical knowledge of your LDAP / Active Directory setup.
@@ -4897,7 +4897,7 @@ hu:
 
         '
     user_settings: Attribútum-leképezés
-    user_settings_legend: 'Az alábbi mezők a felhasználók létrehozásához kapcsolódnak LDAP bejegyzések alapján az OpenProject-ben, és ahhoz mely LDAP tulajdonságok lesznek felhasználva OpenProject felhasználó tulajdonságainak deffiniálásakor (tulajdonság társítás).
+    user_settings_legend: 'Az alábbi mezők a felhasználók létrehozásához kapcsolódnak LDAP bejegyzések alapján az PrvisProjects-ben, és ahhoz mely LDAP tulajdonságok lesznek felhasználva PrvisProjects felhasználó tulajdonságainak deffiniálásakor (tulajdonság társítás).
 
       '
   link: link
@@ -5046,24 +5046,24 @@ hu:
 
     '
   mail_body_backup_token_reset_user_info: A visszaállítási kulcs törölve.
-  mail_body_backup_token_warning: 'Ha nem te voltál, azonnal jelentkezz be az OpenProject szolgáltatásba, és állítsd újra.
+  mail_body_backup_token_warning: 'Ha nem te voltál, azonnal jelentkezz be az PrvisProjects szolgáltatásba, és állítsd újra.
 
     '
   mail_body_backup_waiting_period: A visszaállítási kulcs még %{hours} óráig érvényes.
   mail_body_group_reminder: 'A "%{group}" csoporthoz rendelt %{count} feladat határidős az elkövetkező %{days} napban:'
-  mail_body_incoming_email_error: Az OpenProjectnek küldött e-mailt nem sikerült feldolgozni.
+  mail_body_incoming_email_error: Az PrvisProjectsnek küldött e-mailt nem sikerült feldolgozni.
   mail_body_incoming_email_error_in_reply_to: "%{received_at} %{from_email} írta"
   mail_body_incoming_email_error_logs: Naplók
   mail_body_lost_password: 'A jelszó módosításához kattintson az alábbi linkre:'
   mail_body_register: 'Üdvözli a %{app_title}. Kérjük, aktiválja fiókját erre a linkre kattintva:'
-  mail_body_register_closing: Az OpenProject csapata
+  mail_body_register_closing: Az PrvisProjects csapata
   mail_body_register_ending: Maradj kapcsolatban! Üdvözlettel,
   mail_body_register_header_title: 'Projekttag meghívó e -mail
 
     '
   mail_body_register_links_html: |
     Nyugodtan böngésszen YouTube-csatornánkon (%{youtube_link}), ahol webináriumot biztosítunk (%{webinar_link})
-    és „Kezdő lépések” videók (%{get_started_link}), hogy a lehető legegyszerűbbé tegye az OpenProject első lépéseit.
+    és „Kezdő lépések” videók (%{get_started_link}), hogy a lehető legegyszerűbbé tegye az PrvisProjects első lépéseit.
     <br />
     Ha további kérdései vannak, tekintse meg dokumentációnkat (%{documentation_link}), vagy forduljon rendszergazdájához.
   mail_body_register_user: Kedves %{name},
@@ -5100,14 +5100,14 @@ hu:
   mail_subject_account_activation_request: "%{value} fiók aktiválásának kérése"
   mail_subject_backup_ready: A biztonsági mentés elkészült
   mail_subject_backup_token_reset: Biztonsági mentés token visszaállítás
-  mail_subject_incoming_email_error: Az OpenProjectnek küldött e-mailt nem sikerült feldolgozni.
+  mail_subject_incoming_email_error: Az PrvisProjectsnek küldött e-mailt nem sikerült feldolgozni.
   mail_subject_lost_password: A jelszavad %{value}
   mail_subject_register: A %{value} fiókód aktiválása
   mail_subject_wiki_content_added: "'%{id}' wiki oldal hozzáadva"
   mail_subject_wiki_content_updated: "'%{id}' wiki oldal frissítve"
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Fizetés módjának frissítése ([here](upgrade_url))
@@ -5116,7 +5116,7 @@ hu:
     subject: A felhasználó aktiválási korlátját elérte
   mcp_configurations:
     server_url_component:
-      caption: Az az URL-cím, amelyen az OpenProject MCP-kiszolgáló elérhető lesz. Az MCP-kliensek beállításához szükséges.
+      caption: Az az URL-cím, amelyen az PrvisProjects MCP-kiszolgáló elérhető lesz. Az MCP-kliensek beállításához szükséges.
       label: Kiszolgáló webcíme
   members:
     columns:
@@ -5243,7 +5243,7 @@ hu:
   my_account:
     access_tokens:
       access_tokens: Hozzáférési token
-      description: Provider tokens are issued by OpenProject, allowing other applications to access it. Client tokens are issued by other applications, allowing OpenProject to access them.
+      description: Provider tokens are issued by PrvisProjects, allowing other applications to access it. Client tokens are issued by other applications, allowing PrvisProjects to access them.
       expired_on: Expired on %{date}
       headers:
         action: Művelet
@@ -5253,7 +5253,7 @@ hu:
         blank_title: No iCalendar token
         disabled_text: iCalendar subscriptions are not enabled by the administrator. Please contact your administrator to use this feature.
         table_title: iCalendar tokens
-        text_hint_link: iCalendar tokens allow users to [subscribe to OpenProject calendars](docs_url) and view up-to-date work package information from external clients.
+        text_hint_link: iCalendar tokens allow users to [subscribe to PrvisProjects calendars](docs_url) and view up-to-date work package information from external clients.
         title: iCalendar
       indefinite_expiration: Soha
       no_results:
@@ -5265,7 +5265,7 @@ hu:
         blank_title: No OAuth application token
         last_refreshed_at: Last refreshed at
         table_title: OAuth application tokens
-        text_hint: OAuth application tokens allow third-party applications to connect with this OpenProject instance.
+        text_hint: OAuth application tokens allow third-party applications to connect with this PrvisProjects instance.
         title: OAuth
       oauth_client:
         blank_description: There are no OAuth client tokens yet.
@@ -5275,7 +5275,7 @@ hu:
         remove_token: Do you really want to remove this token? You will need to login again on %{integration}.
         removed: OAuth client token successfully removed
         table_title: OAuth client tokens
-        text_hint: OAuth client tokens allow this OpenProject instance to connect with external applications, such as file storages.
+        text_hint: OAuth client tokens allow this PrvisProjects instance to connect with external applications, such as file storages.
         title: OAuth
         unknown_integration: Unknown
       simple_revoke_confirmation: Are you sure you want to revoke this token?
@@ -5293,7 +5293,7 @@ hu:
         disabled_text: API tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: API token
         table_title: API tokens
-        text_hint: API tokens allow third-party applications to communicate with this OpenProject instance via REST APIs.
+        text_hint: API tokens allow third-party applications to communicate with this PrvisProjects instance via REST APIs.
         title: API
       token/rss:
         add_button: RSS-azonosító
@@ -5302,7 +5302,7 @@ hu:
         disabled_text: RSS tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: RSS token
         table_title: RSS tokens
-        text_hint: RSS tokens allow users to keep up with the latest changes in this OpenProject instance via an external RSS reader.
+        text_hint: RSS tokens allow users to keep up with the latest changes in this PrvisProjects instance via an external RSS reader.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5385,7 +5385,7 @@ hu:
       no_results_content_text: Hír hozzáadása
       no_results_title_text: Nincs megjeleníthető hír.
   no_results_title_text: Nincs megjeleníthető adat.
-  noscript_description: Engedélyezze a JavaScriptet, hogy használni tudja az OpenProjectet !
+  noscript_description: Engedélyezze a JavaScriptet, hogy használni tudja az PrvisProjectset !
   noscript_heading: JavaScript le van tiltva
   noscript_learn_more: További információ
   note: Szöveg
@@ -5413,7 +5413,7 @@ hu:
   notice_account_updated: A hozzáférési adatok sikeresen frissítve.
   notice_account_wrong_password: Hibás jelszó
   notice_activation_failed: A fiókot nem lehet aktiválni.
-  notice_attachment_migration_wiki_page: 'Ez az oldal automatikusan jött létre az OpenProject frissítésekor. Tartalmazza az összes mellékletet az alábbiakhoz: %{container_type} %{container_name}.
+  notice_attachment_migration_wiki_page: 'Ez az oldal automatikusan jött létre az PrvisProjects frissítésekor. Tartalmazza az összes mellékletet az alábbiakhoz: %{container_type} %{container_name}.
 
     '
   notice_auth_stage_error: Autentikációs szakasz '%{stage}' nem sikerült.
@@ -5528,7 +5528,7 @@ hu:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5546,14 +5546,14 @@ hu:
         '
       prompt_html: Engedélyezze <strong>%{application_name}</strong> hogy használhassa a felhasználó<em>%{login}</em>
       title: Engedélyezze %{application_name}
-      wants_to_access_html: 'Ez az alkalmazás hozzáférést kér az Ön OpenProject-fiókjához. <br/> <strong>A következő jogosultságokat kérte:</strong>
+      wants_to_access_html: 'Ez az alkalmazás hozzáférést kér az Ön PrvisProjects-fiókjához. <br/> <strong>A következő jogosultságokat kérte:</strong>
 
         '
     authorization_error: Engedélyezési hiba történt.
     client_credentials: 'Az ügyfél hitelesítő adataihoz használt felhasználó
 
       '
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: 'Az ügyfél hitelesítő adathoz felhasználó beállítása
@@ -5563,7 +5563,7 @@ hu:
 
       '
     client_id: Ügyfél azonosító
-    client_secret_notice: 'Ez az egyetlen alkalom, amikor kinyomtathatjuk az ügyfél titkát, jegyezze fel és tartsa biztonságban. Jelszóként kell kezelni, és az OpenProject később nem tudja lekérni.
+    client_secret_notice: 'Ez az egyetlen alkalom, amikor kinyomtathatjuk az ügyfél titkát, jegyezze fel és tartsa biztonságban. Jelszóként kell kezelni, és az PrvisProjects később nem tudja lekérni.
 
       '
     confirm_revoke_my_application:
@@ -5590,17 +5590,17 @@ hu:
     my_registered_applications: Regisztrált OAuth alkalmazások
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Az alkalmazás teljes olvasási és írási hozzáférést kap az OpenProject API v3 verzióhoz az Ön nevében végzett műveletek elvégzéséhez.
+      api_v3_text: Az alkalmazás teljes olvasási és írási hozzáférést kap az PrvisProjects API v3 verzióhoz az Ön nevében végzett műveletek elvégzéséhez.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Az alkalmazás hozzáférést kap az OpenProject MCP végpontokhoz. Ezek az APIv3 korlátozott részhalmaza, amelyet kifejezetten mesterséges intelligencia-ügynökökkel való használatra alakítottak ki.
+      mcp_text: Az alkalmazás hozzáférést kap az PrvisProjects MCP végpontokhoz. Ezek az APIv3 korlátozott részhalmaza, amelyet kifejezetten mesterséges intelligencia-ügynökökkel való használatra alakítottak ki.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 Authorization grant unsuccessful
       oauth_client_not_found: OAuth2 client not found in 'callback' endpoint (redirect_uri).
-      oauth_client_not_found_explanation: 'This error appears after you have updated the client_id and client_secret in OpenProject, but haven''t updated the ''Return URI'' field in the OAuth2 provider.
+      oauth_client_not_found_explanation: 'This error appears after you have updated the client_id and client_secret in PrvisProjects, but haven''t updated the ''Return URI'' field in the OAuth2 provider.
 
         '
       oauth_code_not_present: OAuth2 'code' not found in 'callback' endpoint (redirect_uri).
@@ -5613,12 +5613,12 @@ hu:
       oauth_returned_json_error: OAuth2 returned a JSON error
       oauth_returned_standard_error: OAuth2 returned an internal error
       oauth_state_not_present: OAuth2 'state' not found in 'callback' endpoint (redirect_uri).
-      oauth_state_not_present_explanation: 'The ''state'' is used to indicate to OpenProject where to continue after a successful OAuth2 authorization. A missing ''state'' is an internal error that may appear during setup. Please contact your system administrator.
+      oauth_state_not_present_explanation: 'The ''state'' is used to indicate to PrvisProjects where to continue after a successful OAuth2 authorization. A missing ''state'' is an internal error that may appear during setup. Please contact your system administrator.
 
         '
       rack_oauth2:
         client_secret_invalid: Client secret is invalid (client_secret_invalid)
-        invalid_client: The OAuth2 Authorization Server doesn't recognize OpenProject (invalid_client).
+        invalid_client: The OAuth2 Authorization Server doesn't recognize PrvisProjects (invalid_client).
         invalid_grant: The OAuth2 Authorization Server asks you to reauthorize (invalid_grant).
         invalid_request: 'OAuth2 Authorization Server responded with ''invalid_request''. This error appears if you try to authorize multiple times or in case of technical issues.
 
@@ -5645,7 +5645,7 @@ hu:
   onboarding:
     heading_getting_started: Áttekintés
     select_language: Kéjük válasszon nyelvet
-    text_getting_started_description: Get a quick overview of project management and team collaboration with OpenProject. You can restart this video from the help menu.
+    text_getting_started_description: Get a quick overview of project management and team collaboration with PrvisProjects. You can restart this video from the help menu.
     welcome: Üdvözli a %{app_title}
   op_dry_validation:
     errors:
@@ -5892,7 +5892,7 @@ hu:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: Tároló verziók megtekintése az OpenProject-ben
+  permission_view_changesets: Tároló verziók megtekintése az PrvisProjects-ben
   permission_view_commit_author_statistics: Szerző,statisztika megtekintése
   permission_view_dashboards: View dashboards
   permission_view_internal_comments: View internal comments
@@ -5940,10 +5940,10 @@ hu:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: Integration of OmniAuth strategy providers for authentication in OpenProject.
-    name: OpenProject hitelesítési bővítmények
+    description: Integration of OmniAuth strategy providers for authentication in PrvisProjects.
+    name: PrvisProjects hitelesítési bővítmények
   plugin_openproject_auth_saml:
-    description: Hozzáadja az OmniAuth SAML-szolgáltatót az OpenProjecthez
+    description: Hozzáadja az OmniAuth SAML-szolgáltatót az PrvisProjectshez
     name: OmniAuth SAML / Egyszeri bejelentkezés
   portfolio:
     count:
@@ -6355,7 +6355,7 @@ hu:
     delete_sucessful: A tároló törölve lett.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6370,8 +6370,8 @@ hu:
       filesystem_access_failed: 'Hiba merült fel a tároló fájlrendszeren való elérésekor: %{message}'
       managed_delete: Nem lehet törölni a használt tárolót.
       managed_delete_local: 'Nem lehetséges törölni a helyi tárolót a fájlrendszeren a ''%{path}'' helyen: %{error_message}'
-      not_manageable: A tároló típusa OpenProjecttel nem kezelhető.
-      path_permission_failed: 'Hiba merült fel a következő létrehozásakor: %{path}. Kérem, biztosítsa az OpenProject írási jogát a könyvtárban.'
+      not_manageable: A tároló típusa PrvisProjectstel nem kezelhető.
+      path_permission_failed: 'Hiba merült fel a következő létrehozásakor: %{path}. Kérem, biztosítsa az PrvisProjects írási jogát a könyvtárban.'
       remote_call_failed: 'A kezelt távoli ág hívása meghiúsult: ''%{message}'' (Code: %{code})'
       remote_invalid_response: Érvénytelen választ kapott a távoli felügyelettől.
       remote_save_failed: A tároló nem menthető a távoli ágról (remote) származó paraméterekkel.
@@ -6382,11 +6382,11 @@ hu:
         managed_url: Ez a kezelt (helyi) Git tároló URL-e.
         path: Adja meg a helyi Git tároló elérési útját (pl. %{example_path} ). Távoli tárolót is használhat http(s):// vagy file:// kezdettel, ami aztán helyben klónozásra kerül.
         path_encoding: 'Git útvonal kódolásának felülírása (Alapértelmezett: UTF-8)'
-      local_introduction: Ha rendelkezik meglévő helyi Git tárolóval, akkor az OpenProject alkalmazáson belül kapcsolódhat hozzá.
+      local_introduction: Ha rendelkezik meglévő helyi Git tárolóval, akkor az PrvisProjects alkalmazáson belül kapcsolódhat hozzá.
       local_title: Hivatkozás egy meglévő helyi tárolóra
       local_url: Helyi URL
-      managed_introduction: Engedélyezze, hogy az OpenProject automatikusan létrehozza és integrálja a helyi Git tárolót.
-      managed_title: Git tároló integrálva az OpenProject-be
+      managed_introduction: Engedélyezze, hogy az PrvisProjects automatikusan létrehozza és integrálja a helyi Git tárolót.
+      managed_title: Git tároló integrálva az PrvisProjects-be
       managed_url: Kezelt URL
       path: Git tároló elérési útja
       path_encoding: Elérési út kódolás
@@ -6399,7 +6399,7 @@ hu:
     scm_types:
       existing: Hivatkozás egy meglévő tárolóra
       local: Hivatkozás egy meglévő helyi tárolóra
-      managed: Új tároló létrehozása az OpenProject-ben
+      managed: Új tároló létrehozása az PrvisProjects-ben
     scm_vendor: Forrás menedzsment rendszer
     settings:
       automatic_managed_repos: A kezelt tárolók automatikus létrehozatala
@@ -6407,21 +6407,21 @@ hu:
       automatic_managed_repos_text: Ha itt állít be egy csomagtárolót, az újonnan létrehozott projektek automatikusan megkapják az adott csomagtároló kezelt tárolóját.
     storage:
       not_available: A lemez felhasználási adatai nem érhetőek el a tárolón.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: Menjen a beállítások oldalra
       setup_documentation_details: 'Ha segítségre van szüksége egy új fájltároló beállításához, kérjük, ellenőrizze a dokumentációt:'
       setup_documentation_details_link_text: File storages setup
       show_warning_details: A fájltároló használatához ne felejtsd el aktiválni a modult és az adott tárolót az egyes kívánt projektek projektbeállításaiban.
       update_timeout: Tartsa meg az utolsó szükséges lemezterület-információt egy tárolóhoz N percig. Mivel egy tároló szükséges lemezterületének kiszámítása erőforrás igényes lehet, növelje ezt az értéket a teljesítmény növelésének érdekében.
     subversion:
-      existing_introduction: Ha rendelkezik meglévő Subversion tárolóval, akkor az OpenProject segítségével kapcsolódhat hozzá az alkalmazáson belül.
+      existing_introduction: Ha rendelkezik meglévő Subversion tárolóval, akkor az PrvisProjects segítségével kapcsolódhat hozzá az alkalmazáson belül.
       existing_title: Meglévő Subversion tároló
       existing_url: Létező URL
       instructions:
         managed_url: Ez egy hivatkozás kezelt (helyi) Subversion tárolóra.
         url: 'Adja meg az tároló URL-jét. Ez akár egy helyi tároló is lehet (kezdődő %{local_proto} ), vagy egy távoli cím. A következő URL-sémák támogatottak:'
-      managed_introduction: Hagyja, hogy az OpenProject hozza létre, és integrálja a helyi Subversion tárolót automatikusan.
-      managed_title: Subversion tároló integrálva az OpenProject-be
+      managed_introduction: Hagyja, hogy az PrvisProjects hozza létre, és integrálja a helyi Subversion tárolót automatikusan.
+      managed_title: Subversion tároló integrálva az PrvisProjects-be
       managed_url: Kezelt URL
       password: Tároló jelszava
       username: Tároló felhasználónév
@@ -6502,12 +6502,12 @@ hu:
   setting_antivirus_scan_action: Infected file action
   setting_antivirus_scan_mode: Scan mode
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: A CORS engedélyezése
   setting_apiv3_cors_origins: API V3 Cross-Origin Resource Sharing (CORS) engedélyezett származások
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Cross-Origin Resource Sharing (CORS)
@@ -6750,7 +6750,7 @@ hu:
       modes:
         clamav_host_html: Enter the hostname and port to the clamd daemon separated by colon. e.g., %{example}
         clamav_socket_html: Enter the socket to the clamd daemon, e.g., %{example}
-        description_html: 'Select the mode in which the antivirus scanner integration should operate. <br/> <ul> <li><strong>%{disabled_option}</strong>: Uploaded files are not scanned for viruses.</li> <li><strong>%{socket_option}</strong>: You have set up ClamAV on the same server as OpenProject and the scan daemon clamd is running in the background</li> <li><strong>%{host_option}</strong>: You are streaming files to an external virus scanning host.</li> </ul>
+        description_html: 'Select the mode in which the antivirus scanner integration should operate. <br/> <ul> <li><strong>%{disabled_option}</strong>: Uploaded files are not scanned for viruses.</li> <li><strong>%{socket_option}</strong>: You have set up ClamAV on the same server as PrvisProjects and the scan daemon clamd is running in the background</li> <li><strong>%{host_option}</strong>: You are streaming files to an external virus scanning host.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6786,7 +6786,7 @@ hu:
 
         '
       registration: Registration
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: Single Sign-On (SSO)
@@ -6803,8 +6803,8 @@ hu:
       not_writable: The setting is not writable and can only be changed by a sysadmin.
     experimental:
       feature_flags: Feature flags
-      save_confirmation: Caution! Risk of data loss! Only activate experimental features if you do not mind breaking your OpenProject installation and losing all of its data.
-      warning_toast: Feature flags are settings that activate features that are still under development. They shall only be used for testing purposes. They shall never be activated on OpenProject installations holding important data. These features will very likely corrupt your data. Use them at your own risk.
+      save_confirmation: Caution! Risk of data loss! Only activate experimental features if you do not mind breaking your PrvisProjects installation and losing all of its data.
+      warning_toast: Feature flags are settings that activate features that are still under development. They shall only be used for testing purposes. They shall never be activated on PrvisProjects installations holding important data. These features will very likely corrupt your data. Use them at your own risk.
     general: Általános
     highlighting:
       mode_long:
@@ -6814,7 +6814,7 @@ hu:
         status: Teljes sor állapot szerint
         type: Teljes sor típus szerint
     icalendar:
-      enable_subscriptions_text_html: Lehetővé teszi a megfelelő jogosultságokkal rendelkező felhasználók számára, hogy feliratkozzanak az OpenProject naptáraira, és külső naptárkezelő programon keresztül hozzáférjenek a munkacsomagok adataihoz. <strong>Megjegyzés:</strong> A funkció engedélyezése előtt kérjük, olvassa el <a href="%{link}" target="_blank">az iCalendar-feliratkozásokkal</a> kapcsolatos információkat, hogy megismerje az esetleges biztonsági kockázatokat.
+      enable_subscriptions_text_html: Lehetővé teszi a megfelelő jogosultságokkal rendelkező felhasználók számára, hogy feliratkozzanak az PrvisProjects naptáraira, és külső naptárkezelő programon keresztül hozzáférjenek a munkacsomagok adataihoz. <strong>Megjegyzés:</strong> A funkció engedélyezése előtt kérjük, olvassa el <a href="%{link}" target="_blank">az iCalendar-feliratkozásokkal</a> kapcsolatos információkat, hogy megismerje az esetleges biztonsági kockázatokat.
     language_name_being_default: "%{language_name} (default)"
     notifications:
       delay_minutes_explanation: 'Az e -mailek küldése késleltethető, hogy az alkalmazások értesítésében beállított felhasználók megerősíthessék az értesítést az alkalmazáson belül, mielőtt levelet küldenek. Azok a felhasználók, akik elolvasták az értesítést az alkalmazáson belül, nem kapnak e -mailt a már olvasott értesítésről.
@@ -6853,14 +6853,14 @@ hu:
               label: Side panel
     project_initiation_request:
       blankslate:
-        description: OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
+        description: PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
         title: Initiation request not enabled
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Disable project initiation request
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -7089,7 +7089,7 @@ hu:
     array:
       sentence_connector: és
       skip_last_comma: hamis
-  text_access_token_hint: Hozzáférés tokennel lehetővé teszi, hogy külső alkalmazások hozzáférhessenek az OpenProject forrásaihoz.
+  text_access_token_hint: Hozzáférés tokennel lehetővé teszi, hogy külső alkalmazások hozzáférhessenek az PrvisProjects forrásaihoz.
   text_analyze: 'További elemzése: %{subject}'
   text_are_you_sure: Biztos vagy benne?
   text_are_you_sure_continue: Are you sure you want to continue?
@@ -7182,12 +7182,12 @@ hu:
   text_length_between: "%{min} és %{max} karakter közötti hosszúságú."
   text_line_separated: A többszörös érték adás megengedett (minden érték külön sorban).
   text_load_default_configuration: Az alapértelmezett konfiguráció betöltése
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Nincs hozzáférési token, amely konfigurálható.
   text_no_configuration_data: Szerepkörök, típusok, a feladatcsoport állapotok és a munkafolyamatok nincsenek beállítva. Erősen ajánlott, az alapértelmezett konfiguráció betöltése. Akkor képes lesz arra, hogy módosítsa.
   text_no_notes: Ehhez a munkacsomaghoz nincsenek megjegyzések.
   text_no_roles_defined: Nincsenek szerepkörök meghatározva.
-  text_notice_security_badge_displayed_html: 'Megjegyzés: ha engedélyezve van, akkor a telepítési állapotot jelző jelvény jelenik meg a <a href="%{information_panel_path}">%{information_panel_label} </a> adminisztrációs panelen és a kezdőlapon. Csak a rendszergazdák számára jelenik meg. <br/> A jelvény ellenőrzi az aktuális OpenProject verziót a hivatalos OpenProject kiadási adatbázishoz képest, hogy figyelmeztesse Önt minden frissítésre vagy ismert biztonsági résre. Ha többet szeretne megtudni arról, hogy mit tartalmaz az ellenőrzés, milyen adatokra van szükség az elérhető frissítésekhez, és hogyan tilthatja le ezt az ellenőrzést, keresse fel a <a href="%{more_info_url}"> konfigurációs dokumentációt </a>.
+  text_notice_security_badge_displayed_html: 'Megjegyzés: ha engedélyezve van, akkor a telepítési állapotot jelző jelvény jelenik meg a <a href="%{information_panel_path}">%{information_panel_label} </a> adminisztrációs panelen és a kezdőlapon. Csak a rendszergazdák számára jelenik meg. <br/> A jelvény ellenőrzi az aktuális PrvisProjects verziót a hivatalos PrvisProjects kiadási adatbázishoz képest, hogy figyelmeztesse Önt minden frissítésre vagy ismert biztonsági résre. Ha többet szeretne megtudni arról, hogy mit tartalmaz az ellenőrzés, milyen adatokra van szükség az elérhető frissítésekhez, és hogyan tilthatja le ezt az ellenőrzést, keresse fel a <a href="%{more_info_url}"> konfigurációs dokumentációt </a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Megjegyzés: Az oldalanként több mint 100 elem megjelenítésekor az oldal betöltési ideje  növekedhet.'
@@ -7925,7 +7925,7 @@ hu:
 
         '
       title: A HTTPS-mód beállításainak eltérése
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

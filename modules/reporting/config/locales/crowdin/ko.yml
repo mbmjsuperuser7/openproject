@@ -107,8 +107,8 @@ ko:
   permission_save_cost_reports: 공용 비용 보고서 저장
   permission_save_private_cost_reports: 비공개 비용 보고서 저장
   plugin_openproject_reporting:
-    description: 이 플러그인을 사용하면 OpenProject 시간 및 비용 플러그인에서 생성된 필터링 및 그룹화를 사용하여 사용자 지정 비용 보고서를 생성할 수 있습니다.
-    name: OpenProject 보고
+    description: 이 플러그인을 사용하면 PrvisProjects 시간 및 비용 플러그인에서 생성된 필터링 및 그룹화를 사용하여 사용자 지정 비용 보고서를 생성할 수 있습니다.
+    name: PrvisProjects 보고
   reporting:
     group_by:
       selected_columns: 선택된 열

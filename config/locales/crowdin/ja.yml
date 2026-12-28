@@ -611,7 +611,7 @@ ja:
         empty: は空にすることができません。
         enterprise_plan_required: 少なくとも %{plan_name} が必要です。
         error_conflict: 別のユーザーが同時にデータを更新しています。
-        error_enterprise_only: "%{action} is only available in the OpenProject Enterprise edition."
+        error_enterprise_only: "%{action} is only available in the PrvisProjects Enterprise edition."
         error_not_found: 見つかりません。
         error_readonly: 書けませんでした。
         error_unauthorized: アクセスできません。
@@ -663,7 +663,7 @@ ja:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: は最大長さより以下でなければなりません。
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: は既に使用されています。
@@ -919,7 +919,7 @@ ja:
         repository:
           invalid_url: 有効なリポジトリ URL またはパスはありません。
           must_not_be_ssh: SSH url ではありません。
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: はファルダーではありません。
           not_available: SCMベンダーは使用できません。
           not_whitelisted: は設定で許可されていません。
@@ -1388,15 +1388,15 @@ ja:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1412,13 +1412,13 @@ ja:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: カラーテーマ
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "（カスタム）"
       colors:
         accent-color: アクセント
@@ -1485,7 +1485,7 @@ ja:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc メモリアロケータ
@@ -1503,7 +1503,7 @@ ja:
         title: Beta - Try it out!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1531,7 +1531,7 @@ ja:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -1681,7 +1681,7 @@ ja:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -1771,7 +1771,7 @@ ja:
               button_continue: Continue
               button_select: Select projects
               button_select_projects: Select projects to import
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Completed
               caption_done_description:
                 other: "%{count} projects selected as scope"
@@ -1902,11 +1902,11 @@ ja:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Resources
         resources_submit: Update resources
-        tools_description: OpenProject implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
+        tools_description: PrvisProjects implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
         tools_heading: Tools
         tools_submit: Update tools
       multi_update:
@@ -1987,19 +1987,19 @@ ja:
       edit:
         label_delete_scim_client: SCIM クライアントを削除
       form:
-        auth_provider_description: これは、SCIM プロバイダによって追加されたユーザが OpenProject で認証するために使用するサービスです。
-        authentication_method_description_html: これは SCIM クライアントが OpenProject で認証する方法です。OAuth トークンに<code>scim_v2</code>スコープが含まれていることを確認してください。
+        auth_provider_description: これは、SCIM プロバイダによって追加されたユーザが PrvisProjects で認証するために使用するサービスです。
+        authentication_method_description_html: これは SCIM クライアントが PrvisProjects で認証する方法です。OAuth トークンに<code>scim_v2</code>スコープが含まれていることを確認してください。
         description: これらの設定オプションの詳細については、[SCIMクライアントの設定に関する文書](docs_url)を参照してください。
         jwt_sub_description: 例えば、Keycloakの場合、これはSCIMクライアントに関連付けられたサービスアカウントのUUIDです。あなたのユースケースにあった Subject claim を見つける方法については [ドキュメント](docs_url) を参照してください。
         name_description: このクライアントが設定された理由を他の管理者が理解しやすい名前を選んでください。
       index:
-        description: ここで設定された SCIM クライアントは、OpenProject SCIM サーバ API と対話し、ユーザアカウントやグループのプロビジョニング、更新、デプロビジョニングを行うことができます。
+        description: ここで設定された SCIM クライアントは、PrvisProjects SCIM サーバ API と対話し、ユーザアカウントやグループのプロビジョニング、更新、デプロビジョニングを行うことができます。
         label_create_button: SCIMクライアントの追加
       new:
         title: 新しいSCIMクライアント
       revoke_static_token_dialog_component:
         confirm_button: 取り消す
-        description: このトークンを使っている SCIM クライアントは、OpenProject の SCIM サーバ API にアクセスできなくなります。
+        description: このトークンを使っている SCIM クライアントは、PrvisProjects の SCIM サーバ API にアクセスできなくなります。
         heading: このトークンを本当に取り消しますか？
         title: 静的トークンの失効
       table_component:
@@ -2008,7 +2008,7 @@ ja:
           title: SCIMクライアントがまだ設定されていません
         user_count: ユーザー
       token_list_component:
-        description: ここで生成されたトークンは、OpenProject SCIM API にアクセスするために、SCIM クライアントによって渡すことができます。
+        description: ここで生成されたトークンは、PrvisProjects SCIM API にアクセスするために、SCIM クライアントによって渡すことができます。
         heading: トークン
         label_add_token: トークン
         label_aria_add_token: トークンを追加
@@ -2081,7 +2081,7 @@ ja:
           remaining_projects:
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2414,7 +2414,7 @@ ja:
     work_package_id: ワーク パッケージ
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: ログインと登録
@@ -2439,7 +2439,7 @@ ja:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2467,7 +2467,7 @@ ja:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: バックアップトークンを作成する
       heading_reset: バックアップトークンをリセットする
-      implications: 'バックアップを有効にすると、必要な権限とこのバックアップトークンを持つすべてのユーザーが、この OpenProject にインストールされたすべてのデータを含むバックアップをダウンロードできるようになります。これには、他のすべてのユーザーのデータも含まれます。
+      implications: 'バックアップを有効にすると、必要な権限とこのバックアップトークンを持つすべてのユーザーが、この PrvisProjects にインストールされたすべてのデータを含むバックアップをダウンロードできるようになります。これには、他のすべてのユーザーのデータも含まれます。
 
         '
       info: 'バックアップを作成するためには、バックアップトークンを生成する必要があります。バックアップを要求するたびに、このトークンを指定する必要があります。バックアップトークンを削除すると、このユーザーのバックアップを無効にすることができます。
@@ -2811,7 +2811,7 @@ ja:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: No role assignment
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: 最初にワークパッケージまたはプロジェクトの選択が必要です
     project_specific_values:
@@ -3104,7 +3104,7 @@ ja:
       already_retrieved: '試用版のエンタープライズトークンはすでに取得されています。添付されているトークンのメールを確認してください。 新しいものが必要な場合は、サポートチームまでご連絡ください。
 
         '
-      confirmation_info: 'OpenProject Enterpriseの無料トライアルを開始するために、すべての情報を %{date} にメールを %{email} に送信しました。 14日間の無料トライアルを開始するには、受信トレイを確認し、確認リンクをクリックしてください。
+      confirmation_info: 'PrvisProjects Enterpriseの無料トライアルを開始するために、すべての情報を %{date} にメールを %{email} に送信しました。 14日間の無料トライアルを開始するには、受信トレイを確認し、確認リンクをクリックしてください。
 
         '
       confirmation_subline: '受信トレイを確認し、手順に従って14日間の無料トライアルを開始してください。
@@ -3113,13 +3113,13 @@ ja:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: このトークンは、現在設定されているホスト名に対して有効です。
       not_found: トライアルトークンをリクエストしましたが、そのリクエストはもう利用できません。もう一度やり直してください。
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: 再度リクエストする
       resend_action: 確認メールを再送信する
       successfully_saved: トライアルエンタープライズトークンの取得に成功しました。
       token_sent: トライアルトークンがリクエストされました
       wait_for_confirmation: トライアルトークンを取得するために、あなたのアドレスを確認するためのメールを送信しました。
-      welcome_description: OpenProject Enterprise版のプロジェクト管理とチームコラボレーションの概要を簡単にご確認ください。
+      welcome_description: PrvisProjects Enterprise版のプロジェクト管理とチームコラボレーションの概要を簡単にご確認ください。
       welcome_title: クイック機能の概要
     upsell:
       already_have_token: 'すでにトークンをお持ちですか？予約済みのエンタープライズプランにアップグレードするには、下のボタンを使用して追加してください。
@@ -3136,7 +3136,7 @@ ja:
         premium_features: エンタープライズアドオン
         premium_features_text: アジャイルボード、カスタムテーマとロゴ、グラフ、カスタムアクションとインテリジェントワークフロー、ワークパッケージの添付ファイルとマルチセレクトカスタムフィールドのフルテキスト検索。
         professional_support: プロフェッショナルサポート
-        professional_support_text: OpenProjectをビジネスに不可欠な環境で実行することについての専門知識を持つ上級サポートエンジニアから信頼性の高いハイタッチサポートを受けましょう。
+        professional_support_text: PrvisProjectsをビジネスに不可欠な環境で実行することについての専門知識を持つ上級サポートエンジニアから信頼性の高いハイタッチサポートを受けましょう。
       buy_now_button: 今すぐ購入
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3150,7 +3150,7 @@ ja:
       customize_life_cycle:
         description: PM2プロジェクトサイクル計画で提供されるものとは異なるプロジェクトフェーズを作成して整理します。
       define_custom_style:
-        description: 独自のロゴと色でOpenProjectのインストールをカスタマイズします。
+        description: 独自のロゴと色でPrvisProjectsのインストールをカスタマイズします。
         more_info: 注:使用されたロゴは一般公開されます。
         title: カスタムカラーテーマとロゴ
       edit_attribute_groups:
@@ -3160,7 +3160,7 @@ ja:
           related: 関連するワークパッケージのテーブルを追加
           rename: Rename attribute sections
       hide_banner: このバナーを非表示
-      homescreen_description: 'Enterprise plans extend the Community edition of OpenProject with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running OpenProject in a mission-critical environment.
+      homescreen_description: 'Enterprise plans extend the Community edition of PrvisProjects with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running PrvisProjects in a mission-critical environment.
 
         '
       homescreen_subline: アップグレードすることで、オープンソースプロジェクトをサポートすることもできます。
@@ -3176,7 +3176,7 @@ ja:
         description: シングルサインオンでNextcloudストレージのシームレスかつセキュアな認証を可能にします。アクセス管理を簡素化し、ユーザーの利便性を向上させます。
         title: Nextcloudストレージへのシングルサインオン
       placeholder_users:
-        description: 'プレースホルダー・ユーザーは、プロジェクトに参加していないユーザーにワーク・パッケージを割り当てる方法です。例えば、まだ名前も決まっていない、利用可能でもないリソースのタスクを追跡する必要がある場合や、その人にOpenProjectへのアクセス権を与えたくないが、その人に割り当てられたタスクを追跡したい場合などです。
+        description: 'プレースホルダー・ユーザーは、プロジェクトに参加していないユーザーにワーク・パッケージを割り当てる方法です。例えば、まだ名前も決まっていない、利用可能でもないリソースのタスクを追跡する必要がある場合や、その人にPrvisProjectsへのアクセス権を与えたくないが、その人に割り当てられたタスクを追跡したい場合などです。
 
           '
         title: プレースホルダー ユーザー
@@ -3195,7 +3195,7 @@ ja:
       readonly_work_packages:
         description: 特定のステータスのワークパッケージを読み取り専用としてマークします。
       scim_api:
-        description: Microsoft EntraやKeycloakなどの外部アイデンティティサービスをSCIM Server API経由でシームレスに統合することで、OpenProjectのユーザー管理を自動化します。 エンタープライズ企業プランから利用できます。
+        description: Microsoft EntraやKeycloakなどの外部アイデンティティサービスをSCIM Server API経由でシームレスに統合することで、PrvisProjectsのユーザー管理を自動化します。 エンタープライズ企業プランから利用できます。
         title: SCIMクライアント
       sso_auth_providers:
         description: SAML または OpenID Connect を使用して外部の SSO プロバイダ経由でログインし、既存の ID システムとのシームレスなアクセスと統合を可能にします。
@@ -3207,7 +3207,7 @@ ja:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: 無制限です
       virus_scanning:
-        description: 他のユーザーがアクセスできるようになる前に、OpenProjectにアップロードされたファイルがウイルスでスキャンされていることを確認してください。
+        description: 他のユーザーがアクセスできるようになる前に、PrvisProjectsにアップロードされたファイルがウイルスでスキャンされていることを確認してください。
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3251,7 +3251,7 @@ ja:
   error_check_user_and_role: ユーザーとロールを選択してください。
   error_code: エラー %{code}
   error_color_could_not_be_saved: 色を保存できませんでした。
-  error_cookie_missing: OpenProject のcookieが見つかりません。cookieが有効であることを確認してください。そうしないとこのアプリケーションは正しく動作しません。
+  error_cookie_missing: PrvisProjects のcookieが見つかりません。cookieが有効であることを確認してください。そうしないとこのアプリケーションは正しく動作しません。
   error_custom_option_not_found: オプションが存在しません。
   error_enterprise_activation_user_limit: あなたのアカウントを有効にすることができませんでした（ユーザー制限に達しました）。アクセスするには管理者に連絡してください。
   error_enterprise_plan_needed: この操作を実行するには、 %{plan} エンタープライズプランが必要です。
@@ -3265,7 +3265,7 @@ ja:
   error_journal_attribute_not_present: ジャーナルには属性%{attribute}は含まれていません。
   error_menu_item_not_created: メニュー項目を追加できませんでした。
   error_menu_item_not_saved: メニュー項目を保存できませんでした。
-  error_migrations_are_pending: OpenProject のインストールはデータベースの移行が保留中です。前回のアップグレード時に移行の実行を行っていない可能性があります。アップグレードガイドを確認して、適切にインストールをアップグレードしてください。
+  error_migrations_are_pending: PrvisProjects のインストールはデータベースの移行が保留中です。前回のアップグレード時に移行の実行を行っていない可能性があります。アップグレードガイドを確認して、適切にインストールをアップグレードしてください。
   error_migrations_visit_upgrade_guides: アップグレードガイドのドキュメントをご覧ください
   error_must_be_project_member: プロジェクトのメンバーである必要があります。
   error_no_default_work_package_status: "｀ワークパッケージ目の既定のステータスが定義されていません。 設定をご確認してください（管理→ワークパッケージステータス）。"
@@ -3327,7 +3327,7 @@ ja:
   export:
     demo:
       button_text: デモPDFを生成
-      footer: OpenProject によって生成
+      footer: PrvisProjects によって生成
       heading: デモPDF
     dialog:
       columns:
@@ -3422,8 +3422,8 @@ ja:
   external_link_warning:
     continue_button: Continue to external website
     continue_message: Are you sure you want to proceed to the following external link?
-    title: Leaving OpenProject
-    warning_message: You are about to leave OpenProject and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
+    title: Leaving PrvisProjects
+    warning_message: You are about to leave PrvisProjects and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
   extraction:
     available:
       catdoc: Catdocが利用可能 (オプション)
@@ -3665,7 +3665,7 @@ ja:
       projects: このサイトの最新の可視化プロジェクト。
       users: このサイトの最新の登録ユーザー。
     blocks:
-      community: OpenProject コミュニティ
+      community: PrvisProjects コミュニティ
       new_features:
         '18_0':
           new_features_list:
@@ -3678,7 +3678,7 @@ ja:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3694,7 +3694,7 @@ ja:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -3706,7 +3706,7 @@ ja:
       upsell:
         title: エンタープライズ版にアップグレード
     links:
-      blog: OpenProject ブログ
+      blog: PrvisProjects ブログ
       faq: FAQ
       forums: コミュニティ フォーラム
       glossary: 用語集
@@ -3807,7 +3807,7 @@ ja:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: 進捗の計算が更新されました
       status_changed: 状態 '%{status_name}'
-      system_update: OpenProject システムの更新：
+      system_update: PrvisProjects システムの更新：
       total_percent_complete_mode_changed_to_simple_average: "%の計算 完全な合計は、単純な平均のみに基づいています。"
       total_percent_complete_mode_changed_to_work_weighted_average: 作業で加重された全体合計の%を計算します。
       type_changed: Status updated
@@ -3975,7 +3975,7 @@ ja:
   label_custom_field_plural: カスタムフィールド
   label_custom_pdf_export_settings: PDF エクスポートの設定
   label_custom_style: デザイン
-  label_custom_style_description: OpenProjectがテーマでどのように見えるかを選択し、アプリで使用するデフォルトの色を選択し、エクスポートがどのように見えるかを選択します。
+  label_custom_style_description: PrvisProjectsがテーマでどのように見えるかを選択し、アプリで使用するデフォルトの色を選択し、エクスポートがどのように見えるかを選択します。
   label_custom_touch_icon: カスタムのタッチアイコン
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: ダッシュボード
@@ -4002,7 +4002,7 @@ ja:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: 降順
@@ -4269,7 +4269,7 @@ ja:
   label_open_menu: メニューを開く
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: 未完了
-  label_openproject_website: OpenProjectのWebサイト
+  label_openproject_website: PrvisProjectsのWebサイト
   label_operator_all: 空ではありません
   label_operator_equals_all: は (AND)
   label_operator_equals_or: は (OR)
@@ -4623,23 +4623,23 @@ ja:
   label_zen_mode: 禅モード
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'オプション: LDAPの属性キー。 <strong>存在する場合</strong> はOpenProjectユーザーを管理者としてマークします。疑わしい場合は空のままにします。'
+      admin_map_html: 'オプション: LDAPの属性キー。 <strong>存在する場合</strong> はPrvisProjectsユーザーを管理者としてマークします。疑わしい場合は空のままにします。'
       base_dn: |
-        OpenProjectがユーザーとグループを探すように、サブツリーのベースDNをLDAPに入力します。
-        OpenProject は、このサブツリー内の指定されたユーザー名のみをフィルタリングします。
+        PrvisProjectsがユーザーとグループを探すように、サブツリーのベースDNをLDAPに入力します。
+        PrvisProjects は、このサブツリー内の指定されたユーザー名のみをフィルタリングします。
         例: ou=users,dc=example,dc=com
       filter_string: |
         LDAPでフィルタされたユーザーに対して返された結果に適用するオプションのRFC4515フィルタを追加します。
-        これは、OpenProjectによって検出された認証とグループ同期のためのユーザーのセットを制限するために使用することができます。
+        これは、PrvisProjectsによって検出された認証とグループ同期のためのユーザーのセットを制限するために使用することができます。
       filter_string_concat: |2
 
-        OpenProjectはレコードを識別するために、ユーザーが提供するログイン属性を常にフィルタリングします。ここにフィルタを指定すると、
+        PrvisProjectsはレコードを識別するために、ユーザーが提供するログイン属性を常にフィルタリングします。ここにフィルタを指定すると、
         ANDで連結されます。デフォルトではキャッチオール（objectClass = *）がフィルタとして使用されます。
-      generic_map: OpenProject`%{attribute}`属性にマップされているLDAPの属性キーです。
+      generic_map: PrvisProjects`%{attribute}`属性にマップされているLDAPの属性キーです。
       host: LDAPのホスト名または IP アドレス
       login_map: ユーザー固有のログイン情報を識別するために使用されるLDAPの属性キーです。通常は、`uid` または `samAccountName` になります。
       name: LDAP接続の任意の名称
-      onthefly_register: 'チェックを入れると、OpenProjectは初回認証時に自動的にLDAPエントリーに新規ユーザー登録します。LDAPの既存ユーザーのみ許可する場合はチェックを外してください。
+      onthefly_register: 'チェックを入れると、PrvisProjectsは初回認証時に自動的にLDAPエントリーに新規ユーザー登録します。LDAPの既存ユーザーのみ許可する場合はチェックを外してください。
 
         '
       system_user_dn_html: |
@@ -4656,7 +4656,7 @@ ja:
     sync_failed: LDAPとの同期に失敗しました： %{message}。
     system_account: システムアカウント
     system_account_legend: |
-      OpenProject は、LDAP ツリー内のユーザーとグループを検索するために、システムアカウントを介して読み取り専用アクセスを必要とします。
+      PrvisProjects は、LDAP ツリー内のユーザーとグループを検索するために、システムアカウントを介して読み取り専用アクセスを必要とします。
       次のセクションで、システムユーザのバインド資格情報を指定してください。
     technical_warning: |
       This LDAP form requires technical knowledge of your LDAP / Active Directory setup.
@@ -4678,7 +4678,7 @@ ja:
 
         '
     user_settings: 属性のマッピング
-    user_settings_legend: '以下のフィールドは、LDAPエントリからOpenProjectのユーザーの作成方法とアトリビュートマッピングに関連しています。
+    user_settings_legend: '以下のフィールドは、LDAPエントリからPrvisProjectsのユーザーの作成方法とアトリビュートマッピングに関連しています。
 
       '
   link: リンク
@@ -4812,20 +4812,20 @@ ja:
   mail_body_backup_token_info: 以前のトークンは無効になりました。
   mail_body_backup_token_reset_admin_info: ユーザー '%{user}' のバックアップトークンがリセットされました。
   mail_body_backup_token_reset_user_info: バックアップトークンがリセットされました。
-  mail_body_backup_token_warning: これがあなたでなかった場合、すぐに OpenProject にログインして、再度リセットしてください。
+  mail_body_backup_token_warning: これがあなたでなかった場合、すぐに PrvisProjects にログインして、再度リセットしてください。
   mail_body_backup_waiting_period: 新しいトークンは %{hours} 時間後に有効になります。
   mail_body_group_reminder: グループ "%{group}" に割り当てられた %{count} 件のワークパッケージが %{days} 日内に期限を迎えます
-  mail_body_incoming_email_error: OpenProjectに送信したメールを処理できませんでした。
+  mail_body_incoming_email_error: PrvisProjectsに送信したメールを処理できませんでした。
   mail_body_incoming_email_error_in_reply_to: "%{received_at} に %{from_email} が書きました"
   mail_body_incoming_email_error_logs: ログ
   mail_body_lost_password: 'パスワードを変更するには、以下のリンクをクリックしてください:'
   mail_body_register: "%{app_title}へようこそ。このリンクをクリックしてアカウントを有効化してください："
-  mail_body_register_closing: あなたのOpenProjectチーム
+  mail_body_register_closing: あなたのPrvisProjectsチーム
   mail_body_register_ending: 連絡をお待ちしています！よろしくお願いいたします。
   mail_body_register_header_title: プロジェクトへの招待メール
   mail_body_register_links_html: |
     当社のYouTubeチャンネル（%{youtube_link}）を自由に閲覧してください。ここでは、ウェビナー（%{webinar_link}）
-    および「はじめの一歩」動画（%{get_started_link}）を提供し、OpenProjectでの最初のステップをできるだけ簡単にするためのサポートを提供しています。
+    および「はじめの一歩」動画（%{get_started_link}）を提供し、PrvisProjectsでの最初のステップをできるだけ簡単にするためのサポートを提供しています。
     <br />
     さらに質問がある場合は、ドキュメント（%{documentation_link}）を参照するか、管理者にお問い合わせください。
   mail_body_register_user: "%{name}さん"
@@ -4860,14 +4860,14 @@ ja:
   mail_subject_account_activation_request: "%{value} アカウントの承認要求"
   mail_subject_backup_ready: バックアップの準備ができました
   mail_subject_backup_token_reset: バックアップトークンのリセット
-  mail_subject_incoming_email_error: OpenProjectに送信したメールを処理できませんでした
+  mail_subject_incoming_email_error: PrvisProjectsに送信したメールを処理できませんでした
   mail_subject_lost_password: "%{value} パスワード再発行"
   mail_subject_register: "%{value} アカウント登録の確認"
   mail_subject_wiki_content_added: Wikiページ'%{id}'が追加されました
   mail_subject_wiki_content_updated: Wikiページ'%{id}'が更新されました
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: お支払いプランをアップグレードします。 ([ここ](upgrade_url))
@@ -4876,7 +4876,7 @@ ja:
     subject: ユーザーのアクティブ化の上限に達しました。
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Server URL
   members:
     columns:
@@ -4996,7 +4996,7 @@ ja:
   my_account:
     access_tokens:
       access_tokens: アクセストークン
-      description: Provider tokens are issued by OpenProject, allowing other applications to access it. Client tokens are issued by other applications, allowing OpenProject to access them.
+      description: Provider tokens are issued by PrvisProjects, allowing other applications to access it. Client tokens are issued by other applications, allowing PrvisProjects to access them.
       expired_on: Expired on %{date}
       headers:
         action: 操作
@@ -5006,7 +5006,7 @@ ja:
         blank_title: No iCalendar token
         disabled_text: iCalendar サブスクリプションは管理者によって有効になっていません。この機能を使用するには管理者に問い合わせてください。
         table_title: iCalendar tokens
-        text_hint_link: iCalendar tokens allow users to [subscribe to OpenProject calendars](docs_url) and view up-to-date work package information from external clients.
+        text_hint_link: iCalendar tokens allow users to [subscribe to PrvisProjects calendars](docs_url) and view up-to-date work package information from external clients.
         title: iCalendar
       indefinite_expiration: なし
       no_results:
@@ -5018,7 +5018,7 @@ ja:
         blank_title: No OAuth application token
         last_refreshed_at: Last refreshed at
         table_title: OAuth application tokens
-        text_hint: OAuth application tokens allow third-party applications to connect with this OpenProject instance.
+        text_hint: OAuth application tokens allow third-party applications to connect with this PrvisProjects instance.
         title: OAuth
       oauth_client:
         blank_description: There are no OAuth client tokens yet.
@@ -5028,7 +5028,7 @@ ja:
         remove_token: Do you really want to remove this token? You will need to login again on %{integration}.
         removed: OAuth client token successfully removed
         table_title: OAuth client tokens
-        text_hint: OAuth client tokens allow this OpenProject instance to connect with external applications, such as file storages.
+        text_hint: OAuth client tokens allow this PrvisProjects instance to connect with external applications, such as file storages.
         title: OAuth
         unknown_integration: Unknown
       simple_revoke_confirmation: このトークンを取り消してもよろしいですか？
@@ -5046,7 +5046,7 @@ ja:
         disabled_text: API トークンは管理者によって有効化されていません。この機能を使用するには管理者に問い合わせてください。
         static_token_name: API token
         table_title: API tokens
-        text_hint: API トークンを使用すると、サードパーティのアプリケーションが REST API 経由でこの OpenProject サイトと通信できます。
+        text_hint: API トークンを使用すると、サードパーティのアプリケーションが REST API 経由でこの PrvisProjects サイトと通信できます。
         title: API
       token/rss:
         add_button: RSS token
@@ -5055,7 +5055,7 @@ ja:
         disabled_text: RSS tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: RSS token
         table_title: RSS tokens
-        text_hint: RSS tokens allow users to keep up with the latest changes in this OpenProject instance via an external RSS reader.
+        text_hint: RSS tokens allow users to keep up with the latest changes in this PrvisProjects instance via an external RSS reader.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5138,7 +5138,7 @@ ja:
       no_results_content_text: ニュース項目を追加
       no_results_title_text: 現在、報告するニュースはありません。
   no_results_title_text: 現在表示する対象がありません。
-  noscript_description: OpenProjectを使用するためにJavaScriptを有効にする必要があります！
+  noscript_description: PrvisProjectsを使用するためにJavaScriptを有効にする必要があります！
   noscript_heading: JavaScriptは無効されています。
   noscript_learn_more: もっと詳しく
   note: 注記
@@ -5164,7 +5164,7 @@ ja:
   notice_account_updated: アカウントが正常に更新されました。
   notice_account_wrong_password: パスワードが正しくありません。
   notice_activation_failed: アカウントをアクティブ化できませんでした。
-  notice_attachment_migration_wiki_page: 'このページは、OpenProject の更新時に自動的に生成されました。%{container_type} "%{container_name}" と関連付けられていたすべての添付ファイルが含まれています。
+  notice_attachment_migration_wiki_page: 'このページは、PrvisProjects の更新時に自動的に生成されました。%{container_type} "%{container_name}" と関連付けられていたすべての添付ファイルが含まれています。
 
     '
   notice_auth_stage_error: 認証ステージ '%{stage}' に失敗しました。
@@ -5274,7 +5274,7 @@ ja:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5290,18 +5290,18 @@ ja:
       cancel: 承認を取り消して拒否します。
       prompt_html: "<strong>%{application_name}</strong>に自分のアカウント<em>%{login}</em>を使用する権限を与えますか？"
       title: "%{application_name}を承認します"
-      wants_to_access_html: 'このアプリケーションはあなたのOpenProjectアカウントへのアクセスを要求します。 <br/> <strong>次の権限が要求されています：</strong>
+      wants_to_access_html: 'このアプリケーションはあなたのPrvisProjectsアカウントへのアクセスを要求します。 <br/> <strong>次の権限が要求されています：</strong>
 
         '
     authorization_error: 認証エラーが発生しました。
     client_credentials: クライアントの資格情報を使用するユーザー
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: クライアントの資格情報をユーザーに設定
     client_credentials_impersonation_warning: 注意：このアプリケーションで「クライアント認証情報」フローを使用しているクライアントは、このユーザーの権限を持ちます。
     client_id: クライアントID
-    client_secret_notice: 'クライアントシークレットを表示できる唯一の瞬間です。書き留めて安全に保管してください。 これはパスワードとして扱われるべきであり、後でOpenProjectによって検索することはできません。
+    client_secret_notice: 'クライアントシークレットを表示できる唯一の瞬間です。書き留めて安全に保管してください。 これはパスワードとして扱われるべきであり、後でPrvisProjectsによって検索することはできません。
 
       '
     confirm_revoke_my_application:
@@ -5321,17 +5321,17 @@ ja:
     my_registered_applications: 登録済みのOAuthアプリケーション
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: アプリケーションはアクションを実行するためのOpenProject API v3へのフルアクセスが許可されます。
+      api_v3_text: アプリケーションはアクションを実行するためのPrvisProjects API v3へのフルアクセスが許可されます。
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2認証に失敗しました
       oauth_client_not_found: callback' エンドポイント (redirect_uri) に OAuth2 クライアントが見つかりません。
-      oauth_client_not_found_explanation: 'このエラーは、OpenProject で client_id と client_secret を更新したが、OAuth2 プロバイダの ''Return URI'' フィールドを更新していない場合に表示されます。
+      oauth_client_not_found_explanation: 'このエラーは、PrvisProjects で client_id と client_secret を更新したが、OAuth2 プロバイダの ''Return URI'' フィールドを更新していない場合に表示されます。
 
         '
       oauth_code_not_present: OAuth2 の 'code' が 'callback' エンドポイント (redirect_uri) に見つかりません。
@@ -5344,12 +5344,12 @@ ja:
       oauth_returned_json_error: OAuth2がJSONエラーを返した
       oauth_returned_standard_error: OAuth2 が内部エラーを返しました。
       oauth_state_not_present: OAuth2の'state'が'callback'エンドポイント(redirect_uri)に見つかりません。
-      oauth_state_not_present_explanation: 'state'' は、OAuth2 認証に成功した後、OpenProject に続行先を指示するために使用します。state'' が見つからない場合は、セットアップ中に表示される可能性のある内部エラーです。システム管理者に連絡してください。
+      oauth_state_not_present_explanation: 'state'' は、OAuth2 認証に成功した後、PrvisProjects に続行先を指示するために使用します。state'' が見つからない場合は、セットアップ中に表示される可能性のある内部エラーです。システム管理者に連絡してください。
 
         '
       rack_oauth2:
         client_secret_invalid: クライアントの秘密が無効です (client_secret_invalid)
-        invalid_client: OAuth2 認証サーバーが OpenProject を認識しません (invalid_client)。
+        invalid_client: OAuth2 認証サーバーが PrvisProjects を認識しません (invalid_client)。
         invalid_grant: OAuth2認証サーバーが再認証を要求してきます（invalid_grant）。
         invalid_request: 'OAuth2 認証サーバーが ''invalid_request'' で応答しました。このエラーは、複数回認証しようとした場合や、技術的な問題が発生した場合に表示されます。
 
@@ -5376,7 +5376,7 @@ ja:
   onboarding:
     heading_getting_started: 概要を取得
     select_language: 言語を選択してください
-    text_getting_started_description: OpenProject とのプロジェクト管理とチームのコラボレーションの概要を簡単に取得します。ヘルプメニューからこのビデオを再起動できます。
+    text_getting_started_description: PrvisProjects とのプロジェクト管理とチームのコラボレーションの概要を簡単に取得します。ヘルプメニューからこのビデオを再起動できます。
     welcome: "%{app_title} へようこそ"
   op_dry_validation:
     errors:
@@ -5623,7 +5623,7 @@ ja:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: OpenProject にリポジトリのリビジョンを表示
+  permission_view_changesets: PrvisProjects にリポジトリのリビジョンを表示
   permission_view_commit_author_statistics: コミット作成者の統計情報の閲覧
   permission_view_dashboards: ダッシュボードを表示
   permission_view_internal_comments: 内部コメントの閲覧
@@ -5671,10 +5671,10 @@ ja:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: OpenProjectにおける認証のためのOmniAuthストラテジープロバイダの統合。
-    name: OpenProject Auth プラグイン
+    description: PrvisProjectsにおける認証のためのOmniAuthストラテジープロバイダの統合。
+    name: PrvisProjects Auth プラグイン
   plugin_openproject_auth_saml:
-    description: OmniAuthSAMLプロバイダをOpenProjectに追加
+    description: OmniAuthSAMLプロバイダをPrvisProjectsに追加
     name: OmniAuth SAML / シングルサインオン
   portfolio:
     count:
@@ -6075,7 +6075,7 @@ ja:
     delete_sucessful: リポジトリは削除されました。
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6090,8 +6090,8 @@ ja:
       filesystem_access_failed: 'ファイルシステム上のリポジトリへのアクセス中にエラーが発生しました: %{message}'
       managed_delete: 管理リポジトリを削除できません。
       managed_delete_local: 'ファイルシステム上のローカル リポジトリを削除できません ''%{path}'': %{error_message}'
-      not_manageable: OpenProject によって、このリポジトリ ベンダーを管理できません。
-      path_permission_failed: '次のパスを作成しようとしてエラーが発生しました: %{path}。OpenProject がそのフォルダーに書き込むことができることを確認してください。'
+      not_manageable: PrvisProjects によって、このリポジトリ ベンダーを管理できません。
+      path_permission_failed: '次のパスを作成しようとしてエラーが発生しました: %{path}。PrvisProjects がそのフォルダーに書き込むことができることを確認してください。'
       remote_call_failed: '管理リモートの呼び出しに失敗しました。メッセージ ''%{message}'' (コード: %{code})'
       remote_invalid_response: 管理リモートから無効なレスポンスを受信しました。
       remote_save_failed: リモートから取得したパラメーターで、リポジトリを保存できませんでした。
@@ -6102,11 +6102,11 @@ ja:
         managed_url: これは、管理 (ローカル) Git リポジトリの URL です。
         path: ローカル Git リポジトリへのパスを指定します (例えば、%{example_path} )。また http(s):// または file:// で始まる値を使用してローカルコピーにクローンを作成したリモートリポジトリも使用できます。
         path_encoding: 'Git パス エンコーディングを上書き (デフォルト: UTF-8)'
-      local_introduction: 既存のローカル Git リポジトリがある場合は、アプリケーション内からアクセスするために、OpenProject  とリンクできます。
+      local_introduction: 既存のローカル Git リポジトリがある場合は、アプリケーション内からアクセスするために、PrvisProjects  とリンクできます。
       local_title: 既存のローカル Git リポジトリのリンク
       local_url: ローカル URL
-      managed_introduction: OpenProject が、自動的にローカル Git リポジトリを作成して統合します。
-      managed_title: Git リポジトリを OpenProject に統合しました
+      managed_introduction: PrvisProjects が、自動的にローカル Git リポジトリを作成して統合します。
+      managed_title: Git リポジトリを PrvisProjects に統合しました
       managed_url: 管理用 URL
       path: Git リポジトリのパス
       path_encoding: パスのエンコード
@@ -6119,7 +6119,7 @@ ja:
     scm_types:
       existing: 既存のリポジトリのリンク
       local: 既存のローカルリポジトリのリンク
-      managed: OpenProject に新しいリポジトリを作成
+      managed: PrvisProjects に新しいリポジトリを作成
     scm_vendor: ソースコントロール管理システム
     settings:
       automatic_managed_repos: 管理リポジトリの自動作成
@@ -6127,7 +6127,7 @@ ja:
       automatic_managed_repos_text: ここでベンダーを設定すると、新しく作成したプロジェクトがこのベンダーの管理リポジトリを受け取ります。
     storage:
       not_available: このリポジトリのディスク ストレージ消費量は利用できません。
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: 設定ページに移動
       setup_documentation_details: '新しいファイルストレージの設定にヘルプが必要な場合は、ドキュメントを確認してください。 '
       setup_documentation_details_link_text: ファイルストレージのセットアップ
@@ -6136,7 +6136,7 @@ ja:
         最後のリポジトリに必要なディスク容量の情報を N 分間保持します。
         リポジトリの必要なディスク容量を計算するにはコストがかかるため、パフォーマンスへの影響を減らすにはこの値を増やしてください。
     subversion:
-      existing_introduction: 既存のローカル Subversion リポジトリがある場合は、アプリケーション内からアクセスするために、OpenProject とリンクできます。
+      existing_introduction: 既存のローカル Subversion リポジトリがある場合は、アプリケーション内からアクセスするために、PrvisProjects とリンクできます。
       existing_title: 既存の Subversion リポジトリ
       existing_url: 既存のURL
       instructions:
@@ -6144,8 +6144,8 @@ ja:
         url: |-
           リポジトリの URL を入力してください。これはローカル リポジトリ (%{local_proto} で始まる)、またはリモート リポジトリを対象にすることができます。
           次の URL スキームがサポートされています:
-      managed_introduction: OpenProject が、自動的にローカル Subversion リポジトリを作成して統合します。
-      managed_title: Subversion リポジトリを OpenProject に統合しました
+      managed_introduction: PrvisProjects が、自動的にローカル Subversion リポジトリを作成して統合します。
+      managed_title: Subversion リポジトリを PrvisProjects に統合しました
       managed_url: 管理 URL
       password: リポジトリのパスワード
       username: リポジトリのユーザ名
@@ -6220,12 +6220,12 @@ ja:
   setting_antivirus_scan_action: 感染したファイルのアクション
   setting_antivirus_scan_mode: スキャンモード
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: CORSを有効にする
   setting_apiv3_cors_origins: API V3のオリジン間リソース共有 (CORS) が許可されています
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: クロスオリジン資源共有 (CORS)
@@ -6460,7 +6460,7 @@ ja:
       modes:
         clamav_host_html: ホスト名とポートをコロンで区切って入力します。例： %{example}
         clamav_socket_html: クラムデーモンのソケットを入力します。例えば、 %{example}
-        description_html: 'アンチウイルススキャナの統合が動作するモードを選択します。 <br/> <ul> <li><strong>%{disabled_option}</strong>:アップロードされたファイルはウイルススキャンされません。</li> <li><strong>%{socket_option}</strong>:OpenProject と同じサーバに ClamAV をセットアップし、スキャンデーモン clamd がバックグラウンドで動作している。</li> <li><strong>%{host_option}</strong>:外部のウイルススキャンホストにファイルをストリーミングしている。</li> </ul>
+        description_html: 'アンチウイルススキャナの統合が動作するモードを選択します。 <br/> <ul> <li><strong>%{disabled_option}</strong>:アップロードされたファイルはウイルススキャンされません。</li> <li><strong>%{socket_option}</strong>:PrvisProjects と同じサーバに ClamAV をセットアップし、スキャンデーモン clamd がバックグラウンドで動作している。</li> <li><strong>%{host_option}</strong>:外部のウイルススキャンホストにファイルをストリーミングしている。</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -6496,7 +6496,7 @@ ja:
 
         '
       registration: 参加登録
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: シングルサインオン（SSO）
@@ -6513,8 +6513,8 @@ ja:
       not_writable: The setting is not writable and can only be changed by a sysadmin.
     experimental:
       feature_flags: 機能フラグ
-      save_confirmation: 注意! データ損失のリスク! OpenProjectのインストールを中断し、すべてのデータを失うことを気にしない場合にのみ、実験的な機能を有効にしてください。
-      warning_toast: 機能フラグは、開発中の機能を有効にする設定です。これらはテスト目的のみに使用されます。 重要なデータを保持しているOpenProjectインストールでは、これらの機能は、データが破損する可能性が高いです。自己責任で使用してください。
+      save_confirmation: 注意! データ損失のリスク! PrvisProjectsのインストールを中断し、すべてのデータを失うことを気にしない場合にのみ、実験的な機能を有効にしてください。
+      warning_toast: 機能フラグは、開発中の機能を有効にする設定です。これらはテスト目的のみに使用されます。 重要なデータを保持しているPrvisProjectsインストールでは、これらの機能は、データが破損する可能性が高いです。自己責任で使用してください。
     general: 概要
     highlighting:
       mode_long:
@@ -6524,7 +6524,7 @@ ja:
         status: ステータス別の行全体
         type: タイプごとの行全体
     icalendar:
-      enable_subscriptions_text_html: 必要な権限を持つユーザーが、OpenProject のカレンダーを購読し、外部のカレンダークライアントを介してワークパッケージ情報にアクセスできるようにします。<strong>注意:</strong>この機能を有効にする前に、<a href="%{link}" target="_blank">iCalendar サブスクリプションについてを</a>読み、潜在的なセキュリティリスクを理解してください。
+      enable_subscriptions_text_html: 必要な権限を持つユーザーが、PrvisProjects のカレンダーを購読し、外部のカレンダークライアントを介してワークパッケージ情報にアクセスできるようにします。<strong>注意:</strong>この機能を有効にする前に、<a href="%{link}" target="_blank">iCalendar サブスクリプションについてを</a>読み、潜在的なセキュリティリスクを理解してください。
     language_name_being_default: "%{language_name} (デフォルト)"
     notifications:
       delay_minutes_explanation: メール送信を遅らせることで、アプリ内通知を設定したユーザーが、メールを送信前にアプリケーション内で通知を確認できるようにすることができます。 アプリケーション内で通知を読んだユーザーは、すでに読んだ通知の電子メールを受け取りません。
@@ -6559,14 +6559,14 @@ ja:
               label: Side panel
     project_initiation_request:
       blankslate:
-        description: OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
+        description: PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
         title: Initiation request not enabled
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Disable project initiation request
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -6793,7 +6793,7 @@ ja:
     array:
       sentence_connector: 及び
       skip_last_comma: 偽
-  text_access_token_hint: アクセストークンで、外部アプリケーションが OpenProject のリソースへのアクセスを許可することができます。
+  text_access_token_hint: アクセストークンで、外部アプリケーションが PrvisProjects のリソースへのアクセスを許可することができます。
   text_analyze: 'さらに分析: %{subject}'
   text_are_you_sure: よろしいですか？
   text_are_you_sure_continue: 続行してもよろしいですか？
@@ -6886,14 +6886,14 @@ ja:
   text_length_between: 長さは%{min}から%{max}文字までです。
   text_line_separated: "(1行ごとに書くことで)複数の値を設定できます。"
   text_load_default_configuration: デフォルト設定をロード
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: 設定できるアクセストークンがありません。
   text_no_configuration_data: |-
     ロール、ワークパッケージのステータスとタイプ、ワークフローが未設定です。
     デフォルト設定のロードを強くお勧めします。ロードした後、それを修正することができます。
   text_no_notes: このワークパッケージに有効なコメントはありません.
   text_no_roles_defined: 役割が定義されていません。
-  text_notice_security_badge_displayed_html: '602/5000 注：有効にすると、<a href="%{information_panel_path}">%{information_panel_label}</a>管理パネルとホームページに、インストールステータスのバッジが表示されます。 管理者のみに表示されます。 <br/>バッジは、最新のOpenProjectバージョンを公式のOpenProjectリリースデータベースと照合して、アップデートや既知の脆弱性について警告します。 チェックの内容、利用可能なアップデートを提供するために必要なデータ、およびこのチェックを無効にする方法の詳細については、<a href="%{more_info_url}">設定ドキュメント</a>をご覧ください。
+  text_notice_security_badge_displayed_html: '602/5000 注：有効にすると、<a href="%{information_panel_path}">%{information_panel_label}</a>管理パネルとホームページに、インストールステータスのバッジが表示されます。 管理者のみに表示されます。 <br/>バッジは、最新のPrvisProjectsバージョンを公式のPrvisProjectsリリースデータベースと照合して、アップデートや既知の脆弱性について警告します。 チェックの内容、利用可能なアップデートを提供するために必要なデータ、およびこのチェックを無効にする方法の詳細については、<a href="%{more_info_url}">設定ドキュメント</a>をご覧ください。
 
     '
   text_notice_too_many_values_are_inperformant: '注: 1ページあたり100以上の項目を表示すると読み込み時間が増加することがあります。'
@@ -6916,8 +6916,8 @@ ja:
   text_regexp_multiline: 正規表現は、複数行モードで適用されます。例えば、^---\s+
   text_rename_wiki_page: Rename wiki page
   text_repository_usernames_mapping: |-
-    リポジトリのログから検出されたユーザ名をどのOpenProjectユーザに関連づけるかを選択してください。
-    ログ上のユーザ名またはメールアドレスがOpenProjectのユーザと一致する場合は自動的に関連づけます。
+    リポジトリのログから検出されたユーザ名をどのPrvisProjectsユーザに関連づけるかを選択してください。
+    ログ上のユーザ名またはメールアドレスがPrvisProjectsのユーザと一致する場合は自動的に関連づけます。
   text_setup_mail_configuration: メール プロバイダーを構成
   text_status_changed_by_changeset: 変更履歴%{value}で適用されました。
   text_table_difference_description: この表には、単一の %{entries} が表示されています。 まず、表の対応するチェックボックスを選択して、両者の項目の違いを見ることができます。 表の下のボタンをクリックすると、違いが表示されます。
@@ -7425,7 +7425,7 @@ ja:
     all: 全て
     assign_random_password: ランダムパスワードを設定 (メールでユーザに送信されます)
     authentication_provider: 認証プロバイダー
-    authentication_settings_disabled_due_to_external_authentication: '外部認証プロバイダー経由でこのユーザを認証しますので、OpenProjectではパスワードの変更ができません。
+    authentication_settings_disabled_due_to_external_authentication: '外部認証プロバイダー経由でこのユーザを認証しますので、PrvisProjectsではパスワードの変更ができません。
 
       '
     authorization_rejected: ログインすることはできません。
@@ -7619,7 +7619,7 @@ ja:
 
         '
       title: HTTPS モードのセットアップが一致しません
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

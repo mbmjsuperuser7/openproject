@@ -40,7 +40,7 @@ de:
           403: 'Ihre Datei (%{fileName}) konnte aufgrund von Systembeschränkungen nicht hochgeladen werden. Bitte kontaktieren Sie Ihren Administrator für weitere Informationen.
 
             '
-          413: 'Ihre Datei (%{fileName}) ist größer als das, was OpenProject zu %{storageType} hochladen kann. Sie können sie zuerst direkt auf %{storageType} hochladen und dann die Datei verlinken.
+          413: 'Ihre Datei (%{fileName}) ist größer als das, was PrvisProjects zu %{storageType} hochladen kann. Sie können sie zuerst direkt auf %{storageType} hochladen und dann die Datei verlinken.
 
             '
           507: 'Ihre Datei (%{fileName}) ist größer als das Speicherkontingent erlaubt. Kontaktieren Sie Ihren Administrator, um dieses Kontingent zu ändern.
@@ -50,7 +50,7 @@ de:
 
             '
           detail:
-            nextcloud: 'Bitte überprüfen Sie, ob die neueste Version der Nextcloud App "OpenProject Integration" installiert ist und kontaktieren Sie Ihren Administrator für weitere Informationen.
+            nextcloud: 'Bitte überprüfen Sie, ob die neueste Version der Nextcloud App "PrvisProjects Integration" installiert ist und kontaktieren Sie Ihren Administrator für weitere Informationen.
 
               '
       files:

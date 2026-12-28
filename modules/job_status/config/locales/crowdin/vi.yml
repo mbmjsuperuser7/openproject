@@ -22,4 +22,4 @@ vi:
   label_job_status_plural: Trạng thái công việc
   plugin_openproject_job_status:
     description: Danh sách và trạng thái của các công việc nền.
-    name: Trạng thái công việc OpenProject
+    name: Trạng thái công việc PrvisProjects

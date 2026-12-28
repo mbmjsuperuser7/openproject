@@ -11,7 +11,7 @@ tr:
   permission_view_team_planner: Takım planlayıcıyı görüntüle
   plugin_openproject_team_planner:
     description: Takım planlayıcı görünümleri sağlar.
-    name: OpenProject Takım Planlayıcı
+    name: PrvisProjects Takım Planlayıcı
   project_module_team_planner_view: Takım planlayıcıları
   team_planner:
     label_assignees: Atananlar

@@ -31,7 +31,7 @@ fr:
   ee:
     upsell:
       ldap_departments:
-        description: Répliquez la structure de vos unités organisationnelles LDAP dans la hiérarchie des services d'OpenProject et synchronisez automatiquement les membres de ces services.
+        description: Répliquez la structure de vos unités organisationnelles LDAP dans la hiérarchie des services d'PrvisProjects et synchronisez automatiquement les membres de ces services.
         title: Synchronisation du service LDAP
   ldap_departments:
     label_menu_item: Synchronisation du service LDAP
@@ -52,7 +52,7 @@ fr:
     synchronized_trees:
       add_new: Ajouter une synchronisation de service LDAP
       blankslate:
-        description: Configurez une synchronisation afin de reproduire la structure des unités organisationnelles LDAP dans la hiérarchie des services d'OpenProject.
+        description: Configurez une synchronisation afin de reproduire la structure des unités organisationnelles LDAP dans la hiérarchie des services d'PrvisProjects.
         heading: Aucune synchronisation LDAP entre les services
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ fr:
           structure: Unités organisationnelles
           users: Utilisateurs
         structure_filter_string_text: Filtre LDAP RFC 4515 permettant d'identifier les entrées d'unités organisationnelles.
-        sync_users_text: 'Si cette option est activée, les utilisateurs situés sous le DN de base sont également créés dans OpenProject. Sans cette option, seuls les comptes existants sont affectés aux services.
+        sync_users_text: 'Si cette option est activée, les utilisateurs situés sous le DN de base sont également créés dans PrvisProjects. Sans cette option, seuls les comptes existants sont affectés aux services.
 
           '
         user_filter_string_text: 'Filtre LDAP RFC4515 facultatif permettant d''identifier les entrées utilisateur. Laissez ce champ vide pour utiliser le filtre de connexion ou un filtre de personne générique si aucun filtre n''est défini.
 
           '
-      help_text: 'Ce module reproduit la structure des unités organisationnelles (OU) de votre annuaire LDAP dans la hiérarchie des services d''OpenProject. Chaque OU située sous le DN de base configuré devient un service, et les utilisateurs sont affectés au service correspondant à l''OU dont ils font partie. Les services sont synchronisés régulièrement via une tâche cron.
+      help_text: 'Ce module reproduit la structure des unités organisationnelles (OU) de votre annuaire LDAP dans la hiérarchie des services d''PrvisProjects. Chaque OU située sous le DN de base configuré devient un service, et les utilisateurs sont affectés au service correspondant à l''OU dont ils font partie. Les services sont synchronisés régulièrement via une tâche cron.
 
         '
       no_results: Aucune synchronisation LDAP avec les services n'a encore été configurée.
@@ -89,5 +89,5 @@ fr:
       singular: Synchronisation du service LDAP
       synchronization_started: La synchronisation a démarré en arrière-plan. Les services s'afficheront une fois celle-ci terminée.
   plugin_openproject_ldap_departments:
-    description: Synchronisation des unités organisationnelles LDAP avec les services d'OpenProject.
-    name: Services LDAP d'OpenProject
+    description: Synchronisation des unités organisationnelles LDAP avec les services d'PrvisProjects.
+    name: Services LDAP d'PrvisProjects

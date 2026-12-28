@@ -11,7 +11,7 @@ zh-TW:
   permission_view_team_planner: 查看團隊規劃
   plugin_openproject_team_planner:
     description: 提供小組工作企劃視圖。
-    name: OpenProject團隊規畫
+    name: PrvisProjects團隊規畫
   project_module_team_planner_view: 查看團隊規劃
   team_planner:
     label_assignees: 執行者

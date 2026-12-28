@@ -23,8 +23,8 @@ ro:
         few: Webhooks
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Oferă un plug-in API pentru a sprijini OpenProject webhooks pentru o mai bună integrare a terților.
-    name: Webhook-uri OpenProject
+    description: Oferă un plug-in API pentru a sprijini PrvisProjects webhooks pentru o mai bună integrare a terților.
+    name: Webhook-uri PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -36,7 +36,7 @@ ro:
         created: Creat pe
         internal_comment: Comentariu intern
         updated: Actualizat
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -58,7 +58,7 @@ ro:
           selected: Numai proiectele selectate
           title: Proiecte activate
         secret:
-          description: 'Dacă este setată, această valoare secretă este utilizată de OpenProject pentru a semna încărcătura utilă a webhook-ului.
+          description: 'Dacă este setată, această valoare secretă este utilizată de PrvisProjects pentru a semna încărcătura utilă a webhook-ului.
 
             '
         selected_project_ids:

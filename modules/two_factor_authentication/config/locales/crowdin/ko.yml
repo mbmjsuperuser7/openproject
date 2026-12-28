@@ -46,8 +46,8 @@ ko:
   notice_developer_strategy_otp: '개발자 전략에서 다음 일회용 암호를 생성함: %{token}(채널: %{channel})'
   notice_phone_number_format: '다음과 같은 형식으로 번호를 입력하세요: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: 이 OpenProject 플러그인은 TOTP 표준(Google Authenticator)을 통한 일회용 암호를 사용하거나 SMS 또는 음성 통화를 통해 사용자의 휴대폰으로 전송되는 2단계 인증으로 사용자를 인증합니다.
-    name: OpenProject 2단계 인증
+    description: 이 PrvisProjects 플러그인은 TOTP 표준(Google Authenticator)을 통한 일회용 암호를 사용하거나 SMS 또는 음성 통화를 통해 사용자의 휴대폰으로 전송되는 2단계 인증으로 사용자를 인증합니다.
+    name: PrvisProjects 2단계 인증
   text_otp_not_receive: 기타 확인 방법
   text_send_otp_again: '다음으로 일회용 암호 다시 보내기:'
   two_factor_authentication:

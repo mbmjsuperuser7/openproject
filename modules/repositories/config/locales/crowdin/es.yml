@@ -29,7 +29,7 @@ es:
           branches_and_commits: Todas las ramas y commits recibidos de este proveedor y sus enlaces a paquetes de trabajo.
           issues: Todas las incidencias recibidas de este proveedor y sus enlaces a paquetes de trabajo.
           merge_requests: Todas las solicitudes de fusión y pipelines recibidos de este proveedor y sus enlaces a paquetes de trabajo.
-        description_html: 'El proveedor de repositorios %{provider} se eliminará junto con todos los datos que OpenProject haya recibido de él. Esto incluye:'
+        description_html: 'El proveedor de repositorios %{provider} se eliminará junto con todos los datos que PrvisProjects haya recibido de él. Esto incluye:'
         heading: "¿Eliminar permanentemente este proveedor de repositorios?"
         title: Eliminar proveedor de repositorios
       gitlab_integration:
@@ -72,7 +72,7 @@ es:
           description_pending: Todavía no se ha seleccionado ninguna persona usuaria para el webhook.
           description_user: Los webhooks deben enviarse con una clave de API de %{name}.
           edit: Editar persona usuaria del webhook
-          form_description: La persona usuaria de OpenProject cuya clave de API autentica las solicitudes de webhook. Esta persona usuaria también publica comentarios automatizados en los paquetes de trabajo y necesita permiso para verlos y comentarlos.
+          form_description: La persona usuaria de PrvisProjects cuya clave de API autentica las solicitudes de webhook. Esta persona usuaria también publica comentarios automatizados en los paquetes de trabajo y necesita permiso para verlos y comentarlos.
           title: Persona usuaria del webhook
       table:
         blank_description: Añada un proveedor de repositorios para ver su actividad en los paquetes de trabajo.

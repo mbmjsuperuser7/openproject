@@ -166,6 +166,6 @@ eo:
   permission_manage_documents: Administri dokumentojn
   permission_view_documents: Vidi dokumentojn
   plugin_openproject_documents:
-    description: Aldonaĵo por OpenProject por permesi krei dokumentojn en projektoj.
+    description: Aldonaĵo por PrvisProjects por permesi krei dokumentojn en projektoj.
     name: Malfermu Projekto-Dokumentoj
   project_module_documents: Dokumentoj

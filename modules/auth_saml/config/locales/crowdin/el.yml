@@ -6,7 +6,7 @@ el:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: URL Υπηρεσίας Καταναλωτή Ισχυρισμών (ACS)
         authn_requests_signed: Ψηφιακή υπογραφή αιτημάτων SAML AuthnRequests
-        certificate: Πιστοποιητικό του OpenProject για αιτήματα SAML
+        certificate: Πιστοποιητικό του PrvisProjects για αιτήματα SAML
         digest_method: Αλγόριθμος κατακερματισμού (Digest)
         display_name: Όνομα
         format: Μορφή
@@ -20,7 +20,7 @@ el:
         limit_self_registration: Περιορισμός αυτο-εγγραφής
         metadata_url: URL Μεταδεδομένων Παρόχου Ταυτότητας (IdP)
         name_identifier_format: Μορφή αναγνωριστικού ονόματος
-        private_key: Αντίστοιχο ιδιωτικό κλειδί για αιτήματα SAML του OpenProject
+        private_key: Αντίστοιχο ιδιωτικό κλειδί για αιτήματα SAML του PrvisProjects
         scope: Εύρος
         secret: Μυστικό (Secret)
         signature_method: Αλγόριθμος ψηφιακής υπογραφής
@@ -42,21 +42,21 @@ el:
     delete_heading: Delete this SAML provider?
     delete_title: Διαγραφή παρόχου SAML
     info:
-      description: 'Χρησιμοποιήστε αυτές τις παραμέτρους για να ρυθμίσετε τη σύνδεση του παρόχου ταυτότητας με το OpenProject.
+      description: 'Χρησιμοποιήστε αυτές τις παραμέτρους για να ρυθμίσετε τη σύνδεση του παρόχου ταυτότητας με το PrvisProjects.
 
         '
       title: Παράμετροι Διαμόρφωσης Πρωτοκόλλου SAML
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'Εάν επιλεγεί, το OpenProject θα υπογράφει ψηφιακά το SAML AuthnRequest. Θα πρέπει να παρέχετε ένα πιστοποιητικό υπογραφής και ένα ιδιωτικό κλειδί χρησιμοποιώντας τα παρακάτω πεδία.
+      authn_requests_signed: 'Εάν επιλεγεί, το PrvisProjects θα υπογράφει ψηφιακά το SAML AuthnRequest. Θα πρέπει να παρέχετε ένα πιστοποιητικό υπογραφής και ένα ιδιωτικό κλειδί χρησιμοποιώντας τα παρακάτω πεδία.
 
         '
-      certificate: 'Εισαγάγετε το πιστοποιητικό X509 μορφής PEM που χρησιμοποιείται από το OpenProject για την υπογραφή αιτημάτων SAML.
+      certificate: 'Εισαγάγετε το πιστοποιητικό X509 μορφής PEM που χρησιμοποιείται από το PrvisProjects για την υπογραφή αιτημάτων SAML.
 
         '
-      digest_method: 'Επιλέξτε τον αλγόριθμο κατακερματισμού (digest) που θα χρησιμοποιείται για την υπογραφή αιτημάτων SAML από το OpenProject (Προεπιλογή: %{default_option}).
+      digest_method: 'Επιλέξτε τον αλγόριθμο κατακερματισμού (digest) που θα χρησιμοποιείται για την υπογραφή αιτημάτων SAML από το PrvisProjects (Προεπιλογή: %{default_option}).
 
         '
       display_name: 'Το όνομα του παρόχου. Θα εμφανίζεται στο κουμπί σύνδεσης και στη λίστα παρόχων.
@@ -83,7 +83,7 @@ el:
       limit_self_registration: 'Εάν ενεργοποιηθεί, οι χρήστες μπορούν να εγγραφούν μέσω αυτού του παρόχου μόνο εάν το επιτρέπουν οι ρυθμίσεις αυτο-εγγραφής.
 
         '
-      mapping: 'Ρυθμίστε τη χαρτογράφηση μεταξύ της απόκρισης SAML και των χαρακτηριστικών χρήστη στο OpenProject. Μπορείτε να ορίσετε πολλαπλά ονόματα χαρακτηριστικών προς αναζήτηση. Το OpenProject θα επιλέξει το πρώτο διαθέσιμο χαρακτηριστικό από την απόκριση SAML.
+      mapping: 'Ρυθμίστε τη χαρτογράφηση μεταξύ της απόκρισης SAML και των χαρακτηριστικών χρήστη στο PrvisProjects. Μπορείτε να ορίσετε πολλαπλά ονόματα χαρακτηριστικών προς αναζήτηση. Το PrvisProjects θα επιλέξει το πρώτο διαθέσιμο χαρακτηριστικό από την απόκριση SAML.
 
         '
       mapping_firstname: 'Χαρακτηριστικά SAML από την απόκριση που χρησιμοποιούνται για το μικρό όνομα.
@@ -122,25 +122,25 @@ el:
       request_uid: 'Χαρακτηριστικό SAML που θα ζητηθεί για το εσωτερικό ID χρήστη. Από προεπιλογή, θα χρησιμοποιηθεί το name_id για αυτό το πεδίο.
 
         '
-      requested_attributes: 'Αυτά τα χαρακτηριστικά προστίθενται στο XML αιτήματος SAML για να επικοινωνήσουν στον πάροχο ταυτότητας ποια χαρακτηριστικά απαιτεί το OpenProject.
+      requested_attributes: 'Αυτά τα χαρακτηριστικά προστίθενται στο XML αιτήματος SAML για να επικοινωνήσουν στον πάροχο ταυτότητας ποια χαρακτηριστικά απαιτεί το PrvisProjects.
 
         '
       requested_format: 'Η μορφή του ζητούμενου χαρακτηριστικού. Χρησιμοποιείται για τον καθορισμό της μορφής του χαρακτηριστικού στο αίτημα SAML. Παρακαλούμε δείτε την [τεκμηρίωση σχετικά με τη διαμόρφωση ζητούμενων χαρακτηριστικών](docs_url) για περισσότερες πληροφορίες.
 
         '
-      signature_method: 'Επιλέξτε τον αλγόριθμο υπογραφής που θα χρησιμοποιείται για την υπογραφή αιτημάτων SAML από το OpenProject (Προεπιλογή: %{default_option}).
+      signature_method: 'Επιλέξτε τον αλγόριθμο υπογραφής που θα χρησιμοποιείται για την υπογραφή αιτημάτων SAML από το PrvisProjects (Προεπιλογή: %{default_option}).
 
         '
-      sp_entity_id: 'Το ID οντότητας του παρόχου υπηρεσίας (SP). Μερικές φορές αναφέρεται και ως Audience. Αυτό είναι το μοναδικό αναγνωριστικό πελάτη της εγκατάστασης του OpenProject.
+      sp_entity_id: 'Το ID οντότητας του παρόχου υπηρεσίας (SP). Μερικές φορές αναφέρεται και ως Audience. Αυτό είναι το μοναδικό αναγνωριστικό πελάτη της εγκατάστασης του PrvisProjects.
 
         '
-      sp_metadata_endpoint: 'Αυτή είναι η διεύθυνση URL όπου είναι διαθέσιμα τα μεταδεδομένα SAML του OpenProject. Προαιρετικά, χρησιμοποιήστε την για να ρυθμίσετε τον πάροχο ταυτότητάς σας.
+      sp_metadata_endpoint: 'Αυτή είναι η διεύθυνση URL όπου είναι διαθέσιμα τα μεταδεδομένα SAML του PrvisProjects. Προαιρετικά, χρησιμοποιήστε την για να ρυθμίσετε τον πάροχο ταυτότητάς σας.
 
         '
       want_assertions_encrypted: 'Εάν ενεργοποιηθεί, απαιτείται από τον πάροχο ταυτότητας να κρυπτογραφεί την απόκριση ισχυρισμού χρησιμοποιώντας το ζεύγος πιστοποιητικών που παρέχετε.
 
         '
-      want_assertions_signed: 'Εάν επιλεγεί, το OpenProject θα απαιτεί υπογεγραμμένες αποκρίσεις από τον πάροχο ταυτότητας χρησιμοποιώντας το δικό του ζεύγος κλειδιών-πιστοποιητικού. Το OpenProject θα επαληθεύει την υπογραφή με βάση το πιστοποιητικό από την ενότητα βασικής διαμόρφωσης.
+      want_assertions_signed: 'Εάν επιλεγεί, το PrvisProjects θα απαιτεί υπογεγραμμένες αποκρίσεις από τον πάροχο ταυτότητας χρησιμοποιώντας το δικό του ζεύγος κλειδιών-πιστοποιητικού. Το PrvisProjects θα επαληθεύει την υπογραφή με βάση το πιστοποιητικό από την ενότητα βασικής διαμόρφωσης.
 
         '
     menu_title: Πάροχοι SAML
@@ -157,7 +157,7 @@ el:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: Χαρτογράφηση χαρακτηριστικού
-      attribute_mapping_text: 'Τα ακόλουθα πεδία ελέγχουν ποια χαρακτηριστικά που παρέχονται από τον πάροχο ταυτότητας SAML χρησιμοποιούνται για την απόδοση των χαρακτηριστικών χρήστη στο OpenProject.
+      attribute_mapping_text: 'Τα ακόλουθα πεδία ελέγχουν ποια χαρακτηριστικά που παρέχονται από τον πάροχο ταυτότητας SAML χρησιμοποιούνται για την απόδοση των χαρακτηριστικών χρήστη στο PrvisProjects.
 
         '
       label_add_new: Νέος πάροχος ταυτότητας SAML
@@ -169,12 +169,12 @@ el:
       label_empty_title: Δεν έχουν ρυθμιστεί ακόμη πάροχοι SAML.
       label_mapping: Χαρτογράφηση
       label_metadata: Μεταδεδομένα
-      label_metadata_endpoint: Τερματικό σημείο μεταδεδομένων OpenProject
-      label_openproject_information: Πληροφορίες OpenProject
+      label_metadata_endpoint: Τερματικό σημείο μεταδεδομένων PrvisProjects
+      label_openproject_information: Πληροφορίες PrvisProjects
       label_requested_attribute_for: 'Ζητούμενο χαρακτηριστικό για: %{attribute}'
       label_uid: Εσωτερικό ID χρήστη
       metadata:
-        dialog: 'Αυτή είναι η διεύθυνση URL όπου είναι διαθέσιμα τα μεταδεδομένα του OpenProject SAML. Προαιρετικά χρησιμοποιήστε την για να ρυθμίσετε τον πάροχο ταυτότητας:'
+        dialog: 'Αυτή είναι η διεύθυνση URL όπου είναι διαθέσιμα τα μεταδεδομένα του PrvisProjects SAML. Προαιρετικά χρησιμοποιήστε την για να ρυθμίσετε τον πάροχο ταυτότητας:'
       metadata_changes:
         table_component:
           current_value: Current value
@@ -190,7 +190,7 @@ el:
         title: Review metadata changes
       request_attributes:
         format: Μορφή χαρακτηριστικών
-        legend: 'Αυτά τα χαρακτηριστικά προστίθενται στα μεταδεδομένα SAML XML για να δηλώσουν στον πάροχο ταυτοποίησης ποια χαρακτηριστικά απαιτεί το OpenProject. Ενδέχεται να χρειαστεί να ρυθμίσετε ρητά τον πάροχο ταυτότητας ώστε να στέλνει αυτά τα χαρακτηριστικά. Ανατρέξτε στην τεκμηρίωση του παρόχου ταυτότητάς σας.
+        legend: 'Αυτά τα χαρακτηριστικά προστίθενται στα μεταδεδομένα SAML XML για να δηλώσουν στον πάροχο ταυτοποίησης ποια χαρακτηριστικά απαιτεί το PrvisProjects. Ενδέχεται να χρειαστεί να ρυθμίσετε ρητά τον πάροχο ταυτότητας ώστε να στέλνει αυτά τα χαρακτηριστικά. Ανατρέξτε στην τεκμηρίωση του παρόχου ταυτότητάς σας.
 
           '
         name: Ζητούμενο χαρακτηριστικό κλειδί
@@ -204,8 +204,8 @@ el:
         configuration_metadata: Οι πληροφορίες αυτές έχουν προσυμπληρωθεί με βάση τα μεταδεδομένα που παρέχονται. Στις περισσότερες περιπτώσεις, δεν απαιτούν επεξεργασία.
         display_name: Ρυθμίστε το όνομα εμφάνισης του παρόχου SAML.
         encryption: Διαμόρφωση υπογραφών ισχυρισμού και κρυπτογράφησης για αιτήσεις και απαντήσεις SAML.
-        encryption_form: Μπορεί προαιρετικά να θέλετε να κρυπτογραφήσετε την απόκριση του ισχυρισμού ή να υπογράψετε τα αιτήματα από το OpenProject.
-        mapping: Προσαρμόστε χειροκίνητα την αντιστοίχιση μεταξύ της απόκρισης SAML και των χαρακτηριστικών χρήστη στο OpenProject.
+        encryption_form: Μπορεί προαιρετικά να θέλετε να κρυπτογραφήσετε την απόκριση του ισχυρισμού ή να υπογράψετε τα αιτήματα από το PrvisProjects.
+        mapping: Προσαρμόστε χειροκίνητα την αντιστοίχιση μεταξύ της απόκρισης SAML και των χαρακτηριστικών χρήστη στο PrvisProjects.
         metadata: Προ-συμπλήρωση της διαμόρφωσης χρησιμοποιώντας μια διεύθυνση URL μεταδεδομένων ή επικολλώντας XML μεταδεδομένα
         metadata_form: Εάν ο πάροχος ταυτότητας διαθέτει ένα endpoint μεταδεδομένων ή λήψη XML, προσθέστε το παρακάτω για να προ-συμπληρώσετε τη ρύθμιση παραμέτρων.
         metadata_form_banner: 'Η επεξεργασία των μεταδεδομένων μπορεί να παρακάμψει τις υπάρχουσες τιμές σε άλλες ενότητες. '
@@ -217,7 +217,7 @@ el:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: Πάροχος ταυτότητας SAML
       upsell:
-        description: Συνδέστε το OpenProject με έναν πάροχο ταυτότητας SAML
+        description: Συνδέστε το PrvisProjects με έναν πάροχο ταυτότητας SAML
         title: Single Sign-On (SSO) με SAML
     settings:
       metadata_none: Δεν έχω μεταδεδομένα

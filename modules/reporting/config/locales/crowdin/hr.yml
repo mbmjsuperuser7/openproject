@@ -113,8 +113,8 @@ hr:
   permission_save_cost_reports: Spremi izvješća javnog troška
   permission_save_private_cost_reports: Spremi izvješća privatnog troška
   plugin_openproject_reporting:
-    description: This plugin allows creating custom cost reports with filtering and grouping created by the OpenProject Time and costs plugin.
-    name: OpenProject Reporting
+    description: This plugin allows creating custom cost reports with filtering and grouping created by the PrvisProjects Time and costs plugin.
+    name: PrvisProjects Reporting
   reporting:
     group_by:
       selected_columns: Selected columns

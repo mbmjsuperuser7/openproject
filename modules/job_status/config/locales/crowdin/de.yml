@@ -23,4 +23,4 @@ de:
   label_job_status_plural: Status der Hintergrundaufträge
   plugin_openproject_job_status:
     description: Auflistung und Status der Hintergrundaufträge.
-    name: OpenProject Auftragsstatus
+    name: PrvisProjects Auftragsstatus

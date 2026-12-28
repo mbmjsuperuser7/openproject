@@ -9,7 +9,7 @@ ms:
   export_to_excel: Eksport XLS
   plugin_openproject_xls_export:
     description: Eksport senarai isu sebagai hamparan Excel (.xls).
-    name: Eksport XLS OpenProject
+    name: Eksport XLS PrvisProjects
   print_with_description: Cetak previu serta deskripsi
   sentence_separator_or: atau
   xls_export:

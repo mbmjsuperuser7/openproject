@@ -19,8 +19,8 @@ zh-CN:
       webhooks/webhook:
         other: Webhook
   plugin_openproject_webhooks:
-    description: 提供插件 API 以支持OpenProject Webhooks，以实现更好的第三方集成。
-    name: OpenProject Webhooks
+    description: 提供插件 API 以支持PrvisProjects Webhooks，以实现更好的第三方集成。
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ zh-CN:
         created: 已创建
         internal_comment: 内部评论
         updated: 已更新
-      explanation_html: '在发生诸如创建工作包或更新项目之类的事件时，OpenProject 将向配置的 Web 端点发送一个 POST 请求。通常，会在[配置的聚合期](aggregation_path)过后发送事件。
+      explanation_html: '在发生诸如创建工作包或更新项目之类的事件时，PrvisProjects 将向配置的 Web 端点发送一个 POST 请求。通常，会在[配置的聚合期](aggregation_path)过后发送事件。
 
         '
       form:
@@ -54,7 +54,7 @@ zh-CN:
           selected: 仅限所选项目
           title: 已启用的项目
         secret:
-          description: '如果设置，OpenProject 将使用此密钥值对 Webhook 有效负载进行签名。
+          description: '如果设置，PrvisProjects 将使用此密钥值对 Webhook 有效负载进行签名。
 
             '
         selected_project_ids:

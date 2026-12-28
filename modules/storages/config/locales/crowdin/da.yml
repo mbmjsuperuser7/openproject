@@ -65,10 +65,10 @@ da:
           attributes:
             host:
               authorization_header_missing: er ikke sat helt op. Nextcloud-installationen modtager ikke headeren "Authorization", som er nødvendig for at godkende API-forespørgsler med et bearer-token. Tjek konfigurationen af din HTTP-server.
-              cannot_be_connected_to: kunne ikke nås. Sørg for, at værten kan nås, og at appen OpenProject Integration er installeret.
+              cannot_be_connected_to: kunne ikke nås. Sørg for, at værten kan nås, og at appen PrvisProjects Integration er installeret.
               minimal_nextcloud_version_not_met: opfylder ikke minimumskravet til versionen (Nextcloud %{minimal_version} eller nyere kræves, men %{detected_version} blev fundet)
               not_nextcloud_server: er ikke en Nextcloud-server
-              op_application_not_installed: ser ikke ud til at have appen "OpenProject integration" installeret. Installer den først, og prøv igen.
+              op_application_not_installed: ser ikke ud til at have appen "PrvisProjects integration" installeret. Installer den først, og prøv igen.
             password:
               invalid_password: er ikke gyldig.
               unknown_error: kunne ikke valideres hos udbyderen af fillageret. Kontrollér, at forbindelsen fungerer korrekt.
@@ -148,18 +148,18 @@ da:
         set_folder_permission: 'Angiv tilladelser til administreret projektmappe:'
     errors:
       messages:
-        error: Der opstod en uventet fejl. Se OpenProjects log for flere oplysninger, eller kontakt en administrator
+        error: Der opstod en uventet fejl. Se PrvisProjectss log for flere oplysninger, eller kontakt en administrator
         folder_id_collision: Flere projektlagre forsøger at administrere projektmappen %{folder}. Synkroniseringen af den blev sprunget over.
-        forbidden: OpenProject kunne ikke få adgang til den ønskede ressource. Tjek konfigurationen af tilladelser hos lagerudbyderen.
-        invalid_response: OpenProject kunne ikke behandle svaret fra lagerudbyderen. Se OpenProjects log for flere oplysninger, eller kontakt en administrator.
-        unauthorized: OpenProject kunne ikke godkendes hos lagerudbyderen. Sørg for, at du har adgang til den.
+        forbidden: PrvisProjects kunne ikke få adgang til den ønskede ressource. Tjek konfigurationen af tilladelser hos lagerudbyderen.
+        invalid_response: PrvisProjects kunne ikke behandle svaret fra lagerudbyderen. Se PrvisProjectss log for flere oplysninger, eller kontakt en administrator.
+        unauthorized: PrvisProjects kunne ikke godkendes hos lagerudbyderen. Sørg for, at du har adgang til den.
       models:
         copy_project_folders_service:
           conflict: Mappen %{destination_path} findes allerede. Processen afbrydes for at undgå, at noget overskrives.
-          error: Der opstod en uventet fejl. Se OpenProjects log for flere oplysninger, eller kontakt en administrator
-          forbidden: OpenProject kunne ikke få adgang til kildemappen. Tjek konfigurationen af tilladelser hos lagerudbyderen
+          error: Der opstod en uventet fejl. Se PrvisProjectss log for flere oplysninger, eller kontakt en administrator
+          forbidden: PrvisProjects kunne ikke få adgang til kildemappen. Tjek konfigurationen af tilladelser hos lagerudbyderen
           not_found: Skabelonens kildeplacering %{source_path} blev ikke fundet.
-          unauthorized: OpenProject kunne ikke godkendes hos lagerudbyderen. Tjek konfigurationen af dit lager
+          unauthorized: PrvisProjects kunne ikke godkendes hos lagerudbyderen. Tjek konfigurationen af dit lager
         nextcloud_sync_service:
           attributes:
             add_user_to_group:
@@ -180,17 +180,17 @@ da:
               conflict: 'Brugeren %{user} kunne ikke fjernes fra gruppen %{group} af følgende årsag: %{reason}'
               failed_to_remove: 'Brugeren %{user} kunne ikke fjernes fra gruppen %{group} af følgende årsag: %{reason}'
             rename_project_folder:
-              conflict: OpenProject kunne ikke omdøbe projektmappen til %{current_path}, fordi der allerede findes en mappe med samme navn
-              forbidden: OpenProject-brugeren har ikke adgang til mappen %{current_path}.
+              conflict: PrvisProjects kunne ikke omdøbe projektmappen til %{current_path}, fordi der allerede findes en mappe med samme navn
+              forbidden: PrvisProjects-brugeren har ikke adgang til mappen %{current_path}.
               not_found: "%{current_path} blev ikke fundet."
             set_folders_permissions:
               permission_not_set: kunne ikke angive tilladelser til %{path}.
-          error: Der opstod en uventet fejl. Sørg for, at din Nextcloud-installation kan nås, og se OpenProjects worker-log for flere oplysninger
+          error: Der opstod en uventet fejl. Sørg for, at din Nextcloud-installation kan nås, og se PrvisProjectss worker-log for flere oplysninger
           group_does_not_exist: "%{group} findes ikke. Tjek konfigurationen af din Nextcloud-installation."
-          insufficient_privileges: OpenProject har ikke rettigheder nok til at føje %{user} til %{group}. Tjek dine gruppeindstillinger i Nextcloud.
+          insufficient_privileges: PrvisProjects har ikke rettigheder nok til at føje %{user} til %{group}. Tjek dine gruppeindstillinger i Nextcloud.
           not_allowed: Nextcloud blokerede forespørgslen.
-          not_found: OpenProject kunne ikke finde filen hos lagerudbyderen Nextcloud. Tjek, om den er slettet.
-          unauthorized: OpenProject kunne ikke synkronisere med Nextcloud. Tjek konfigurationen af dit lager og Nextcloud.
+          not_found: PrvisProjects kunne ikke finde filen hos lagerudbyderen Nextcloud. Tjek, om den er slettet.
+          unauthorized: PrvisProjects kunne ikke synkronisere med Nextcloud. Tjek konfigurationen af dit lager og Nextcloud.
           user_does_not_exist: "%{user} findes ikke i Nextcloud."
         one_drive_sync_service:
           attributes:
@@ -200,16 +200,16 @@ da:
             hide_inactive_folders:
               permission_not_set: kunne ikke angive tilladelser til %{path}.
             remote_folders:
-              request_error: OpenProject kunne ikke få adgang til dit drev %{drive_id}. Tjek, om konfigurationen af dit lager er korrekt.
+              request_error: PrvisProjects kunne ikke få adgang til dit drev %{drive_id}. Tjek, om konfigurationen af dit lager er korrekt.
             rename_project_folder:
-              conflict: OpenProject kunne ikke omdøbe mappen %{current_path} til %{project_folder_name}, fordi der allerede findes en mappe med samme navn.
-              forbidden: OpenProject har ikke adgang til %{current_path} og kan derfor ikke omdøbe den.
+              conflict: PrvisProjects kunne ikke omdøbe mappen %{current_path} til %{project_folder_name}, fordi der allerede findes en mappe med samme navn.
+              forbidden: PrvisProjects har ikke adgang til %{current_path} og kan derfor ikke omdøbe den.
               not_found: "%{current_path} blev ikke fundet."
             set_folders_permissions:
               permission_not_set: kunne ikke angive tilladelser til %{path}.
-          error: Der opstod en uventet fejl. Sørg for, at OneDrive kan nås, og se OpenProjects worker-log for flere oplysninger.
-          not_allowed: OpenProject fik ikke adgang til dit OneDrive-drev. Tjek de tilladelser, der er angivet for Azure-programmet.
-          unauthorized: OpenProject kunne ikke synkronisere med OneDrive. Tjek konfigurationen af dit lager og Azure-programmet.
+          error: Der opstod en uventet fejl. Sørg for, at OneDrive kan nås, og se PrvisProjectss worker-log for flere oplysninger.
+          not_allowed: PrvisProjects fik ikke adgang til dit OneDrive-drev. Tjek de tilladelser, der er angivet for Azure-programmet.
+          unauthorized: PrvisProjects kunne ikke synkronisere med OneDrive. Tjek konfigurationen af dit lager og Azure-programmet.
           user_does_not_exist: "%{user} findes ikke i Nextcloud."
         sharepoint_sync_service:
           attributes:
@@ -219,15 +219,15 @@ da:
             hide_inactive_folders:
               permission_not_set: kunne ikke angive tilladelser til %{path}.
             rename_project_folder:
-              conflict: OpenProject kunne ikke omdøbe mappen %{current_path} til %{project_folder_name}, fordi der allerede findes en mappe med samme navn
-              forbidden: OpenProject har ikke adgang til %{current_path} og kan derfor ikke omdøbe den.
+              conflict: PrvisProjects kunne ikke omdøbe mappen %{current_path} til %{project_folder_name}, fordi der allerede findes en mappe med samme navn
+              forbidden: PrvisProjects har ikke adgang til %{current_path} og kan derfor ikke omdøbe den.
               not_found: "%{current_path} blev ikke fundet."
             set_folders_permissions:
               permission_not_set: kunne ikke angive tilladelser til %{path}.
-          error: Der opstod en uventet fejl. Sørg for, at OneDrive kan nås, og se OpenProjects worker-log for flere oplysninger
-          not_allowed: OpenProject fik ikke adgang til dit OneDrive-drev. Tjek de tilladelser, der er angivet for Azure-programmet.
-          not_found: OpenProject kunne ikke få adgang til dit bibliotek %{drive_name}. Tjek dokumentbibliotekerne på dit SharePoint-websted.
-          unauthorized: OpenProject kunne ikke synkronisere med OneDrive. Tjek konfigurationen af dit lager og Azure-programmet.
+          error: Der opstod en uventet fejl. Sørg for, at OneDrive kan nås, og se PrvisProjectss worker-log for flere oplysninger
+          not_allowed: PrvisProjects fik ikke adgang til dit OneDrive-drev. Tjek de tilladelser, der er angivet for Azure-programmet.
+          not_found: PrvisProjects kunne ikke få adgang til dit bibliotek %{drive_name}. Tjek dokumentbibliotekerne på dit SharePoint-websted.
+          unauthorized: PrvisProjects kunne ikke synkronisere med OneDrive. Tjek konfigurationen af dit lager og Azure-programmet.
           user_does_not_exist: "%{user} findes ikke i Nextcloud."
         upload_link_service:
           not_found: Destinationsmappen %{folder} blev ikke fundet på %{storage_name}.
@@ -240,19 +240,19 @@ da:
     buttons:
       done_continue: Færdig, fortsæt
       open_storage: Åbn fillager
-      replace_oauth_application: Erstat OpenProject OAuth
+      replace_oauth_application: Erstat PrvisProjects OAuth
       replace_oauth_client: Erstat %{provider_type} OAuth
       save_and_continue: Gem, og fortsæt
       select_folder: Vælg mappe
     configuration_checks:
       oauth_client_incomplete:
-        nextcloud: Giv OpenProject adgang til data i Nextcloud via OAuth.
-        one_drive: Giv OpenProject adgang til data i Azure via OAuth for at forbinde OneDrive.
-        sharepoint: Giv OpenProject adgang til data i SharePoint via OAuth.
+        nextcloud: Giv PrvisProjects adgang til data i Nextcloud via OAuth.
+        one_drive: Giv PrvisProjects adgang til data i Azure via OAuth for at forbinde OneDrive.
+        sharepoint: Giv PrvisProjects adgang til data i SharePoint via OAuth.
       redirect_uri_incomplete:
         one_drive: Gør opsætningen færdig med den korrekte omdirigerings-URI.
         sharepoint: Gør opsætningen færdig med den korrekte omdirigerings-URI.
-    confirm_replace_oauth_application: De nuværende OAuth-legitimationsoplysninger nulstilles. Når du har bekræftet, skal du angive oplysningerne igen hos lagerudbyderen, og alle eksterne brugere skal give tilladelse til OpenProject igen. Er du sikker på, at du vil fortsætte?
+    confirm_replace_oauth_application: De nuværende OAuth-legitimationsoplysninger nulstilles. Når du har bekræftet, skal du angive oplysningerne igen hos lagerudbyderen, og alle eksterne brugere skal give tilladelse til PrvisProjects igen. Er du sikker på, at du vil fortsætte?
     confirm_replace_oauth_client: De nuværende OAuth-legitimationsoplysninger nulstilles. Når du har bekræftet, skal du angive nye oplysninger fra lagerudbyderen, og alle brugere skal give tilladelse til %{provider_type} igen. Er du sikker på, at du vil fortsætte?
     delete_warning:
       project_storage_delete_result_1: Alle links til de tilhørende filer og mapper fjernes
@@ -265,7 +265,7 @@ da:
     dependencies:
       nextcloud:
         group_folders_app: Gruppemapper
-        integration_app: Integration OpenProject
+        integration_app: Integration PrvisProjects
     enabled_in_projects:
       setup_incomplete_description: Opsætningen af lageret er ikke færdig. Gør opsætningen færdig, før du slår lageret til i flere projekter.
       setup_incomplete_header: Opsætningen af lageret er ikke færdig
@@ -274,7 +274,7 @@ da:
       access_management:
         automatic_management: Slå automatisk administreret adgang og mapper til
         automatic_management_description: Når et lager føjes til et projekt, kan hvert projekt selv vælge, om mapper og adgang skal administreres automatisk eller manuelt.
-        description: OpenProject kan automatisk oprette og administrere projektmapper, når et fillager føjes til et projekt. Det kan give en mere overskuelig mappestruktur og en enkel adgangsstyring, der sikrer, at alle relevante brugere har adgang.
+        description: PrvisProjects kan automatisk oprette og administrere projektmapper, når et fillager føjes til et projekt. Det kan give en mere overskuelig mappestruktur og en enkel adgangsstyring, der sikrer, at alle relevante brugere har adgang.
         manual_management: Tillad kun manuelt administreret adgang og mapper
         manual_management_description: Projekter, der bruger lageret, får ikke tilbudt automatisk administration. Mapper og adgang skal administreres manuelt.
         setup_incomplete: Vælg, hvordan brugeradgang og oprettelse af mapper skal administreres.
@@ -290,7 +290,7 @@ da:
           manual_management: Tillad kun manuelt administreret adgang og mapper
           manual_management_description: Projekter, der bruger lageret, får ikke tilbudt automatisk administration. Mapper og adgang skal administreres manuelt.
       one_drive_oauth: Azure OAuth
-      openproject_oauth: OpenProject OAuth
+      openproject_oauth: PrvisProjects OAuth
       project_folders: Projektmapper
       redirect_uri: Omdirigerings-URI
       sharepoint_oauth: Azure OAuth
@@ -350,7 +350,7 @@ da:
           nc_host_not_found: Der blev ikke fundet nogen Nextcloud-server på den konfigurerede værts-URL. Tjek konfigurationen.
           nc_oauth_request_not_found: Endepunktet til at hente den aktuelt forbundne bruger blev ikke fundet. Se serverens log for flere oplysninger.
           nc_oauth_request_unauthorized: Den aktuelle bruger har ikke tilladelse til at få adgang til det eksterne fillager. Se serverens log for flere oplysninger.
-          nc_oauth_token_missing: OpenProject kan ikke teste kommunikationen med Nextcloud på brugerniveau, fordi brugeren endnu ikke har forbundet sin Nextcloud-konto.
+          nc_oauth_token_missing: PrvisProjects kan ikke teste kommunikationen med Nextcloud på brugerniveau, fordi brugeren endnu ikke har forbundet sin Nextcloud-konto.
           nc_project_folder_missing: Den tidligere oprettede projektmappe til projektet "%{project}" blev ikke fundet.
           nc_team_folder_not_found: Gruppemappen blev ikke fundet.
           nc_unexpected_files: 'Der blev fundet uventede filer i den administrerede gruppemappe, fx: %{sample}'
@@ -363,7 +363,7 @@ da:
           od_drive_id_not_found: Det konfigurerede drev-id blev ikke fundet. Tjek konfigurationen.
           od_oauth_request_not_found: Endepunktet til at hente den aktuelt forbundne bruger blev ikke fundet. Se serverens log for flere oplysninger.
           od_oauth_request_unauthorized: Den aktuelle bruger har ikke tilladelse til at få adgang til det eksterne fillager. Se serverens log for flere oplysninger.
-          od_oauth_token_missing: OpenProject kan ikke teste kommunikationen med OneDrive på brugerniveau, fordi brugeren endnu ikke har forbundet sin Microsoft-konto.
+          od_oauth_token_missing: PrvisProjects kan ikke teste kommunikationen med OneDrive på brugerniveau, fordi brugeren endnu ikke har forbundet sin Microsoft-konto.
           od_tenant_id_wrong: Det konfigurerede mappe-id (tenant) er ugyldigt. Tjek konfigurationen.
           od_test_folder_exists: Mappen %{folder_name}, der skal bruges til testen, findes allerede. Slet den, og prøv igen.
           od_unexpected_content: Der blev fundet uventet indhold på drevet.
@@ -382,7 +382,7 @@ da:
           sp_existing_test_folder: Mappen %{folder_name}, der skal bruges til testen, findes allerede i SharePoint. Slet den, og prøv igen.
           sp_oauth_request_error: Den brugerbaserede forespørgsel til SharePoint mislykkedes. Se serverens log for flere oplysninger.
           sp_oauth_request_unauthorized: Den aktuelle bruger har ikke tilladelse til at få adgang til det eksterne fillager. Se serverens log for flere oplysninger.
-          sp_oauth_token_missing: OpenProject kan ikke teste kommunikationen med SharePoint på brugerniveau, fordi brugeren endnu ikke har forbundet sin SharePoint-konto.
+          sp_oauth_token_missing: PrvisProjects kan ikke teste kommunikationen med SharePoint på brugerniveau, fordi brugeren endnu ikke har forbundet sin SharePoint-konto.
           sp_tenant_id_missing: Det konfigurerede mappe-id (tenant) til SharePoint mangler. Tjek konfigurationen.
           sp_unexpected_content: Der blev fundet uventet indhold i SharePoint-dokumentbiblioteket.
           unknown_error: Forbindelsen kunne ikke valideres. Der opstod en ukendt fejl. Se serverens log for flere oplysninger.
@@ -407,7 +407,7 @@ da:
       project_folder_bulk: Projektmappen er standardmappen, når der overføres filer i alle de valgte projekter. Du kan ændre det i hvert projekts indstillinger. Brugerne kan dog stadig overføre filer til andre placeringer.
     instructions:
       all_available_storages_already_added: Alle tilgængelige lagre er allerede føjet til projektet.
-      authentication_method: Den måde, forespørgsler mellem OpenProject og lageret godkendes på.
+      authentication_method: Den måde, forespørgsler mellem PrvisProjects og lageret godkendes på.
       automatic_folder: Der oprettes automatisk en rodmappe til projektet, og adgangstilladelserne for hvert projektmedlem administreres automatisk.
       empty_project_folder_validation: Du skal vælge en mappe for at fortsætte.
       existing_manual_folder: Du kan udpege en eksisterende mappe som rodmappe for projektet. Tilladelserne administreres dog ikke automatisk; administratoren skal selv sørge for, at de relevante brugere har adgang. Den valgte mappe kan bruges af flere projekter.
@@ -416,16 +416,16 @@ da:
       name: Giv lageret et navn, så brugerne kan skelne mellem flere lagre.
       new_storage_html: Læs vores dokumentation om [opsætning af en integration med et %{provider_name}-fillager](docs_url) for at få flere oplysninger.
       nextcloud:
-        integration: Nextcloud-administration / OpenProject
-        oauth_configuration_html: Kopiér værdierne fra [Nextcloud-administration / OpenProject](application_link).
-        provider_configuration_html: Sørg for, at du har administratorrettigheder i din Nextcloud-installation, og at [appen "Integration OpenProject"](application_link) er installeret, før du går i gang med opsætningen.
+        integration: Nextcloud-administration / PrvisProjects
+        oauth_configuration_html: Kopiér værdierne fra [Nextcloud-administration / PrvisProjects](application_link).
+        provider_configuration_html: Sørg for, at du har administratorrettigheder i din Nextcloud-installation, og at [appen "Integration PrvisProjects"](application_link) er installeret, før du går i gang med opsætningen.
         storage_audience: Det klient-id, som Nextcloud-installationen bruger til at kommunikere med identitetsudbyderen.
         storage_audience_placeholder: fx nextcloud
         token_exchange_scope: De scopes, der skal anmodes om ved token-udveksling, adskilt med mellemrum.
       no_specific_folder: Som standard starter hver bruger i sin egen hjemmemappe, når vedkommende overfører en fil.
       no_storage_set_up: Der er endnu ikke sat nogen fillagre op.
       not_logged_into_storage: Log ind først for at vælge en projektmappe
-      oauth_application_details_html: Klienthemmeligheden kan ikke ses igen, når du har lukket vinduet. Kopiér værdierne til [indstillingerne for Nextcloud OpenProject Integration](oauth_application_details_link).
+      oauth_application_details_html: Klienthemmeligheden kan ikke ses igen, når du har lukket vinduet. Kopiér værdierne til [indstillingerne for Nextcloud PrvisProjects Integration](oauth_application_details_link).
       one_drive:
         copy_redirect_uri: Kopiér omdirigerings-URI
         drive_id_html: Kopiér id'et for det ønskede drev ved at følge trinene i [dokumentationen om OneDrive-fillagre](drive_id_guide).
@@ -442,11 +442,11 @@ da:
       setting_up_storages: Hvis du vil sætte fillagre op, kan du gå til
       setting_up_storages_non_admin: Administratorer kan sætte fillagre op under Administration / Fillagre.
       sharepoint:
-        integration: SharePoint-administration / OpenProject
+        integration: SharePoint-administration / PrvisProjects
         oauth_configuration_html: Kopiér værdierne fra det ønskede program på [SharePoint-webstedet](application_link).
         provider_configuration_html: Sørg for, at du har administratorrettigheder på [SharePoint-webstedet](application_link), eller kontakt din Microsoft-administrator, før du går i gang med opsætningen. I portalen skal du også registrere et Azure-program eller bruge et eksisterende til godkendelse.
       type: 'Sørg for, at du har administratorrettigheder i din Nextcloud-installation, og at følgende app er installeret, før du går i gang med opsætningen:'
-      type_link_text: "“Integration OpenProject”"
+      type_link_text: "“Integration PrvisProjects”"
     label_active: Aktiv
     label_add_new_storage: Tilføj nyt lager
     label_automatic_folder: Ny mappe med automatisk administrerede tilladelser
@@ -470,8 +470,8 @@ da:
     label_no_selected_folder: Ingen mappe valgt
     label_no_specific_folder: Ingen bestemt mappe
     label_oauth_client_id: OAuth-klient-id
-    label_openproject_oauth_application_id: OpenProjects OAuth-klient-id
-    label_openproject_oauth_application_secret: OpenProjects OAuth-klienthemmelighed
+    label_openproject_oauth_application_id: PrvisProjectss OAuth-klient-id
+    label_openproject_oauth_application_secret: PrvisProjectss OAuth-klienthemmelighed
     label_project_folder: Projektmappe
     label_provider: Udbyder
     label_redirect_uri: Omdirigerings-URI
@@ -511,7 +511,7 @@ da:
         title: Opsætningen af integrationen er fuldført
       timeout:
         link_text: driftsstatus for opsætningen af fillageret
-        subtitle: OpenProject kunne ikke give dig adgang til projektmappen inden for den forventede tid. Prøv igen.<br><br> Hvis problemet fortsætter, så kontakt din OpenProject-administrator, så vedkommende kan tjekke %{storages_health_link}.
+        subtitle: PrvisProjects kunne ikke give dig adgang til projektmappen inden for den forventede tid. Prøv igen.<br><br> Hvis problemet fortsætter, så kontakt din PrvisProjects-administrator, så vedkommende kan tjekke %{storages_health_link}.
       waiting:
         subtitle: Et øjeblik, det kan tage lidt tid...
         title: Vi er ved at sætte dine tilladelser til projektmappen op.
@@ -521,9 +521,9 @@ da:
         subtitle: Tilføj et eksternt fillager for at overføre, linke og administrere filer i arbejdspakker.
       managed_project_folders:
         subtitle: |-
-          Lad OpenProject oprette mapper til hvert projekt automatisk. Det anbefales, fordi det sikrer, at alle teammedlemmer
+          Lad PrvisProjects oprette mapper til hvert projekt automatisk. Det anbefales, fordi det sikrer, at alle teammedlemmer
           altid har de rigtige adgangstilladelser.
-        subtitle_short: Lad OpenProject oprette mapper til hvert projekt automatisk.
+        subtitle_short: Lad PrvisProjects oprette mapper til hvert projekt automatisk.
         title: Automatisk administrerede projektmapper
       project_settings:
         edit: Rediger fillageret i dette projekt
@@ -548,7 +548,7 @@ da:
         name: OneDrive
         name_placeholder: fx OneDrive
       sharepoint:
-        drive_description: Dokumentbibliotek med adgang administreret af OpenProject
+        drive_description: Dokumentbibliotek med adgang administreret af PrvisProjects
         label_oauth_client_id: Azure OAuth-programmets (klient-)id
         label_oauth_client_secret: Værdi af Azure OAuth-klienthemmeligheden
         name: SharePoint
@@ -559,10 +559,10 @@ da:
     storage_audience:
       documentation_intro: Læs vores dokumentation for at få detaljer om følgende muligheder og konfigurationen af identitetsudbyderen.
       idp:
-        helptext: OpenProject bruger det adgangstoken, som identitetsudbyderen udstedte ved login, til at godkende forespørgsler til lageret. Der hentes ikke et andet token.
+        helptext: PrvisProjects bruger det adgangstoken, som identitetsudbyderen udstedte ved login, til at godkende forespørgsler til lageret. Der hentes ikke et andet token.
         label: Brug det adgangstoken, der blev udstedt ved brugerens login
       manual:
-        helptext: OpenProject udveksler et token med identitetsudbyderen til den angivne audience.
+        helptext: PrvisProjects udveksler et token med identitetsudbyderen til den angivne audience.
         label: Angiv manuelt den audience, som adgangstokenet skal udveksles til (anbefales)
     storage_list_blank_slate:
       description: Tilføj et lager for at se det her.
@@ -571,11 +571,11 @@ da:
     upsell:
       one_drive:
         description: |-
-          Integrer dit OneDrive-drev som fillager i OpenProject. Overfør filer, og link dem direkte til
+          Integrer dit OneDrive-drev som fillager i PrvisProjects. Overfør filer, og link dem direkte til
           arbejdspakker i et projekt.
         title: OneDrive-integration
       sharepoint:
         description: |-
-          Integrer dit SharePoint-websted som fillager i OpenProject. Overfør filer, og link dem direkte til
+          Integrer dit SharePoint-websted som fillager i PrvisProjects. Overfør filer, og link dem direkte til
           arbejdspakker i et projekt.
         title: SharePoint-integration

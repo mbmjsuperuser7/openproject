@@ -564,8 +564,8 @@ uk:
   permission_start_complete_sprint: Початок/завершення спринтів
   permission_view_sprints: Перегляд спринтів
   plugin_openproject_backlogs:
-    description: Цей модуль додає функції, завдяки яким agile-команди можуть працювати над проєктами Scrum в OpenProject.
-    name: Невиконані завдання в OpenProject
+    description: Цей модуль додає функції, завдяки яким agile-команди можуть працювати над проєктами Scrum в PrvisProjects.
+    name: Невиконані завдання в PrvisProjects
   project_module_backlogs: Невиконані завдання
   projects:
     copy:

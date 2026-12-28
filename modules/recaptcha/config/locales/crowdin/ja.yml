@@ -2,13 +2,13 @@
 ja:
   plugin_openproject_recaptcha:
     description: このモジュールはログイン時に recaptcha のチェックを行います。
-    name: OpenProject ReCaptcha
+    name: PrvisProjects ReCaptcha
   recaptcha:
     button_please_wait: お待ちください ...
     error_captcha: アカウントを確認できませんでした。 管理者に連絡してください。
     label_recaptcha: reCAPTCHA
     settings:
-      captcha_description_html: 'reCAPTCHA は Google による無料のサービスで、OpenProject のサイトで有効にすることができます。有効にすると、まだキャプチャを確認していないすべてのユーザに対して、ログイン時にキャプチャフォームがレンダリングされます。 <br/> reCAPTCHAとそのバージョンの詳細、ウェブサイトとシークレットキーの作成方法については、以下のリンクを参照してください： %{recaptcha_link} <br/> HCaptchaは、reCAPTCHAを使用したくない場合に使用できるGoogleフリーの代替手段です。詳しくはこちらのリンクをご覧ください： %{hcaptcha_link} <br/> Cloudflare Turnstile™は、同レベルのセキュリティを提供しながら、ユーザーにとってより便利な別の代替手段です。詳しくはこちらのリンクをご覧ください: %{turnstile_link}
+      captcha_description_html: 'reCAPTCHA は Google による無料のサービスで、PrvisProjects のサイトで有効にすることができます。有効にすると、まだキャプチャを確認していないすべてのユーザに対して、ログイン時にキャプチャフォームがレンダリングされます。 <br/> reCAPTCHAとそのバージョンの詳細、ウェブサイトとシークレットキーの作成方法については、以下のリンクを参照してください： %{recaptcha_link} <br/> HCaptchaは、reCAPTCHAを使用したくない場合に使用できるGoogleフリーの代替手段です。詳しくはこちらのリンクをご覧ください： %{hcaptcha_link} <br/> Cloudflare Turnstile™は、同レベルのセキュリティを提供しながら、ユーザーにとってより便利な別の代替手段です。詳しくはこちらのリンクをご覧ください: %{turnstile_link}
 
         '
       response_limit: HCaptchaの応答制限

@@ -40,7 +40,7 @@ tr:
           403: 'Dosyanız (%{fileName}) sistem kısıtlamaları nedeniyle yüklenemedi. Daha fazla bilgi için lütfen yöneticinize başvurun.
 
             '
-          413: 'Dosyanız (%{fileName}) OpenProject''in %{storageType} adresine yükleyebileceğinden daha büyüktür. Önce doğrudan %{storageType} adresine yükleyebilir ve ardından dosyayı bağlayabilirsiniz.
+          413: 'Dosyanız (%{fileName}) PrvisProjects''in %{storageType} adresine yükleyebileceğinden daha büyüktür. Önce doğrudan %{storageType} adresine yükleyebilir ve ardından dosyayı bağlayabilirsiniz.
 
             '
           507: 'Dosyanız (%{fileName}) depolama kotasının izin verdiğinden daha büyük. Bu kotayı değiştirmek için yöneticinize başvurun.
@@ -50,7 +50,7 @@ tr:
 
             '
           detail:
-            nextcloud: 'Lütfen Nextcloud Uygulaması "OpenProject Integration"ın en son sürümünün yüklü olduğunu kontrol edin ve daha fazla bilgi için yöneticinizle iletişime geçin.
+            nextcloud: 'Lütfen Nextcloud Uygulaması "PrvisProjects Integration"ın en son sürümünün yüklü olduğunu kontrol edin ve daha fazla bilgi için yöneticinizle iletişime geçin.
 
               '
       files:

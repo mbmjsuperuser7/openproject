@@ -2,13 +2,13 @@
 da:
   plugin_openproject_recaptcha:
     description: Modulet giver reCAPTCHA-kontrol ved login.
-    name: OpenProject ReCaptcha
+    name: PrvisProjects ReCaptcha
   recaptcha:
     button_please_wait: Vent ...
     error_captcha: Din konto kunne ikke verificeres. Kontakt en administrator.
     label_recaptcha: reCAPTCHA
     settings:
-      captcha_description_html: 'reCAPTCHA er en gratis tjeneste fra Google, som kan slås til i din OpenProject-installation. Når den er slået til, vises en captcha ved login for alle brugere, der endnu ikke har bestået en captcha. <br/> Følg dette link for at få flere oplysninger om reCAPTCHA og versionerne, og om hvordan du opretter webstedsnøglen og den hemmelige nøgle: %{recaptcha_link} <br/> HCaptcha er et alternativ uden Google, som du kan bruge, hvis du ikke vil bruge reCAPTCHA. Følg dette link for at få flere oplysninger: %{hcaptcha_link} <br/> Cloudflare Turnstile™ er endnu et alternativ, som er mere bekvemt for brugerne og giver samme sikkerhed. Følg dette link for at få flere oplysninger: %{turnstile_link}
+      captcha_description_html: 'reCAPTCHA er en gratis tjeneste fra Google, som kan slås til i din PrvisProjects-installation. Når den er slået til, vises en captcha ved login for alle brugere, der endnu ikke har bestået en captcha. <br/> Følg dette link for at få flere oplysninger om reCAPTCHA og versionerne, og om hvordan du opretter webstedsnøglen og den hemmelige nøgle: %{recaptcha_link} <br/> HCaptcha er et alternativ uden Google, som du kan bruge, hvis du ikke vil bruge reCAPTCHA. Følg dette link for at få flere oplysninger: %{hcaptcha_link} <br/> Cloudflare Turnstile™ er endnu et alternativ, som er mere bekvemt for brugerne og giver samme sikkerhed. Følg dette link for at få flere oplysninger: %{turnstile_link}
 
         '
       response_limit: Grænse for svar fra HCaptcha

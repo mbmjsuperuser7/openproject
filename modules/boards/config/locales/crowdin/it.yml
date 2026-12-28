@@ -47,5 +47,5 @@ it:
   permission_show_board_views: Mostra schede
   plugin_openproject_boards:
     description: Fornisce visualizzazioni a bacheca.
-    name: Bacheche OpenProject
+    name: Bacheche PrvisProjects
   project_module_board_view: Bacheche

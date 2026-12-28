@@ -11,7 +11,7 @@ cs:
   permission_view_team_planner: Zobrazit plánovač týmu
   plugin_openproject_team_planner:
     description: Poskytuje zobrazení plánovače týmů.
-    name: Plánovač OpenProject týmu
+    name: Plánovač PrvisProjects týmu
   project_module_team_planner_view: Týmové plánovače
   team_planner:
     label_assignees: Řešitelé

@@ -6,7 +6,7 @@ ja:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: ACS(アサーション・コンシューマ・サービス)URL
         authn_requests_signed: SAML AuthnRequests に署名する
-        certificate: SAML 要求の OpenProject によって使用される証明書
+        certificate: SAML 要求の PrvisProjects によって使用される証明書
         digest_method: ダイジェスト・アルゴリズム
         display_name: 名称
         format: 書式
@@ -20,7 +20,7 @@ ja:
         limit_self_registration: 自己登録を制限
         metadata_url: ID プロバイダのメタデータ URL
         name_identifier_format: 名前識別子の形式
-        private_key: OpenProject SAML リクエストに対応する秘密鍵
+        private_key: PrvisProjects SAML リクエストに対応する秘密鍵
         scope: スコープ
         secret: シークレット
         signature_method: シグネチャーアルゴリズム
@@ -41,21 +41,21 @@ ja:
     delete_heading: Delete this SAML provider?
     delete_title: SAML プロバイダの削除
     info:
-      description: 'これらのパラメータを使用して、OpenProject への ID プロバイダ接続を設定します。
+      description: 'これらのパラメータを使用して、PrvisProjects への ID プロバイダ接続を設定します。
 
         '
       title: SAML プロトコル構成パラメータ
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'チェックすると、OpenProject は SAML AuthnRequest に署名します。以下のフィールドを使用して、署名証明書と秘密鍵を提供する必要があります。
+      authn_requests_signed: 'チェックすると、PrvisProjects は SAML AuthnRequest に署名します。以下のフィールドを使用して、署名証明書と秘密鍵を提供する必要があります。
 
         '
-      certificate: 'OpenProject が SAML リクエストの署名に使用する、X509 PEM 形式の証明書を入力します。
+      certificate: 'PrvisProjects が SAML リクエストの署名に使用する、X509 PEM 形式の証明書を入力します。
 
         '
-      digest_method: 'OpenProject が実行する SAML リクエスト署名に使用するダイジェスト・アルゴリズムを選択します (デフォルト: %{default_option})。
+      digest_method: 'PrvisProjects が実行する SAML リクエスト署名に使用するダイジェスト・アルゴリズムを選択します (デフォルト: %{default_option})。
 
         '
       display_name: 'プロバイダーの名前。これはログインボタンとプロバイダーリストに表示されます。
@@ -82,7 +82,7 @@ ja:
       limit_self_registration: '有効にした場合、ユーザーは自己登録設定が許可されている場合にのみ、このプロバイダを使用して登録することができます。
 
         '
-      mapping: 'OpenProject で、SAML レスポンスとユーザ属性との間のマッピングを構成します。検索する属性名を複数設定できます。OpenProject は、SAML レスポンスから利用可能な最初の属性を選択します。
+      mapping: 'PrvisProjects で、SAML レスポンスとユーザ属性との間のマッピングを構成します。検索する属性名を複数設定できます。PrvisProjects は、SAML レスポンスから利用可能な最初の属性を選択します。
 
         '
       mapping_firstname: '指定された名前に使用される応答の SAML 属性。
@@ -121,25 +121,25 @@ ja:
       request_uid: '内部ユーザ ID を要求する SAML 属性。デフォルトでは、このフィールドには name_id が使用されます。
 
         '
-      requested_attributes: 'これらの属性は SAML リクエスト XML に追加され、OpenProject が必要とする属性を ID プロバイダに伝えます。
+      requested_attributes: 'これらの属性は SAML リクエスト XML に追加され、PrvisProjects が必要とする属性を ID プロバイダに伝えます。
 
         '
       requested_format: '要求された属性の形式。これは、SAML 要求で属性の形式を指定するために使用される。詳細は、[要求属性の構成に関する文書](docs_url) を参照してください。
 
         '
-      signature_method: 'OpenProject が実行する SAML リクエスト署名に使用する署名アルゴリズムを選択します (デフォルト: %{default_option})。
+      signature_method: 'PrvisProjects が実行する SAML リクエスト署名に使用する署名アルゴリズムを選択します (デフォルト: %{default_option})。
 
         '
-      sp_entity_id: 'サービスプロバイダー(SP)のエンティティID。Audience と呼ばれることもあります。OpenProject サイトの一意のクライアント識別子です。
+      sp_entity_id: 'サービスプロバイダー(SP)のエンティティID。Audience と呼ばれることもあります。PrvisProjects サイトの一意のクライアント識別子です。
 
         '
-      sp_metadata_endpoint: 'これは、OpenProject SAML メタデータが利用可能な URL です。オプションで、これを使用して ID プロバイダを設定します。
+      sp_metadata_endpoint: 'これは、PrvisProjects SAML メタデータが利用可能な URL です。オプションで、これを使用して ID プロバイダを設定します。
 
         '
       want_assertions_encrypted: '有効にすると、ID プロバイダが、提供する証明書ペアを使用してアサーション応答を暗号化することを要求する。
 
         '
-      want_assertions_signed: 'チェックした場合、OpenProject は独自の証明書キーペアを使用した ID プロバイダからの署名付き応答を要求します。OpenProject は、基本設定セクションの証明書に対して署名を検証します。
+      want_assertions_signed: 'チェックした場合、PrvisProjects は独自の証明書キーペアを使用した ID プロバイダからの署名付き応答を要求します。PrvisProjects は、基本設定セクションの証明書に対して署名を検証します。
 
         '
     menu_title: SAML プロバイダ
@@ -156,7 +156,7 @@ ja:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: 属性のマッピング
-      attribute_mapping_text: '以下のフィールドは、SAML ID プロバイダが提供するどの属性を OpenProject のユーザ属性に使用するかを制御します。
+      attribute_mapping_text: '以下のフィールドは、SAML ID プロバイダが提供するどの属性を PrvisProjects のユーザ属性に使用するかを制御します。
 
         '
       label_add_new: 新しい SAML ID プロバイダ
@@ -168,12 +168,12 @@ ja:
       label_empty_title: SAML プロバイダはまだ構成されていない。
       label_mapping: マッピング
       label_metadata: メタデータ
-      label_metadata_endpoint: OpenProjectメタデータ・エンドポイント
-      label_openproject_information: OpenProject情報
+      label_metadata_endpoint: PrvisProjectsメタデータ・エンドポイント
+      label_openproject_information: PrvisProjects情報
       label_requested_attribute_for: 要求された属性 %{attribute}
       label_uid: 内部ユーザーID
       metadata:
-        dialog: これは、OpenProject SAML メタデータが利用可能な URL です。オプションで、これを使用して ID プロバイダを設定します：
+        dialog: これは、PrvisProjects SAML メタデータが利用可能な URL です。オプションで、これを使用して ID プロバイダを設定します：
       metadata_changes:
         table_component:
           current_value: Current value
@@ -189,7 +189,7 @@ ja:
         title: Review metadata changes
       request_attributes:
         format: 属性フォーマット
-        legend: 'これらの属性は SAML XML メタデータに追加され、OpenProject が必要とする属性を識別プロバイダに示します。これらの属性を送信するように、ID プロバイダを明示的に設定する必要がある場合もあります。IDP のドキュメントを参照してください。
+        legend: 'これらの属性は SAML XML メタデータに追加され、PrvisProjects が必要とする属性を識別プロバイダに示します。これらの属性を送信するように、ID プロバイダを明示的に設定する必要がある場合もあります。IDP のドキュメントを参照してください。
 
           '
         name: 要求された属性キー
@@ -203,8 +203,8 @@ ja:
         configuration_metadata: この情報は、提供されたメタデータを使用してあらかじめ入力されている。ほとんどの場合、編集の必要はありません。
         display_name: SAML プロバイダの表示名を構成する。
         encryption: SAML 要求および応答のアサーション署名と暗号化を構成する。
-        encryption_form: オプションで、アサーションレスポンスを暗号化したり、OpenProject からのリクエストに署名させたりすることもできます。
-        mapping: SAML レスポンスと OpenProject のユーザー属性との間のマッピングを手動で調整する。
+        encryption_form: オプションで、アサーションレスポンスを暗号化したり、PrvisProjects からのリクエストに署名させたりすることもできます。
+        mapping: SAML レスポンスと PrvisProjects のユーザー属性との間のマッピングを手動で調整する。
         metadata: メタデータURLまたはメタデータXMLの貼り付けによるプリフィル構成
         metadata_form: ID プロバイダにメタデータ・エンドポイントまたは XML ダウンロードがある場合は、それを以下に追加して構成を事前に埋めてください。
         metadata_form_banner: 'メタデータを編集すると、他のセクションの既存の値が上書きされることがあります。 '
@@ -216,7 +216,7 @@ ja:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: SAML ID プロバイダ
       upsell:
-        description: OpenProject を SAML ID プロバイダに接続する
+        description: PrvisProjects を SAML ID プロバイダに接続する
         title: SAMLによるシングルサインオン（SSO）
     settings:
       metadata_none: メタデータがない

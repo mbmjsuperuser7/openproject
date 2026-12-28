@@ -51,8 +51,8 @@ pt-PT:
   notice_developer_strategy_otp: 'A estratégia do desenvolvedor gerou a seguinte senha única: %{token} (Canal: %{channel})'
   notice_phone_number_format: 'Digite o número no seguinte formato: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Este plugin do OpenProject autentica os seus utilizadores através da autenticação de dois fatores por meio de uma palavra-passe de utilização única através do padrão TOTP (Google Authenticator) ou é enviada para o telemóvel do utilizador por SMS ou chamada de voz.
-    name: Autenticação de dois fatores do OpenProject
+    description: Este plugin do PrvisProjects autentica os seus utilizadores através da autenticação de dois fatores por meio de uma palavra-passe de utilização única através do padrão TOTP (Google Authenticator) ou é enviada para o telemóvel do utilizador por SMS ou chamada de voz.
+    name: Autenticação de dois fatores do PrvisProjects
   text_otp_not_receive: Outros métodos de verificação
   text_send_otp_again: 'Reenviar a senha única por:'
   two_factor_authentication:

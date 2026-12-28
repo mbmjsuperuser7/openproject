@@ -43,7 +43,7 @@ ckb-IR:
   label_current_avatar: ئاڤاتاری ئێستا
   message_avatar_uploaded: ئاڤاتار بە سەرکەوتوویی گۆڕا.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: ئاڤاتارەکان
   unable_to_delete_avatar: Avatar could not be deleted.
   wrong_file_format: Allowed formats are jpg, png, gif

@@ -51,8 +51,8 @@ nl:
   notice_developer_strategy_otp: 'Ontwikkelaarsstrategie heeft het volgende eenmalige wachtwoord gegenereerd: %{token} (kanaal: %{channel})'
   notice_phone_number_format: 'Voer het nummer alstublieft in de volgende indeling in: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: This OpenProject plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
-    name: OpenProject Two-factor authentication
+    description: This PrvisProjects plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
+    name: PrvisProjects Two-factor authentication
   text_otp_not_receive: Andere verificatiemethoden
   text_send_otp_again: 'Eenmalig wachtwoord opnieuw verzenden door:'
   two_factor_authentication:

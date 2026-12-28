@@ -116,8 +116,8 @@ ru:
   permission_save_cost_reports: Сохранить отчеты о публичных расходах
   permission_save_private_cost_reports: Сохранить отчеты о частных расходах
   plugin_openproject_reporting:
-    description: Этот плагин позволяет создавать пользовательские отчеты о стоимости с фильтрацией и группировкой, созданной плагином OpenProject Time и затратами.
-    name: Отчёт OpenProject
+    description: Этот плагин позволяет создавать пользовательские отчеты о стоимости с фильтрацией и группировкой, созданной плагином PrvisProjects Time и затратами.
+    name: Отчёт PrvisProjects
   reporting:
     group_by:
       selected_columns: Выбранные столбцы

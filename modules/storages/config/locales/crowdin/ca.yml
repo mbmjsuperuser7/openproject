@@ -65,10 +65,10 @@ ca:
           attributes:
             host:
               authorization_header_missing: no està configurat completament. La instància de Nextcloud no pot rebre la capçalera "Autorització", que és necessària per a autoritzacions d'API basades en tokens Bearer. Si us plau, valida la configuració de servidor HTTP.
-              cannot_be_connected_to: no és accessible. Assegureu-vos que l'amfitrió sigui accessible i que l'aplicació d'integració d'OpenProject estigui instal·lada.
+              cannot_be_connected_to: no és accessible. Assegureu-vos que l'amfitrió sigui accessible i que l'aplicació d'integració d'PrvisProjects estigui instal·lada.
               minimal_nextcloud_version_not_met: no compleix els requisits de versió mínima (ha de ser Nextcloud %{minimal_version} o superior, però s'ha detectat %{detected_version})
               not_nextcloud_server: no és un servidor de Nextcloud
-              op_application_not_installed: sembla que l'aplicació "OpenProject integration" no està instal·lada. Si us plau, instal·la-la i torna-ho a provar.
+              op_application_not_installed: sembla que l'aplicació "PrvisProjects integration" no està instal·lada. Si us plau, instal·la-la i torna-ho a provar.
             password:
               invalid_password: no és vàlida.
               unknown_error: no s'ha pogut validar amb el proveïdor d'emmagatzematge de fitxers. Comproveu que la connexió funcioni correctament.
@@ -148,18 +148,18 @@ ca:
         set_folder_permission: 'Definir els permisos de la carpeta de projecte gestionada:'
     errors:
       messages:
-        error: S'ha produït un error inesperat. Consulteu els registres d'OpenProject per a més informació o poseu-vos en contacte amb un administrador
+        error: S'ha produït un error inesperat. Consulteu els registres d'PrvisProjects per a més informació o poseu-vos en contacte amb un administrador
         folder_id_collision: Diversos emmagatzematges de projecte intenten gestionar la carpeta del projecte %{folder}. S'ha omès la seva sincronització.
-        forbidden: OpenProject no ha pogut accedir al recurs sol·licitat. Comproveu la configuració de permisos al proveïdor d'emmagatzematge.
-        invalid_response: OpenProject no ha pogut processar la resposta rebuda del proveïdor d'emmagatzematge. Consulteu els registres d'OpenProject per a més informació o poseu-vos en contacte amb un administrador.
-        unauthorized: OpenProject no s'ha pogut autenticar amb el proveïdor d'emmagatzematge. Assegureu-vos que hi teniu accés.
+        forbidden: PrvisProjects no ha pogut accedir al recurs sol·licitat. Comproveu la configuració de permisos al proveïdor d'emmagatzematge.
+        invalid_response: PrvisProjects no ha pogut processar la resposta rebuda del proveïdor d'emmagatzematge. Consulteu els registres d'PrvisProjects per a més informació o poseu-vos en contacte amb un administrador.
+        unauthorized: PrvisProjects no s'ha pogut autenticar amb el proveïdor d'emmagatzematge. Assegureu-vos que hi teniu accés.
       models:
         copy_project_folders_service:
           conflict: La carpeta %{destination_path} ja existeix. S'interromp el procés per evitar sobreescriure dades.
-          error: S'ha produït un error inesperat. Consulteu els registres d'OpenProject per a més informació o poseu-vos en contacte amb un administrador
-          forbidden: OpenProject no ha pogut accedir a la carpeta d'origen. Comproveu la configuració de permisos al proveïdor d'emmagatzematge
+          error: S'ha produït un error inesperat. Consulteu els registres d'PrvisProjects per a més informació o poseu-vos en contacte amb un administrador
+          forbidden: PrvisProjects no ha pogut accedir a la carpeta d'origen. Comproveu la configuració de permisos al proveïdor d'emmagatzematge
           not_found: No s'ha trobat la ubicació de la plantilla d'origen %{source_path}.
-          unauthorized: OpenProject no s'ha pogut autenticar amb el proveïdor d'emmagatzematge. Comproveu la configuració de l'emmagatzematge
+          unauthorized: PrvisProjects no s'ha pogut autenticar amb el proveïdor d'emmagatzematge. Comproveu la configuració de l'emmagatzematge
         nextcloud_sync_service:
           attributes:
             add_user_to_group:
@@ -180,17 +180,17 @@ ca:
               conflict: 'No s''ha pogut treure l''usuari %{user} del grup %{group} pel motiu següent: %{reason}'
               failed_to_remove: 'No s''ha pogut treure l''usuari %{user} del grup %{group} pel motiu següent: %{reason}'
             rename_project_folder:
-              conflict: OpenProject no ha pogut canviar el nom de la carpeta del projecte a %{current_path} perquè ja existeix una carpeta amb el mateix nom
-              forbidden: L'usuari d'OpenProject no té accés a la carpeta %{current_path}.
+              conflict: PrvisProjects no ha pogut canviar el nom de la carpeta del projecte a %{current_path} perquè ja existeix una carpeta amb el mateix nom
+              forbidden: L'usuari d'PrvisProjects no té accés a la carpeta %{current_path}.
               not_found: No s'ha trobat %{current_path}.
             set_folders_permissions:
               permission_not_set: no s'han pogut definir els permisos a %{path}.
-          error: S'ha produït un error inesperat. Assegureu-vos que la instància de Nextcloud sigui accessible i consulteu els registres dels processos de treball d'OpenProject per a més informació
+          error: S'ha produït un error inesperat. Assegureu-vos que la instància de Nextcloud sigui accessible i consulteu els registres dels processos de treball d'PrvisProjects per a més informació
           group_does_not_exist: "%{group} no existeix. Comproveu la configuració de la vostra instància de Nextcloud."
-          insufficient_privileges: OpenProject no té prou privilegis per afegir %{user} a %{group}. Comproveu la configuració del grup a Nextcloud.
+          insufficient_privileges: PrvisProjects no té prou privilegis per afegir %{user} a %{group}. Comproveu la configuració del grup a Nextcloud.
           not_allowed: Nextcloud ha bloquejat la petició.
-          not_found: OpenProject no ha trobat el fitxer al proveïdor d'emmagatzematge de Nextcloud. Comproveu que no s'hagi suprimit.
-          unauthorized: OpenProject no s'ha pogut sincronitzar amb Nextcloud. Comproveu la configuració de l'emmagatzematge i de Nextcloud.
+          not_found: PrvisProjects no ha trobat el fitxer al proveïdor d'emmagatzematge de Nextcloud. Comproveu que no s'hagi suprimit.
+          unauthorized: PrvisProjects no s'ha pogut sincronitzar amb Nextcloud. Comproveu la configuració de l'emmagatzematge i de Nextcloud.
           user_does_not_exist: "%{user} no existeix a Nextcloud."
         one_drive_sync_service:
           attributes:
@@ -200,16 +200,16 @@ ca:
             hide_inactive_folders:
               permission_not_set: no s'han pogut definir els permisos a %{path}.
             remote_folders:
-              request_error: OpenProject no ha pogut accedir a la unitat %{drive_id}. Comproveu que la configuració de l'emmagatzematge sigui correcta.
+              request_error: PrvisProjects no ha pogut accedir a la unitat %{drive_id}. Comproveu que la configuració de l'emmagatzematge sigui correcta.
             rename_project_folder:
-              conflict: OpenProject no ha pogut canviar el nom de la carpeta %{current_path} a %{project_folder_name} perquè ja existeix una carpeta amb el mateix nom.
-              forbidden: OpenProject no té accés a %{current_path} per canviar-ne el nom.
+              conflict: PrvisProjects no ha pogut canviar el nom de la carpeta %{current_path} a %{project_folder_name} perquè ja existeix una carpeta amb el mateix nom.
+              forbidden: PrvisProjects no té accés a %{current_path} per canviar-ne el nom.
               not_found: No s'ha trobat %{current_path}.
             set_folders_permissions:
               permission_not_set: no s'han pogut definir els permisos a %{path}.
-          error: S'ha produït un error inesperat. Assegureu-vos que OneDrive sigui accessible i consulteu els registres dels processos de treball d'OpenProject per a més informació.
-          not_allowed: OpenProject no ha tingut permís per accedir a la vostra unitat de OneDrive. Comproveu els permisos definits a l'aplicació d'Azure.
-          unauthorized: OpenProject no s'ha pogut sincronitzar amb OneDrive. Comproveu la configuració de l'emmagatzematge i de l'aplicació d'Azure.
+          error: S'ha produït un error inesperat. Assegureu-vos que OneDrive sigui accessible i consulteu els registres dels processos de treball d'PrvisProjects per a més informació.
+          not_allowed: PrvisProjects no ha tingut permís per accedir a la vostra unitat de OneDrive. Comproveu els permisos definits a l'aplicació d'Azure.
+          unauthorized: PrvisProjects no s'ha pogut sincronitzar amb OneDrive. Comproveu la configuració de l'emmagatzematge i de l'aplicació d'Azure.
           user_does_not_exist: "%{user} no existeix a Nextcloud."
         sharepoint_sync_service:
           attributes:
@@ -219,15 +219,15 @@ ca:
             hide_inactive_folders:
               permission_not_set: no s'han pogut definir els permisos a %{path}.
             rename_project_folder:
-              conflict: OpenProject no ha pogut canviar el nom de la carpeta %{current_path} a %{project_folder_name} perquè ja existeix una carpeta amb el mateix nom
-              forbidden: OpenProject no té accés a %{current_path} per canviar-ne el nom.
+              conflict: PrvisProjects no ha pogut canviar el nom de la carpeta %{current_path} a %{project_folder_name} perquè ja existeix una carpeta amb el mateix nom
+              forbidden: PrvisProjects no té accés a %{current_path} per canviar-ne el nom.
               not_found: No s'ha trobat %{current_path}.
             set_folders_permissions:
               permission_not_set: no s'han pogut definir els permisos a %{path}.
-          error: S'ha produït un error inesperat. Assegureu-vos que OneDrive sigui accessible i consulteu els registres dels processos de treball d'OpenProject per a més informació
-          not_allowed: OpenProject no ha tingut permís per accedir a la vostra unitat de OneDrive. Comproveu els permisos definits a l'aplicació d'Azure.
-          not_found: OpenProject no ha pogut accedir a la biblioteca %{drive_name}. Comproveu les biblioteques de documents del lloc de SharePoint.
-          unauthorized: OpenProject no s'ha pogut sincronitzar amb OneDrive. Comproveu la configuració de l'emmagatzematge i de l'aplicació d'Azure.
+          error: S'ha produït un error inesperat. Assegureu-vos que OneDrive sigui accessible i consulteu els registres dels processos de treball d'PrvisProjects per a més informació
+          not_allowed: PrvisProjects no ha tingut permís per accedir a la vostra unitat de OneDrive. Comproveu els permisos definits a l'aplicació d'Azure.
+          not_found: PrvisProjects no ha pogut accedir a la biblioteca %{drive_name}. Comproveu les biblioteques de documents del lloc de SharePoint.
+          unauthorized: PrvisProjects no s'ha pogut sincronitzar amb OneDrive. Comproveu la configuració de l'emmagatzematge i de l'aplicació d'Azure.
           user_does_not_exist: "%{user} no existeix a Nextcloud."
         upload_link_service:
           not_found: No s'ha pogut trobar la carpeta de destinació %{folder} a %{storage_name}.
@@ -240,19 +240,19 @@ ca:
     buttons:
       done_continue: Fet, continua
       open_storage: Obre l'emmagatzematge de fitxers
-      replace_oauth_application: Substitueix l'OAuth d'OpenProject
+      replace_oauth_application: Substitueix l'OAuth d'PrvisProjects
       replace_oauth_client: Substitueix l'OAuth de %{provider_type}
       save_and_continue: Desa i continua
       select_folder: Seleccionar carpeta
     configuration_checks:
       oauth_client_incomplete:
-        nextcloud: Permeteu que OpenProject accedeixi a les dades de Nextcloud mitjançant OAuth.
-        one_drive: Permeteu que OpenProject accedeixi a les dades d'Azure mitjançant OAuth per connectar OneDrive.
-        sharepoint: Permeteu que OpenProject accedeixi a les dades de SharePoint mitjançant OAuth.
+        nextcloud: Permeteu que PrvisProjects accedeixi a les dades de Nextcloud mitjançant OAuth.
+        one_drive: Permeteu que PrvisProjects accedeixi a les dades d'Azure mitjançant OAuth per connectar OneDrive.
+        sharepoint: Permeteu que PrvisProjects accedeixi a les dades de SharePoint mitjançant OAuth.
       redirect_uri_incomplete:
         one_drive: Completeu la configuració amb la redirecció d'URI correcta.
         sharepoint: Completeu la configuració amb la redirecció d'URI correcta.
-    confirm_replace_oauth_application: Aquesta acció restablirà les credencials OAuth actuals. Després de confirmar-ho, haureu de tornar a introduir les credencials al proveïdor d'emmagatzematge i tots els usuaris remots s'hauran de tornar a autoritzar amb OpenProject. Segur que voleu continuar?
+    confirm_replace_oauth_application: Aquesta acció restablirà les credencials OAuth actuals. Després de confirmar-ho, haureu de tornar a introduir les credencials al proveïdor d'emmagatzematge i tots els usuaris remots s'hauran de tornar a autoritzar amb PrvisProjects. Segur que voleu continuar?
     confirm_replace_oauth_client: Aquesta acció restablirà les credencials OAuth actuals. Després de confirmar-ho, haureu d'introduir credencials noves del proveïdor d'emmagatzematge i tots els usuaris s'hauran de tornar a autoritzar amb %{provider_type}. Segur que voleu continuar?
     delete_warning:
       project_storage_delete_result_1: S'eliminaran tots els enllaços als fitxers i carpetes corresponents
@@ -265,7 +265,7 @@ ca:
     dependencies:
       nextcloud:
         group_folders_app: Team Folders
-        integration_app: Integration OpenProject
+        integration_app: Integration PrvisProjects
     enabled_in_projects:
       setup_incomplete_description: Aquest emmagatzematge té la configuració incompleta. Completeu-la abans d'activar-lo en diversos projectes.
       setup_incomplete_header: Configuració de l'emmagatzematge incompleta
@@ -274,7 +274,7 @@ ca:
       access_management:
         automatic_management: Activa l'accés i les carpetes gestionats automàticament
         automatic_management_description: Quan s'hi afegeixi un emmagatzematge, cada projecte podrà decidir si vol la gestió automàtica o la manual de les carpetes i l'accés.
-        description: OpenProject pot crear i gestionar automàticament les carpetes del projecte quan s'afegeix un emmagatzematge de fitxers a un projecte. Això pot donar lloc a una estructura de carpetes més organitzada i a una gestió de l'accés senzilla que garanteixi l'accés a tots els usuaris pertinents.
+        description: PrvisProjects pot crear i gestionar automàticament les carpetes del projecte quan s'afegeix un emmagatzematge de fitxers a un projecte. Això pot donar lloc a una estructura de carpetes més organitzada i a una gestió de l'accés senzilla que garanteixi l'accés a tots els usuaris pertinents.
         manual_management: Permet només l'accés i les carpetes gestionats manualment
         manual_management_description: Als projectes que facin servir aquest emmagatzematge no se'ls oferirà l'opció de la gestió automàtica. Les carpetes i l'accés s'han de gestionar manualment.
         setup_incomplete: Seleccioneu el tipus de gestió de l'accés dels usuaris i de la creació de carpetes.
@@ -290,7 +290,7 @@ ca:
           manual_management: Permet només l'accés i les carpetes gestionats manualment
           manual_management_description: Als projectes que facin servir aquest emmagatzematge no se'ls oferirà l'opció de la gestió automàtica. Les carpetes i l'accés s'han de gestionar manualment.
       one_drive_oauth: OAuth d'Azure
-      openproject_oauth: OpenProject OAuth
+      openproject_oauth: PrvisProjects OAuth
       project_folders: Carpetes del projecte
       redirect_uri: URI de redirecció
       sharepoint_oauth: OAuth d'Azure
@@ -350,7 +350,7 @@ ca:
           nc_host_not_found: No s'ha trobat cap servidor de Nextcloud a l'URL de l'amfitrió configurat. Comproveu la configuració.
           nc_oauth_request_not_found: No s'ha trobat el punt final per obtenir l'usuari connectat actualment. Consulteu els registres del servidor per a més informació.
           nc_oauth_request_unauthorized: L'usuari actual no té autorització per accedir a l'emmagatzematge de fitxers remot. Consulteu els registres del servidor per a més informació.
-          nc_oauth_token_missing: OpenProject no pot provar la comunicació en nom de l'usuari amb Nextcloud perquè l'usuari encara no ha vinculat el seu compte de Nextcloud.
+          nc_oauth_token_missing: PrvisProjects no pot provar la comunicació en nom de l'usuari amb Nextcloud perquè l'usuari encara no ha vinculat el seu compte de Nextcloud.
           nc_project_folder_missing: No s'ha trobat la carpeta creada anteriorment per al projecte «%{project}».
           nc_team_folder_not_found: No s'ha trobat la carpeta d'equip.
           nc_unexpected_files: 'S''han trobat fitxers inesperats a la carpeta d''equip gestionada. Per exemple: %{sample}'
@@ -363,7 +363,7 @@ ca:
           od_drive_id_not_found: No s'ha trobat l'ID de la unitat configurat. Comproveu la configuració.
           od_oauth_request_not_found: No s'ha trobat el punt final per obtenir l'usuari connectat actualment. Consulteu els registres del servidor per a més informació.
           od_oauth_request_unauthorized: L'usuari actual no té autorització per accedir a l'emmagatzematge de fitxers remot. Consulteu els registres del servidor per a més informació.
-          od_oauth_token_missing: OpenProject no pot provar la comunicació en nom de l'usuari amb OneDrive perquè l'usuari encara no ha vinculat el seu compte de Microsoft.
+          od_oauth_token_missing: PrvisProjects no pot provar la comunicació en nom de l'usuari amb OneDrive perquè l'usuari encara no ha vinculat el seu compte de Microsoft.
           od_tenant_id_wrong: L'ID de directori (inquilí) configurat no és vàlid. Comproveu la configuració.
           od_test_folder_exists: La carpeta %{folder_name} necessària per a la prova ja existeix. Suprimiu-la i torneu-ho a provar.
           od_unexpected_content: S'ha trobat contingut inesperat a la unitat.
@@ -382,7 +382,7 @@ ca:
           sp_existing_test_folder: La carpeta %{folder_name} necessària per a la prova ja existeix a SharePoint. Suprimiu-la i torneu-ho a provar.
           sp_oauth_request_error: Ha fallat la petició vinculada a l'usuari a SharePoint. Consulteu els registres del servidor per a més informació.
           sp_oauth_request_unauthorized: L'usuari actual no té autorització per accedir a l'emmagatzematge de fitxers remot. Consulteu els registres del servidor per a més informació.
-          sp_oauth_token_missing: OpenProject no pot provar la comunicació en nom de l'usuari amb SharePoint perquè l'usuari encara no ha vinculat el seu compte de SharePoint.
+          sp_oauth_token_missing: PrvisProjects no pot provar la comunicació en nom de l'usuari amb SharePoint perquè l'usuari encara no ha vinculat el seu compte de SharePoint.
           sp_tenant_id_missing: Falta l'ID de directori (inquilí) configurat per a SharePoint. Comproveu la configuració.
           sp_unexpected_content: S'ha trobat contingut inesperat a la biblioteca de documents de SharePoint.
           unknown_error: No s'ha pogut validar la connexió. S'ha produït un error desconegut. Consulteu els registres del servidor per a més informació.
@@ -407,7 +407,7 @@ ca:
       project_folder_bulk: La carpeta del projecte és la carpeta per defecte per pujar fitxers a tots els projectes seleccionats. Podeu modificar-ho individualment a la configuració de cada projecte. Tot i així, els usuaris poden continuar pujant fitxers a altres ubicacions.
     instructions:
       all_available_storages_already_added: Tots els emmagatzematges disponibles ja s'han afegit al projecte.
-      authentication_method: La manera com s'autentiquen les peticions entre OpenProject i l'emmagatzematge.
+      authentication_method: La manera com s'autentiquen les peticions entre PrvisProjects i l'emmagatzematge.
       automatic_folder: Això crearà automàticament una carpeta per defecte per aquest projecte i administrarà l'accés per a cada membre del projecte.
       empty_project_folder_validation: Per procedir és obligatori seleccionar una carpeta.
       existing_manual_folder: Pots designar una carpeta existent com la carpeta d'inici per aquest projecte. Tingues en compte que els permisos no es configuren automàticament, els administradors han d'assegurar manualment que els usuaris pertinents tenen accés. La carpeta seleccionada pot ser utilitzada en múltiples projectes.
@@ -416,16 +416,16 @@ ca:
       name: Dona un nom al teu emmagatzematge per tal que els usuaris el puguin diferenciar d'altres.
       new_storage_html: Per a més informació, llegiu la nostra documentació sobre com [configurar la integració d'un emmagatzematge de fitxers de %{provider_name}](docs_url).
       nextcloud:
-        integration: Administració Nextcloud / OpenProject
-        oauth_configuration_html: Copieu aquests valors d'[Administració de Nextcloud / OpenProject](application_link).
-        provider_configuration_html: Abans de fer la configuració, assegureu-vos que teniu privilegis d'administració a la vostra instància de Nextcloud i que l'[aplicació «Integration OpenProject»](application_link) està instal·lada.
+        integration: Administració Nextcloud / PrvisProjects
+        oauth_configuration_html: Copieu aquests valors d'[Administració de Nextcloud / PrvisProjects](application_link).
+        provider_configuration_html: Abans de fer la configuració, assegureu-vos que teniu privilegis d'administració a la vostra instància de Nextcloud i que l'[aplicació «Integration PrvisProjects»](application_link) està instal·lada.
         storage_audience: L'ID de client que utilitza la instància de Nextcloud per comunicar-se amb el proveïdor d'identitat.
         storage_audience_placeholder: p. ex. nextcloud
         token_exchange_scope: Els àmbits que s'han de sol·licitar durant l'intercanvi de tokens, separats per espais.
       no_specific_folder: Per defecte, cada usuari començarà a la seva carpeta d'inici en carregar un fitxer.
       no_storage_set_up: No hi ha emmagatzematges de fitxers configurats encara.
       not_logged_into_storage: Per seleccionar una carpeta de projecte, si us plau inicia sessió primer.
-      oauth_application_details_html: El valor del secret de client no tornarà a estar accessible quan tanqueu aquesta finestra. Copieu aquests valors a la [configuració de la integració d'OpenProject de Nextcloud](oauth_application_details_link).
+      oauth_application_details_html: El valor del secret de client no tornarà a estar accessible quan tanqueu aquesta finestra. Copieu aquests valors a la [configuració de la integració d'PrvisProjects de Nextcloud](oauth_application_details_link).
       one_drive:
         copy_redirect_uri: Copia l'URI de redirecció
         drive_id_html: Copieu l'ID de la unitat que vulgueu seguint els passos de la [documentació dels emmagatzematges de fitxers de OneDrive](drive_id_guide).
@@ -442,11 +442,11 @@ ca:
       setting_up_storages: Per configurar emmagatzematges de fitxers, si us plau, visita
       setting_up_storages_non_admin: Els administradors poden configurar emmagatzematges de fitxers a Administració / Emmagatzematges de fitxers.
       sharepoint:
-        integration: Administració de SharePoint / OpenProject
+        integration: Administració de SharePoint / PrvisProjects
         oauth_configuration_html: Copieu aquests valors de l'aplicació que vulgueu al [lloc de SharePoint](application_link).
         provider_configuration_html: Abans de fer la configuració, assegureu-vos que teniu privilegis d'administració al [lloc de SharePoint](application_link) o poseu-vos en contacte amb l'administrador de Microsoft. Al portal, també cal que registreu una aplicació d'Azure o que en feu servir una d'existent per a l'autenticació.
       type: 'Si us plau, assegura''t que tens privilegis d''administrador a la instància Nextcloud i tens la següent aplicació instal·lada abans de fer la configuració:'
-      type_link_text: '"Integració d''OpenProject"'
+      type_link_text: '"Integració d''PrvisProjects"'
     label_active: Actiu
     label_add_new_storage: Afegeix un emmagatzematge nou
     label_automatic_folder: Nova carpeta amb administració de permisos automàtica
@@ -470,8 +470,8 @@ ca:
     label_no_selected_folder: Cap carpeta seleccionada
     label_no_specific_folder: Cap carpeta específica
     label_oauth_client_id: ID de client OAuth
-    label_openproject_oauth_application_id: ID de client OAuth d'OpenProject
-    label_openproject_oauth_application_secret: Secret de client OAuth d'OpenProject
+    label_openproject_oauth_application_id: ID de client OAuth d'PrvisProjects
+    label_openproject_oauth_application_secret: Secret de client OAuth d'PrvisProjects
     label_project_folder: Carpeta del projecte
     label_provider: Proveïdor
     label_redirect_uri: URI de redirecció
@@ -511,7 +511,7 @@ ca:
         title: S'ha completat la configuració de la integració
       timeout:
         link_text: l'estat de salut de la configuració de l'emmagatzematge de fitxers
-        subtitle: OpenProject no us ha pogut donar accés a la carpeta del projecte dins del termini previst. Torneu-ho a provar.<br><br> Si el problema continua, poseu-vos en contacte amb l'administrador d'OpenProject perquè comprovi %{storages_health_link}.
+        subtitle: PrvisProjects no us ha pogut donar accés a la carpeta del projecte dins del termini previst. Torneu-ho a provar.<br><br> Si el problema continua, poseu-vos en contacte amb l'administrador d'PrvisProjects perquè comprovi %{storages_health_link}.
       waiting:
         subtitle: Un moment, això pot trigar una mica...
         title: Estem configurant els vostres permisos a la carpeta del projecte.
@@ -521,9 +521,9 @@ ca:
         subtitle: Afegiu un emmagatzematge de fitxers extern per pujar, enllaçar i gestionar fitxers als paquets de treball.
       managed_project_folders:
         subtitle: |-
-          Deixeu que OpenProject creï automàticament una carpeta per a cada projecte. És el que es recomana, perquè garanteix que tots els membres
+          Deixeu que PrvisProjects creï automàticament una carpeta per a cada projecte. És el que es recomana, perquè garanteix que tots els membres
           de l'equip tinguin sempre els permisos d'accés correctes.
-        subtitle_short: Deixeu que OpenProject creï automàticament una carpeta per a cada projecte.
+        subtitle_short: Deixeu que PrvisProjects creï automàticament una carpeta per a cada projecte.
         title: Carpetes de projecte gestionades automàticament
       project_settings:
         edit: Editar l'emmagatzematge de fitxers a aquest projecte
@@ -548,7 +548,7 @@ ca:
         name: OneDrive
         name_placeholder: p. ex. OneDrive
       sharepoint:
-        drive_description: Biblioteca de documents amb accés gestionat per OpenProject
+        drive_description: Biblioteca de documents amb accés gestionat per PrvisProjects
         label_oauth_client_id: ID d'aplicació (client) d'OAuth d'Azure
         label_oauth_client_secret: Valor del secret de client d'OAuth d'Azure
         name: SharePoint
@@ -559,10 +559,10 @@ ca:
     storage_audience:
       documentation_intro: Llegiu la nostra documentació per obtenir més detalls sobre les opcions següents i la configuració del proveïdor d'identitat.
       idp:
-        helptext: OpenProject utilitzarà el token d'accés rebut del proveïdor d'identitat durant l'inici de sessió per autenticar les peticions a l'emmagatzematge. No intentarà obtenir cap altre token.
+        helptext: PrvisProjects utilitzarà el token d'accés rebut del proveïdor d'identitat durant l'inici de sessió per autenticar les peticions a l'emmagatzematge. No intentarà obtenir cap altre token.
         label: Utilitza el token d'accés obtingut durant l'inici de sessió de l'usuari
       manual:
-        helptext: OpenProject intercanviarà un token amb el proveïdor d'identitat per a l'audiència indicada.
+        helptext: PrvisProjects intercanviarà un token amb el proveïdor d'identitat per a l'audiència indicada.
         label: Especifica manualment l'audiència per a la qual s'intercanvia el token d'accés (recomanat)
     storage_list_blank_slate:
       description: Afegiu un emmagatzematge per veure'l aquí.
@@ -571,11 +571,11 @@ ca:
     upsell:
       one_drive:
         description: |-
-          Integreu la vostra unitat de OneDrive com a emmagatzematge de fitxers a OpenProject. Pugeu fitxers i enllaceu-los directament amb
+          Integreu la vostra unitat de OneDrive com a emmagatzematge de fitxers a PrvisProjects. Pugeu fitxers i enllaceu-los directament amb
           paquets de treball d'un projecte.
         title: Integració amb OneDrive
       sharepoint:
         description: |-
-          Integreu el vostre lloc de SharePoint com a emmagatzematge de fitxers a OpenProject. Pugeu fitxers i enllaceu-los directament amb
+          Integreu el vostre lloc de SharePoint com a emmagatzematge de fitxers a PrvisProjects. Pugeu fitxers i enllaceu-los directament amb
           paquets de treball d'un projecte.
         title: Integració amb SharePoint

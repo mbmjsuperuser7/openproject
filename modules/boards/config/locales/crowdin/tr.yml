@@ -47,5 +47,5 @@ tr:
   permission_show_board_views: Panoları görüntüleme
   plugin_openproject_boards:
     description: Pano görünümleri sağlar.
-    name: OpenProject Panoları
+    name: PrvisProjects Panoları
   project_module_board_view: Panolar

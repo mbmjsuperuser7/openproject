@@ -143,7 +143,7 @@ vi:
       bcf_v2_1: Access to the BCF v2.1 API
       bcf_v2_1_text: Ứng dụng sẽ nhận được toàn quyền truy cập đọc & ghi vào API OpenFject BCF v2.1 để thực hiện các hành động thay mặt bạn.
       explanations_admin:
-        bcf_v2_1: Application will receive full read & write access to the OpenProject BCF API v2.1 to perform actions on the user's behalf.
+        bcf_v2_1: Application will receive full read & write access to the PrvisProjects BCF API v2.1 to perform actions on the user's behalf.
   permission_delete_bcf: Xóa các vấn đề về BCF
   permission_manage_bcf: Nhập và quản lý các vấn đề trong BCF
   permission_manage_bcf_explanation: |
@@ -154,8 +154,8 @@ vi:
   permission_view_ifc_models: Xem các mô hình IFC
   permission_view_linked_issues: Xem các vấn đề trong BCF
   plugin_openproject_bim:
-    description: Plugin OpenProject này giới thiệu chức năng BIM và BCF.
-    name: Chức năng OpenProject BIM và BCF
+    description: Plugin PrvisProjects này giới thiệu chức năng BIM và BCF.
+    name: Chức năng PrvisProjects BIM và BCF
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: mô hình IFC

@@ -6,7 +6,7 @@ ms:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: URL ACS (Perkhidmatan pengguna Penegasan).
         authn_requests_signed: Tandatangan SAML AuthnRequests
-        certificate: Sijil yang digunakan oleh OpenProject untuk permintaan SAML
+        certificate: Sijil yang digunakan oleh PrvisProjects untuk permintaan SAML
         digest_method: Algoritma penghadaman
         display_name: Nama
         format: Format
@@ -20,7 +20,7 @@ ms:
         limit_self_registration: Hadkan pendaftaran diri
         metadata_url: URL metadata pembekal identiti
         name_identifier_format: Format pengecam nama
-        private_key: Kunci persendirian yang sepadan untuk permintaan OpenProject SAML
+        private_key: Kunci persendirian yang sepadan untuk permintaan PrvisProjects SAML
         scope: Skop
         secret: Sulit
         signature_method: Algoritma tandatangan
@@ -41,21 +41,21 @@ ms:
     delete_heading: Delete this SAML provider?
     delete_title: Padam Penyedia SAML
     info:
-      description: 'Gunakan parameter ini untuk mengkonfigurasi sambungan pembekal identiti anda kepada OpenProject.
+      description: 'Gunakan parameter ini untuk mengkonfigurasi sambungan pembekal identiti anda kepada PrvisProjects.
 
         '
       title: Parameter Konfigurasi Protokol SAML
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'Jika ditandakan, OpenProject akan menandatangani SAML AuthnRequest. Anda perlu memberikan sijil tandatangan dan kunci peribadi menggunakan medan di bawah.
+      authn_requests_signed: 'Jika ditandakan, PrvisProjects akan menandatangani SAML AuthnRequest. Anda perlu memberikan sijil tandatangan dan kunci peribadi menggunakan medan di bawah.
 
         '
-      certificate: 'Masukkan sijil berformat PEM X509 yang digunakan oleh OpenProject untuk menandatangani permintaan SAML.
+      certificate: 'Masukkan sijil berformat PEM X509 yang digunakan oleh PrvisProjects untuk menandatangani permintaan SAML.
 
         '
-      digest_method: 'Pilih algoritma ringkasan untuk digunakan untuk tandatangan permintaan SAML yang dilakukan oleh OpenProject (Lalai: %{default_option}).
+      digest_method: 'Pilih algoritma ringkasan untuk digunakan untuk tandatangan permintaan SAML yang dilakukan oleh PrvisProjects (Lalai: %{default_option}).
 
         '
       display_name: 'Nama pembekal. Ini akan dipaparkan sebagai butang log masuk dan dalam senarai pembekal.
@@ -82,7 +82,7 @@ ms:
       limit_self_registration: 'Jika pengguna yang dibenarkan hanya boleh mendaftar menggunakan penyediaan ini jika tetapan pendaftaran sendiri dibenarkan.
 
         '
-      mapping: 'Konfigurasikan pemetaan antara respons SAML dan atribut pengguna dalam OpenProject. Anda boleh mengkonfigurasi berbilang nama atribut untuk dicari. OpenProject akan memilih atribut pertama yang tersedia daripada respons SAML.
+      mapping: 'Konfigurasikan pemetaan antara respons SAML dan atribut pengguna dalam PrvisProjects. Anda boleh mengkonfigurasi berbilang nama atribut untuk dicari. PrvisProjects akan memilih atribut pertama yang tersedia daripada respons SAML.
 
         '
       mapping_firstname: 'Atribut SAML daripada respons yang digunakan untuk nama yang diberikan.
@@ -121,25 +121,25 @@ ms:
       request_uid: 'Atribut SAML untuk meminta ID pengguna dalaman. Secara lalai, name_id akan digunakan untuk medan ini.
 
         '
-      requested_attributes: 'Atribut ini ditambahkan pada XML permintaan SAML untuk berkomunikasi dengan pembekal identiti yang memerlukan atribut OpenProject.
+      requested_attributes: 'Atribut ini ditambahkan pada XML permintaan SAML untuk berkomunikasi dengan pembekal identiti yang memerlukan atribut PrvisProjects.
 
         '
       requested_format: 'Format atribut yang diminta. Ini digunakan untuk menentukan format atribut dalam permintaan SAML. Sila lihat [dokumentasi tentang mengkonfigurasi atribut yang diminta](docs_url) untuk mendapatkan maklumat lanjut.
 
         '
-      signature_method: 'Pilih algoritma tandatangan untuk digunakan untuk tandatangan permintaan SAML yang dilakukan oleh OpenProject (Lalai: %{default_option}).
+      signature_method: 'Pilih algoritma tandatangan untuk digunakan untuk tandatangan permintaan SAML yang dilakukan oleh PrvisProjects (Lalai: %{default_option}).
 
         '
-      sp_entity_id: 'ID entiti pembekal perkhidmatan (SP). Kadang-kadang juga dirujuk sebagai Khalayak. Ini ialah pengecam pelanggan unik bagi contoh OpenProject.
+      sp_entity_id: 'ID entiti pembekal perkhidmatan (SP). Kadang-kadang juga dirujuk sebagai Khalayak. Ini ialah pengecam pelanggan unik bagi contoh PrvisProjects.
 
         '
-      sp_metadata_endpoint: 'Ini ialah URL tempat metadata SAML OpenProject tersedia. Gunakan pilihan ini untuk mengkonfigurasi pembekal identiti anda.
+      sp_metadata_endpoint: 'Ini ialah URL tempat metadata SAML PrvisProjects tersedia. Gunakan pilihan ini untuk mengkonfigurasi pembekal identiti anda.
 
         '
       want_assertions_encrypted: 'Jika didayakan, minta pembekal identiti menyulitkan respons penegasan menggunakan pasangan sijil yang anda berikan.
 
         '
-      want_assertions_signed: "Jika ditandakan, OpenProject akan memerlukan respon bertanda daripada pembekal identiti menggunakan sijil pasangan kunci sendiri. OpenProject akan mengesahkan tandatangan terhadap sijil tersebut melalui bahagian konfigurasi asas. \n"
+      want_assertions_signed: "Jika ditandakan, PrvisProjects akan memerlukan respon bertanda daripada pembekal identiti menggunakan sijil pasangan kunci sendiri. PrvisProjects akan mengesahkan tandatangan terhadap sijil tersebut melalui bahagian konfigurasi asas. \n"
     menu_title: Penyedia SAML
     metadata_parser:
       error: 'Gagal mendapatkan semula metadata pembekal identiti: %{error}'
@@ -154,7 +154,7 @@ ms:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: Pemetaan atribut
-      attribute_mapping_text: 'Medan berikut mengawal atribut yang disediakan oleh pembekal identiti SAML digunakan untuk menyediakan atribut pengguna dalam OpenProject
+      attribute_mapping_text: 'Medan berikut mengawal atribut yang disediakan oleh pembekal identiti SAML digunakan untuk menyediakan atribut pengguna dalam PrvisProjects
 
         '
       label_add_new: Pembekal identiti SAML baharu
@@ -166,12 +166,12 @@ ms:
       label_empty_title: Tiada pembekal SAML dikonfigurasikan lagi.
       label_mapping: Mapping
       label_metadata: Metadata
-      label_metadata_endpoint: Titik akhir metadata OpenProject
-      label_openproject_information: Maklumat OpenProject
+      label_metadata_endpoint: Titik akhir metadata PrvisProjects
+      label_openproject_information: Maklumat PrvisProjects
       label_requested_attribute_for: 'Atribut yang diminta untuk: %{attribute}'
       label_uid: Id pengguna dalaman
       metadata:
-        dialog: 'Ini ialah URL tempat metadata SAML OpenProject tersedia. Gunakan pilihan ini untuk mengkonfigurasi pembekal identiti anda:'
+        dialog: 'Ini ialah URL tempat metadata SAML PrvisProjects tersedia. Gunakan pilihan ini untuk mengkonfigurasi pembekal identiti anda:'
       metadata_changes:
         table_component:
           current_value: Current value
@@ -187,7 +187,7 @@ ms:
         title: Review metadata changes
       request_attributes:
         format: Format atribut
-        legend: 'Atribut ini ditambahkan pada metadata XML SAML untuk menandakan kepada pembekal mengenal pasti yang memerlukan atribut OpenProject. Anda mungkin masih perlu mengkonfigurasi pembekal identiti anda secara eksplisit untuk menghantar atribut ini. Sila rujuk kepada dokumentasi IdP anda.
+        legend: 'Atribut ini ditambahkan pada metadata XML SAML untuk menandakan kepada pembekal mengenal pasti yang memerlukan atribut PrvisProjects. Anda mungkin masih perlu mengkonfigurasi pembekal identiti anda secara eksplisit untuk menghantar atribut ini. Sila rujuk kepada dokumentasi IdP anda.
 
           '
         name: Kunci atribut yang diminta
@@ -201,8 +201,8 @@ ms:
         configuration_metadata: Maklumat ini telah diisi terlebih dahulu menggunakan metadata yang dibekalkan. Dalam kebanyakan kes, mereka tidak memerlukan penyuntingan.
         display_name: Konfigurasikan nama paparan pembekal SAML.
         encryption: Konfigurasikan tandatangan penegasan dan penyulitan untuk permintaan dan respons SAML.
-        encryption_form: Anda mungkin mahu menyulitkan respons penegasan atau meminta permintaan daripada OpenProject ditandatangani.
-        mapping: Laraskan pemetaan secara manual antara respons SAML dan atribut pengguna dalam OpenProject.
+        encryption_form: Anda mungkin mahu menyulitkan respons penegasan atau meminta permintaan daripada PrvisProjects ditandatangani.
+        mapping: Laraskan pemetaan secara manual antara respons SAML dan atribut pengguna dalam PrvisProjects.
         metadata: Konfigurasi praisi menggunakan URL metadata atau dengan menampal metadata XML
         metadata_form: Jika pembekal identiti anda mempunyai titik akhir metadata atau muat turun XML, tambahkannya di bawah untuk praisi konfigurasi.
         metadata_form_banner: Mengedit metadata mungkin mengatasi nilai sedia ada dalam bahagian lain.
@@ -214,7 +214,7 @@ ms:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: Pembekal identiti SAML
       upsell:
-        description: Sambungkan OpenProject kepada pembekal identiti SAML
+        description: Sambungkan PrvisProjects kepada pembekal identiti SAML
         title: Daftar Masuk Sehala ( SSO ) melalui SAML
     settings:
       metadata_none: Saya tidak mempunyai metadata

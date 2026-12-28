@@ -305,7 +305,7 @@ cs:
                 options:
                   name: Začínáme
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -450,9 +450,9 @@ cs:
             item_0:
               group_name: Tasks
       welcome:
-        title: Vítejte v OpenProject!
+        title: Vítejte v PrvisProjects!
         text: |
-          OpenProject je hlavní open source software pro správu projektů. Podporuje klasické, agilní i hybridní řízení projektů a dává vám plnou kontrolu nad vašimi daty.
+          PrvisProjects je hlavní open source software pro správu projektů. Podporuje klasické, agilní i hybridní řízení projektů a dává vám plnou kontrolu nad vašimi daty.
 
           Základní funkce a použití případů:
 

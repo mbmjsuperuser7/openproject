@@ -43,7 +43,7 @@ fi:
   label_current_avatar: Nykyinen kuva
   message_avatar_uploaded: Kuva vaihdettu.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Kuvat
   unable_to_delete_avatar: Kuvaa ei voitu poistaa.
   wrong_file_format: Sallitut tiedostomuodot jpg, png, gif

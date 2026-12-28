@@ -6,7 +6,7 @@ tr:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: ACS (Kimlik Doğrulama hizmeti) URL'si
         authn_requests_signed: SAML Kimlik Doğrulama İsteklerini İmzalayın.
-        certificate: OpenProject tarafından SAML istekleri için kullanılan sertifika
+        certificate: PrvisProjects tarafından SAML istekleri için kullanılan sertifika
         digest_method: Özet algoritması
         display_name: İsim
         format: Biçim
@@ -20,7 +20,7 @@ tr:
         limit_self_registration: Kendi kendine kaydı sınırlayın
         metadata_url: Kimlik sağlayıcı meta veri URL'si
         name_identifier_format: Ad tanımlayıcı biçimi
-        private_key: OpenProject SAML istekleri için karşılık gelen özel anahtar
+        private_key: PrvisProjects SAML istekleri için karşılık gelen özel anahtar
         scope: Kapsam
         secret: Gizli
         signature_method: İmza Algoritması
@@ -42,21 +42,21 @@ tr:
     delete_heading: Bu SAML sağlayıcıyı silmek istiyor musunuz?
     delete_title: SAML sağlayıcısını sil
     info:
-      description: 'OpenProject ile kimlik sağlayıcı bağlantınızı yapılandırmak için bu parametreleri kullanın.
+      description: 'PrvisProjects ile kimlik sağlayıcı bağlantınızı yapılandırmak için bu parametreleri kullanın.
 
         '
       title: SAML Protokolü Yapılandırma Parametreleri
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'İşaretlenirse, OpenProject SAML AuthnRequest''i imzalayacaktır. Aşağıdaki alanları kullanarak bir imzalama sertifikası ve özel anahtar sağlamanız gerekecektir.
+      authn_requests_signed: 'İşaretlenirse, PrvisProjects SAML AuthnRequest''i imzalayacaktır. Aşağıdaki alanları kullanarak bir imzalama sertifikası ve özel anahtar sağlamanız gerekecektir.
 
         '
-      certificate: 'OpenProject tarafından SAML isteklerini imzalamak için kullanılacak X509 PEM biçimli sertifikayı girin.
+      certificate: 'PrvisProjects tarafından SAML isteklerini imzalamak için kullanılacak X509 PEM biçimli sertifikayı girin.
 
         '
-      digest_method: 'OpenProject tarafından gerçekleştirilen SAML istek imzası için kullanılacak özet algoritmasını seçin (Varsayılan: %{default_option}).
+      digest_method: 'PrvisProjects tarafından gerçekleştirilen SAML istek imzası için kullanılacak özet algoritmasını seçin (Varsayılan: %{default_option}).
 
         '
       display_name: 'Sağlayıcının adı. Bu, oturum açma düğmesi olarak ve sağlayıcılar listesinde görüntülenecektir.
@@ -83,7 +83,7 @@ tr:
       limit_self_registration: 'Etkinleştirilirse, kullanıcılar bu sağlayıcıyı kullanarak yalnızca kendi kendine kayıt ayarı buna izin veriyorsa kaydolabilir.
 
         '
-      mapping: 'SAML yanıtı ile OpenProject’teki kullanıcı öznitelikleri arasındaki eşlemeyi yapılandırın. Birden fazla öznitelik adını arama kriteri olarak tanımlayabilirsiniz. OpenProject, SAML yanıtında bulunan ilk geçerli özniteliği kullanacaktır.
+      mapping: 'SAML yanıtı ile PrvisProjects’teki kullanıcı öznitelikleri arasındaki eşlemeyi yapılandırın. Birden fazla öznitelik adını arama kriteri olarak tanımlayabilirsiniz. PrvisProjects, SAML yanıtında bulunan ilk geçerli özniteliği kullanacaktır.
 
         '
       mapping_firstname: 'Kullanıcının ad bilgisinin alınmasında kullanılan SAML yanıtındaki öznitelikler.
@@ -124,19 +124,19 @@ tr:
       requested_format: 'İstenen özniteliğin biçimi. Bu, SAML isteğindeki özniteliğin biçimini belirtmek için kullanılır. Daha fazla bilgi için lütfen [istenen öznitelikleri yapılandırma belgelerine](docs_url) bakın.
 
         '
-      signature_method: 'OpenProject tarafından gerçekleştirilen SAML istek imzası için kullanılacak imza algoritmasını seçin (Varsayılan: %{default_option}).
+      signature_method: 'PrvisProjects tarafından gerçekleştirilen SAML istek imzası için kullanılacak imza algoritmasını seçin (Varsayılan: %{default_option}).
 
         '
-      sp_entity_id: 'Hizmet sağlayıcının (SP) varlık kimliği. Bazen İzleyici olarak da adlandırılır. Bu, OpenProject örneğinin benzersiz istemci tanımlayıcısıdır.
+      sp_entity_id: 'Hizmet sağlayıcının (SP) varlık kimliği. Bazen İzleyici olarak da adlandırılır. Bu, PrvisProjects örneğinin benzersiz istemci tanımlayıcısıdır.
 
         '
-      sp_metadata_endpoint: 'Bu, OpenProject SAML meta verilerinin mevcut olduğu URL''dir. İsteğe bağlı olarak kimlik sağlayıcınızı yapılandırmak için kullanın.
+      sp_metadata_endpoint: 'Bu, PrvisProjects SAML meta verilerinin mevcut olduğu URL''dir. İsteğe bağlı olarak kimlik sağlayıcınızı yapılandırmak için kullanın.
 
         '
       want_assertions_encrypted: 'Etkinleştirilirse, kimlik sağlayıcısının sağladığınız sertifika çiftini kullanarak onay yanıtını şifrelemesini gerektirir.
 
         '
-      want_assertions_signed: 'İşaretlenirse, OpenProject kendi sertifika anahtar çiftini kullanarak kimlik sağlayıcıdan imzalı yanıtlar isteyecektir. OpenProject imzayı temel yapılandırma bölümündeki sertifikaya göre doğrulayacaktır.
+      want_assertions_signed: 'İşaretlenirse, PrvisProjects kendi sertifika anahtar çiftini kullanarak kimlik sağlayıcıdan imzalı yanıtlar isteyecektir. PrvisProjects imzayı temel yapılandırma bölümündeki sertifikaya göre doğrulayacaktır.
 
         '
     menu_title: SAML sağlayıcıları
@@ -153,7 +153,7 @@ tr:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: Öznitelik eşlemesi
-      attribute_mapping_text: 'Aşağıdaki alanlar SAML kimlik sağlayıcısı tarafından sağlanan hangi özniteliklerin OpenProject''te kullanıcı öznitelikleri sağlamak için kullanılacağını kontrol eder
+      attribute_mapping_text: 'Aşağıdaki alanlar SAML kimlik sağlayıcısı tarafından sağlanan hangi özniteliklerin PrvisProjects''te kullanıcı öznitelikleri sağlamak için kullanılacağını kontrol eder
 
         '
       label_add_new: Yeni SAML kimlik sağlayıcısı
@@ -165,12 +165,12 @@ tr:
       label_empty_title: Henüz hiçbir SAML sağlayıcısı yapılandırılmadı.
       label_mapping: İlişkilendirme
       label_metadata: Metaveri
-      label_metadata_endpoint: OpenProject Metaveri bitiş noktası
-      label_openproject_information: OpenProject Bilgileri
+      label_metadata_endpoint: PrvisProjects Metaveri bitiş noktası
+      label_openproject_information: PrvisProjects Bilgileri
       label_requested_attribute_for: "%{attribute} için nitelik talebi"
       label_uid: Dahili kullanıcı kimliği
       metadata:
-        dialog: 'Bu, OpenProject SAML meta verilerinin mevcut olduğu URL''dir. İsteğe bağlı olarak kimlik sağlayıcınızı yapılandırmak için kullanın:'
+        dialog: 'Bu, PrvisProjects SAML meta verilerinin mevcut olduğu URL''dir. İsteğe bağlı olarak kimlik sağlayıcınızı yapılandırmak için kullanın:'
       metadata_changes:
         table_component:
           current_value: Current value
@@ -186,7 +186,7 @@ tr:
         title: Review metadata changes
       request_attributes:
         format: Öznitelik biçimi
-        legend: 'Bu öznitelikler (attributes), OpenProject’in ihtiyaç duyduğu özniteliklerin kimlik sağlayıcı (Identity Provider – IdP) tarafından anlaşılabilmesi amacıyla SAML XML meta verisine eklenmektedir. Bununla birlikte, ilgili özniteliklerin IdP tarafından gönderilebilmesi için kimlik sağlayıcı üzerinde ayrıca açık bir yapılandırma yapılması gerekebilir. Ayrıntılı yapılandırma adımları için lütfen IdP dokümantasyonunu inceleyiniz.
+        legend: 'Bu öznitelikler (attributes), PrvisProjects’in ihtiyaç duyduğu özniteliklerin kimlik sağlayıcı (Identity Provider – IdP) tarafından anlaşılabilmesi amacıyla SAML XML meta verisine eklenmektedir. Bununla birlikte, ilgili özniteliklerin IdP tarafından gönderilebilmesi için kimlik sağlayıcı üzerinde ayrıca açık bir yapılandırma yapılması gerekebilir. Ayrıntılı yapılandırma adımları için lütfen IdP dokümantasyonunu inceleyiniz.
 
           '
         name: İstenen öznitelik anahtarı
@@ -200,8 +200,8 @@ tr:
         configuration_metadata: Bu bilgiler, girilen meta verilerden otomatik olarak alınarak doldurulmuştur ve genellikle manuel düzenleme gerektirmez.
         display_name: SAML sağlayıcısının görünen adını değiştir.
         encryption: SAML istekleri ve yanıtlarında kullanılan assertion imzalama ve şifreleme yapılandırmalarını tanımlayın.
-        encryption_form: Gereksinimlerinize bağlı olarak doğrulama yanıtlarının şifrelenmesini etkinleştirebilir ya da OpenProject kaynaklı isteklerin dijital olarak imzalanmasını yapılandırabilirsiniz.
-        mapping: SAML yanıtı ile OpenProject'teki kullanıcı öznitelikleri arasındaki eşlemeyi elle ayarlayın.
+        encryption_form: Gereksinimlerinize bağlı olarak doğrulama yanıtlarının şifrelenmesini etkinleştirebilir ya da PrvisProjects kaynaklı isteklerin dijital olarak imzalanmasını yapılandırabilirsiniz.
+        mapping: SAML yanıtı ile PrvisProjects'teki kullanıcı öznitelikleri arasındaki eşlemeyi elle ayarlayın.
         metadata: Bir meta veri URL’si kullanarak ya da meta veri XML’ini manuel olarak yapıştırarak yapılandırmayı otomatik olarak önceden doldurun.
         metadata_form: Kimlik sağlayıcınız bir meta veri uç noktası veya meta veri XML indirme seçeneği sunuyorsa, yapılandırmanın önceden doldurulabilmesi için ilgili bilgiyi aşağıya girin.
         metadata_form_banner: 'Metaverileri düzenlemek diğer bölümlerde var olan değerlerin üstüne yazılmasına neden olabilir. '
@@ -213,7 +213,7 @@ tr:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: SAML kimlik sağlayıcısı
       upsell:
-        description: OpenProject'i bir SAML kimlik sağlayıcısına bağlama
+        description: PrvisProjects'i bir SAML kimlik sağlayıcısına bağlama
         title: SAML ile Çoklu Oturum Açma (SSO)
     settings:
       metadata_none: Meta verilerim yok

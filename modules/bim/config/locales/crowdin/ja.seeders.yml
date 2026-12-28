@@ -71,7 +71,7 @@ ja:
         item_7:
           name: ストラクチャーエンジニア
       welcome:
-        title: OpenProject BIMエディションへようこそ！
+        title: PrvisProjects BIMエディションへようこそ！
         text: |
           いくつかの例から始めるために、デモプロジェクトをチェックしてください。
 
@@ -120,7 +120,7 @@ ja:
                 options:
                   name: はじめに
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     But before you jump right into it, you should know that this exemplary project is split up into two different projects:
 
@@ -179,7 +179,7 @@ ja:
                 options:
                   name: はじめに
                   text: |
-                    ご参加いただきありがとうございます！OpenProjectを始めるにあたって、いくつかのことを試してみることをお勧めします。
+                    ご参加いただきありがとうございます！PrvisProjectsを始めるにあたって、いくつかのことを試してみることをお勧めします。
 
                     ここでは、建設プロジェクトに必要な古典的な役割、いくつかのワークフロー、ワークパッケージを紹介します。
 
@@ -435,7 +435,7 @@ ja:
                 options:
                   name: はじめに
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     This demo project offers roles, workflows and work packages that are specialized for BIM.
 
@@ -709,7 +709,7 @@ ja:
                 options:
                   name: はじめに
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     This demo project shows BCF management functionalities.
 

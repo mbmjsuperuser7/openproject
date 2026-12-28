@@ -43,7 +43,7 @@ id:
   label_current_avatar: Avatar saat ini
   message_avatar_uploaded: Avatar berhasil diubah
   plugin_openproject_avatars:
-    description: Plugin ini memungkinkan pengguna OpenProject untuk mengunggah gambar yang akan digunakan sebagai avatar atau menggunakan gambar yang terdaftar di Gravatar.
+    description: Plugin ini memungkinkan pengguna PrvisProjects untuk mengunggah gambar yang akan digunakan sebagai avatar atau menggunakan gambar yang terdaftar di Gravatar.
     name: Avatar
   unable_to_delete_avatar: Avatar tidak bisa dihapus
   wrong_file_format: Format yang diperbolehkan adalah jpg, png, gif

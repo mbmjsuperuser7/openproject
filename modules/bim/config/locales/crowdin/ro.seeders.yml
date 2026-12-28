@@ -71,7 +71,7 @@ ro:
         item_7:
           name: Ingineri structuriști
       welcome:
-        title: Bine ai venit la ediția OpenProject BIM!
+        title: Bine ai venit la ediția PrvisProjects BIM!
         text: |
           Checkout the demo projects to get started with some examples.
 
@@ -120,7 +120,7 @@ ro:
                 options:
                   name: Începe
                   text: |
-                    Ne bucurăm că v-ați alăturat! Îți sugerăm să încerci câteva lucruri pentru a începe în OpenProject.
+                    Ne bucurăm că v-ați alăturat! Îți sugerăm să încerci câteva lucruri pentru a începe în PrvisProjects.
 
                     Dar înainte de a vă arunca direct în el, trebuie să știți că acest proiect exemplar este împărțit în două proiecte diferite:
 
@@ -179,7 +179,7 @@ ro:
                 options:
                   name: Noțiuni de bază
                   text: |
-                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în OpenProject.
+                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în PrvisProjects.
 
                     Aici veți găsi rolurile clasice, câteva fluxuri de lucru și pachete de lucru pentru proiectul dvs. de construcție.
 
@@ -433,7 +433,7 @@ ro:
                 options:
                   name: Noțiuni de bază
                   text: |
-                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în OpenProject.
+                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în PrvisProjects.
 
                     Acest proiect demo oferă roluri, fluxuri de lucru și pachete de lucru care sunt specializate pentru BIM.
 
@@ -709,7 +709,7 @@ ro:
                 options:
                   name: Noțiuni de bază
                   text: |
-                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în OpenProject.
+                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în PrvisProjects.
 
                     Acest proiect demo prezintă funcționalitățile de gestionare a BCF.
 

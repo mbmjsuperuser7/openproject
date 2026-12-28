@@ -27,7 +27,7 @@ ko:
           branches_and_commits: 이 공급자로부터 받은 모든 브랜치와 커밋 및 작업 패키지에 대한 링크입니다.
           issues: 이 공급자로부터 받은 모든 이슈 및 작업 패키지에 대한 링크입니다.
           merge_requests: 이 공급자로부터 받은 모든 병합 요청과 파이프라인 및 작업 패키지에 대한 링크입니다.
-        description_html: '저장소 공급자 %{provider} 및 OpenProject가 해당 공급자로부터 받은 모든 데이터가 함께 삭제됩니다. 포함 항목은 다음과 같습니다:'
+        description_html: '저장소 공급자 %{provider} 및 PrvisProjects가 해당 공급자로부터 받은 모든 데이터가 함께 삭제됩니다. 포함 항목은 다음과 같습니다:'
         heading: 이 저장소 공급자를 영구적으로 삭제하시겠습니까?
         title: 저장소 공급자 삭제
       gitlab_integration:
@@ -70,7 +70,7 @@ ko:
           description_pending: 아직 웹후크 사용자가 선택되지 않았습니다.
           description_user: "%{name}의 API 키로 웹후크를 보내야 합니다."
           edit: 웹후크 사용자 편집
-          form_description: 웹후크 요청을 인증하는 데 API 키가 사용되는 OpenProject 사용자입니다. 이 사용자는 작업 패키지에 자동 댓글도 게시하므로 작업 패키지를 보고 댓글을 작성할 수 있는 권한이 필요합니다.
+          form_description: 웹후크 요청을 인증하는 데 API 키가 사용되는 PrvisProjects 사용자입니다. 이 사용자는 작업 패키지에 자동 댓글도 게시하므로 작업 패키지를 보고 댓글을 작성할 수 있는 권한이 필요합니다.
           title: 웹후크 사용자
       table:
         blank_description: 저장소 공급자를 추가하여 작업 패키지에서 해당 활동을 확인하세요.

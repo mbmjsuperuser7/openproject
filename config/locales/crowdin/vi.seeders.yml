@@ -190,7 +190,7 @@ vi:
                 options:
                   name: Bắt đầu
                   text: |
-                    Chúng tôi rất vui vì bạn đã tham gia! Chúng tôi khuyên bạn nên thử một số thứ để bắt đầu trong OpenProject.
+                    Chúng tôi rất vui vì bạn đã tham gia! Chúng tôi khuyên bạn nên thử một số thứ để bắt đầu trong PrvisProjects.
 
                     Khám phá những tính năng quan trọng nhất với [Guided Tour]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true của chúng tôi).
 
@@ -320,7 +320,7 @@ vi:
                 options:
                   name: Bắt đầu
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ vi:
             item_0:
               group_name: Tasks
       welcome:
-        title: Chào mừng đến với OpenProject!
+        title: Chào mừng đến với PrvisProjects!
         text: |
-          OpenProject là phần mềm quản lý dự án nguồn mở hàng đầu. Nó hỗ trợ quản lý dự án cổ điển, linh hoạt cũng như kết hợp và cung cấp cho bạn toàn quyền kiểm soát dữ liệu của mình.
+          PrvisProjects là phần mềm quản lý dự án nguồn mở hàng đầu. Nó hỗ trợ quản lý dự án cổ điển, linh hoạt cũng như kết hợp và cung cấp cho bạn toàn quyền kiểm soát dữ liệu của mình.
 
           Các tính năng cốt lõi và trường hợp sử dụng:
 

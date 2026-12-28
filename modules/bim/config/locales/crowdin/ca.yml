@@ -149,9 +149,9 @@ ca:
   oauth:
     scopes:
       bcf_v2_1: Accés a l'API BCF v2.1
-      bcf_v2_1_text: L'aplicació rebrà accés complet de lectura i escriptura a la API BCF v2.1 d'OpenProject per efectuar les accions en el teu nom.
+      bcf_v2_1_text: L'aplicació rebrà accés complet de lectura i escriptura a la API BCF v2.1 d'PrvisProjects per efectuar les accions en el teu nom.
       explanations_admin:
-        bcf_v2_1: L'aplicació rebrà accés complet de lectura i escriptura a l'API BCF v2.1 d'OpenProject per fer accions en nom de l'usuari.
+        bcf_v2_1: L'aplicació rebrà accés complet de lectura i escriptura a l'API BCF v2.1 d'PrvisProjects per fer accions en nom de l'usuari.
   permission_delete_bcf: Elimina els elements de BCF
   permission_manage_bcf: Importa i administra els elements de BCF
   permission_manage_bcf_explanation: |
@@ -162,8 +162,8 @@ ca:
   permission_view_ifc_models: Veure models IFC
   permission_view_linked_issues: Visualitza els elements de BCF
   plugin_openproject_bim:
-    description: Aquest connector d'OpenProject introdueix la funcionalitat BIM i BCF.
-    name: Funcionalitat BIM i BCF d'OpenProject
+    description: Aquest connector d'PrvisProjects introdueix la funcionalitat BIM i BCF.
+    name: Funcionalitat BIM i BCF d'PrvisProjects
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: Models IFC

@@ -9,7 +9,7 @@ zh-CN:
   export_to_excel: 导出 XLS
   plugin_openproject_xls_export:
     description: 将问题列表导出为 Excel 电子表格 (.xls)
-    name: OpenProject XLS 导出
+    name: PrvisProjects XLS 导出
   print_with_description: 带说明的打印预览
   sentence_separator_or: 或
   xls_export:

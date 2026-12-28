@@ -9,7 +9,7 @@ el:
   export_to_excel: Εξαγωγή XLS
   plugin_openproject_xls_export:
     description: Εξαγωγή λίστας ζητημάτων ως λογιστικά φύλλα Excel (.xls).
-    name: Εξαγωγή OpenProject XLS
+    name: Εξαγωγή PrvisProjects XLS
   print_with_description: Προεπισκόπηση εκτύπωσης με περιγραφή
   sentence_separator_or: ή
   xls_export:

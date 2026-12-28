@@ -43,7 +43,7 @@ ko:
   label_current_avatar: 현재 아바타
   message_avatar_uploaded: 아바타를 변경했습니다.
   plugin_openproject_avatars:
-    description: 이 플러그인을 사용하면 OpenProject 사용자가 아바타로 사용할 사진을 업로드하거나 Gravatar의 등록된 이미지를 사용할 수 있습니다.
+    description: 이 플러그인을 사용하면 PrvisProjects 사용자가 아바타로 사용할 사진을 업로드하거나 Gravatar의 등록된 이미지를 사용할 수 있습니다.
     name: 아바타
   unable_to_delete_avatar: 아바타를 삭제할 수 없습니다.
   wrong_file_format: 허용된 형식은 jpg, png, gif입니다.

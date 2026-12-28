@@ -107,8 +107,8 @@ vi:
   permission_save_cost_reports: Lưu báo cáo chi phí công
   permission_save_private_cost_reports: Lưu báo cáo chi phí riêng
   plugin_openproject_reporting:
-    description: Plugin này cho phép tạo báo cáo chi phí tùy chỉnh với tính năng lọc và nhóm được tạo bởi plugin Thời gian và chi phí OpenProject.
-    name: Báo cáo OpenProject
+    description: Plugin này cho phép tạo báo cáo chi phí tùy chỉnh với tính năng lọc và nhóm được tạo bởi plugin Thời gian và chi phí PrvisProjects.
+    name: Báo cáo PrvisProjects
   reporting:
     group_by:
       selected_columns: Cột đã chọn

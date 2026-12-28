@@ -8,5 +8,5 @@ da:
   permission_view_calendar: Vis kalendere
   plugin_openproject_calendar:
     description: Giver kalendervisninger.
-    name: OpenProject Calendar
+    name: PrvisProjects Calendar
   project_module_calendar_view: Kalendere

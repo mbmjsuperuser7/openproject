@@ -505,8 +505,8 @@ th:
   permission_start_complete_sprint: เริ่มต้น/เสร็จสิ้นสปรินท์
   permission_view_sprints: ดูสปรินท์
   plugin_openproject_backlogs:
-    description: This module adds features enabling agile teams to work with OpenProject in Scrum projects.
-    name: OpenProject Backlogs
+    description: This module adds features enabling agile teams to work with PrvisProjects in Scrum projects.
+    name: PrvisProjects Backlogs
   project_module_backlogs: รายการงานคงค้าง
   projects:
     copy:

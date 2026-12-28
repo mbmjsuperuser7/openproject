@@ -141,9 +141,9 @@ ja:
   oauth:
     scopes:
       bcf_v2_1: Access to the BCF v2.1 API
-      bcf_v2_1_text: アプリケーションは、あなたに代わってアクションを実行するためにOpenProjectのBCF API v2.1への完全な読み取りおよび書き込みアクセスを受け取ります。
+      bcf_v2_1_text: アプリケーションは、あなたに代わってアクションを実行するためにPrvisProjectsのBCF API v2.1への完全な読み取りおよび書き込みアクセスを受け取ります。
       explanations_admin:
-        bcf_v2_1: Application will receive full read & write access to the OpenProject BCF API v2.1 to perform actions on the user's behalf.
+        bcf_v2_1: Application will receive full read & write access to the PrvisProjects BCF API v2.1 to perform actions on the user's behalf.
   permission_delete_bcf: BCFチケットの削除
   permission_manage_bcf: BCF チケットのインポートと管理
   permission_manage_bcf_explanation: |
@@ -154,8 +154,8 @@ ja:
   permission_view_ifc_models: IFCモデルを見る
   permission_view_linked_issues: BCF チケットを表示
   plugin_openproject_bim:
-    description: このOpenProjectプラグインはBIMとBCF機能を提供します。
-    name: OpenProject BIMとBCFの機能
+    description: このPrvisProjectsプラグインはBIMとBCF機能を提供します。
+    name: PrvisProjects BIMとBCFの機能
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: IFCモデル

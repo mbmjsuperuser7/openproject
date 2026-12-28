@@ -107,7 +107,7 @@ hy:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID մատակարարներ
     providers:
-      client_details_description: OpenProject-ի՝ որպես OIDC հաճախորդի կազմաձևման մանրամասներ
+      client_details_description: PrvisProjects-ի՝ որպես OIDC հաճախորդի կազմաձևման մանրամասներ
       custom:
         name: Հատուկ
       google:
@@ -131,12 +131,12 @@ hy:
       notice_created: Նոր OpenID մատակարարը հաջողությամբ ստեղծվել է։
       plural: OpenID մատակարարներ
       section_texts:
-        attribute_mapping: Կազմաձևեք հատկանիշների համապատասխանեցումը OpenProject-ի և OpenID Connect մատակարարի միջև։
+        attribute_mapping: Կազմաձևեք հատկանիշների համապատասխանեցումը PrvisProjects-ի և OpenID Connect մատակարարի միջև։
         claims: Պահանջեք լրացուցիչ պնդումներ ID թոքենի կամ userinfo պատասխանի համար։
         configuration: OpenID Connect մատակարարի կազմաձևման մանրամասներ
         configuration_metadata: Տեղեկությունը նախապես լրացվել է տրամադրված հայտնաբերման վերջնակետի միջոցով։ Շատ դեպքերում, դրանք խմբագրման կարիք չունեն։
         display_name: Օգտատերերին տեսանելի ցուցադրվող անվանումը։
-        group_mapping: Համապատասխանեցրեք ինքնության մատակարարի տրամադրած խմբերի անվանումները OpenProject-ի խմբերին։
+        group_mapping: Համապատասխանեցրեք ինքնության մատակարարի տրամադրած խմբերի անվանումները PrvisProjects-ի խմբերին։
         metadata: Նախապես լրացրեք կազմաձևումը OpenID Connect-ի հայտնաբերման վերջնակետի URL-ի միջոցով
         metadata_form_banner: Հայտնաբերման վերջնակետի խմբագրումը կարող է վերագրել նախապես լրացված մետատվյալների առկա արժեքները։
         metadata_form_description: Ձեր ինքնության մատակարարը կարող է ունենալ հայտնաբերման վերջնակետի URL։ Օգտագործեք այն ստորև՝ կազմաձևումը նախապես լրացնելու համար։
@@ -146,7 +146,7 @@ hy:
           backchannel_logout_url: Backchannel ելքի URL
       singular: OpenID մատակարար
       upsell:
-        description: Միացրեք OpenProject-ը OpenID Connect ինքնության մատակարարին
+        description: Միացրեք PrvisProjects-ը OpenID Connect ինքնության մատակարարին
         title: Միասնական մուտք (SSO) OpenID Connect-ի միջոցով
     setting_instructions:
       limit_self_registration: 'Եթե միացված է, օգտատերերը կարող են այս մատակարարի միջոցով գրանցվել միայն այն դեպքում, երբ ինքնագրանցման կարգավորումը դա թույլ է տալիս։
@@ -157,8 +157,8 @@ hy:
       metadata_none: Ես չունեմ այս տեղեկությունը
       metadata_url: Ես ունեմ հայտնաբերման վերջնակետի URL
   plugin_openproject_openid_connect:
-    description: Ավելացնում է OmniAuth OpenID Connect ռազմավարության մատակարարներ OpenProject-ին։
-    name: OpenProject-ի OpenID Connect
+    description: Ավելացնում է OmniAuth OpenID Connect ռազմավարության մատակարարներ PrvisProjects-ին։
+    name: PrvisProjects-ի OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Մատակարարը կհեռացվի հասանելի մատակարարների ցանկից։

@@ -9,7 +9,7 @@ hu:
   export_to_excel: Exportálás XLS fáljba
   plugin_openproject_xls_export:
     description: A hibajegyzékek Excel-táblázatként (.xls) történő exportálása.
-    name: OpenProject XLS-export
+    name: PrvisProjects XLS-export
   print_with_description: Nyomtatási előnézet leírással
   sentence_separator_or: vagy
   xls_export:

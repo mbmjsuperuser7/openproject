@@ -167,5 +167,5 @@ hu:
   permission_view_documents: Dokumetumok megtekintése
   plugin_openproject_documents:
     description: Egy OpenProjekt plugin projekten belüli dokumentumok létrehozásához.
-    name: OpenProject Dokumentumok
+    name: PrvisProjects Dokumentumok
   project_module_documents: Dokumentumok

@@ -56,8 +56,8 @@ ro:
   notice_developer_strategy_otp: 'Strategia dezvoltatorului a generat următoarea parolă unică: %{token} (Canal: %{channel})'
   notice_phone_number_format: 'Te rog să introduci numărul în următorul format: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: This OpenProject plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
-    name: OpenProject Two-factor authentication
+    description: This PrvisProjects plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
+    name: PrvisProjects Two-factor authentication
   text_otp_not_receive: Alte metode de verificare
   text_send_otp_again: 'Retrimite parola unică prin:'
   two_factor_authentication:

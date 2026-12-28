@@ -113,8 +113,8 @@ ro:
   permission_save_cost_reports: Salvează rapoarte de cost publice
   permission_save_private_cost_reports: Salvează rapoarte de cost private
   plugin_openproject_reporting:
-    description: Acest plugin permite crearea de rapoarte de costuri personalizate cu filtrare şi grupare create de OpenProject Time şi de plugin-ul costuri.
-    name: Raport OpenProject
+    description: Acest plugin permite crearea de rapoarte de costuri personalizate cu filtrare şi grupare create de PrvisProjects Time şi de plugin-ul costuri.
+    name: Raport PrvisProjects
   reporting:
     group_by:
       selected_columns: Coloane selectate

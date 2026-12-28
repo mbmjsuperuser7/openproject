@@ -51,5 +51,5 @@ ar:
   permission_show_board_views: شاهد لوحات المهمات
   plugin_openproject_boards:
     description: Provides board views.
-    name: OpenProject Boards
+    name: PrvisProjects Boards
   project_module_board_view: لوحات

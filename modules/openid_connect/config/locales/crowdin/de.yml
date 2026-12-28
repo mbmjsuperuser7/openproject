@@ -107,7 +107,7 @@ de:
       tenant_html: Bitte ersetzen Sie den vorgegebenen Mandanten durch Ihren eigenen, falls zutreffend. Siehe <a href="https://learn.microsoft.com/de-de/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">diese Dokumentation von Microsoft Entra</a>.
     menu_title: OpenID-Anbieter
     providers:
-      client_details_description: Konfigurationsdetails von OpenProject als OIDC-Client
+      client_details_description: Konfigurationsdetails von PrvisProjects als OIDC-Client
       custom:
         name: Benutzerdefiniert
       google:
@@ -131,12 +131,12 @@ de:
       notice_created: Ein neuer OpenID-Anbieter wurde erfolgreich erstellt.
       plural: OpenID-Anbieter
       section_texts:
-        attribute_mapping: Konfigurieren Sie die Zuweisung der Attribute zwischen OpenProject und dem OpenID Connect-Anbieter.
+        attribute_mapping: Konfigurieren Sie die Zuweisung der Attribute zwischen PrvisProjects und dem OpenID Connect-Anbieter.
         claims: Fordern Sie zusätzliche Ansprüche (Claims) für das ID-Token oder die Userinfo-Antwort an.
         configuration: Konfigurationsdetails des OpenID Connect-Anbieters
         configuration_metadata: Diese Informationen wurden bereits mit den mitgelieferten Metadaten ausgefüllt. In den meisten Fällen müssen sie nicht bearbeitet werden.
-        display_name: Für alle Benutzer von OpenProject sichtbare Anzeigename.
-        group_mapping: Weisen Sie Gruppennamen des Identitätsanbieters Gruppen in OpenProject zu.
+        display_name: Für alle Benutzer von PrvisProjects sichtbare Anzeigename.
+        group_mapping: Weisen Sie Gruppennamen des Identitätsanbieters Gruppen in PrvisProjects zu.
         metadata: Konfiguration unter Verwendung einer OpenID Connect Discovery Endpunkt-URL vorausfüllen
         metadata_form_banner: Durch die Bearbeitung des Discovery-Endpunkts werden möglicherweise vorhandene Konfigurationswerte überschrieben.
         metadata_form_description: Wenn Ihr OpenID Connect-Anbieter über einen Metadaten-Endpunkt verfügt, fügen Sie ihn unten hinzu, um bekannte Konfigurationswerte daraus automatisch auszulesen.
@@ -146,7 +146,7 @@ de:
           backchannel_logout_url: Backchannel Logout URL
       singular: OpenID-Anbieter
       upsell:
-        description: OpenProject mit einem OpenID Connect SSO-Anbieter verbinden
+        description: PrvisProjects mit einem OpenID Connect SSO-Anbieter verbinden
         title: Single Sign-On (SSO) mit OpenID Connect
     setting_instructions:
       limit_self_registration: 'Wenn aktiviert, können sich Benutzer nur dann mit diesem Anbieter registrieren, wenn die Einstellung zur Selbstregistrierung dies zulässt.
@@ -157,8 +157,8 @@ de:
       metadata_none: Ich habe diese Informationen nicht
       metadata_url: Ich habe eine Discovery-Endpunkt-URL
   plugin_openproject_openid_connect:
-    description: Fügt OmniAuth OpenID Connect Strategieanbieter zu OpenProject hinzu.
-    name: OpenProject OpenID Connect
+    description: Fügt OmniAuth OpenID Connect Strategieanbieter zu PrvisProjects hinzu.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Entfernt diese SSO-Anmeldemöglichkeit aus der Liste der verfügbaren Anbieter.

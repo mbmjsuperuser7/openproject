@@ -588,8 +588,8 @@ ca:
   placeholder_meeting_template_select_project_first: Primer seleccioneu un projecte
   placeholder_section_select_meeting_first: Primer cal seleccionar una reunió
   plugin_openproject_meeting:
-    description: Aquest mòdul afegeix a OpenProject funcions per gestionar les reunions de projecte. Es poden programar reunions seleccionant persones convidades del mateix projecte perquè hi participin. Es pot crear un ordre del dia i enviar-lo a les persones convidades. Després de la reunió, es poden seleccionar els assistents i crear l'acta a partir de l'ordre del dia. Finalment, l'acta es pot enviar a tots els assistents i convidats.
-    name: Reunions d'OpenProject
+    description: Aquest mòdul afegeix a PrvisProjects funcions per gestionar les reunions de projecte. Es poden programar reunions seleccionant persones convidades del mateix projecte perquè hi participin. Es pot crear un ordre del dia i enviar-lo a les persones convidades. Després de la reunió, es poden seleccionar els assistents i crear l'acta a partir de l'ordre del dia. Finalment, l'acta es pot enviar a tots els assistents i convidats.
+    name: Reunions d'PrvisProjects
   project_module_meetings: Reunions
   recurring_meeting:
     actual_first_occurrence_mismatch_html: La primera sessió d'aquesta sèrie serà %{first_occurrence}

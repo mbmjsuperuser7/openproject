@@ -45,7 +45,7 @@ en:
   message_avatar_uploaded: "Avatar changed successfully."
   plugin_openproject_avatars:
     description: >-
-      This plugin allows OpenProject users to upload a picture to be used as an avatar or use
+      This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use
       registered images from Gravatar.
 
     name: "Avatars"

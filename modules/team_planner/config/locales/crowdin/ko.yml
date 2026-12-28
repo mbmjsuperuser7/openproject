@@ -11,7 +11,7 @@ ko:
   permission_view_team_planner: 팀 플래너 보기
   plugin_openproject_team_planner:
     description: 팀 플래너 보기를 제공합니다.
-    name: OpenProject 팀 플래너
+    name: PrvisProjects 팀 플래너
   project_module_team_planner_view: 팀 플래너
   team_planner:
     label_assignees: 담당자

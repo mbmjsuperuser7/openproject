@@ -61,8 +61,8 @@ sl:
   notice_developer_strategy_otp: 'Strategija razvijalcev je generirala sledeče enkratno geslo: %{token} (Kanal: %{channel})'
   notice_phone_number_format: 'Vnesite številko v naslednji obliki: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: This OpenProject plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
-    name: OpenProject Two-factor authentication
+    description: This PrvisProjects plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
+    name: PrvisProjects Two-factor authentication
   text_otp_not_receive: Druge metode preverjanja
   text_send_otp_again: 'Enkratno geslo znova pošljite po:'
   two_factor_authentication:

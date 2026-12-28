@@ -46,8 +46,8 @@ ms:
   notice_developer_strategy_otp: 'Strategi pembangunan telah janakan kata laluan satu kali yang berikut: %{token} (Saluran: %{channel})'
   notice_phone_number_format: 'Sila masukkan nombor dalam format berikut: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Plugin OpenProject ini mengesahkan pengguna anda menggunakan pengesahan dua faktor melalui kata laluan sekali sahaja melalui standard TOTP (Google Authenticator) atau ianya dihantar ke telefon bimbit pengguna melalui SMS atau panggilan suara.
-    name: Pengesahan Dua Faktor OpenProject
+    description: Plugin PrvisProjects ini mengesahkan pengguna anda menggunakan pengesahan dua faktor melalui kata laluan sekali sahaja melalui standard TOTP (Google Authenticator) atau ianya dihantar ke telefon bimbit pengguna melalui SMS atau panggilan suara.
+    name: Pengesahan Dua Faktor PrvisProjects
   text_otp_not_receive: Kaedah pengesahan lain
   text_send_otp_again: 'Hantar semula kata laluan satu kali dengan:'
   two_factor_authentication:

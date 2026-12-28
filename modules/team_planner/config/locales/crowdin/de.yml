@@ -11,7 +11,7 @@ de:
   permission_view_team_planner: Teamplaner anzeigen
   plugin_openproject_team_planner:
     description: Stellt Ansichten für Teamplaner zur Verfügung.
-    name: OpenProject-Teamplaner
+    name: PrvisProjects-Teamplaner
   project_module_team_planner_view: Teamplaner
   team_planner:
     label_assignees: Zugewiesene Benutzer

@@ -9,7 +9,7 @@ lt:
   export_to_excel: Eksportuoti į XLS
   plugin_openproject_xls_export:
     description: Eksportuoti problemų sąrašą kaip Excel skaičiuokles (.xls).
-    name: OpenProject XLS eksportas
+    name: PrvisProjects XLS eksportas
   print_with_description: Spausdinimo peržiūra su aprašymu
   sentence_separator_or: arba
   xls_export:

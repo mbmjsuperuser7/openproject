@@ -116,8 +116,8 @@ lt:
   permission_save_cost_reports: Išsaugoti viešų kaštų ataskaitas
   permission_save_private_cost_reports: Išsaugoti privačių kaštų ataskaitas
   plugin_openproject_reporting:
-    description: Šis priedas leidžia kurti savo kaštų ataskaitas su OpenProject laiko ir kašto priedo sukurtu filtravimu ir grupavimu.
-    name: OpenProject ataskaitos
+    description: Šis priedas leidžia kurti savo kaštų ataskaitas su PrvisProjects laiko ir kašto priedo sukurtu filtravimu ir grupavimu.
+    name: PrvisProjects ataskaitos
   reporting:
     group_by:
       selected_columns: Pasirinkti stulpeliai

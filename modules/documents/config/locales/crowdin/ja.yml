@@ -162,6 +162,6 @@ ja:
   permission_manage_documents: ドキュメントを管理
   permission_view_documents: ドキュメントの表示
   plugin_openproject_documents:
-    description: プロジェクト内のドキュメントの作成を可能にするOpenProjectプラグイン。
-    name: OpenProjectドキュメント
+    description: プロジェクト内のドキュメントの作成を可能にするPrvisProjectsプラグイン。
+    name: PrvisProjectsドキュメント
   project_module_documents: ドキュメント

@@ -31,7 +31,7 @@ it:
   ee:
     upsell:
       ldap_departments:
-        description: Rispecchia la struttura delle unità organizzative LDAP nella gerarchia dei dipartimenti di OpenProject e mantieni automaticamente sincronizzati i membri dei dipartimenti.
+        description: Rispecchia la struttura delle unità organizzative LDAP nella gerarchia dei dipartimenti di PrvisProjects e mantieni automaticamente sincronizzati i membri dei dipartimenti.
         title: Sincronizzazione dei dipartimenti LDAP
   ldap_departments:
     label_menu_item: Sincronizzazione dei dipartimenti LDAP
@@ -52,7 +52,7 @@ it:
     synchronized_trees:
       add_new: Aggiungi sincronizzazione dei dipartimenti LDAP
       blankslate:
-        description: Configura una sincronizzazione per rispecchiare la struttura delle unità organizzative LDAP nella gerarchia dei dipartimenti di OpenProject.
+        description: Configura una sincronizzazione per rispecchiare la struttura delle unità organizzative LDAP nella gerarchia dei dipartimenti di PrvisProjects.
         heading: Nessuna sincronizzazione di dipartimenti LDAP
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ it:
           structure: Unità organizzative
           users: Utenti
         structure_filter_string_text: Filtro LDAP RFC4515 che identifica le voci delle unità organizzative.
-        sync_users_text: 'Se abilitata, gli utenti trovati al di sotto del DN di base vengono creati anche in OpenProject. In caso contrario, ai dipartimenti verranno assegnati solo gli account già esistenti.
+        sync_users_text: 'Se abilitata, gli utenti trovati al di sotto del DN di base vengono creati anche in PrvisProjects. In caso contrario, ai dipartimenti verranno assegnati solo gli account già esistenti.
 
           '
         user_filter_string_text: 'Facoltativo. Filtro LDAP RFC4515 che identifica le voci degli utenti. Lascialo vuoto per utilizzare il filtro della connessione oppure, se non è impostato alcun filtro, un filtro generico per le persone.
 
           '
-      help_text: 'Questo modulo rispecchia la struttura delle unità organizzative (OU) della directory LDAP nella gerarchia dei dipartimenti di OpenProject. Ogni OU al di sotto del DN di base configurato diventa un dipartimento e gli utenti vengono assegnati al dipartimento corrispondente all''OU in cui si trovano. I dipartimenti vengono sincronizzati regolarmente tramite un processo cron.
+      help_text: 'Questo modulo rispecchia la struttura delle unità organizzative (OU) della directory LDAP nella gerarchia dei dipartimenti di PrvisProjects. Ogni OU al di sotto del DN di base configurato diventa un dipartimento e gli utenti vengono assegnati al dipartimento corrispondente all''OU in cui si trovano. I dipartimenti vengono sincronizzati regolarmente tramite un processo cron.
 
         '
       no_results: Non è ancora stata configurata alcuna sincronizzazione dei dipartimenti LDAP.
@@ -89,5 +89,5 @@ it:
       singular: Sincronizzazione dei dipartimenti LDAP
       synchronization_started: La sincronizzazione è stata avviata in background. I dipartimenti verranno visualizzati al termine dell'operazione.
   plugin_openproject_ldap_departments:
-    description: Sincronizzazione delle unità organizzative LDAP nei dipartimenti di OpenProject.
-    name: Dipartimenti LDAP di OpenProject
+    description: Sincronizzazione delle unità organizzative LDAP nei dipartimenti di PrvisProjects.
+    name: Dipartimenti LDAP di PrvisProjects

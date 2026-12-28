@@ -46,8 +46,8 @@ vi:
   notice_developer_strategy_otp: 'Chiến lược của nhà phát triển đã tạo mật khẩu một lần sau: %{token} (Kênh: %{channel})'
   notice_phone_number_format: 'Vui lòng nhập số theo định dạng sau: +XX XXXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Plugin OpenProject này xác thực người dùng của bạn bằng xác thực hai yếu tố bằng mật khẩu một lần thông qua tiêu chuẩn TOTP (Google Authenticator) hoặc gửi đến điện thoại di động của người dùng qua SMS hoặc cuộc gọi thoại.
-    name: Xác thực hai yếu tố OpenProject
+    description: Plugin PrvisProjects này xác thực người dùng của bạn bằng xác thực hai yếu tố bằng mật khẩu một lần thông qua tiêu chuẩn TOTP (Google Authenticator) hoặc gửi đến điện thoại di động của người dùng qua SMS hoặc cuộc gọi thoại.
+    name: Xác thực hai yếu tố PrvisProjects
   text_otp_not_receive: Các phương pháp xác minh khác
   text_send_otp_again: 'Gửi lại mật khẩu một lần bằng cách:'
   two_factor_authentication:

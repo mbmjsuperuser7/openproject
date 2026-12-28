@@ -11,7 +11,7 @@ bg:
   permission_view_team_planner: Вижте екипния плановик
   plugin_openproject_team_planner:
     description: Provides team planner views.
-    name: OpenProject Team Planner
+    name: PrvisProjects Team Planner
   project_module_team_planner_view: Екипни плановици
   team_planner:
     label_assignees: Правоприемници

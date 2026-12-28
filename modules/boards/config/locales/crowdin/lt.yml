@@ -49,5 +49,5 @@ lt:
   permission_show_board_views: Peržiūrėti lentas
   plugin_openproject_boards:
     description: Teikia lentų vaizdus.
-    name: OpenProject lentos
+    name: PrvisProjects lentos
   project_module_board_view: Lentos

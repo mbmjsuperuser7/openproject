@@ -111,7 +111,7 @@ uk:
       tenant_html: Замініть клієнта за замовчуванням власним, якщо це можливо. Див. <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">тут</a>.
     menu_title: Постачальники OpenID
     providers:
-      client_details_description: Деталі конфігурації OpenProject як клієнта OIDC
+      client_details_description: Деталі конфігурації PrvisProjects як клієнта OIDC
       custom:
         name: Власний
       google:
@@ -135,12 +135,12 @@ uk:
       notice_created: Нового постачальника OpenID успішно створено.
       plural: Постачальники OpenID
       section_texts:
-        attribute_mapping: Налаштуйте зіставлення атрибутів між OpenProject і постачальником послуг OpenID Connect.
+        attribute_mapping: Налаштуйте зіставлення атрибутів між PrvisProjects і постачальником послуг OpenID Connect.
         claims: Надсилайте додаткові запити відповіді щодо маркера ID або даних користувача.
         configuration: Деталі конфігурації постачальника послуг OpenID Connect
         configuration_metadata: Цю інформацію попередньо заповнено з використанням наданої кінцевої точки виявлення. Здебільшого вона не потребує редагування.
         display_name: Коротке імʼя, яке бачать користувачі.
-        group_mapping: Зіставте назви груп, які надає постачальник ідентифікаційних даних із групами в OpenProject.
+        group_mapping: Зіставте назви груп, які надає постачальник ідентифікаційних даних із групами в PrvisProjects.
         metadata: Попередньо заповнюйте конфігурацію, використовуючи URL-адресу кінцевої точки виявлення OpenID Connect
         metadata_form_banner: Редагування кінцевої точки виявлення може перевизначити наявні, попередньо заповнені значення метаданих.
         metadata_form_description: Якщо в постачальника ідентифікаційних даних є URL-адреса кінцевої точки виявлення. Скористайтеся нею нижче, щоб попередньо заповнити конфігурацію.
@@ -150,7 +150,7 @@ uk:
           backchannel_logout_url: URL-адреса зворотного каналу для виходу
       singular: OpenID постачальник
       upsell:
-        description: Підключіть OpenProject до постачальника ідентифікаційних даних OpenID
+        description: Підключіть PrvisProjects до постачальника ідентифікаційних даних OpenID
         title: Єдиний вхід (SSO) з OpenID Connect
     setting_instructions:
       limit_self_registration: 'Якщо ввімкнено, користувачі можуть зареєструватися лише через цього постачальника послуг (якщо це дозволено параметром самостійної реєстрації).
@@ -161,8 +161,8 @@ uk:
       metadata_none: У мене немає цієї інформації
       metadata_url: У мене є URL-адреса кінцевої точки виявлення
   plugin_openproject_openid_connect:
-    description: Додає постачальників стратегії OmniAuth OpenID Connect в OpenProject.
-    name: OpenProject OpenID Connect
+    description: Додає постачальників стратегії OmniAuth OpenID Connect в PrvisProjects.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Вилучіть постачальника послуг зі списку доступних постачальників.

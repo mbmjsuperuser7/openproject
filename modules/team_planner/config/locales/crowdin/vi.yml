@@ -11,7 +11,7 @@ vi:
   permission_view_team_planner: Xem kế hoạch nhóm
   plugin_openproject_team_planner:
     description: Cung cấp chế độ xem người lập kế hoạch nhóm.
-    name: Công cụ lập kế hoạch nhóm OpenProject
+    name: Công cụ lập kế hoạch nhóm PrvisProjects
   project_module_team_planner_view: Người lập kế hoạch nhóm
   team_planner:
     label_assignees: người được chuyển nhượng

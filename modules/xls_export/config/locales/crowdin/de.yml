@@ -9,7 +9,7 @@ de:
   export_to_excel: Als XLS exportieren
   plugin_openproject_xls_export:
     description: Export von Arbeitspaketlisten als Excel-Tabellen (.xls).
-    name: OpenProject-XLS-Export
+    name: PrvisProjects-XLS-Export
   print_with_description: Vorschau mit Beschreibung drucken
   sentence_separator_or: oder
   xls_export:

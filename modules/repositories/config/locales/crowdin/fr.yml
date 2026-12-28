@@ -29,7 +29,7 @@ fr:
           branches_and_commits: Toutes les branches et tous les commits reçus de ce fournisseur, ainsi que leurs liens vers les lots de travaux.
           issues: Tous les tickets reçus de ce fournisseur, ainsi que leurs liens vers les lots de travaux.
           merge_requests: Toutes les requêtes de fusion et tous les pipelines reçus de ce fournisseur, ainsi que leurs liens vers les lots de travaux.
-        description_html: 'Le fournisseur de dépôt %{provider} sera supprimé avec toutes les données qu''OpenProject en a reçues. Cela comprend :'
+        description_html: 'Le fournisseur de dépôt %{provider} sera supprimé avec toutes les données qu''PrvisProjects en a reçues. Cela comprend :'
         heading: Supprimer définitivement ce fournisseur de dépôt ?
         title: Supprimer le fournisseur de dépôt
       gitlab_integration:
@@ -72,7 +72,7 @@ fr:
           description_pending: Aucun utilisateur de webhook n'a encore été choisi.
           description_user: Les webhooks doivent être envoyés avec une clé API de %{name}.
           edit: Modifier l'utilisateur du webhook
-          form_description: L'utilisateur OpenProject dont la clé API authentifie les requêtes du webhook. Cet utilisateur publie également des commentaires automatisés sur les lots de travaux et doit disposer de l'autorisation de les consulter et de les commenter.
+          form_description: L'utilisateur PrvisProjects dont la clé API authentifie les requêtes du webhook. Cet utilisateur publie également des commentaires automatisés sur les lots de travaux et doit disposer de l'autorisation de les consulter et de les commenter.
           title: Utilisateur du webhook
       table:
         blank_description: Ajoutez un fournisseur de dépôt pour afficher son activité dans les lots de travaux.

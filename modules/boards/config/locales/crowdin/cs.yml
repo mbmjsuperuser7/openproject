@@ -47,5 +47,5 @@ cs:
   permission_show_board_views: Zobrazit tabule
   plugin_openproject_boards:
     description: Poskytuje zobrazení Tabulí
-    name: OpenProject Tabule
+    name: PrvisProjects Tabule
   project_module_board_view: Tabule

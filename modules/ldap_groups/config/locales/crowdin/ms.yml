@@ -27,7 +27,7 @@ ms:
   ee:
     upsell:
       ldap_groups:
-        description: Synchronize LDAP groups with OpenProject groups to manage users, change their permissions and facilitate user management across groups.
+        description: Synchronize LDAP groups with PrvisProjects groups to manage users, change their permissions and facilitate user management across groups.
         title: Sinkronisasi kumpulan LDAP
   ldap_groups:
     label_group_key: Kekunci saringan kumpulan LDAP
@@ -35,22 +35,22 @@ ms:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: Atribut nama kumpulan LDAP
-      name_attribute_text: Atribut LDAP yang digunakan untuk menamakan kumpulan OpenProject apabila dicipta oleh penyaring
+      name_attribute_text: Atribut LDAP yang digunakan untuk menamakan kumpulan PrvisProjects apabila dicipta oleh penyaring
     synchronized_filters:
       add_new: Tambah saringan LDAP yang diselaraskan
       destroy:
         confirmation: Jika anda teruskan, saringan yang diselaraskan %{name} dan semua kumpulan %{groups_count} yang dicipta melaluinya akan dikeluarkan.
         heading: Remove synchronized filter %{name}?
-        removed_groups: 'Amaran: Ini akan mengeluarkan kumpulan berikut daripada OpenProject dan mengeluarkannya daripada semua projek!'
+        removed_groups: 'Amaran: Ini akan mengeluarkan kumpulan berikut daripada PrvisProjects dan mengeluarkannya daripada semua projek!'
         title: Buang saringan yang diselaraskan %{name}
         verification_html: Enter the filter name %{name} to verify the deletion.
       form:
         base_dn_text: 'Masukkan pangkalan carian DN untuk gunakan penyaring ini. Ia perlulah berada di bawah pangkalan DN daripada sambungan LDAP yang dipilih. Tinggalkan pilihan ini kosong untuk gunakan semula sambungan pangkalan DN
 
           '
-        filter_string_text: Masukkan penyaring LDAP RFC4515 yang kembalikan kumpulan dalam LDAP anda untuk diselaraskan dengan OpenProject.
-        group_name_attribute_text: Masukkan atribut kumpulan LDAP yang digunakan untuk tetapkan nama kumpulan OpenProject.
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        filter_string_text: Masukkan penyaring LDAP RFC4515 yang kembalikan kumpulan dalam LDAP anda untuk diselaraskan dengan PrvisProjects.
+        group_name_attribute_text: Masukkan atribut kumpulan LDAP yang digunakan untuk tetapkan nama kumpulan PrvisProjects.
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -64,19 +64,19 @@ ms:
       destroy:
         confirmation: Jika anda teruskan, kumpulan yang diselaraskan %{name} dan semua %{users_count} pengguna yang diselaraskan melaluinya akan dikeluarkan.
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: Keluarkan kumpulan yang diselaraskan %{name}
       form:
         auth_source_text: Pilih sambungan LDAP yang harus digunakan.
         dn_text: Masukkan DN penuh kumpulan dalam LDAP
-        group_text: Pilih kumpulan OpenProject sedia ada yang ahli-ahli kumpulan LDAP akan diselaraskan dengannya
-        sync_users_text: 'Jika anda mengaktifkan pilihan ini, pengguna yang ditemui akan dicipta secara automatik di OpenProject. Tanpanya, hanya akaun yang sedia ada dalam OpenProject akan ditambah ke dalam kumpulan.
+        group_text: Pilih kumpulan PrvisProjects sedia ada yang ahli-ahli kumpulan LDAP akan diselaraskan dengannya
+        sync_users_text: 'Jika anda mengaktifkan pilihan ini, pengguna yang ditemui akan dicipta secara automatik di PrvisProjects. Tanpanya, hanya akaun yang sedia ada dalam PrvisProjects akan ditambah ke dalam kumpulan.
 
           '
       help_text_html: |
-        This module allows you to set up a synchronization between LDAP and OpenProject groups.
+        This module allows you to set up a synchronization between LDAP and PrvisProjects groups.
         <br/>
-        By default, OpenProject uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
+        By default, PrvisProjects uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
         This requires the <em>memberOf</em> attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
         <br/>
         If your LDAP server does not maintain <em>memberOf</em> on user entries (e.g. it uses <em>groupOfUniqueNames</em> with <em>uniqueMember</em>),
@@ -92,4 +92,4 @@ ms:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: Penyelarasan keahlian kumpulan LDAP
-    name: Kumpulan LDAP OpenProject
+    name: Kumpulan LDAP PrvisProjects

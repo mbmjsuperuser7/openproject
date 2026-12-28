@@ -31,7 +31,7 @@ pt-PT:
   ee:
     upsell:
       ldap_departments:
-        description: Reflita a estrutura das unidades organizacionais do LDAP na hierarquia de departamentos do OpenProject, e mantenha os membros dos departamentos sincronizados automaticamente.
+        description: Reflita a estrutura das unidades organizacionais do LDAP na hierarquia de departamentos do PrvisProjects, e mantenha os membros dos departamentos sincronizados automaticamente.
         title: Sincronização de departamento LDAP
   ldap_departments:
     label_menu_item: Sincronização de departamento LDAP
@@ -52,7 +52,7 @@ pt-PT:
     synchronized_trees:
       add_new: Adicionar sincronização de departamento LDAP
       blankslate:
-        description: Configure uma sincronização para espelhar a estrutura das unidades organizacionais do LDAP na hierarquia de departamentos do OpenProject.
+        description: Configure uma sincronização para espelhar a estrutura das unidades organizacionais do LDAP na hierarquia de departamentos do PrvisProjects.
         heading: Não há sincronizações LDAP entre departamentos
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ pt-PT:
           structure: Unidades organizacionais
           users: Utilizadores
         structure_filter_string_text: Filtro LDAP RFC 4515 para identificar entradas de unidades organizacionais.
-        sync_users_text: 'Se esta opção estiver ativada, os utilizadores que se encontram abaixo do DN base também são criados no OpenProject. Caso contrário, apenas as contas existentes são atribuídas aos departamentos.
+        sync_users_text: 'Se esta opção estiver ativada, os utilizadores que se encontram abaixo do DN base também são criados no PrvisProjects. Caso contrário, apenas as contas existentes são atribuídas aos departamentos.
 
           '
         user_filter_string_text: 'Filtro LDAP opcional RFC4515 que identifica registos de utilizadores. Deixe em branco para utilizar o filtro de ligação ou um filtro genérico de pessoas, caso não esteja definido nenhum.
 
           '
-      help_text: 'Este módulo reproduz a estrutura das unidades organizacionais (OU) do seu diretório LDAP na hierarquia de departamentos do OpenProject. Cada OU abaixo do DN base configurado torna-se um departamento, e os utilizadores são atribuídos ao departamento da OU em que se encontram. Os departamentos são sincronizados regularmente através de uma tarefa cron.
+      help_text: 'Este módulo reproduz a estrutura das unidades organizacionais (OU) do seu diretório LDAP na hierarquia de departamentos do PrvisProjects. Cada OU abaixo do DN base configurado torna-se um departamento, e os utilizadores são atribuídos ao departamento da OU em que se encontram. Os departamentos são sincronizados regularmente através de uma tarefa cron.
 
         '
       no_results: Ainda não foram configuradas sincronizações LDAP com nenhum departamento.
@@ -89,5 +89,5 @@ pt-PT:
       singular: Sincronização de departamentos via LDAP
       synchronization_started: A sincronização foi iniciada em segundo plano. Os departamentos serão apresentados assim que estiver concluída.
   plugin_openproject_ldap_departments:
-    description: Sincronização das unidades organizacionais LDAP com os departamentos do OpenProject.
-    name: Departamentos LDAP do OpenProject
+    description: Sincronização das unidades organizacionais LDAP com os departamentos do PrvisProjects.
+    name: Departamentos LDAP do PrvisProjects

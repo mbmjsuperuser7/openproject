@@ -22,4 +22,4 @@ zh-TW:
   label_job_status_plural: 工作狀態
   plugin_openproject_job_status:
     description: 背景工作列表及狀態
-    name: OpenProject 工作狀態
+    name: PrvisProjects 工作狀態

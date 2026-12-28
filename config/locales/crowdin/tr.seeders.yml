@@ -190,7 +190,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    Katıldığınız için çok mutluyuz! OpenProject'e başlamak için birkaç şey denemenizi öneririz.
+                    Katıldığınız için çok mutluyuz! PrvisProjects'e başlamak için birkaç şey denemenizi öneririz.
 
                     [Rehberli Tur]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true) ile en önemli özellikleri keşfedin.
 
@@ -320,7 +320,7 @@ tr:
                 options:
                   name: Başlarken
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ tr:
             item_0:
               group_name: Tasks
       welcome:
-        title: OpenProject'e hoş geldiniz!
+        title: PrvisProjects'e hoş geldiniz!
         text: |
-          OpenProject, önde gelen açık kaynaklı proje yönetim yazılımıdır. Klasik, çevik ve hibrit proje yönetimini destekler ve verileriniz üzerinde tam kontrol sahibi olmanızı sağlar.
+          PrvisProjects, önde gelen açık kaynaklı proje yönetim yazılımıdır. Klasik, çevik ve hibrit proje yönetimini destekler ve verileriniz üzerinde tam kontrol sahibi olmanızı sağlar.
 
           Temel özellikler ve kullanım durumları:
 

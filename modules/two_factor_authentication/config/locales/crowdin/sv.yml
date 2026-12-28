@@ -51,8 +51,8 @@ sv:
   notice_developer_strategy_otp: 'Utvecklarstrategin genererade följande engångslösenord: %{token} (kanal: %{channel})'
   notice_phone_number_format: 'Vänligen ange nummer i följande format: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Detta OpenProject tillägg autentiserar dina användare med hjälp av tvåfaktorsautentisering med hjälp av engångslösenord via TOTP-standarden (Google Authenticator) eller skickas till användarens mobiltelefon via SMS eller röstsamtal.
-    name: OpenProject Tvåfaktorsautentisering
+    description: Detta PrvisProjects tillägg autentiserar dina användare med hjälp av tvåfaktorsautentisering med hjälp av engångslösenord via TOTP-standarden (Google Authenticator) eller skickas till användarens mobiltelefon via SMS eller röstsamtal.
+    name: PrvisProjects Tvåfaktorsautentisering
   text_otp_not_receive: Andra verifieringsmetoder
   text_send_otp_again: 'Skicka åter engångslösenord genom:'
   two_factor_authentication:

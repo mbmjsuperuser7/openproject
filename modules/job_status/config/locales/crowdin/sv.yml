@@ -23,4 +23,4 @@ sv:
   label_job_status_plural: Jobbstatusar
   plugin_openproject_job_status:
     description: Lista och status för bakgrundsjobb.
-    name: OpenProject jobbstatus
+    name: PrvisProjects jobbstatus

@@ -190,7 +190,7 @@ ro:
                 options:
                   name: Începe
                   text: |
-                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în OpenProject.
+                    Ne bucurăm că v-ați alăturat! Vă sugerăm să încercați câteva lucruri pentru a începe în PrvisProjects.
 
                     Descoperă cele mai importante caracteristici cu [Turneul Ghidat]({{opSetting:base_url}}/proiecte/demo-proiect/work_packes/?start_onboarding_tour=true).
 
@@ -320,7 +320,7 @@ ro:
                 options:
                   name: Noţiuni de bază
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     _Try the following steps:_
 
@@ -510,9 +510,9 @@ ro:
             item_0:
               group_name: Tasks
       welcome:
-        title: Welcome to OpenProject!
+        title: Welcome to PrvisProjects!
         text: |
-          OpenProject este cel mai important software open source de gestionare a proiectelor. Acesta suportă atât gestionarea clasică, cât și cea agilă și hibridă a proiectelor și vă oferă control deplin asupra datelor dumneavoastră.
+          PrvisProjects este cel mai important software open source de gestionare a proiectelor. Acesta suportă atât gestionarea clasică, cât și cea agilă și hibridă a proiectelor și vă oferă control deplin asupra datelor dumneavoastră.
 
           Funcționalități principale și cazuri de utilizare:
 

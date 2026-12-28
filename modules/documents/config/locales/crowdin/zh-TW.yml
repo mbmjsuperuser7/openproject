@@ -162,6 +162,6 @@ zh-TW:
   permission_manage_documents: 管理文件
   permission_view_documents: 檢視文件
   plugin_openproject_documents:
-    description: 可在 OpenProject 專案中建立文件的外掛程式。
-    name: OpenProject 文件
+    description: 可在 PrvisProjects 專案中建立文件的外掛程式。
+    name: PrvisProjects 文件
   project_module_documents: 文件

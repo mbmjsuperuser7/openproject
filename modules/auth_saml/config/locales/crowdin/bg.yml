@@ -6,7 +6,7 @@ bg:
         allowed_clock_drift: Allowed clock drift
         assertion_consumer_service_url: URL на ACS (потребителска услуга за твърдения)
         authn_requests_signed: Подписване на SAML AuthnRequests
-        certificate: Сертификат, използван от OpenProject за SAML заявки
+        certificate: Сертификат, използван от PrvisProjects за SAML заявки
         digest_method: Алгоритъм Digest
         display_name: Име
         format: Формат
@@ -20,7 +20,7 @@ bg:
         limit_self_registration: Ограничаване на самостоятелната регистрация
         metadata_url: URL на метаданните на доставчика на идентичност
         name_identifier_format: Формат на идентификатора на името
-        private_key: Съответстващ частен ключ за OpenProject SAML заявки
+        private_key: Съответстващ частен ключ за PrvisProjects SAML заявки
         scope: Обхват
         secret: Тайна
         signature_method: Алгоритъм на подписа
@@ -42,21 +42,21 @@ bg:
     delete_heading: Delete this SAML provider?
     delete_title: Изтриване на SAML доставчик
     info:
-      description: 'Използвайте тези параметри, за да конфигурирате връзката на вашия доставчик на идентичност с OpenProject.
+      description: 'Използвайте тези параметри, за да конфигурирате връзката на вашия доставчик на идентичност с PrvisProjects.
 
         '
       title: Параметри на конфигурацията на протокола SAML
     instructions:
-      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of OpenProject and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
+      allowed_clock_drift: 'Tolerance in seconds applied when validating the timestamps of the identity provider response. Fractions of a second are accepted. Use this only if the clocks of PrvisProjects and the identity provider are known to be out of sync, and keep the value as low as possible (Default: 0).
 
         '
-      authn_requests_signed: 'If checked, OpenProject will sign the SAML AuthnRequest. You will have to provide a signing certificate and private key using the fields below.
+      authn_requests_signed: 'If checked, PrvisProjects will sign the SAML AuthnRequest. You will have to provide a signing certificate and private key using the fields below.
 
         '
-      certificate: 'Enter the X509 PEM-formatted certificate used by OpenProject for signing SAML requests.
+      certificate: 'Enter the X509 PEM-formatted certificate used by PrvisProjects for signing SAML requests.
 
         '
-      digest_method: 'Изберете алгоритъма за разбиване, който да се използва за подписването на SAML заявката, извършвано от OpenProject (по подразбиране: %{default_option}).
+      digest_method: 'Изберете алгоритъма за разбиване, който да се използва за подписването на SAML заявката, извършвано от PrvisProjects (по подразбиране: %{default_option}).
 
         '
       display_name: 'The name of the provider. This will be displayed as the login button and in the list of providers.
@@ -83,7 +83,7 @@ bg:
       limit_self_registration: 'If enabled users can only register using this provider if the self registration setting allows for it.
 
         '
-      mapping: 'Configure the mapping between the SAML response and user attributes in OpenProject. You can configure multiple attribute names to look for. OpenProject will choose the first available attribute from the SAML response.
+      mapping: 'Configure the mapping between the SAML response and user attributes in PrvisProjects. You can configure multiple attribute names to look for. PrvisProjects will choose the first available attribute from the SAML response.
 
         '
       mapping_firstname: 'SAML attributes from the response used for the given name.
@@ -122,25 +122,25 @@ bg:
       request_uid: 'SAML attribute to request for the internal user ID. By default, the name_id will be used for this field.
 
         '
-      requested_attributes: 'These attributes are added to the SAML request XML to communicate to the identity provider which attributes OpenProject requires.
+      requested_attributes: 'These attributes are added to the SAML request XML to communicate to the identity provider which attributes PrvisProjects requires.
 
         '
       requested_format: 'The format of the requested attribute. This is used to specify the format of the attribute in the SAML request. Please see [documentation on configuring requested attributes](docs_url) for more information.
 
         '
-      signature_method: 'Select the signature algorithm to use for the SAML request signature performed by OpenProject (Default: %{default_option}).
+      signature_method: 'Select the signature algorithm to use for the SAML request signature performed by PrvisProjects (Default: %{default_option}).
 
         '
-      sp_entity_id: 'The entity ID of the service provider (SP). Sometimes also referred to as Audience. This is the unique client identifier of the OpenProject instance.
+      sp_entity_id: 'The entity ID of the service provider (SP). Sometimes also referred to as Audience. This is the unique client identifier of the PrvisProjects instance.
 
         '
-      sp_metadata_endpoint: 'This is the URL where the OpenProject SAML metadata is available. Optionally use it to configure your identity provider.
+      sp_metadata_endpoint: 'This is the URL where the PrvisProjects SAML metadata is available. Optionally use it to configure your identity provider.
 
         '
       want_assertions_encrypted: 'If enabled, require the identity provider to encrypt the assertion response using the certificate pair that you provide.
 
         '
-      want_assertions_signed: 'If checked, OpenProject will required signed responses from the identity provider using its own certificate keypair. OpenProject will verify the signature against the certificate from the basic configuration section.
+      want_assertions_signed: 'If checked, PrvisProjects will required signed responses from the identity provider using its own certificate keypair. PrvisProjects will verify the signature against the certificate from the basic configuration section.
 
         '
     menu_title: Доставчици на SAML
@@ -157,7 +157,7 @@ bg:
         expired: This metadata preview has expired or is invalid. Refresh the metadata again to review the latest configuration.
         provider_changed: The provider configuration has changed since this preview. Refresh the metadata again to review the latest configuration.
       attribute_mapping: Създаване на карта на атрибути
-      attribute_mapping_text: 'Следните полета контролират кои атрибути, предоставени от доставчика на SAML идентичност, се използват за предоставяне на атрибути на потребителите в OpenProject
+      attribute_mapping_text: 'Следните полета контролират кои атрибути, предоставени от доставчика на SAML идентичност, се използват за предоставяне на атрибути на потребителите в PrvisProjects
 
         '
       label_add_new: Нов доставчик на идентичност SAML
@@ -169,12 +169,12 @@ bg:
       label_empty_title: Все още няма конфигурирани доставчици на SAML.
       label_mapping: Картографиране
       label_metadata: Метаданни
-      label_metadata_endpoint: Крайна точка за метаданни на OpenProject
-      label_openproject_information: Информация за OpenProject
+      label_metadata_endpoint: Крайна точка за метаданни на PrvisProjects
+      label_openproject_information: Информация за PrvisProjects
       label_requested_attribute_for: 'Искан атрибут за: %{attribute}'
       label_uid: Вътрешен идентификатор на потребител
       metadata:
-        dialog: 'Това е URL адресът, на който са налични SAML метаданните на OpenProject. По желание го използвайте, за да конфигурирате вашия доставчик на идентичност:'
+        dialog: 'Това е URL адресът, на който са налични SAML метаданните на PrvisProjects. По желание го използвайте, за да конфигурирате вашия доставчик на идентичност:'
       metadata_changes:
         table_component:
           current_value: Current value
@@ -190,7 +190,7 @@ bg:
         title: Review metadata changes
       request_attributes:
         format: Формат на атрибута
-        legend: 'Тези атрибути се добавят към метаданните на SAML XML, за да се укаже на доставчика на идентификация кои атрибути изисква OpenProject. Възможно е да се наложи изрично да конфигурирате доставчика на идентификация да изпраща тези атрибути. Моля, направете справка с документацията на вашия доставчик на идентификация.
+        legend: 'Тези атрибути се добавят към метаданните на SAML XML, за да се укаже на доставчика на идентификация кои атрибути изисква PrvisProjects. Възможно е да се наложи изрично да конфигурирате доставчика на идентификация да изпраща тези атрибути. Моля, направете справка с документацията на вашия доставчик на идентификация.
 
           '
         name: Ключ на искания атрибут
@@ -204,8 +204,8 @@ bg:
         configuration_metadata: This information has been pre-filled using the supplied metadata. In most cases, they do not require editing.
         display_name: Конфигуриране на дисплейното име на доставчика на SAML.
         encryption: Configure assertion signatures and encryption for SAML requests and responses.
-        encryption_form: You may optionally want to encrypt the assertion response, or have requests from OpenProject signed.
-        mapping: Manually adjust the mapping between the SAML response and user attributes in OpenProject.
+        encryption_form: You may optionally want to encrypt the assertion response, or have requests from PrvisProjects signed.
+        mapping: Manually adjust the mapping between the SAML response and user attributes in PrvisProjects.
         metadata: Предварително попълване на конфигурацията чрез URL адрес на метаданни или чрез вмъкване на XML с метаданни
         metadata_form: Ако вашият доставчик на идентичност има крайна точка за метаданни или изтегляне на XML, добавете я по-долу, за да попълните предварително конфигурацията.
         metadata_form_banner: 'Редактирането на метаданните може да отмени съществуващите стойности в други раздели. '
@@ -217,7 +217,7 @@ bg:
           description: You can check if the configuration fetched from your identity provider has changed.
       singular: Доставчик на идентичност SAML
       upsell:
-        description: Свързване на OpenProject с доставчик на SAML идентичност
+        description: Свързване на PrvisProjects с доставчик на SAML идентичност
         title: Единично влизане (SSO) със SAML
     settings:
       metadata_none: I don't have metadata

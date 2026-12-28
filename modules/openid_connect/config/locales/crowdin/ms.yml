@@ -105,7 +105,7 @@ ms:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: Penyedia OpenID
     providers:
-      client_details_description: Butiran konfigurasi OpenProject sebagai pelanggan OIDC
+      client_details_description: Butiran konfigurasi PrvisProjects sebagai pelanggan OIDC
       custom:
         name: Adat
       google:
@@ -129,12 +129,12 @@ ms:
       notice_created: A new OpenID provider was successfully created.
       plural: Penyedia OpenID
       section_texts:
-        attribute_mapping: Konfigurasikan pemetaan atribut antara OpenProject dan pembekal OpenID Connect.
+        attribute_mapping: Konfigurasikan pemetaan atribut antara PrvisProjects dan pembekal OpenID Connect.
         claims: Minta tuntutan tambahan untuk token ID atau respons maklumat pengguna.
         configuration: Butiran konfigurasi pembekal OpenID Connect
         configuration_metadata: Maklumat telah diisi terlebih dahulu menggunakan titik akhir penemuan yang dibekalkan. Dalam kebanyakan kes, mereka tidak memerlukan penyuntingan.
         display_name: Nama paparan boleh dilihat oleh pengguna.
-        group_mapping: Map group names provided by the identity provider to groups in OpenProject.
+        group_mapping: Map group names provided by the identity provider to groups in PrvisProjects.
         metadata: Konfigurasi praisi menggunakan URL titik akhir penemuan OpenID Connect
         metadata_form_banner: Mengedit titik akhir penemuan mungkin mengatasi nilai metadata pra-isi sedia ada.
         metadata_form_description: Jika pembekal identiti anda mempunyai URL titik akhir penemuan. Gunakannya di bawah untuk praisi konfigurasi.
@@ -144,7 +144,7 @@ ms:
           backchannel_logout_url: Backchannel logout URL
       singular: Penyedia OpenID
       upsell:
-        description: Sambungkan OpenProject kepada pembekal identiti sambungan OpenID
+        description: Sambungkan PrvisProjects kepada pembekal identiti sambungan OpenID
         title: Single Sign-On (SSO) with OpenID connect
     setting_instructions:
       limit_self_registration: 'Jika didayakan pengguna hanya boleh mendaftar menggunakan pembekal ini jika tetapan pendaftaran sendiri membenarkannya.
@@ -155,8 +155,8 @@ ms:
       metadata_none: Saya tidak mempunyai maklumat ini
       metadata_url: Saya mempunyai URL titik akhir penemuan
   plugin_openproject_openid_connect:
-    description: Tambah penyedia strategi OmniAuth OpenID Connect ke OpenProject.
-    name: Sambungkan OpenID OpenProject
+    description: Tambah penyedia strategi OmniAuth OpenID Connect ke PrvisProjects.
+    name: Sambungkan OpenID PrvisProjects
   provider:
     delete_warning:
       delete_result_1: Alih keluar pembekal daripada senarai pembekal yang tersedia.

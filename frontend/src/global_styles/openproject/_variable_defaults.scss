@@ -27,11 +27,11 @@
 
 // use CSS4 variables for easier theming
 :root {
-  --primary-button-color: #1F883D;
-  --primary-button-color--major1: #197032;
-  --primary-button-color--minor1: #d2e7d8;
-  --primary-button-color--minor2: #a5cfb1;
-  --primary-button-color--dark-mode: #238636;
+  --primary-button-color: #007FA7;
+  --primary-button-color--major1: #006685;
+  --primary-button-color--minor1: #CCE5ED;
+  --primary-button-color--minor2: #99CCDB;
+  --primary-button-color--dark-mode: #0E8FB8;
 
   --control-checked-color: var(--accent-color);
   --control-checked-color--major1: var(--accent-color--major1);
@@ -59,16 +59,16 @@
   --base-line-height: 1.5;
   --base-text-weight-bold: 600;
   --secondary-color: #bfbfbf;
-  --accent-color: #0F41B5;
-  --accent-color--major1: #0C3491;
-  --accent-color--major2: #09276D;
-  --accent-color--minor1: #CFD9F0;
-  --accent-color--minor2: #9FB3E1;
-  --accent-color--dark-mode: #6F8DD3;
+  --accent-color: #007FA7;
+  --accent-color--major1: #006685;
+  --accent-color--major2: #004C64;
+  --accent-color--minor1: #CCE5ED;
+  --accent-color--minor2: #99CCDB;
+  --accent-color--dark-mode: #34C8F3;
   --font-color-on-primary: #FFFFFF;
   --list-side-margin: 40px;
   --header-height: 55px;
-  --header-bg-color: #0F41B5;
+  --header-bg-color: #080B0D;
   --header-border-bottom-color: #0C3491;
   --header-border-bottom-width: 0;
   --header-item-font-size: 14px;
@@ -83,7 +83,7 @@
   --main-menu-border-width: 1px;
   --main-menu-item-height: 36px;
   --main-menu-bg-color: #FFFFFF;
-  --main-menu-bg-selected-background: #0F41B5;
+  --main-menu-bg-selected-background: #007FA7;
   --main-menu-font-color: var(--body-font-color);
   --main-menu-resizer-color: var(--main-menu-border-color);
   --main-menu-selected-font-color: var(--main-menu-font-color);

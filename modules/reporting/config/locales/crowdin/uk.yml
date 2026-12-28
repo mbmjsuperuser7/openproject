@@ -116,8 +116,8 @@ uk:
   permission_save_cost_reports: Зберегти публічні звіти про витрати
   permission_save_private_cost_reports: Зберегти приватні звіти про витрати
   plugin_openproject_reporting:
-    description: Цей плагін дає змогу створювати звіти про витрати з можливостями фільтрування й групування, створеними плагіном «Час і витрати» в OpenProject.
-    name: Звіти OpenProject
+    description: Цей плагін дає змогу створювати звіти про витрати з можливостями фільтрування й групування, створеними плагіном «Час і витрати» в PrvisProjects.
+    name: Звіти PrvisProjects
   reporting:
     group_by:
       selected_columns: Вибрані стовпці

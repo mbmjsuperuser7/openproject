@@ -588,8 +588,8 @@ hu:
   placeholder_meeting_template_select_project_first: Először válasszon ki egy projektet
   placeholder_section_select_meeting_first: Meeting selection is required first
   plugin_openproject_meeting:
-    description: Ez a modul az OpenProject rendszerhez olyan funkciókat ad hozzá, amelyek támogatják a projekt megbeszélések lebonyolítását. A megbeszéléseket úgy lehet ütemezni, hogy az adott projektből kiválasztjuk a résztvevőket. Napirendet lehet készíteni, és azt elküldeni a meghívottaknak. A megbeszélés után kiválaszthatók a résztvevők, és a napirend alapján jegyzőkönyv készíthető. Végül a jegyzőkönyvet el lehet küldeni minden résztvevőnek és meghívottnak.
-    name: OpenProject találkozó
+    description: Ez a modul az PrvisProjects rendszerhez olyan funkciókat ad hozzá, amelyek támogatják a projekt megbeszélések lebonyolítását. A megbeszéléseket úgy lehet ütemezni, hogy az adott projektből kiválasztjuk a résztvevőket. Napirendet lehet készíteni, és azt elküldeni a meghívottaknak. A megbeszélés után kiválaszthatók a résztvevők, és a napirend alapján jegyzőkönyv készíthető. Végül a jegyzőkönyvet el lehet küldeni minden résztvevőnek és meghívottnak.
+    name: PrvisProjects találkozó
   project_module_meetings: Megbeszélések
   recurring_meeting:
     actual_first_occurrence_mismatch_html: The first occurrence of this series will be %{first_occurrence}

@@ -29,7 +29,7 @@ de:
           branches_and_commits: Alle von diesem Anbieter empfangenen Branches und Commits sowie deren Verknüpfungen zu Arbeitspaketen.
           issues: Alle von diesem Anbieter empfangenen Issues sowie deren Verknüpfungen zu Arbeitspaketen.
           merge_requests: Alle von diesem Anbieter empfangenen Merge Requests und Pipelines sowie deren Verknüpfungen zu Arbeitspaketen.
-        description_html: 'Der Repository-Anbieter %{provider} wird zusammen mit allen Daten gelöscht, die OpenProject von ihm erhalten hat. Dazu gehören:'
+        description_html: 'Der Repository-Anbieter %{provider} wird zusammen mit allen Daten gelöscht, die PrvisProjects von ihm erhalten hat. Dazu gehören:'
         heading: Diesen Repository-Anbieter dauerhaft löschen?
         title: Repository-Anbieter löschen
       gitlab_integration:
@@ -72,7 +72,7 @@ de:
           description_pending: Es wurde noch kein Webhook-Benutzer ausgewählt.
           description_user: Webhooks müssen mit einem API-Token von %{name} gesendet werden.
           edit: Webhook-Benutzer bearbeiten
-          form_description: Der OpenProject-Benutzer, dessen API-Token Webhook-Anfragen authentifiziert. Dieser Benutzer veröffentlicht zudem automatisierte Kommentare zu Arbeitspaketen und benötigt die Berechtigung, diese einzusehen und zu kommentieren.
+          form_description: Der PrvisProjects-Benutzer, dessen API-Token Webhook-Anfragen authentifiziert. Dieser Benutzer veröffentlicht zudem automatisierte Kommentare zu Arbeitspaketen und benötigt die Berechtigung, diese einzusehen und zu kommentieren.
           title: Webhook-Benutzer
       table:
         blank_description: Fügen Sie einen Repository-Anbieter hinzu, um dessen Aktivitäten in den Arbeitspaketen zu sehen.

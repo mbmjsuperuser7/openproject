@@ -29,7 +29,7 @@ it:
           branches_and_commits: Tutti i rami e i commit ricevuti da questo provider e i relativi collegamenti alle macro-attività.
           issues: Tutte le issue ricevute da questo provider e i relativi collegamenti alle macro-attività.
           merge_requests: Tutte le richieste di merge e le pipeline ricevute da questo provider e i relativi collegamenti alle macro-attività.
-        description_html: 'Il provider di repository %{provider} verrà eliminato insieme a tutti i dati che OpenProject ha ricevuto da questo provider, tra cui:'
+        description_html: 'Il provider di repository %{provider} verrà eliminato insieme a tutti i dati che PrvisProjects ha ricevuto da questo provider, tra cui:'
         heading: Eliminare definitivamente questo provider di repository?
         title: Elimina provider di repository
       gitlab_integration:
@@ -72,7 +72,7 @@ it:
           description_pending: Non è ancora stato selezionato alcun account per il webhook.
           description_user: I webhook devono essere inviati con una chiave API di %{name}.
           edit: Modifica l'account del webhook
-          form_description: L'account OpenProject la cui chiave API autentica le richieste al webhook. Questo account pubblica anche commenti automatici sulle macro-attività e deve disporre delle autorizzazioni per visualizzarle e commentarle.
+          form_description: L'account PrvisProjects la cui chiave API autentica le richieste al webhook. Questo account pubblica anche commenti automatici sulle macro-attività e deve disporre delle autorizzazioni per visualizzarle e commentarle.
           title: Account del webhook
       table:
         blank_description: Aggiungi un provider di repository per visualizzarne l'attività nelle macro-attività.

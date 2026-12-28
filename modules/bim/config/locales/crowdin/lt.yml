@@ -153,9 +153,9 @@ lt:
   oauth:
     scopes:
       bcf_v2_1: Access to the BCF v2.1 API
-      bcf_v2_1_text: Aplikacija gaus pilną skaitymo ir rašymo prieigą prie OpenProject BCF API v2.1 vykdyti veiksmus jūsų vardu.
+      bcf_v2_1_text: Aplikacija gaus pilną skaitymo ir rašymo prieigą prie PrvisProjects BCF API v2.1 vykdyti veiksmus jūsų vardu.
       explanations_admin:
-        bcf_v2_1: Application will receive full read & write access to the OpenProject BCF API v2.1 to perform actions on the user's behalf.
+        bcf_v2_1: Application will receive full read & write access to the PrvisProjects BCF API v2.1 to perform actions on the user's behalf.
   permission_delete_bcf: Pašalinti BCF trūkumus
   permission_manage_bcf: Įkelti ir valdyti BCF trūkumus
   permission_manage_bcf_explanation: |
@@ -166,8 +166,8 @@ lt:
   permission_view_ifc_models: Peržiūrėti IFC modelius
   permission_view_linked_issues: Peržiūrėti BCF trūkumus
   plugin_openproject_bim:
-    description: Šis OpenProject priedas prideda BIM ir BCF funkcionalumą.
-    name: OpenProject BIM ir BCF funkcionalumas
+    description: Šis PrvisProjects priedas prideda BIM ir BCF funkcionalumą.
+    name: PrvisProjects BIM ir BCF funkcionalumas
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: IFC modeliai

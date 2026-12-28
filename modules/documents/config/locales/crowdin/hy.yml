@@ -166,6 +166,6 @@ hy:
   permission_manage_documents: Կառավարել փաստաթղթերը
   permission_view_documents: Դիտել փաստաթղթերը
   plugin_openproject_documents:
-    description: OpenProject-ի հավելում՝ նախագծերում փաստաթղթեր ստեղծելու հնարավորության համար։
-    name: OpenProject-ի փաստաթղթեր
+    description: PrvisProjects-ի հավելում՝ նախագծերում փաստաթղթեր ստեղծելու հնարավորության համար։
+    name: PrvisProjects-ի փաստաթղթեր
   project_module_documents: Փաստաթղթեր

@@ -25,8 +25,8 @@ lt:
         many: Webhooks
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Teikia priedo API palaikymą OpenProject žiniatinklio sąsajoms, geresniai trečių šalių integracijai.
-    name: OpenProject žiniatinklio sąsajos
+    description: Teikia priedo API palaikymą PrvisProjects žiniatinklio sąsajoms, geresniai trečių šalių integracijai.
+    name: PrvisProjects žiniatinklio sąsajos
   webhooks:
     outgoing:
       deliveries:
@@ -38,7 +38,7 @@ lt:
         created: Sukurta
         internal_comment: Internal comment
         updated: Atnaujinta
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -60,7 +60,7 @@ lt:
           selected: Tik parinkti projektai
           title: Įgalinti projektai
         secret:
-          description: 'Jei nustatyta, OpenProject naudos šią slaptą reikšmę „krovinio“ pasirašymui.
+          description: 'Jei nustatyta, PrvisProjects naudos šią slaptą reikšmę „krovinio“ pasirašymui.
 
             '
         selected_project_ids:

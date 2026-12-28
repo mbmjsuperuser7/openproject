@@ -110,8 +110,8 @@ hy:
   permission_save_cost_reports: Պահպանել հանրային ծախսերի հաշվետվությունները
   permission_save_private_cost_reports: Պահպանել մասնավոր ծախսերի հաշվետվությունները
   plugin_openproject_reporting:
-    description: Այս հավելումը թույլ է տալիս ստեղծել հատուկ ծախսերի հաշվետվություններ՝ զտմամբ և խմբավորմամբ, որոնք ստեղծվել են OpenProject-ի Ժամանակ և ծախսեր հավելումի կողմից։
-    name: OpenProject-ի հաշվետվություն
+    description: Այս հավելումը թույլ է տալիս ստեղծել հատուկ ծախսերի հաշվետվություններ՝ զտմամբ և խմբավորմամբ, որոնք ստեղծվել են PrvisProjects-ի Ժամանակ և ծախսեր հավելումի կողմից։
+    name: PrvisProjects-ի հաշվետվություն
   reporting:
     group_by:
       selected_columns: Ընտրված սյունակներ

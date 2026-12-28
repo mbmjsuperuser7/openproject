@@ -31,7 +31,7 @@ ca:
   ee:
     upsell:
       ldap_groups:
-        description: Sincronitzeu grups LDAP amb grups d'OpenProject per gestionar usuaris, canviar-ne els permisos i facilitar la gestió d'usuaris entre grups.
+        description: Sincronitzeu grups LDAP amb grups d'PrvisProjects per gestionar usuaris, canviar-ne els permisos i facilitar la gestió d'usuaris entre grups.
         title: Sincronització de grup LDAP
   ldap_groups:
     label_group_key: Filtre clau de grup LDAP
@@ -39,22 +39,22 @@ ca:
     label_synchronize: Descobreix grups LDAP
     settings:
       name_attribute: Atribut de nom de grup LDAP
-      name_attribute_text: L'atribut LDAP utilitzat per nomenar el grup d'OpenProject quan s'ha creat a través d'un filtre
+      name_attribute_text: L'atribut LDAP utilitzat per nomenar el grup d'PrvisProjects quan s'ha creat a través d'un filtre
     synchronized_filters:
       add_new: Afegeix sincronització del filtre LDAP
       destroy:
         confirmation: Si continues, el filtre de sincronització %{name} i tots els grups %{groups_count} creats seran eliminats.
         heading: Voleu eliminar el filtre sincronitzat %{name}?
-        removed_groups: 'Alerta: Aquest eliminarà els següents grups d''OpenProject i l''eliminarà de tots els projectes!'
+        removed_groups: 'Alerta: Aquest eliminarà els següents grups d''PrvisProjects i l''eliminarà de tots els projectes!'
         title: Elimina el filtre de sincronització %{name}
         verification_html: Introduïu el nom del filtre %{name} per confirmar la supressió.
       form:
         base_dn_text: 'Afegeix la base de cerca DN per utilitzar aquest filtre. Ha d''estar dins de la base DN de la connexió LDAP seleccionada. Deixa aquest camp buit per reutilitzar la base DN de la connexió.
 
           '
-        filter_string_text: Afegeix el filtre LDAP RFC4515 que retorna els grups en el teu LDAP per sincronitzar amb OpenProject.
-        group_name_attribute_text: Afegeix l'atribut del grup LDAP utilitzat per a la configuració del nom de grup d'OpenProject.
-        member_lookup_attribute_text: 'Deixeu-lo en blanc per fer servir la cerca inversa per defecte: OpenProject cerca els usuaris amb un atribut memberOf que coincideixi amb el DN del grup. Cal que l''atribut memberOf sigui present a les entrades d''usuari (Active Directory, OpenLDAP amb la superposició memberof). Per fer servir la cerca directa, introduïu-hi el nom de l''atribut de les entrades de grup que llista els DN dels membres. Exemples: «uniqueMember» (groupOfUniqueNames), «member» (groupOfNames). Feu-ho servir en servidors LDAP que no mantenen l''atribut memberOf a les entrades d''usuari.
+        filter_string_text: Afegeix el filtre LDAP RFC4515 que retorna els grups en el teu LDAP per sincronitzar amb PrvisProjects.
+        group_name_attribute_text: Afegeix l'atribut del grup LDAP utilitzat per a la configuració del nom de grup d'PrvisProjects.
+        member_lookup_attribute_text: 'Deixeu-lo en blanc per fer servir la cerca inversa per defecte: PrvisProjects cerca els usuaris amb un atribut memberOf que coincideixi amb el DN del grup. Cal que l''atribut memberOf sigui present a les entrades d''usuari (Active Directory, OpenLDAP amb la superposició memberof). Per fer servir la cerca directa, introduïu-hi el nom de l''atribut de les entrades de grup que llista els DN dels membres. Exemples: «uniqueMember» (groupOfUniqueNames), «member» (groupOfNames). Feu-ho servir en servidors LDAP que no mantenen l''atribut memberOf a les entrades d''usuari.
 
           '
       label_n_groups_found:
@@ -68,19 +68,19 @@ ca:
       destroy:
         confirmation: Si continues, el grup de sincronització %{name} i tots els %{users_count} usuaris sincronitzats seran eliminats.
         heading: Voleu eliminar el grup sincronitzat %{name}?
-        info: No s'eliminaran ni el grup d'OpenProject ni els membres que s'hi hagin afegit fora d'aquesta sincronització LDAP.
+        info: No s'eliminaran ni el grup d'PrvisProjects ni els membres que s'hi hagin afegit fora d'aquesta sincronització LDAP.
         title: Elimina el grup de sincronització %{name}
       form:
         auth_source_text: Selecciona quina connexió LDAP s'ha d'utilitzar.
         dn_text: Afegeix el DN del grup LDAP complet
-        group_text: Selecciona un grup d'OpenProject existent el qual els seus membres del grup LDAP estiguin sincronitzats amb
-        sync_users_text: 'Si actives aquesta opció, trobar els usuaris serà activat automàticament a OpenProject. Si no està activat, només comptes existents a OpenProject seran afegits al grup.
+        group_text: Selecciona un grup d'PrvisProjects existent el qual els seus membres del grup LDAP estiguin sincronitzats amb
+        sync_users_text: 'Si actives aquesta opció, trobar els usuaris serà activat automàticament a PrvisProjects. Si no està activat, només comptes existents a PrvisProjects seran afegits al grup.
 
           '
       help_text_html: |
-        Aquest mòdul permet configurar una sincronització entre els grups de LDAP i els d'OpenProject.
+        Aquest mòdul permet configurar una sincronització entre els grups de LDAP i els d'PrvisProjects.
         <br/>
-        Per defecte, OpenProject fa servir la <strong>cerca inversa</strong>: cerca els usuaris amb un atribut <em>memberOf</em> que coincideixi amb el DN del grup.
+        Per defecte, PrvisProjects fa servir la <strong>cerca inversa</strong>: cerca els usuaris amb un atribut <em>memberOf</em> que coincideixi amb el DN del grup.
         Cal que l'atribut <em>memberOf</em> sigui present a les entrades d'usuari (Active Directory, OpenLDAP amb la superposició memberof).
         <br/>
         Si el vostre servidor LDAP no manté <em>memberOf</em> a les entrades d'usuari (p. ex., si fa servir <em>groupOfUniqueNames</em> amb <em>uniqueMember</em>),
@@ -96,4 +96,4 @@ ca:
         description: Aprofiteu els grups LDAP sincronitzats per gestionar usuaris, canviar-ne els permisos i facilitar la gestió d'usuaris entre grups.
   plugin_openproject_ldap_groups:
     description: Sincronització de la pertinença a grups LDAP.
-    name: Grups LDAP d'OpenProject
+    name: Grups LDAP d'PrvisProjects

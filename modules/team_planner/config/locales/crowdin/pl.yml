@@ -11,7 +11,7 @@ pl:
   permission_view_team_planner: Wyświetlanie planisty zespołu
   plugin_openproject_team_planner:
     description: Dostarcza widoki planisty zespołu.
-    name: Planista zespołu OpenProject
+    name: Planista zespołu PrvisProjects
   project_module_team_planner_view: Planiści zespołu
   team_planner:
     label_assignees: Przypisane osoby

@@ -56,12 +56,12 @@ es:
               authentication_failed: 'El servidor de correo ha rechazado el inicio de sesión: %{server_message}'
               fetch_in_progress: El buzón ya se está comprobando.
               inactive: El buzón está en pausa.
-              processing_failed: No se han podido procesar los correos electrónicos. Permanecen en el buzón y se volverá a intentar. Consulte los registros del worker de OpenProject para obtener más detalles.
+              processing_failed: No se han podido procesar los correos electrónicos. Permanecen en el buzón y se volverá a intentar. Consulte los registros del worker de PrvisProjects para obtener más detalles.
               server_error: 'El servidor de correo ha devuelto un error: %{server_message}'
               timeout: El servidor de correo ha dejado de responder.
               tls_failed: No se ha podido establecer una conexión segura con el servidor de correo. Compruebe su certificado.
               unreachable: No se ha podido conectar con el servidor de correo.
-              work_package_not_created: No se ha podido crear ningún paquete de trabajo a partir de un correo electrónico, por ejemplo, debido a un campo personalizado obligatorio sin un valor predeterminado. El correo electrónico permanece en el buzón y se volverá a intentar. Consulte los registros del worker de OpenProject para obtener más detalles.
+              work_package_not_created: No se ha podido crear ningún paquete de trabajo a partir de un correo electrónico, por ejemplo, debido a un campo personalizado obligatorio sin un valor predeterminado. El correo electrónico permanece en el buzón y se volverá a intentar. Consulte los registros del worker de PrvisProjects para obtener más detalles.
     models:
       itsm/email_message:
         one: Mensaje de correo electrónico
@@ -96,7 +96,7 @@ es:
       server_configuration_form:
         encryption: Cifrado
         imap:
-          instruction: 'Configure el servidor IMAP para transformar los correos electrónicos entrantes en paquetes de trabajo. Tenga en cuenta que OpenProject no dispone de ningún mecanismo para evitar la suplantación de correo electrónico; asegúrese de que el servidor de correo configurado realice comprobaciones SPF, DKIM y DMARC, y ponga en cuarentena los correos electrónicos que no las superen.
+          instruction: 'Configure el servidor IMAP para transformar los correos electrónicos entrantes en paquetes de trabajo. Tenga en cuenta que PrvisProjects no dispone de ningún mecanismo para evitar la suplantación de correo electrónico; asegúrese de que el servidor de correo configurado realice comprobaciones SPF, DKIM y DMARC, y ponga en cuarentena los correos electrónicos que no las superen.
 
             '
           title: Configuración del servidor IMAP
@@ -121,7 +121,7 @@ es:
 
             '
           incoming_email: Correo electrónico entrante
-          incoming_email_description: 'Configure un buzón IMAP como correo electrónico entrante. Tenga en cuenta que OpenProject deja los correos electrónicos no procesables en la bandeja de entrada y es responsabilidad de los administradores del proyecto procesar los correos electrónicos restantes.
+          incoming_email_description: 'Configure un buzón IMAP como correo electrónico entrante. Tenga en cuenta que PrvisProjects deja los correos electrónicos no procesables en la bandeja de entrada y es responsabilidad de los administradores del proyecto procesar los correos electrónicos restantes.
 
             '
         outgoing_mail_configuration_form_component:

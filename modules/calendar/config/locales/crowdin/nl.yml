@@ -8,5 +8,5 @@ nl:
   permission_view_calendar: Bekijk agenda's
   plugin_openproject_calendar:
     description: Biedt kalenderweergaven.
-    name: OpenProject Kalender
+    name: PrvisProjects Kalender
   project_module_calendar_view: Agenda's

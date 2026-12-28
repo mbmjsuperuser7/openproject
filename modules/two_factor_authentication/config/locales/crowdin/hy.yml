@@ -51,8 +51,8 @@ hy:
   notice_developer_strategy_otp: Մշակողի ռազմավարությունը ստեղծել է հետևյալ մեկանգամյա գաղտնաբառը՝ %{token} (Ալիք՝ %{channel})
   notice_phone_number_format: Խնդրում ենք մուտքագրել համարը հետևյալ ձևաչափով՝ +XX XXXXXXXX։
   plugin_openproject_two_factor_authentication:
-    description: OpenProject-ի այս հավելումը նույնականացնում է Ձեր օգտատերերին երկգործոն նույնականացման միջոցով՝ մեկանգամյա գաղտնաբառով, որը ստացվում է TOTP ստանդարտի միջոցով (Google Authenticator) կամ ուղարկվում է օգտատիրոջ բջջային հեռախոսին SMS-ով կամ ձայնային զանգով։
-    name: OpenProject-ի երկգործոն նույնականացում
+    description: PrvisProjects-ի այս հավելումը նույնականացնում է Ձեր օգտատերերին երկգործոն նույնականացման միջոցով՝ մեկանգամյա գաղտնաբառով, որը ստացվում է TOTP ստանդարտի միջոցով (Google Authenticator) կամ ուղարկվում է օգտատիրոջ բջջային հեռախոսին SMS-ով կամ ձայնային զանգով։
+    name: PrvisProjects-ի երկգործոն նույնականացում
   text_otp_not_receive: Ստուգման այլ եղանակներ
   text_send_otp_again: Կրկին ուղարկել մեկանգամյա գաղտնաբառը՝
   two_factor_authentication:

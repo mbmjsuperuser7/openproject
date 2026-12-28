@@ -9,7 +9,7 @@ da:
   export_to_excel: Eksporter XLS
   plugin_openproject_xls_export:
     description: Eksportér lister som Excel-regneark (.xls).
-    name: OpenProject XLS Export
+    name: PrvisProjects XLS Export
   print_with_description: Udskriftsvisning med beskrivelse
   sentence_separator_or: eller
   xls_export:

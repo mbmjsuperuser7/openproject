@@ -49,5 +49,5 @@ ru:
   permission_show_board_views: Просмотр досок
   plugin_openproject_boards:
     description: Предоставляет просмотры панели.
-    name: Панели OpenProject
+    name: Панели PrvisProjects
   project_module_board_view: Доски

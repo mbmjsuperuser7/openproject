@@ -93,7 +93,7 @@ es:
   permission_view_resource_planners_explanation: Permite a los usuarios acceder a los planificadores de recursos. Les permite crear y gestionar sus propios planificadores de recursos, así como consultar los planificadores de recursos públicos. No permite a los usuarios consultar los planificadores de recursos creados por otros usuarios que no se hayan compartido públicamente.
   plugin_openproject_resource_management:
     description: Proporciona gestión de recursos y planificación de capacidades.
-    name: Gestión de recursos de OpenProject
+    name: Gestión de recursos de PrvisProjects
   project_module_resource_management: Gestión de recursos
   resource_management:
     action:

@@ -507,7 +507,7 @@ vi:
   permission_start_complete_sprint: Start/complete sprint
   permission_view_sprints: View sprints
   plugin_openproject_backlogs:
-    description: Mô-đun này bổ sung các tính năng cho phép các nhóm linh hoạt làm việc với OpenProject trong các dự án Scrum.
+    description: Mô-đun này bổ sung các tính năng cho phép các nhóm linh hoạt làm việc với PrvisProjects trong các dự án Scrum.
     name: Tồn đọng dự án mở
   project_module_backlogs: Backlog
   projects:

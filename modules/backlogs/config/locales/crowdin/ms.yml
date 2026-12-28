@@ -505,8 +505,8 @@ ms:
   permission_start_complete_sprint: Start/complete sprint
   permission_view_sprints: View sprints
   plugin_openproject_backlogs:
-    description: Modul ini menambahkan fitur-fitur yang membolehkan kumpulan-kumpulan yang tangkas untuk bekerja menggunakan OpenProject di projek Scrum.
-    name: Tunggakan OpenProject
+    description: Modul ini menambahkan fitur-fitur yang membolehkan kumpulan-kumpulan yang tangkas untuk bekerja menggunakan PrvisProjects di projek Scrum.
+    name: Tunggakan PrvisProjects
   project_module_backlogs: Tunggakan
   projects:
     copy:

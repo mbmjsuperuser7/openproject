@@ -27,7 +27,7 @@ zh-TW:
           branches_and_commits: 從此提供者接收的所有分支與提交，及其與任務的連結。
           issues: 從此提供者接收的所有議題，及其與任務的連結。
           merge_requests: 從此提供者接收的所有合併請求與管線，及其與任務的連結。
-        description_html: 儲存庫提供者 %{provider} 及 OpenProject 從其接收的所有資料都將被刪除，包括：
+        description_html: 儲存庫提供者 %{provider} 及 PrvisProjects 從其接收的所有資料都將被刪除，包括：
         heading: 要永久刪除此儲存庫提供者嗎？
         title: 刪除儲存庫提供者
       gitlab_integration:
@@ -70,7 +70,7 @@ zh-TW:
           description_pending: 尚未選擇 webhook 使用者。
           description_user: Webhook 必須使用 %{name} 的 API 金鑰傳送。
           edit: 編輯 webhook 使用者
-          form_description: 用 API 金鑰驗證 webhook 請求的 OpenProject 使用者。此使用者也會在任務上發布自動留言，因此需要檢視與留言的權限。
+          form_description: 用 API 金鑰驗證 webhook 請求的 PrvisProjects 使用者。此使用者也會在任務上發布自動留言，因此需要檢視與留言的權限。
           title: Webhook 使用者
       table:
         blank_description: 新增儲存庫提供者，即可在任務中查看其活動。

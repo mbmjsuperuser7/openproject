@@ -110,8 +110,8 @@
   permission_save_cost_reports: Lagre offentlige kostnadsrapporter
   permission_save_private_cost_reports: Lagre private kostnadsrapporter
   plugin_openproject_reporting:
-    description: Dette programtillegget gjør det mulig å lage egendefinerte kostnadsrapporter med filtrering og gruppering opprettet av OpenProject -utvidelsen Tid og kostnad.
-    name: OpenProject rapportering
+    description: Dette programtillegget gjør det mulig å lage egendefinerte kostnadsrapporter med filtrering og gruppering opprettet av PrvisProjects -utvidelsen Tid og kostnad.
+    name: PrvisProjects rapportering
   reporting:
     group_by:
       selected_columns: Valgte kolonner

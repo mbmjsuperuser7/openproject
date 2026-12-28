@@ -9,7 +9,7 @@
   export_to_excel: Eksporter XLS
   plugin_openproject_xls_export:
     description: Eksporter sakslister som Excel-regneark (.xls).
-    name: OpenProject XLS eksport
+    name: PrvisProjects XLS eksport
   print_with_description: Skriv ut forhåndsvisning med beskrivelse
   sentence_separator_or: eller
   xls_export:

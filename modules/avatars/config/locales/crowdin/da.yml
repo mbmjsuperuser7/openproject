@@ -43,7 +43,7 @@ da:
   label_current_avatar: Aktuel avatar
   message_avatar_uploaded: Avataren er ændret.
   plugin_openproject_avatars:
-    description: Pluginnet lader OpenProject-brugere overføre et billede, der bruges som avatar, eller bruge registrerede billeder fra Gravatar.
+    description: Pluginnet lader PrvisProjects-brugere overføre et billede, der bruges som avatar, eller bruge registrerede billeder fra Gravatar.
     name: Avatarer
   unable_to_delete_avatar: Avataren kunne ikke slettes.
   wrong_file_format: Gyldige formater er jpg, png, gif

@@ -43,7 +43,7 @@ ro:
   label_current_avatar: Avatar curent
   message_avatar_uploaded: Avatar schimbat cu succes.
   plugin_openproject_avatars:
-    description: Acest plugin permite utilizatorilor OpenProject să încarce o imagine pentru a fi folosită ca avatar sau să folosească imagini înregistrate de la Gravatar.
+    description: Acest plugin permite utilizatorilor PrvisProjects să încarce o imagine pentru a fi folosită ca avatar sau să folosească imagini înregistrate de la Gravatar.
     name: Avataruri
   unable_to_delete_avatar: Avatarul nu a putut fi șters.
   wrong_file_format: Formatele permise sunt jpg, png, gif

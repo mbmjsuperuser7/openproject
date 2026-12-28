@@ -29,7 +29,7 @@ pt-BR:
   ee:
     upsell:
       ldap_groups:
-        description: Sincronize os grupos LDAP com os grupos do OpenProject para gerenciar usuários, ajustar permissões e facilitar a administração de usuários entre os grupos.
+        description: Sincronize os grupos LDAP com os grupos do PrvisProjects para gerenciar usuários, ajustar permissões e facilitar a administração de usuários entre os grupos.
         title: Sincronização de grupo LDAP
   ldap_groups:
     label_group_key: Chave de filtro de grupo LDAP
@@ -37,22 +37,22 @@ pt-BR:
     label_synchronize: Descobrir grupos LDAP
     settings:
       name_attribute: Atributo de nome de grupo LDAP
-      name_attribute_text: O atributo LDAP usado para nomear o grupo OpenProject quando criado por um filtro
+      name_attribute_text: O atributo LDAP usado para nomear o grupo PrvisProjects quando criado por um filtro
     synchronized_filters:
       add_new: Adicionar filtro LDAP sincronizado
       destroy:
         confirmation: Se você continuar, o filtro sincronizado %{name} e todos os grupos %{groups_count} criados por meio dele serão removidos.
         heading: Remover o filtro sincronizado %{name}?
-        removed_groups: 'Aviso: Isto removerá os seguintes grupos do OpenProject e removê-los de todos os projetos!'
+        removed_groups: 'Aviso: Isto removerá os seguintes grupos do PrvisProjects e removê-los de todos os projetos!'
         title: Remover filtro sincronizado %{name}
         verification_html: Digite o nome do filtro %{name} para confirmar a exclusão.
       form:
         base_dn_text: 'Insira o DN base da busca para usar este filtro. Ele preciosa ser inferior ao DN base da conexão LDAP selecionada. Deixe esta opção fazia para reutilizar o DN base da conexão.
 
           '
-        filter_string_text: Insira o filtro RFC4515 LDAP que retorna grupos em seu LDAP para sincronizar com o OpenProject.
-        group_name_attribute_text: Insira o atributo de grupo LDAP usado para configurações do nome de grupo do OpenProject.
-        member_lookup_attribute_text: 'Deixe em branco para usar a pesquisa reversa padrão: o OpenProject procura usuários cujo atributo memberOf corresponde ao DN do grupo. Isso requer que o atributo memberOf esteja presente nos objetos de usuário (Active Directory, OpenLDAP com o overlay memberof). Defina isto como o nome do atributo nos objetos de grupo que lista os DNs dos membros para usar a pesquisa direta em vez disso. Exemplos: “uniqueMember” (groupOfUniqueNames), “member” (groupOfNames). Use isso para servidores LDAP que não mantêm o atributo memberOf nos objetos de usuário.
+        filter_string_text: Insira o filtro RFC4515 LDAP que retorna grupos em seu LDAP para sincronizar com o PrvisProjects.
+        group_name_attribute_text: Insira o atributo de grupo LDAP usado para configurações do nome de grupo do PrvisProjects.
+        member_lookup_attribute_text: 'Deixe em branco para usar a pesquisa reversa padrão: o PrvisProjects procura usuários cujo atributo memberOf corresponde ao DN do grupo. Isso requer que o atributo memberOf esteja presente nos objetos de usuário (Active Directory, OpenLDAP com o overlay memberof). Defina isto como o nome do atributo nos objetos de grupo que lista os DNs dos membros para usar a pesquisa direta em vez disso. Exemplos: “uniqueMember” (groupOfUniqueNames), “member” (groupOfNames). Use isso para servidores LDAP que não mantêm o atributo memberOf nos objetos de usuário.
 
           '
       label_n_groups_found:
@@ -66,19 +66,19 @@ pt-BR:
       destroy:
         confirmation: Se você continuar, o grupo sincronizado %{name} e todos os %{users_count} usuários sincronizados por meio dele serão removidos.
         heading: Remover o grupo sincronizado %{name}?
-        info: O próprio grupo do OpenProject e os membros adicionados fora desta sincronização com o LDAP não serão removidos.
+        info: O próprio grupo do PrvisProjects e os membros adicionados fora desta sincronização com o LDAP não serão removidos.
         title: Remover grupo sincronizado %{name}
       form:
         auth_source_text: Selecione a conexão LDAP a ser usada.
         dn_text: Inserir todo o DN do grupo no LDAP
-        group_text: Selecione um grupo existente no OpenProject para que seja sincronizado com membros do grupo LDAP
-        sync_users_text: 'Se você ativar esta opção, os usuários encontrados também serão criados automaticamente no OpenProject. Sem ela,  apenas contas existentes no OpenProject serão adicionadas aos grupos.
+        group_text: Selecione um grupo existente no PrvisProjects para que seja sincronizado com membros do grupo LDAP
+        sync_users_text: 'Se você ativar esta opção, os usuários encontrados também serão criados automaticamente no PrvisProjects. Sem ela,  apenas contas existentes no PrvisProjects serão adicionadas aos grupos.
 
           '
       help_text_html: |
-        Este módulo permite configurar a sincronização entre LDAP e grupos do OpenProject.
+        Este módulo permite configurar a sincronização entre LDAP e grupos do PrvisProjects.
         <br/>
-        Por padrão, o OpenProject usa <strong>pesquisa reversa</strong>: ele procura usuários cujo atributo <em>memberOf</em> corresponde ao DN do grupo.
+        Por padrão, o PrvisProjects usa <strong>pesquisa reversa</strong>: ele procura usuários cujo atributo <em>memberOf</em> corresponde ao DN do grupo.
         Isso requer que o atributo <em>memberOf</em> esteja presente nos objetos de usuário (Active Directory, OpenLDAP com o overlay memberof).
         <br/>
         Se o seu servidor LDAP não mantém <em>memberOf</em> nos objetos de usuário (por exemplo, quando usa <em>groupOfUniqueNames</em> com <em>uniqueMember</em>),
@@ -94,4 +94,4 @@ pt-BR:
         description: Aproveite os grupos LDAP sincronizados para gerenciar usuários, alterar suas permissões e facilitar o gerenciamento de usuários entre grupos.
   plugin_openproject_ldap_groups:
     description: Sincronização de associações de grupos LDAP.
-    name: Grupos LDAP do OpenProject
+    name: Grupos LDAP do PrvisProjects

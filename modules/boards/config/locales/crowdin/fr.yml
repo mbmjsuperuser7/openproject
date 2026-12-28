@@ -47,5 +47,5 @@ fr:
   permission_show_board_views: Afficher les tableaux
   plugin_openproject_boards:
     description: Fournit des vues de tableaux.
-    name: Tableaux OpenProject
+    name: Tableaux PrvisProjects
   project_module_board_view: Tableaux

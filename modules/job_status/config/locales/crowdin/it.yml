@@ -23,4 +23,4 @@ it:
   label_job_status_plural: Stato dei lavori
   plugin_openproject_job_status:
     description: Elenco e stato dei job in background.
-    name: Stato del job OpenProject
+    name: Stato del job PrvisProjects

@@ -30,7 +30,7 @@ cs:
         other: Webhooks
   plugin_openproject_webhooks:
     description: ''
-    name: OpenProject Webhooks
+    name: PrvisProjects Webhooks
   webhooks:
     outgoing:
       deliveries:
@@ -42,7 +42,7 @@ cs:
         created: Vytvořeno
         internal_comment: Interní komentář
         updated: Aktualizováno
-      explanation_html: 'Při výskytu události, jako je vytvoření pracovního balíčku nebo úprava projektu, OpenProject odešle POST request na nakonfigurované webové endpointy. Často je událost odeslána poté, co uplynul [nastavená agregační interval](aggregation_path).
+      explanation_html: 'Při výskytu události, jako je vytvoření pracovního balíčku nebo úprava projektu, PrvisProjects odešle POST request na nakonfigurované webové endpointy. Často je událost odeslána poté, co uplynul [nastavená agregační interval](aggregation_path).
 
         '
       form:
@@ -64,7 +64,7 @@ cs:
           selected: Pouze vybrané projekty
           title: Povolené projekty
         secret:
-          description: 'Je-li nastaveno, OpenProject používá tuto tajnou hodnotu k podpisu payloadu webhooku.
+          description: 'Je-li nastaveno, PrvisProjects používá tuto tajnou hodnotu k podpisu payloadu webhooku.
 
             '
         selected_project_ids:

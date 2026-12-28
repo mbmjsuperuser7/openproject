@@ -83,7 +83,7 @@ pl:
         '
       options: Opcje
       request_backup: Zażądaj kopii zapasowej
-      title: Kopia zapasowa OpenProject
+      title: Kopia zapasowa PrvisProjects
     baseline:
       apply: Zastosuj
       clear: Wyczyść
@@ -706,7 +706,7 @@ pl:
           lists_basic: Tutaj możesz utworzyć wiele list (kolumn) w swojej tablicy zwinnej.
           lists_kanban: Tutaj możesz utworzyć wiele list (kolumn) w jednym widoku tablicy. Ta funkcja pozwala ci na przykład na utworzenie <b>tablicy Kanban</b>.
           overview: Wybierz <b>tablice</b>, aby zmienić widok i zarządzać projektem za pomocą widoku tablic.
-        help_menu: Menu Pomoc (?) zawiera <b>dodatkowe zasoby pomocy</b>. Tutaj znajdziesz przewodnik użytkownika, pomocne filmy instruktażowe i nie tylko. <br> Życzymy miłej pracy z OpenProject!
+        help_menu: Menu Pomoc (?) zawiera <b>dodatkowe zasoby pomocy</b>. Tutaj znajdziesz przewodnik użytkownika, pomocne filmy instruktażowe i nie tylko. <br> Życzymy miłej pracy z PrvisProjects!
         members: Zaproś nowych <b>członków</b> do swojego projektu.
         quick_add_button: Kliknij ikonę plus (+) w nawigacji nagłówka, aby <b>utworzyć nowy projekt</b> lub <b>zaprosić współpracowników</b>.
         sidebar_arrow: Użyj strzałki powrotu w lewym górnym rogu, aby wrócić do <b>menu głównego</b> projektu.

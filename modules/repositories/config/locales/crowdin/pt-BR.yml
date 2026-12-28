@@ -29,7 +29,7 @@ pt-BR:
           branches_and_commits: Todas as ramificações e os commits recebidos deste provedor e seus vínculos com os pacotes de trabalho.
           issues: Todas as issues recebidas deste provedor e seus vínculos com os pacotes de trabalho.
           merge_requests: Todas as solicitações de merge e os pipelines recebidos deste provedor e seus vínculos com os pacotes de trabalho.
-        description_html: 'O provedor de repositório %{provider} será excluído junto com todos os dados recebidos dele pelo OpenProject. Isso inclui:'
+        description_html: 'O provedor de repositório %{provider} será excluído junto com todos os dados recebidos dele pelo PrvisProjects. Isso inclui:'
         heading: Excluir permanentemente este provedor de repositório?
         title: Excluir provedor de repositório
       gitlab_integration:
@@ -72,7 +72,7 @@ pt-BR:
           description_pending: Nenhum usuário do webhook foi escolhido ainda.
           description_user: Os webhooks precisam ser enviados com uma chave de API de %{name}.
           edit: Editar usuário do webhook
-          form_description: O usuário do OpenProject cuja chave de API autentica as solicitações de webhook. Esse usuário também publica comentários automáticos nos pacotes de trabalho e precisa ter permissão para visualizá-los e comentá-los.
+          form_description: O usuário do PrvisProjects cuja chave de API autentica as solicitações de webhook. Esse usuário também publica comentários automáticos nos pacotes de trabalho e precisa ter permissão para visualizá-los e comentá-los.
           title: Usuário do webhook
       table:
         blank_description: Adicione um provedor de repositório para visualizar suas atividades nos pacotes de trabalho.

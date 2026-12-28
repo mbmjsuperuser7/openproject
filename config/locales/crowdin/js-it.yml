@@ -83,7 +83,7 @@ it:
         '
       options: Opzioni
       request_backup: Richiedi backup
-      title: Backup OpenProject
+      title: Backup PrvisProjects
     baseline:
       apply: Applica
       clear: Pulisci
@@ -704,7 +704,7 @@ it:
           lists_basic: Qui puoi creare più liste (colonne) all'interno della tua agile board.
           lists_kanban: Qui puoi creare più liste  (colonne) all'interno della tua board. Questa funzione ti consente di creare una <b>board Kanban</b>, ad esempio.
           overview: Seleziona <b>board</b> per cambiare visualizzazione e gestire il tuo progetto utilizzando la visualizzazione agile delle schede.
-        help_menu: Il menu Aiuto (?) fornisce <b>ulteriori risorse di aiuto</b>. Qui puoi trovare una guida utente, video utili e altro ancora. <br> Goditi il tuo lavoro con OpenProject!
+        help_menu: Il menu Aiuto (?) fornisce <b>ulteriori risorse di aiuto</b>. Qui puoi trovare una guida utente, video utili e altro ancora. <br> Goditi il tuo lavoro con PrvisProjects!
         members: Invita nuovi <b>membri</b> per entrare al tuo progetto.
         quick_add_button: Clicca sull'icona più (+) nella navigazione dell'intestazione per <b>creare un nuovo progetto</b> o per <b>invitare colleghi</b>.
         sidebar_arrow: Utilizza la freccia di ritorno nell'angolo in alto a sinistra per tornare al <b>menu principale</b> del progetto.

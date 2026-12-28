@@ -83,7 +83,7 @@ sv:
         '
       options: Alternativ
       request_backup: Begär säkerhetskopia
-      title: Säkerhetskopiera OpenProject
+      title: Säkerhetskopiera PrvisProjects
     baseline:
       apply: Tilldela
       clear: Rensa
@@ -704,7 +704,7 @@ sv:
           lists_basic: Här kan du skapa flera listor (kolumner) på din agila tavla.
           lists_kanban: Här kan du skapa flera listor (kolumner) på din tavla. Funktionen gör det exempelvis möjligt att skapa en <b>Kanban-tavla</b>.
           overview: Välj <b>Tavlor</b> för att byta vy och hantera projektet med den agila tavelvyn.
-        help_menu: Menyn Hjälp (?) ger <b>ytterligare hjälpresurser</b>. Här hittar du en användarguide, praktiska instruktionsvideor och mer. <br> Lycka till med arbetet i OpenProject!
+        help_menu: Menyn Hjälp (?) ger <b>ytterligare hjälpresurser</b>. Här hittar du en användarguide, praktiska instruktionsvideor och mer. <br> Lycka till med arbetet i PrvisProjects!
         members: Bjud in nya <b>medlemmar</b> till projektet.
         quick_add_button: Klicka på plusikonen (+) i sidhuvudets navigering för att <b>skapa ett nytt projekt</b> eller <b>bjuda in kollegor</b>.
         sidebar_arrow: Använd returpilen i det övre vänstra hörnet för att återgå till projektets <b>huvudmeny</b>.

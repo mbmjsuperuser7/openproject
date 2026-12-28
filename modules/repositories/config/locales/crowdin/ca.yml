@@ -29,7 +29,7 @@ ca:
           branches_and_commits: Totes les branques i comissions rebudes d'aquest proveïdor i els seus enllaços amb paquets de treball.
           issues: Totes les incidències rebudes d'aquest proveïdor i els seus enllaços amb paquets de treball.
           merge_requests: Totes les sol·licituds de fusió i canalitzacions rebudes d'aquest proveïdor i els seus enllaços amb paquets de treball.
-        description_html: 'El proveïdor de repositoris %{provider} se suprimirà juntament amb totes les dades que OpenProject n''ha rebut. Això inclou:'
+        description_html: 'El proveïdor de repositoris %{provider} se suprimirà juntament amb totes les dades que PrvisProjects n''ha rebut. Això inclou:'
         heading: Voleu suprimir definitivament aquest proveïdor de repositoris?
         title: Suprimeix el proveïdor de repositoris
       gitlab_integration:
@@ -72,7 +72,7 @@ ca:
           description_pending: Encara no s'ha triat cap usuari del webhook.
           description_user: Els webhooks s'han d'enviar amb una clau d'API de %{name}.
           edit: Edita l'usuari del webhook
-          form_description: L'usuari d'OpenProject la clau d'API del qual autentica les sol·licituds de webhook. Aquest usuari també publica comentaris automàtics als paquets de treball i necessita permís per veure'ls i comentar-los.
+          form_description: L'usuari d'PrvisProjects la clau d'API del qual autentica les sol·licituds de webhook. Aquest usuari també publica comentaris automàtics als paquets de treball i necessita permís per veure'ls i comentar-los.
           title: Usuari del webhook
       table:
         blank_description: Afegiu un proveïdor de repositoris per veure'n l'activitat als paquets de treball.

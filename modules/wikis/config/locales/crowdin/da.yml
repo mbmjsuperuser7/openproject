@@ -60,8 +60,8 @@ da:
         general_info_form_component:
           provider_description: Sørg for, at du har administratorrettigheder i din XWiki-installation, før du går i gang med opsætningen.
         oauth_application_form_component:
-          application_id: Id for OpenProjects OAuth-program
-          application_secret: Hemmelighed for OpenProjects OAuth-program
+          application_id: Id for PrvisProjectss OAuth-program
+          application_secret: Hemmelighed for PrvisProjectss OAuth-program
         oauth_client_form_component:
           client_id: Klient-id for wikiens OAuth
           client_secret: Klienthemmelighed for wikiens OAuth
@@ -77,14 +77,14 @@ da:
           title: Driftsstatusrapport
       internal_provider_form:
         checkbox_caption: Tillad projekter at bruge projektwikier ud over eksterne wiki-udbydere
-        checkbox_label: Slå OpenProjects projektwikier til
+        checkbox_label: Slå PrvisProjectss projektwikier til
       internal_wiki_provider:
         show:
           description: Vælg, om projektwikier skal være slået til eller fra
       oauth_application_info_component:
         confirm_replace_oauth_application: De nuværende OAuth-legitimationsoplysninger nulstilles. Når du har bekræftet, skal du angive oplysningerne igen i din XWiki-installation, og alle brugere skal give tilladelse igen. Er du sikker på, at du vil fortsætte?
         label_oauth_client_id: OAuth-klient-id
-        replace_oauth_application: Erstat OpenProjects OAuth-program
+        replace_oauth_application: Erstat PrvisProjectss OAuth-program
       oauth_client_info_component:
         confirm_replace_oauth_client: De nuværende OAuth-legitimationsoplysninger til XWiki nulstilles. Alle brugere skal give tilladelse til XWiki igen. Er du sikker på, at du vil fortsætte?
         label_oauth_client_id: OAuth-klient-id
@@ -106,7 +106,7 @@ da:
         no_results_description: Tilføj en wiki-udbyder for at se den her.
         no_results_title: Du har endnu ikke sat nogen wiki-udbydere op.
       wiki_providers:
-        index_description: Tilføj en ekstern wikitjeneste for at linke arbejdspakker til eksisterende wiki-sider eller oprette nye direkte fra OpenProject.
+        index_description: Tilføj en ekstern wikitjeneste for at linke arbejdspakker til eksisterende wiki-sider eller oprette nye direkte fra PrvisProjects.
         label_add_new: Tilføj ny wiki-udbyder
         label_edit: Rediger XWiki-udbyder
         label_new_provider: Ny XWiki-udbyder
@@ -116,7 +116,7 @@ da:
         new_provider_html: Læs vores dokumentation om [opsætning af en XWiki-integration](docs_url) for at få flere oplysninger.
         successful_setup: Wiki-udbyderen er konfigureret!
         oauth:
-          openproject_oauth: OpenProject OAuth
+          openproject_oauth: PrvisProjects OAuth
           redirect_uri: Omdirigerings-URI
           redirect_uri_caption: Kopiér værdien til feltet Redirect URI i registreringen af OIDC-klienten i XWiki.
         sections:
@@ -125,13 +125,13 @@ da:
         url_caption: Wikiplatformens værtsadresse inklusive https://. Den må højst være 255 tegn lang.
         xwiki:
           oauth:
-            openproject_oauth_description: Giv XWiki adgang til data i OpenProject via et OAuth-program.
+            openproject_oauth_description: Giv XWiki adgang til data i PrvisProjects via et OAuth-program.
             provider_oauth: Wikiens OAuth
             provider_oauth_configuration: Kopiér værdierne til [OIDC Connection-klienten i XWiki](xwiki_oidc_link).
-            provider_oauth_description: Giv OpenProject adgang til data i XWiki via OAuth.
-          openproject_oauth_description: Giv XWiki adgang til data i OpenProject via OAuth.
+            provider_oauth_description: Giv PrvisProjects adgang til data i XWiki via OAuth.
+          openproject_oauth_description: Giv XWiki adgang til data i PrvisProjects via OAuth.
           xwiki_oauth: XWiki OAuth
-          xwiki_oauth_description: Giv OpenProject adgang til data i XWiki via OAuth.
+          xwiki_oauth_description: Giv PrvisProjects adgang til data i XWiki via OAuth.
     buttons:
       connect_account: Forbind %{provider}-konto
       done_continue: Færdig, fortsæt
@@ -162,12 +162,12 @@ da:
         provider_configured: Konfigurationen er fuldført
         universal_id_known: Udbyderen er genkendt
       errors:
-        connection_error: OpenProject kunne ikke oprette forbindelse til wiki-udbyderen.
+        connection_error: PrvisProjects kunne ikke oprette forbindelse til wiki-udbyderen.
         not_configured: Forbindelsen kunne ikke valideres. Gør konfigurationen færdig først.
-        uid_mismatch: Det universelle id, som wiki-udbyderen oplyser, svarer ikke til det id, som OpenProject registrerede under opsætningen.
-        xwiki_oauth_connection_error: OpenProject kunne ikke oprette forbindelse til den konfigurerede XWiki-installation.
+        uid_mismatch: Det universelle id, som wiki-udbyderen oplyser, svarer ikke til det id, som PrvisProjects registrerede under opsætningen.
+        xwiki_oauth_connection_error: PrvisProjects kunne ikke oprette forbindelse til den konfigurerede XWiki-installation.
         xwiki_oauth_request_error: Der opstod en uventet fejl under kommunikationen med XWiki-installationen.
-        xwiki_oauth_token_missing: OpenProject kan ikke teste kommunikationen med XWiki på brugerniveau, fordi brugeren endnu ikke har forbundet sin XWiki-konto.
+        xwiki_oauth_token_missing: PrvisProjects kan ikke teste kommunikationen med XWiki på brugerniveau, fordi brugeren endnu ikke har forbundet sin XWiki-konto.
         xwiki_oauth_unauthorized: XWiki genkendte ikke brugertokenet.
     index:
       column_last_edited: Senest redigeret
@@ -192,12 +192,12 @@ da:
     instructions:
       xwiki:
         integration: XWiki-administration
-        oauth_application_details_html: Klienthemmeligheden kan ikke ses igen, når du har lukket vinduet. Kopiér værdierne til [indstillingerne for OpenProject-integrationen i XWiki](xwiki_admin_link).
+        oauth_application_details_html: Klienthemmeligheden kan ikke ses igen, når du har lukket vinduet. Kopiér værdierne til [indstillingerne for PrvisProjects-integrationen i XWiki](xwiki_admin_link).
     link_existing_wiki_page_dialog:
       title: Tilføj eksisterende wiki-side
     oauth_login_component:
       connect_button: Forbind %{provider}-konto
-      description: Log ind på %{provider} for at se og administrere relaterede wiki-sider fra denne OpenProject-installation.
+      description: Log ind på %{provider} for at se og administrere relaterede wiki-sider fra denne PrvisProjects-installation.
       heading: Ikke forbundet med %{provider}
     page_link_component:
       add_to_related_pages: Føj til relaterede sider
@@ -222,11 +222,11 @@ da:
       project_internal_wiki_component:
         blankslate_description: Projektwikier er slået fra for hele installationen og kan derfor ikke slås til for enkelte projekter. Bed din administrator om at slå wikierne til i administrationsindstillingerne.
         blankslate_title: Projektwikier er slået fra for hele installationen
-        caption: Slår OpenProjects egen wiki til for projektet. Medlemmerne kan oprette og læse wiki-sider, der gemmes i OpenProject.
-        enable: Slå OpenProject-wikien til for dette projekt
+        caption: Slår PrvisProjectss egen wiki til for projektet. Medlemmerne kan oprette og læse wiki-sider, der gemmes i PrvisProjects.
+        enable: Slå PrvisProjects-wikien til for dette projekt
     provider_types:
       internal:
-        name: OpenProject
+        name: PrvisProjects
       xwiki:
         name: XWiki
     relation_page_links_component:
@@ -236,7 +236,7 @@ da:
       link_new: Ny wiki-side
     upsell:
       xwiki:
-        description: 'Forbind XWiki med OpenProject, og hold dokumentation og arbejde synkroniseret: link sider, følg henvisninger, og styr det hele ét sted.'
+        description: 'Forbind XWiki med PrvisProjects, og hold dokumentation og arbejde synkroniseret: link sider, følg henvisninger, og styr det hele ét sted.'
         title: XWiki-integration
     work_package_wikis_tab_component:
       inline_page_links: Omtalt i beskrivelsen

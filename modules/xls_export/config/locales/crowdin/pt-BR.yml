@@ -9,7 +9,7 @@ pt-BR:
   export_to_excel: Exportar XLS
   plugin_openproject_xls_export:
     description: Exportar listas de problemas como planilhas Excel (.xls).
-    name: Exportação XLS do OpenProject
+    name: Exportação XLS do PrvisProjects
   print_with_description: Imprimir visualização com descrição
   sentence_separator_or: ou
   xls_export:

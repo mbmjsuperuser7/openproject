@@ -505,8 +505,8 @@ id:
   permission_start_complete_sprint: Start/complete sprint
   permission_view_sprints: View sprints
   plugin_openproject_backlogs:
-    description: Modul ini menambahkan fitur yang memungkinkan tim yang gesit bekerja dengan OpenProject dalam proyek Scrum.
-    name: Backlog OpenProject
+    description: Modul ini menambahkan fitur yang memungkinkan tim yang gesit bekerja dengan PrvisProjects dalam proyek Scrum.
+    name: Backlog PrvisProjects
   project_module_backlogs: Backlogs
   projects:
     copy:

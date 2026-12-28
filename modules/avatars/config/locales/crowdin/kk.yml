@@ -43,7 +43,7 @@ kk:
   label_current_avatar: Қазіргі аватар
   message_avatar_uploaded: Аватар сәтті өзгертілді.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: Аватарлар
   unable_to_delete_avatar: Аватарды өшіру мүмкін емес.
   wrong_file_format: 'Рұқсат етілен форматтар: jpg, png, gif'

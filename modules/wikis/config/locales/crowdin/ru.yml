@@ -72,8 +72,8 @@ ru:
         general_info_form_component:
           provider_description: Перед установкой убедитесь, что у вас есть права администрирования на XWiki.
         oauth_application_form_component:
-          application_id: Идентификатор приложения OpenProject OAuth
-          application_secret: Секретный OAuth токен приложения OpenProject
+          application_id: Идентификатор приложения PrvisProjects OAuth
+          application_secret: Секретный OAuth токен приложения PrvisProjects
         oauth_client_form_component:
           client_id: Идентификатор клиента OAuth для Wiki
           client_secret: Секретный ключ клиента OAuth для Wiki
@@ -89,14 +89,14 @@ ru:
           title: Отчет о состоянии здоровья
       internal_provider_form:
         checkbox_caption: Разрешить проектам использовать вики проекта вместе с внешними поставщиками вики
-        checkbox_label: Включить вики-страницы проектов OpenProject
+        checkbox_label: Включить вики-страницы проектов PrvisProjects
       internal_wiki_provider:
         show:
           description: Выберите, чтобы включить или отключить вики проекта
       oauth_application_info_component:
         confirm_replace_oauth_application: Это действие сбросит текущие учетные данные OAuth. После подтверждения Вам придется заново ввести учетные данные в Вашем экземпляре XWiki, а все пользователи должны будут заново авторизоваться. Вы уверены, что хотите продолжить?
         label_oauth_client_id: OAuth ID клиента
-        replace_oauth_application: Заменить приложение OpenProject OAuth
+        replace_oauth_application: Заменить приложение PrvisProjects OAuth
       oauth_client_info_component:
         confirm_replace_oauth_client: Это действие сбросит текущие учетные данные XWiki OAuth. Все пользователи должны будут повторно авторизоваться в XWiki. Вы уверены, что хотите продолжить?
         label_oauth_client_id: OAuth ID клиента
@@ -118,7 +118,7 @@ ru:
         no_results_description: Добавьте провайдера Wiki, чтобы здесь его увидеть.
         no_results_title: У вас пока нет ни одного вики-провайдера.
       wiki_providers:
-        index_description: Добавить внешний вики-сервис, чтобы связать рабочие пакеты с существующими вики-страницами или создать новые прямо из OpenProject.
+        index_description: Добавить внешний вики-сервис, чтобы связать рабочие пакеты с существующими вики-страницами или создать новые прямо из PrvisProjects.
         label_add_new: Добавить нового вики-провайдера
         label_edit: Редактировать провайдера XWiki
         label_new_provider: Новый провайдер XWiki
@@ -128,7 +128,7 @@ ru:
         new_provider_html: Прочитайте нашу документацию по [настройке интеграции XWiki](docs_url) для получения дополнительной информации.
         successful_setup: Настройка провайдера вики выполнена успешно!
         oauth:
-          openproject_oauth: OpenProject OAuth
+          openproject_oauth: PrvisProjects OAuth
           redirect_uri: URI переадресации
           redirect_uri_caption: Скопируйте это значение в поле URI переадресации в вашей настройке клиента XWiki OIDC.
         sections:
@@ -137,13 +137,13 @@ ru:
         url_caption: Адрес хоста вашей вики-платформы, включая https://. Он не должен быть длиннее 255 символов.
         xwiki:
           oauth:
-            openproject_oauth_description: Разрешить XWiki доступ к данным OpenProject с помощью приложения OAuth.
+            openproject_oauth_description: Разрешить XWiki доступ к данным PrvisProjects с помощью приложения OAuth.
             provider_oauth: Wiki OAuth
             provider_oauth_configuration: Скопируйте эти значения в [клиент подключения XWiki OIDC](xwiki_oidc_link).
-            provider_oauth_description: Разрешить OpenProject доступ к данным XWiki с помощью OAuth.
-          openproject_oauth_description: Разрешить XWiki доступ к данным OpenProject с помощью OAuth.
+            provider_oauth_description: Разрешить PrvisProjects доступ к данным XWiki с помощью OAuth.
+          openproject_oauth_description: Разрешить XWiki доступ к данным PrvisProjects с помощью OAuth.
           xwiki_oauth: XWiki OAuth
-          xwiki_oauth_description: Разрешить OpenProject доступ к данным XWiki с помощью OAuth.
+          xwiki_oauth_description: Разрешить PrvisProjects доступ к данным XWiki с помощью OAuth.
     buttons:
       connect_account: Подключите учетную запись %{provider}
       done_continue: Готово, продолжить
@@ -174,12 +174,12 @@ ru:
         provider_configured: Конфигурация завершена
         universal_id_known: Поставщик распознан
       errors:
-        connection_error: OpenProject не смог подключиться к провайдеру wiki.
+        connection_error: PrvisProjects не смог подключиться к провайдеру wiki.
         not_configured: Соединение не удалось подтвердить. Пожалуйста, сначала завершите настройку.
-        uid_mismatch: Универсальный идентификатор, предоставленный поставщиком вики, не совпадает с идентификатором, который OpenProject зарегистрировал во время настройки.
-        xwiki_oauth_connection_error: OpenProject не смог установить соединение с настроенным экземпляром XWiki.
+        uid_mismatch: Универсальный идентификатор, предоставленный поставщиком вики, не совпадает с идентификатором, который PrvisProjects зарегистрировал во время настройки.
+        xwiki_oauth_connection_error: PrvisProjects не смог установить соединение с настроенным экземпляром XWiki.
         xwiki_oauth_request_error: При попытке установить связь с экземпляром XWiki произошла непредвиденная ошибка.
-        xwiki_oauth_token_missing: OpenProject не может проверить связь с XWiki на уровне пользователя, поскольку пользователь ещё не подключил свою учётную запись XWiki.
+        xwiki_oauth_token_missing: PrvisProjects не может проверить связь с XWiki на уровне пользователя, поскольку пользователь ещё не подключил свою учётную запись XWiki.
         xwiki_oauth_unauthorized: XWiki не распознал токен пользователя.
     index:
       column_last_edited: Последнее изменение
@@ -206,12 +206,12 @@ ru:
     instructions:
       xwiki:
         integration: Администрирование XWiki
-        oauth_application_details_html: Секретное значение клиента будет недоступно снова после закрытия этого окна. Скопируйте эти значения в [Настройки интеграции OpenProject](xwiki_admin_link).
+        oauth_application_details_html: Секретное значение клиента будет недоступно снова после закрытия этого окна. Скопируйте эти значения в [Настройки интеграции PrvisProjects](xwiki_admin_link).
     link_existing_wiki_page_dialog:
       title: Добавить существующую страницу вики
     oauth_login_component:
       connect_button: Подключить учетную запись %{provider}
-      description: Войдите в %{provider} для просмотра и управления связанными страницами вики из этого экземпляра OpenProject.
+      description: Войдите в %{provider} для просмотра и управления связанными страницами вики из этого экземпляра PrvisProjects.
       heading: Не подключен к %{provider}
     page_link_component:
       add_to_related_pages: Добавить к связанным страницам
@@ -236,11 +236,11 @@ ru:
       project_internal_wiki_component:
         blankslate_description: В этом экземпляре, вики проекта отключены на глобальном уровне и поэтому не могут быть включены для проектов. Пожалуйста, обратитесь к администратору с просьбой включить вики в настройках.
         blankslate_title: Вики-страницы проектов отключены на глобальном уровне
-        caption: Это позволяет использовать внутреннюю вики для этого проекта. Участники смогут создавать и читать вики-страницы, хранящиеся в OpenProject.
-        enable: Включить вики OpenProject для этого проекта
+        caption: Это позволяет использовать внутреннюю вики для этого проекта. Участники смогут создавать и читать вики-страницы, хранящиеся в PrvisProjects.
+        enable: Включить вики PrvisProjects для этого проекта
     provider_types:
       internal:
-        name: OpenProject
+        name: PrvisProjects
       xwiki:
         name: XWiki
     relation_page_links_component:
@@ -250,7 +250,7 @@ ru:
       link_new: Создать страницу вики
     upsell:
       xwiki:
-        description: Подключите XWiki к OpenProject, чтобы синхронизировать документацию и рабочие процессы, создавать ссылки между страницами, отслеживать ссылки и управлять всем из одного места.
+        description: Подключите XWiki к PrvisProjects, чтобы синхронизировать документацию и рабочие процессы, создавать ссылки между страницами, отслеживать ссылки и управлять всем из одного места.
         title: Интеграция с XWiki
     work_package_wikis_tab_component:
       inline_page_links: Упомянуто в описании

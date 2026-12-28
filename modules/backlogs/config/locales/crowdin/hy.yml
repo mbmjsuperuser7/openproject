@@ -526,8 +526,8 @@ hy:
   permission_start_complete_sprint: Սկսել/ավարտել սպրինտը
   permission_view_sprints: Դիտել սպրինտները
   plugin_openproject_backlogs:
-    description: Այս մոդուլն ավելացնում է հնարավորություններ, որոնք ճկուն թիմերին թույլ են տալիս աշխատել OpenProject-ում Scrum նախագծերում։
-    name: OpenProject-ի բեքլոգներ
+    description: Այս մոդուլն ավելացնում է հնարավորություններ, որոնք ճկուն թիմերին թույլ են տալիս աշխատել PrvisProjects-ում Scrum նախագծերում։
+    name: PrvisProjects-ի բեքլոգներ
   project_module_backlogs: Բեքլոգներ
   projects:
     copy:

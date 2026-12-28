@@ -71,7 +71,7 @@ ca:
         item_7:
           name: Enginyers estructurals
       welcome:
-        title: Us donem la benvinguda a l'edició BIM d'OpenProject!
+        title: Us donem la benvinguda a l'edició BIM d'PrvisProjects!
         text: |
           Consulteu els projectes de demostració per començar amb alguns exemples.
 
@@ -120,7 +120,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir OpenProject.
+                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir PrvisProjects.
 
                     Però abans de començar, heu de saber que aquest projecte d'exemple es divideix en dos projectes diferents:
 
@@ -179,7 +179,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir OpenProject.
+                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir PrvisProjects.
 
                     Aquí trobareu els rols clàssics, alguns fluxos de treball i paquets de treball per al vostre projecte de construcció.
 
@@ -433,7 +433,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir OpenProject.
+                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir PrvisProjects.
 
                     Aquest projecte de demostració ofereix rols, fluxos de treball i paquets de treball especialitzats per a BIM.
 
@@ -709,7 +709,7 @@ ca:
                 options:
                   name: Primers passos
                   text: |
-                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir OpenProject.
+                    Ens alegrem que us hi hàgiu unit! Us suggerim que proveu algunes coses per començar a fer servir PrvisProjects.
 
                     Aquest projecte de demostració mostra les funcionalitats de gestió de BCF.
 

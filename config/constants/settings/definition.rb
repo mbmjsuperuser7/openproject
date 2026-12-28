@@ -83,7 +83,7 @@ module Settings
         default: false
       },
       app_title: {
-        default: "OpenProject"
+        default: "PrvisProjects"
       },
       organization_name: {
         default: "My Organization"

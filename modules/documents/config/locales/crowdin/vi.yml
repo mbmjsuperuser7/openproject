@@ -162,6 +162,6 @@ vi:
   permission_manage_documents: Quản lý tài liệu
   permission_view_documents: Xem tài liệu
   plugin_openproject_documents:
-    description: Một plugin OpenProject để cho phép tạo tài liệu trong các dự án.
+    description: Một plugin PrvisProjects để cho phép tạo tài liệu trong các dự án.
     name: Tài liệu dự án mở
   project_module_documents: tài liệu

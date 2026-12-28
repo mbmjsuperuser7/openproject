@@ -505,8 +505,8 @@ ja:
   permission_start_complete_sprint: スプリントを開始／完了する
   permission_view_sprints: スプリントを表示する
   plugin_openproject_backlogs:
-    description: このモジュールには、アジャイルチームがスクラムプロジェクトでOpenProjectを使用できるようにする機能が追加されています。
-    name: OpenProjectのバックログ
+    description: このモジュールには、アジャイルチームがスクラムプロジェクトでPrvisProjectsを使用できるようにする機能が追加されています。
+    name: PrvisProjectsのバックログ
   project_module_backlogs: バックログ
   projects:
     copy:

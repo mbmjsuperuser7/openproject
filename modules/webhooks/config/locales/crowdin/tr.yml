@@ -21,8 +21,8 @@ tr:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Daha iyi üçüncü parti entegrasyonu için OpenProject webhooklarını destekleyen bir eklenti API'si sağlar.
-    name: OpenProject Webhookları
+    description: Daha iyi üçüncü parti entegrasyonu için PrvisProjects webhooklarını destekleyen bir eklenti API'si sağlar.
+    name: PrvisProjects Webhookları
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ tr:
         created: Oluşturuldu
         internal_comment: İç yorum
         updated: Güncellenmiş
-      explanation_html: 'Bir iş paketinin oluşturulması veya bir projede güncelleme yapılması gibi bir olayın meydana gelmesi üzerine OpenProject yapılandırılmış web uç noktalarına bir POST isteği gönderecektir. Çoğu zaman, olay [yapılandırılmış toplama süresi](aggregation_path) geçtikten sonra gönderilir.
+      explanation_html: 'Bir iş paketinin oluşturulması veya bir projede güncelleme yapılması gibi bir olayın meydana gelmesi üzerine PrvisProjects yapılandırılmış web uç noktalarına bir POST isteği gönderecektir. Çoğu zaman, olay [yapılandırılmış toplama süresi](aggregation_path) geçtikten sonra gönderilir.
 
         '
       form:
@@ -56,7 +56,7 @@ tr:
           selected: Sadece seçilen projeler
           title: Etkin projeler
         secret:
-          description: 'Ayarlanırsa, bu gizli değer OpenProject tarafından web kancası yükünü imzalamak için kullanılır.
+          description: 'Ayarlanırsa, bu gizli değer PrvisProjects tarafından web kancası yükünü imzalamak için kullanılır.
 
             '
         selected_project_ids:

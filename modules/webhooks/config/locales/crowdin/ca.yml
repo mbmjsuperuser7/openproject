@@ -21,8 +21,8 @@ ca:
         one: Webhook
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Proporciona una API de connectors que admet els webhooks d'OpenProject per millorar la integració amb tercers.
-    name: Webhooks d'OpenProject
+    description: Proporciona una API de connectors que admet els webhooks d'PrvisProjects per millorar la integració amb tercers.
+    name: Webhooks d'PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -34,7 +34,7 @@ ca:
         created: Creat
         internal_comment: Comentari intern
         updated: Actualitzat
-      explanation_html: 'Quan es produeix un esdeveniment, com ara la creació d''un paquet de treball o l''actualització d''un projecte, OpenProject envia una sol·licitud POST als punts finals web configurats. Sovint, l''esdeveniment s''envia un cop ha transcorregut el [període d''agregació configurat](aggregation_path).
+      explanation_html: 'Quan es produeix un esdeveniment, com ara la creació d''un paquet de treball o l''actualització d''un projecte, PrvisProjects envia una sol·licitud POST als punts finals web configurats. Sovint, l''esdeveniment s''envia un cop ha transcorregut el [període d''agregació configurat](aggregation_path).
 
         '
       form:
@@ -56,7 +56,7 @@ ca:
           selected: Selecciona només projectes
           title: Projectes habilitats
         secret:
-          description: 'Si està configurat, el valor secret és utilitzat per OpenProject per tal de signar la càrrega del webhook.
+          description: 'Si està configurat, el valor secret és utilitzat per PrvisProjects per tal de signar la càrrega del webhook.
 
             '
         selected_project_ids:

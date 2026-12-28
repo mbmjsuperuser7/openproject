@@ -8,5 +8,5 @@ tr:
   permission_view_calendar: Takvimleri görüntüleme
   plugin_openproject_calendar:
     description: Takvim görünümleri sağlar.
-    name: OpenProject Takvim
+    name: PrvisProjects Takvim
   project_module_calendar_view: Takvimler

@@ -609,7 +609,7 @@ fa:
         empty: نمی‌تواند خالی باشد.
         enterprise_plan_required: حداقل به %{plan_name} نیاز دارد.
         error_conflict: در این فاصله اطلاعات توسط حداقل یک کاربر دیگر به‌روزرسانی شده است.
-        error_enterprise_only: "%{action} فقط در نسخه OpenProject Enterprise در دسترس است."
+        error_enterprise_only: "%{action} فقط در نسخه PrvisProjects Enterprise در دسترس است."
         error_not_found: یافت نشد.
         error_readonly: تلاش برای نوشتن آن انجام شد، اما قابل نوشتن نیست.
         error_unauthorized: قابل دسترسی نیست.
@@ -661,7 +661,7 @@ fa:
         replacement_workflow_required: پیش از حذف این گردش کار، باید گردش کار جایگزین انتخاب شود.
         smaller_than_or_equal_to_max_length: باید کوچک‌تر از یا برابر با حداکثر طول باشد.
         smaller_than_or_equal_to_max_value: باید کمتر از یا مساوی حداکثر مقدار باشد.
-        ssrf_filtered: سیاست SSRF این نمونه OpenProject را نقض می‌کند.
+        ssrf_filtered: سیاست SSRF این نمونه PrvisProjects را نقض می‌کند.
         status_transition_invalid: نامعتبر است، زیرا برای نقش‌های کاربر فعلی هیچ انتقال معتبری از وضعیت قبلی به وضعیت جدید وجود ندارد.
         system_wide_non_working_day_exists: با یک روز غیرکاری سراسری موجود برای این تاریخ تداخل دارد.
         taken: قبلاً استفاده شده است.
@@ -916,7 +916,7 @@ fa:
         repository:
           invalid_url: یک ادرس یا URL مخزن نیست.
           must_not_be_ssh: نباید یک آدرس SSH باشد.
-          must_not_point_to_openproject_directory: نباید به دایرکتوری مخزنی که توسط OpenProject مدیریت می‌شود اشاره کند.
+          must_not_point_to_openproject_directory: نباید به دایرکتوری مخزنی که توسط PrvisProjects مدیریت می‌شود اشاره کند.
           no_directory: دایرکتوری نیست.
           not_available: ارائه‌دهنده SCM در دسترس نیست
           not_whitelisted: طبق پیکربندی مجاز نیست.
@@ -1494,15 +1494,15 @@ fa:
     custom_styles:
       branding:
         desktop:
-          description: به‌طور پیش‌فرض از لوگوهای OpenProject استفاده می‌شود، اما اگر لوگوهای جدید بارگذاری کنید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند. برای نتیجه بهتر، لوگویی با پس‌زمینه شفاف پیشنهاد می‌کنیم.
+          description: به‌طور پیش‌فرض از لوگوهای PrvisProjects استفاده می‌شود، اما اگر لوگوهای جدید بارگذاری کنید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند. برای نتیجه بهتر، لوگویی با پس‌زمینه شفاف پیشنهاد می‌کنیم.
           title: لوگوهای سفارشی دسکتاپ
         favicon:
           field: فاوآیکون
           field_description: تصویر باید با ابعاد 32x32 پیکسل، در قالب PNG و با پس‌زمینه شفاف باشد.
           title: فاوآیکون سفارشی
-          title_description: این نماد کوچک کنار عنوان صفحه در مرورگر ظاهر می‌شود. به‌صورت پیش‌فرض از فاوآیکون OpenProject استفاده می‌شود؛ اما اگر فاوآیکون جدیدی بارگذاری کنید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند.
+          title_description: این نماد کوچک کنار عنوان صفحه در مرورگر ظاهر می‌شود. به‌صورت پیش‌فرض از فاوآیکون PrvisProjects استفاده می‌شود؛ اما اگر فاوآیکون جدیدی بارگذاری کنید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند.
         mobile:
-          description: به‌طور پیش‌فرض در نسخه مرورگر موبایل از لوگوهای OpenProject استفاده می‌شود؛ برنامه بومی موبایل با این تغییر به‌روزرسانی نخواهد شد. برای نتیجه بهتر، لوگویی با پس‌زمینه شفاف پیشنهاد می‌کنیم.
+          description: به‌طور پیش‌فرض در نسخه مرورگر موبایل از لوگوهای PrvisProjects استفاده می‌شود؛ برنامه بومی موبایل با این تغییر به‌روزرسانی نخواهد شد. برای نتیجه بهتر، لوگویی با پس‌زمینه شفاف پیشنهاد می‌کنیم.
           title: لوگوهای سفارشی موبایل
         modes:
           dark:
@@ -1518,13 +1518,13 @@ fa:
           field: نماد لمسی
           field_description: تصویر باید با ابعاد 180x180 پیکسل، در قالب PNG و با پس‌زمینه رنگی باشد تا مشکل کنتراست پیش نیاید.
           title: نماد لمسی سفارشی
-          title_description: این نماد هنگام افزودن نشانک به صفحه اصلی تبلت یا تلفن همراه ظاهر می‌شود. به‌صورت پیش‌فرض از نماد لمسی OpenProject استفاده می‌شود؛ اما با بارگذاری نماد جدید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند.
+          title_description: این نماد هنگام افزودن نشانک به صفحه اصلی تبلت یا تلفن همراه ظاهر می‌شود. به‌صورت پیش‌فرض از نماد لمسی PrvisProjects استفاده می‌شود؛ اما با بارگذاری نماد جدید، پوسته به‌طور خودکار به پوسته سفارشی تغییر می‌کند.
       color_groups:
         base_colors: رنگ‌های پایه
         main_menu: منوی کناری اصلی
         top_header_colors: رنگ‌های سربرگ بالا
       color_theme: رنگ زمینه
-      color_theme_caption: از یکی از پوسته‌های پیش‌فرض OpenProject استفاده کنید، یا با انتخاب «پوسته سفارشی»، پوسته خود را با رنگ‌های دلخواه بسازید.
+      color_theme_caption: از یکی از پوسته‌های پیش‌فرض PrvisProjects استفاده کنید، یا با انتخاب «پوسته سفارشی»، پوسته خود را با رنگ‌های دلخواه بسازید.
       color_theme_custom: شخصی
       colors:
         accent-color: رنگ تأکیدی
@@ -1591,7 +1591,7 @@ fa:
     import:
       title: واردکردن
     info:
-      database_deprecation_html: 'از نسخه 16.0 OpenProject، استفاده از PostgreSQL 16 ضروری است. نصب فعلی شما با پایگاه داده کنونی همچنان کار می‌کند، اما در نسخه‌های آینده ممکن است ناسازگاری ایجاد شود. <br/> ما [راهنماهای ارتقا برای همه روش‌های نصب](upgrade_guide) را آماده کرده‌ایم. می‌توانید هر زمان پیش از انتشار نسخه بعدی، طبق این راهنماها ارتقا دهید.
+      database_deprecation_html: 'از نسخه 16.0 PrvisProjects، استفاده از PostgreSQL 16 ضروری است. نصب فعلی شما با پایگاه داده کنونی همچنان کار می‌کند، اما در نسخه‌های آینده ممکن است ناسازگاری ایجاد شود. <br/> ما [راهنماهای ارتقا برای همه روش‌های نصب](upgrade_guide) را آماده کرده‌ایم. می‌توانید هر زمان پیش از انتشار نسخه بعدی، طبق این راهنماها ارتقا دهید.
 
         '
     jemalloc_allocator: تخصیص‌دهنده حافظه Jemalloc
@@ -1609,7 +1609,7 @@ fa:
         title: Beta - امتحانش کنید!
       basic_auth_password_deleted: گذرواژه احراز هویت پایه با موفقیت حذف شد.
       blank:
-        description: برای شروع واردکردن موارد از Jira به این نمونه OpenProject، یک میزبان Jira پیکربندی کنید.
+        description: برای شروع واردکردن موارد از Jira به این نمونه PrvisProjects، یک میزبان Jira پیکربندی کنید.
         title: هنوز هیچ میزبان Jira پیکربندی نشده است
       client:
         401_error: Jira API خطای 401 برگرداند. ممکن است توکن احراز هویت شما منقضی شده یا مجوزهای لازم را نداشته باشد. مطمئن شوید توکن متعلق به یک مدیر Jira است.
@@ -1637,7 +1637,7 @@ fa:
         cannot_delete_with_imports: میزبان Jira دارای Importهای موجود قابل حذف نیست
         custom_field_creation_failed: 'ایجاد فیلد سفارشی ''%{name}'' ناموفق بود: %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira از شناسه Issue شامل کلید پروژه و شماره ترتیبی (PRJ-123) استفاده می‌کند. OpenProject نیز از آن پشتیبانی می‌کند، اما باید [اینجا](link) فعال شود.
+          description: Jira از شناسه Issue شامل کلید پروژه و شماره ترتیبی (PRJ-123) استفاده می‌کند. PrvisProjects نیز از آن پشتیبانی می‌کند، اما باید [اینجا](link) فعال شود.
           title: شناسه‌های معنایی مبتنی بر پروژه باید فعال باشند.
       form:
         auth_method:
@@ -1787,7 +1787,7 @@ fa:
           import_dialog:
             confirm: متوجه هستم و نسخه پشتیبان دارم
             confirm_button: شروع Import
-            description: 'Importها پیکربندی OpenProject شما را تغییر می‌دهند. پس از Import فرصت خواهید داشت تغییرات را بازبینی کنید. در حالت بازبینی می‌توانید Import را بازگردانید یا تأیید کنید. پس از تأیید Import، بازگردانی دیگر ممکن نیست. بنابراین پیش از ادامه مطمئن شوید [از نمونه OpenProject خود نسخه پشتیبان دارید](link).
+            description: 'Importها پیکربندی PrvisProjects شما را تغییر می‌دهند. پس از Import فرصت خواهید داشت تغییرات را بازبینی کنید. در حالت بازبینی می‌توانید Import را بازگردانید یا تأیید کنید. پس از تأیید Import، بازگردانی دیگر ممکن نیست. بنابراین پیش از ادامه مطمئن شوید [از نمونه PrvisProjects خود نسخه پشتیبان دارید](link).
 
               '
             title: لطفاً مطمئن شوید نسخه پشتیبان دارید!
@@ -1885,7 +1885,7 @@ fa:
               button_continue: ادامه
               button_select: انتخاب پروژه‌ها
               button_select_projects: انتخاب پروژه‌ها برای Import
-              caption: انتخاب کنید چه چیزی می‌خواهید به OpenProject وارد شود
+              caption: انتخاب کنید چه چیزی می‌خواهید به PrvisProjects وارد شود
               caption_done: تکمیل‌شده
               caption_done_description:
                 one: "%{count} پروژه برای محدوده انتخاب شد"
@@ -2019,11 +2019,11 @@ fa:
           title: هیچ برچسبی با جستجوی شما مطابقت ندارد
     mcp_configurations:
       index:
-        description: Model Context Protocol به Agentهای هوش مصنوعی اجازه می‌دهد ابزارها و منابع ارائه‌شده توسط این نمونه OpenProject را در اختیار کاربرانشان قرار دهند. این قابلیت هنوز در مرحله Beta است.
-        resources_description: OpenProject منابع زیر را پیاده‌سازی می‌کند. هرکدام را می‌توانید فعال، تغییرنام و مطابق نیاز توصیف کنید. برای اطلاعات بیشتر [مستندات منابع MCP](docs_url) را ببینید.
+        description: Model Context Protocol به Agentهای هوش مصنوعی اجازه می‌دهد ابزارها و منابع ارائه‌شده توسط این نمونه PrvisProjects را در اختیار کاربرانشان قرار دهند. این قابلیت هنوز در مرحله Beta است.
+        resources_description: PrvisProjects منابع زیر را پیاده‌سازی می‌کند. هرکدام را می‌توانید فعال، تغییرنام و مطابق نیاز توصیف کنید. برای اطلاعات بیشتر [مستندات منابع MCP](docs_url) را ببینید.
         resources_heading: منابع
         resources_submit: به‌روزرسانی منابع
-        tools_description: OpenProject ابزارهای زیر را پیاده‌سازی می‌کند. هرکدام را می‌توانید فعال، تغییرنام و مطابق نیاز توصیف کنید. برای اطلاعات بیشتر [مستندات ابزارهای MCP](docs_url) را ببینید.
+        tools_description: PrvisProjects ابزارهای زیر را پیاده‌سازی می‌کند. هرکدام را می‌توانید فعال، تغییرنام و مطابق نیاز توصیف کنید. برای اطلاعات بیشتر [مستندات ابزارهای MCP](docs_url) را ببینید.
         tools_heading: ابزارها
         tools_submit: به‌روزرسانی ابزارها
       multi_update:
@@ -2105,19 +2105,19 @@ fa:
       edit:
         label_delete_scim_client: حذف کلاینت SCIM
       form:
-        auth_provider_description: کاربرانی که ارائه‌دهنده SCIM اضافه می‌کند از این سرویس برای احراز هویت در OpenProject استفاده خواهند کرد.
-        authentication_method_description_html: این روش احراز هویت کلاینت SCIM در OpenProject است. مطمئن شوید توکن‌های OAuth شامل Scope مربوط به <code>scim_v2</code> هستند.
+        auth_provider_description: کاربرانی که ارائه‌دهنده SCIM اضافه می‌کند از این سرویس برای احراز هویت در PrvisProjects استفاده خواهند کرد.
+        authentication_method_description_html: این روش احراز هویت کلاینت SCIM در PrvisProjects است. مطمئن شوید توکن‌های OAuth شامل Scope مربوط به <code>scim_v2</code> هستند.
         description: برای اطلاعات بیشتر درباره این گزینه‌های پیکربندی، [مستندات پیکربندی کلاینت‌های SCIM](docs_url) را ببینید.
         jwt_sub_description: برای نمونه در Keycloak، این مقدار UUID حساب سرویس مرتبط با کلاینت SCIM است. برای یافتن Subject Claim متناسب با سناریوی خود [مستندات ما](docs_url) را ببینید.
         name_description: نامی انتخاب کنید که به مدیران دیگر کمک کند دلیل پیکربندی این کلاینت را بهتر بفهمند.
       index:
-        description: کلاینت‌های SCIM پیکربندی‌شده در اینجا می‌توانند با SCIM Server API در OpenProject تعامل کنند و حساب‌های کاربری و گروه‌ها را Provision، به‌روزرسانی و Deprovision کنند.
+        description: کلاینت‌های SCIM پیکربندی‌شده در اینجا می‌توانند با SCIM Server API در PrvisProjects تعامل کنند و حساب‌های کاربری و گروه‌ها را Provision، به‌روزرسانی و Deprovision کنند.
         label_create_button: افزودن کلاینت SCIM
       new:
         title: کلاینت SCIM جدید
       revoke_static_token_dialog_component:
         confirm_button: لغو
-        description: کلاینت SCIM استفاده‌کننده از این توکن دیگر نمی‌تواند به SCIM Server API در OpenProject دسترسی داشته باشد.
+        description: کلاینت SCIM استفاده‌کننده از این توکن دیگر نمی‌تواند به SCIM Server API در PrvisProjects دسترسی داشته باشد.
         heading: مطمئنید می‌خواهید این توکن را لغو کنید؟
         title: لغو توکن ثابت
       table_component:
@@ -2126,7 +2126,7 @@ fa:
           title: هنوز هیچ کلاینت SCIM پیکربندی نشده است
         user_count: کاربران
       token_list_component:
-        description: توکن‌هایی که اینجا تولید می‌کنید می‌توانند برای دسترسی به OpenProject SCIM API توسط یک کلاینت SCIM استفاده شوند.
+        description: توکن‌هایی که اینجا تولید می‌کنید می‌توانند برای دسترسی به PrvisProjects SCIM API توسط یک کلاینت SCIM استفاده شوند.
         heading: توکن‌ها
         label_add_token: توکن
         label_aria_add_token: افزودن توکن
@@ -2200,7 +2200,7 @@ fa:
             one: "... %{count} پروژه دیگر"
             other: "... %{count} پروژه دیگر"
         banner:
-          existing_identifiers_notice: 'شناسه‌های موجود %{project_count} پروژه الزامات شناسه‌های معنایی مبتنی بر پروژه را برآورده نمی‌کنند. OpenProject می‌تواند آن‌ها را به‌طور خودکار مطابق نمونه‌های زیر به‌روزرسانی کند. برای به‌روزرسانی شناسه همه پروژه‌ها به این روش و فعال‌سازی شناسه‌های معنایی مبتنی بر پروژه، روی «تبدیل شناسه‌ها» کلیک کنید.
+          existing_identifiers_notice: 'شناسه‌های موجود %{project_count} پروژه الزامات شناسه‌های معنایی مبتنی بر پروژه را برآورده نمی‌کنند. PrvisProjects می‌تواند آن‌ها را به‌طور خودکار مطابق نمونه‌های زیر به‌روزرسانی کند. برای به‌روزرسانی شناسه همه پروژه‌ها به این روش و فعال‌سازی شناسه‌های معنایی مبتنی بر پروژه، روی «تبدیل شناسه‌ها» کلیک کنید.
 
             '
         box_header:
@@ -2536,7 +2536,7 @@ fa:
     work_package_id: بسته کاری
   authentication:
     instructions:
-      additional_form_action_urls: 'فقط زمانی از این گزینه استفاده کنید که ورود به سامانه به دلیل هدایت مرورگر توسط ارائه‌دهنده هویت به سرورهای دیگر ناموفق باشد. در هر سطر یک نشانی URL وارد کنید؛ مثلاً نشانی‌ای که در کنسول مرورگر به‌عنوان مسدودشده نمایش داده شده است. هنگام ورود، OpenProject تغییرمسیر به میزبان‌های این نشانی‌ها را مجاز می‌کند.
+      additional_form_action_urls: 'فقط زمانی از این گزینه استفاده کنید که ورود به سامانه به دلیل هدایت مرورگر توسط ارائه‌دهنده هویت به سرورهای دیگر ناموفق باشد. در هر سطر یک نشانی URL وارد کنید؛ مثلاً نشانی‌ای که در کنسول مرورگر به‌عنوان مسدودشده نمایش داده شده است. هنگام ورود، PrvisProjects تغییرمسیر به میزبان‌های این نشانی‌ها را مجاز می‌کند.
 
         '
     login_and_registration: ورود و ثبت‌نام
@@ -2561,7 +2561,7 @@ fa:
       button:
         button_label: برچسب دکمه
         label: فشردن دکمه
-      more_coming: OpenProject به‌زودی انواع بیشتری از محرک‌ها را اضافه می‌کند.
+      more_coming: PrvisProjects به‌زودی انواع بیشتری از محرک‌ها را اضافه می‌کند.
       name: محرک‌ها
   background_jobs:
     status:
@@ -2589,7 +2589,7 @@ fa:
       checkbox_confirmation_reset: می‌دانم که توکن نسخه پشتیبان موجود نامعتبر خواهد شد
       heading_create: ایجاد توکن نسخه پشتیبان
       heading_reset: بازنشانی توکن نسخه پشتیبان
-      implications: 'فعال‌سازی نسخه پشتیبان به هر کاربر دارای مجوزهای لازم و این توکن اجازه می‌دهد نسخه‌ای پشتیبان شامل همه داده‌های این نصب OpenProject را دانلود کند. این شامل داده‌های همه کاربران دیگر نیز می‌شود.
+      implications: 'فعال‌سازی نسخه پشتیبان به هر کاربر دارای مجوزهای لازم و این توکن اجازه می‌دهد نسخه‌ای پشتیبان شامل همه داده‌های این نصب PrvisProjects را دانلود کند. این شامل داده‌های همه کاربران دیگر نیز می‌شود.
 
         '
       info: 'برای ایجاد نسخه پشتیبان باید یک توکن نسخه پشتیبان تولید کنید. هر بار که درخواست نسخه پشتیبان می‌کنید باید این توکن را ارائه دهید. با حذف توکن نسخه پشتیبان می‌توانید پشتیبان‌گیری را برای این کاربر غیرفعال کنید.
@@ -2931,7 +2931,7 @@ fa:
     no_results_title_text: در حال حاضر هیچ فیلد سفارشی وجود ندارد.
     no_role_assigment: بدون تخصیص نقش
     overview:
-      description: 'در OpenProject می‌توانید به بسته‌های کاری، پروفایل کاربران و حتی رکوردهای ثبت زمان، فیلد سفارشی اضافه کنید. تنظیمات مربوط به این فیلدها به بخش‌های مرتبط منتقل شده‌اند:'
+      description: 'در PrvisProjects می‌توانید به بسته‌های کاری، پروفایل کاربران و حتی رکوردهای ثبت زمان، فیلد سفارشی اضافه کنید. تنظیمات مربوط به این فیلدها به بخش‌های مرتبط منتقل شده‌اند:'
       heading: تنظیمات منتقل شده‌اند
     placeholder_version_select: ابتدا باید بسته کاری یا پروژه انتخاب شود
     project_specific_values:
@@ -3245,7 +3245,7 @@ fa:
       already_retrieved: 'توکن Enterprise آزمایشی شما قبلاً دریافت شده است. لطفاً ایمیل‌های خود را برای توکن پیوست‌شده بررسی کنید. اگر به توکن جدید نیاز دارید با تیم پشتیبانی ما تماس بگیرید.
 
         '
-      confirmation_info: 'در تاریخ %{date} ایمیلی به %{email} فرستادیم که همه اطلاعات لازم برای شروع دوره آزمایشی رایگان OpenProject Enterprise را دارد. لطفاً صندوق ورودی خود را بررسی کنید و برای شروع دوره آزمایشی ۱۴روزه روی پیوند تأیید کلیک کنید.
+      confirmation_info: 'در تاریخ %{date} ایمیلی به %{email} فرستادیم که همه اطلاعات لازم برای شروع دوره آزمایشی رایگان PrvisProjects Enterprise را دارد. لطفاً صندوق ورودی خود را بررسی کنید و برای شروع دوره آزمایشی ۱۴روزه روی پیوند تأیید کلیک کنید.
 
         '
       confirmation_subline: 'لطفاً صندوق ورودی خود را بررسی و مراحل شروع دوره آزمایشی رایگان ۱۴روزه را دنبال کنید.
@@ -3254,13 +3254,13 @@ fa:
       consent: با [شرایط استفاده](tos_url) و [سیاست حریم خصوصی](privacy_url) موافقم.
       domain_caption: توکن برای Hostname فعلی پیکربندی‌شده شما معتبر خواهد بود.
       not_found: درخواست توکن آزمایشی داده‌اید، اما آن درخواست دیگر در دسترس نیست. لطفاً دوباره تلاش کنید.
-      receive_newsletter: می‌خواهم [خبرنامه](newsletter_url) OpenProject را دریافت کنم.
+      receive_newsletter: می‌خواهم [خبرنامه](newsletter_url) PrvisProjects را دریافت کنم.
       request_again: درخواست دوباره
       resend_action: ارسال مجدد ایمیل تأیید
       successfully_saved: توکن Enterprise آزمایشی شما با موفقیت دریافت شد.
       token_sent: توکن آزمایشی درخواست شد
       wait_for_confirmation: برای تأیید نشانی شما و دریافت توکن آزمایشی، ایمیلی ارسال کردیم.
-      welcome_description: با نسخه OpenProject Enterprise یک نمای سریع از مدیریت پروژه و همکاری تیمی دریافت کنید.
+      welcome_description: با نسخه PrvisProjects Enterprise یک نمای سریع از مدیریت پروژه و همکاری تیمی دریافت کنید.
       welcome_title: نمای کلی سریع قابلیت‌ها
     upsell:
       already_have_token: 'از قبل توکن دارید؟ با دکمه زیر آن را اضافه کنید تا به طرح Enterprise خریداری‌شده ارتقا دهید.
@@ -3277,7 +3277,7 @@ fa:
         premium_features: افزونه‌های Enterprise
         premium_features_text: بردهای Agile، پوسته و لوگوی سفارشی، نمودارها، گردش‌کارهای هوشمند با اقدام‌های سفارشی، جستجوی Full-text در پیوست‌های بسته کاری و فیلدهای سفارشی چندانتخابی.
         professional_support: پشتیبانی حرفه‌ای
-        professional_support_text: از مهندسان ارشد پشتیبانی با دانش تخصصی اجرای OpenProject در محیط‌های حیاتی کسب‌وکار، پشتیبانی قابل‌اعتماد و نزدیک دریافت کنید.
+        professional_support_text: از مهندسان ارشد پشتیبانی با دانش تخصصی اجرای PrvisProjects در محیط‌های حیاتی کسب‌وکار، پشتیبانی قابل‌اعتماد و نزدیک دریافت کنید.
       buy_now_button: خرید
       calculated_values:
         description: مقادیر محاسبه‌شده به شما اجازه می‌دهند یک ویژگی مبتنی بر فرمول ریاضی با استفاده از مقادیر عددی و سایر ویژگی‌ها و فیلدهای سفارشی پروژه ایجاد کنید.
@@ -3291,7 +3291,7 @@ fa:
       customize_life_cycle:
         description: مرحله‌های پروژه متفاوت از موارد ارائه‌شده در برنامه‌ریزی چرخه پروژه PM2 ایجاد و سازمان‌دهی کنید.
       define_custom_style:
-        description: نصب OpenProject خود را با لوگو و رنگ‌های خودتان سفارشی کنید.
+        description: نصب PrvisProjects خود را با لوگو و رنگ‌های خودتان سفارشی کنید.
         more_info: 'توجه: لوگوی استفاده‌شده به‌صورت عمومی قابل دسترسی خواهد بود.'
         title: پوسته رنگ و لوگوی سفارشی
       edit_attribute_groups:
@@ -3301,7 +3301,7 @@ fa:
           related: افزودن جدول بسته‌های کاری مرتبط
           rename: تغییرنام بخش‌های ویژگی
       hide_banner: پنهان‌کردن این بنر
-      homescreen_description: 'طرح‌های Enterprise نسخه Community در OpenProject را با [افزونه‌های Enterprise](enterprise_url) و پشتیبانی حرفه‌ای تکمیل می‌کنند و برای سازمان‌هایی که OpenProject را در محیط‌های حیاتی اجرا می‌کنند مناسب‌اند.
+      homescreen_description: 'طرح‌های Enterprise نسخه Community در PrvisProjects را با [افزونه‌های Enterprise](enterprise_url) و پشتیبانی حرفه‌ای تکمیل می‌کنند و برای سازمان‌هایی که PrvisProjects را در محیط‌های حیاتی اجرا می‌کنند مناسب‌اند.
 
         '
       homescreen_subline: با ارتقا، از یک پروژه متن‌باز نیز پشتیبانی خواهید کرد.
@@ -3317,7 +3317,7 @@ fa:
         description: احراز هویت یکپارچه و امن برای فضای ذخیره‌سازی Nextcloud را با ورود یکپارچه فعال کنید. مدیریت دسترسی را ساده و استفاده کاربران را راحت‌تر کنید.
         title: ورود یکپارچه برای فضای ذخیره‌سازی Nextcloud
       placeholder_users:
-        description: 'کاربران جایگزین راهی برای تخصیص بسته‌های کاری به افرادی هستند که عضو پروژه شما نیستند. این قابلیت در سناریوهای مختلف مفید است؛ برای مثال زمانی که باید وظایف منبعی را که هنوز نام‌گذاری یا در دسترس نشده پیگیری کنید، یا وقتی نمی‌خواهید آن فرد به OpenProject دسترسی داشته باشد اما همچنان می‌خواهید وظایف تخصیص‌یافته به او را پیگیری کنید.
+        description: 'کاربران جایگزین راهی برای تخصیص بسته‌های کاری به افرادی هستند که عضو پروژه شما نیستند. این قابلیت در سناریوهای مختلف مفید است؛ برای مثال زمانی که باید وظایف منبعی را که هنوز نام‌گذاری یا در دسترس نشده پیگیری کنید، یا وقتی نمی‌خواهید آن فرد به PrvisProjects دسترسی داشته باشد اما همچنان می‌خواهید وظایف تخصیص‌یافته به او را پیگیری کنید.
 
           '
         title: کاربران جایگزین
@@ -3336,7 +3336,7 @@ fa:
       readonly_work_packages:
         description: بسته‌های کاری را برای وضعیت‌های مشخص فقط‌خواندنی کنید.
       scim_api:
-        description: مدیریت کاربران در OpenProject را با یکپارچه‌سازی سرویس‌های هویت خارجی مانند Microsoft Entra یا Keycloak از طریق SCIM Server API خودکار کنید. از طرح Enterprise Corporate به بعد در دسترس است.
+        description: مدیریت کاربران در PrvisProjects را با یکپارچه‌سازی سرویس‌های هویت خارجی مانند Microsoft Entra یا Keycloak از طریق SCIM Server API خودکار کنید. از طرح Enterprise Corporate به بعد در دسترس است.
         title: کلاینت‌های SCIM
       sso_auth_providers:
         description: با استفاده از SAML یا OpenID Connect به کاربران اجازه دهید از طریق ارائه‌دهندگان خارجی SSO وارد شوند تا دسترسی یکپارچه و اتصال با سیستم‌های هویتی موجود فراهم شود.
@@ -3348,7 +3348,7 @@ fa:
       trial_text: این قابلیت در دوره آزمایشی Enterprise فعال شما گنجانده شده است.
       unlimited: نامحدود
       virus_scanning:
-        description: اطمینان حاصل کنید فایل‌های بارگذاری‌شده در OpenProject پیش از دسترسی سایر کاربران برای ویروس اسکن می‌شوند.
+        description: اطمینان حاصل کنید فایل‌های بارگذاری‌شده در PrvisProjects پیش از دسترسی سایر کاربران برای ویروس اسکن می‌شوند.
       weighted_item_lists:
         description: فهرست‌های آیتم وزن‌دار امکان ایجاد فهرستی با مقادیر عددی زیربنایی مرتبط را می‌دهند.
       work_package_sharing:
@@ -3392,7 +3392,7 @@ fa:
   error_check_user_and_role: لطفاً یک کاربر و یک نقش انتخاب کنید.
   error_code: خطای %{code}
   error_color_could_not_be_saved: رنگ ذخیره نشد
-  error_cookie_missing: Cookie مربوط به OpenProject وجود ندارد. لطفاً مطمئن شوید Cookieها فعال هستند، زیرا این برنامه بدون آن‌ها درست کار نمی‌کند.
+  error_cookie_missing: Cookie مربوط به PrvisProjects وجود ندارد. لطفاً مطمئن شوید Cookieها فعال هستند، زیرا این برنامه بدون آن‌ها درست کار نمی‌کند.
   error_custom_option_not_found: گزینه وجود ندارد.
   error_enterprise_activation_user_limit: حساب شما فعال نشد (سقف کاربران پر شده است). برای دریافت دسترسی با مدیر خود تماس بگیرید.
   error_enterprise_plan_needed: برای انجام این اقدام به طرح Enterprise %{plan} نیاز دارید.
@@ -3406,7 +3406,7 @@ fa:
   error_journal_attribute_not_present: ژورنال شامل ویژگی %{attribute} نیست.
   error_menu_item_not_created: آیتم منو اضافه نشد
   error_menu_item_not_saved: آیتم منو ذخیره نشد
-  error_migrations_are_pending: نصب OpenProject شما Migrationهای پایگاه‌داده در انتظار دارد. احتمالاً در آخرین ارتقا اجرای Migrationها را از قلم انداخته‌اید. برای ارتقای صحیح نصب، راهنمای ارتقا را بررسی کنید.
+  error_migrations_are_pending: نصب PrvisProjects شما Migrationهای پایگاه‌داده در انتظار دارد. احتمالاً در آخرین ارتقا اجرای Migrationها را از قلم انداخته‌اید. برای ارتقای صحیح نصب، راهنمای ارتقا را بررسی کنید.
   error_migrations_visit_upgrade_guides: مستندات راهنمای ارتقا را مشاهده کنید
   error_must_be_project_member: باید عضو پروژه باشد
   error_no_default_work_package_status: هیچ وضعیت پیش‌فرضی برای بسته کاری تعریف نشده است. پیکربندی را بررسی کنید (به «مدیریت -> وضعیت‌های بسته کاری» بروید).
@@ -3470,7 +3470,7 @@ fa:
   export:
     demo:
       button_text: تولید PDF آزمایشی
-      footer: تولیدشده توسط OpenProject
+      footer: تولیدشده توسط PrvisProjects
       heading: PDF آزمایشی
     dialog:
       columns:
@@ -3565,8 +3565,8 @@ fa:
   external_link_warning:
     continue_button: ادامه به وب‌سایت خارجی
     continue_message: مطمئنید می‌خواهید به پیوند خارجی زیر بروید؟
-    title: خروج از OpenProject
-    warning_message: در آستانه ترک OpenProject و بازدید از یک وب‌سایت خارجی هستید. توجه داشته باشید وب‌سایت‌های خارجی تحت کنترل ما نیستند و ممکن است سیاست‌های حریم خصوصی و امنیتی متفاوتی داشته باشند.
+    title: خروج از PrvisProjects
+    warning_message: در آستانه ترک PrvisProjects و بازدید از یک وب‌سایت خارجی هستید. توجه داشته باشید وب‌سایت‌های خارجی تحت کنترل ما نیستند و ممکن است سیاست‌های حریم خصوصی و امنیتی متفاوتی داشته باشند.
   extraction:
     available:
       catdoc: Catdoc در دسترس است (اختیاری)
@@ -3818,7 +3818,7 @@ fa:
       projects: جدیدترین پروژه‌های قابل مشاهده در این نمونه.
       users: جدیدترین کاربران ثبت‌نام‌شده در این نمونه.
     blocks:
-      community: جامعه OpenProject
+      community: جامعه PrvisProjects
       new_features:
         '18_0':
           new_features_list:
@@ -3831,7 +3831,7 @@ fa:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -3847,7 +3847,7 @@ fa:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'این نسخه شامل قابلیت‌ها و بهبودهای جدید متنوعی است، از جمله:
@@ -3859,7 +3859,7 @@ fa:
       upsell:
         title: ارتقا به نسخه Enterprise
     links:
-      blog: وبلاگ OpenProject
+      blog: وبلاگ PrvisProjects
       faq: سؤالات متداول
       forums: انجمن جامعه
       glossary: واژه‌نامه
@@ -3961,7 +3961,7 @@ fa:
       meeting_outcome_recorded_html: "<strong>به‌عنوان نتیجه جلسه اضافه شد</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: محاسبه پیشرفت به‌روزرسانی شد
       status_changed: وضعیت «%{status_name}»
-      system_update: 'به‌روزرسانی سیستم OpenProject:'
+      system_update: 'به‌روزرسانی سیستم PrvisProjects:'
       total_percent_complete_mode_changed_to_simple_average: محاسبه مجموع ٪ تکمیل اکنون براساس میانگین ساده فقط مقادیر ٪ تکمیل انجام می‌شود.
       total_percent_complete_mode_changed_to_work_weighted_average: محاسبه مجموع ٪ تکمیل اکنون براساس کار وزن‌دهی می‌شود.
       type_changed: Status updated
@@ -4129,7 +4129,7 @@ fa:
   label_custom_field_plural: فیلدهای سفارشی
   label_custom_pdf_export_settings: تنظیمات سفارشی خروجی PDF
   label_custom_style: طراحی
-  label_custom_style_description: ظاهر OpenProject را با انتخاب پوسته، رنگ‌های پیش‌فرض برنامه و ظاهر خروجی‌ها مطابق سلیقه خود تنظیم کنید.
+  label_custom_style_description: ظاهر PrvisProjects را با انتخاب پوسته، رنگ‌های پیش‌فرض برنامه و ظاهر خروجی‌ها مطابق سلیقه خود تنظیم کنید.
   label_custom_touch_icon: Touch Icon سفارشی
   label_custom_value_no_longer_available: "(مقدار دیگر در دسترس نیست)"
   label_dashboard: داشبورد
@@ -4156,7 +4156,7 @@ fa:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(نسخه حذف‌شده)"
   label_departments: سازمان
-  label_departments_description_html: 'ساختار شرکت خود را با ایجاد واحدهای سازمانی و زیرواحدها به‌صورت سلسله‌مراتبی تعریف کنید. این کار امکان بازتاب خطوط گزارش‌دهی و حفظ نمایی شفاف و ساختاریافته از سازمان در OpenProject را فراهم می‌کند. همچنین می‌توانید ساختار سازمانی موجود را از طریق [همگام‌سازی واحدهای سازمانی LDAP](ldap_docs_article) وارد کنید.
+  label_departments_description_html: 'ساختار شرکت خود را با ایجاد واحدهای سازمانی و زیرواحدها به‌صورت سلسله‌مراتبی تعریف کنید. این کار امکان بازتاب خطوط گزارش‌دهی و حفظ نمایی شفاف و ساختاریافته از سازمان در PrvisProjects را فراهم می‌کند. همچنین می‌توانید ساختار سازمانی موجود را از طریق [همگام‌سازی واحدهای سازمانی LDAP](ldap_docs_article) وارد کنید.
 
     '
   label_descending: نزولی
@@ -4423,7 +4423,7 @@ fa:
   label_open_menu: بازکردن منو
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: باز
-  label_openproject_website: وب‌سایت OpenProject
+  label_openproject_website: وب‌سایت PrvisProjects
   label_operator_all: خالی نیست
   label_operator_equals_all: است (AND)
   label_operator_equals_or: است (OR)
@@ -4782,24 +4782,24 @@ fa:
   label_zen_mode: حالت Zen
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'اختیاری: کلید ویژگی در LDAP که <strong>در صورت وجود</strong> کاربر OpenProject را به‌عنوان مدیر مشخص می‌کند. در صورت تردید خالی بگذارید.'
+      admin_map_html: 'اختیاری: کلید ویژگی در LDAP که <strong>در صورت وجود</strong> کاربر PrvisProjects را به‌عنوان مدیر مشخص می‌کند. در صورت تردید خالی بگذارید.'
       base_dn: |
-        Base DN زیرشاخه‌ای از LDAP را وارد کنید که می‌خواهید OpenProject در آن کاربران و گروه‌ها را جستجو کند.
-        OpenProject فقط در همین زیرشاخه نام‌های کاربری ارائه‌شده را فیلتر می‌کند.
+        Base DN زیرشاخه‌ای از LDAP را وارد کنید که می‌خواهید PrvisProjects در آن کاربران و گروه‌ها را جستجو کند.
+        PrvisProjects فقط در همین زیرشاخه نام‌های کاربری ارائه‌شده را فیلتر می‌کند.
         نمونه: ou=users,dc=example,dc=com
       filter_string: |
         یک فیلتر اختیاری RFC4515 اضافه کنید تا روی نتایج کاربران فیلترشده در LDAP اعمال شود.
-        از این فیلتر می‌توان برای محدودکردن مجموعه کاربرانی استفاده کرد که OpenProject برای احراز هویت و همگام‌سازی گروه‌ها پیدا می‌کند.
+        از این فیلتر می‌توان برای محدودکردن مجموعه کاربرانی استفاده کرد که PrvisProjects برای احراز هویت و همگام‌سازی گروه‌ها پیدا می‌کند.
       filter_string_concat: |
-        OpenProject برای شناسایی رکورد، همیشه براساس ویژگی ورود ارائه‌شده توسط کاربر فیلتر می‌کند. اگر اینجا فیلتری ارائه کنید،
+        PrvisProjects برای شناسایی رکورد، همیشه براساس ویژگی ورود ارائه‌شده توسط کاربر فیلتر می‌کند. اگر اینجا فیلتری ارائه کنید،
         با AND به آن افزوده می‌شود. به‌طور پیش‌فرض فیلتر جامع (objectClass=*) استفاده خواهد شد.
-      generic_map: کلید ویژگی در LDAP که به ویژگی `%{attribute}` در OpenProject نگاشت می‌شود
+      generic_map: کلید ویژگی در LDAP که به ویژگی `%{attribute}` در PrvisProjects نگاشت می‌شود
       host: نام میزبان یا نشانی IP مربوط به LDAP
       login_map: کلید ویژگی در LDAP که برای شناسایی نام کاربری یکتا استفاده می‌شود. معمولاً `uid` یا `samAccountName` خواهد بود.
       name: نام دلخواه برای اتصال LDAP
       onthefly_register: |
-        اگر این گزینه را فعال کنید، OpenProject هنگام اولین احراز هویت کاربران، آن‌ها را به‌طور خودکار از ورودی LDAP ایجاد می‌کند.
-        اگر می‌خواهید فقط حساب‌های موجود در OpenProject بتوانند از طریق LDAP احراز هویت کنند، این گزینه را فعال نکنید!
+        اگر این گزینه را فعال کنید، PrvisProjects هنگام اولین احراز هویت کاربران، آن‌ها را به‌طور خودکار از ورودی LDAP ایجاد می‌کند.
+        اگر می‌خواهید فقط حساب‌های موجود در PrvisProjects بتوانند از طریق LDAP احراز هویت کنند، این گزینه را فعال نکنید!
       system_user_dn_html: |
         DN کاربر سیستمی مورد استفاده برای دسترسی فقط‌خواندنی را وارد کنید.
         <br>
@@ -4814,7 +4814,7 @@ fa:
     sync_failed: 'همگام‌سازی از LDAP ناموفق بود: %{message}.'
     system_account: حساب سیستمی
     system_account_legend: |
-      OpenProject برای جستجوی کاربران و گروه‌ها در درخت LDAP به دسترسی فقط‌خواندنی از طریق یک حساب سیستمی نیاز دارد.
+      PrvisProjects برای جستجوی کاربران و گروه‌ها در درخت LDAP به دسترسی فقط‌خواندنی از طریق یک حساب سیستمی نیاز دارد.
       لطفاً اعتبارنامه‌های Bind آن کاربر سیستمی را در بخش زیر مشخص کنید.
     technical_warning: |
       این فرم LDAP به دانش فنی درباره تنظیمات LDAP / Active Directory شما نیاز دارد.
@@ -4836,7 +4836,7 @@ fa:
 
         '
     user_settings: نگاشت ویژگی‌ها
-    user_settings_legend: 'فیلدهای زیر مربوط به نحوه ایجاد کاربران OpenProject از ورودی‌های LDAP و ویژگی‌های LDAP مورد استفاده برای تعریف ویژگی‌های کاربر OpenProject (نگاشت ویژگی‌ها) هستند.
+    user_settings_legend: 'فیلدهای زیر مربوط به نحوه ایجاد کاربران PrvisProjects از ورودی‌های LDAP و ویژگی‌های LDAP مورد استفاده برای تعریف ویژگی‌های کاربر PrvisProjects (نگاشت ویژگی‌ها) هستند.
 
       '
   link: پیوند
@@ -4971,19 +4971,19 @@ fa:
   mail_body_backup_token_info: توکن قبلی دیگر معتبر نیست.
   mail_body_backup_token_reset_admin_info: پشتیبان گیری توکن برای کاربر %{user} بازنشانی(ریست) شد.
   mail_body_backup_token_reset_user_info: پشتیبان گیری توکن شما بازنشانی شد.
-  mail_body_backup_token_warning: اگر این کار توسط شما انجام نشده، فوراً وارد OpenProject شوید و آن را دوباره بازنشانی کنید.
+  mail_body_backup_token_warning: اگر این کار توسط شما انجام نشده، فوراً وارد PrvisProjects شوید و آن را دوباره بازنشانی کنید.
   mail_body_backup_waiting_period: توکن جدید تا %{hours} ساعت دیگر فعال خواهد شد.
   mail_body_group_reminder: "%{count} بسته کاری که به گروه «%{group}» تخصیص یافته‌اند در %{days} روز آینده سررسید می‌شوند:"
-  mail_body_incoming_email_error: ایمیلی که به OpenProject ارسال کردید قابل پردازش نبود.
+  mail_body_incoming_email_error: ایمیلی که به PrvisProjects ارسال کردید قابل پردازش نبود.
   mail_body_incoming_email_error_in_reply_to: در %{received_at}، %{from_email} نوشت
   mail_body_incoming_email_error_logs: Logها
   mail_body_lost_password: 'برای تغییر گذرواژه، روی پیوند زیر کلیک کنید:'
   mail_body_register: 'به %{app_title} خوش آمدید. لطفاً با کلیک روی این پیوند حساب خود را فعال کنید:'
-  mail_body_register_closing: تیم OpenProject شما
+  mail_body_register_closing: تیم PrvisProjects شما
   mail_body_register_ending: در ارتباط بمانید! با احترام،
   mail_body_register_header_title: ایمیل دعوت عضو پروژه
   mail_body_register_links_html: |
-    می‌توانید کانال YouTube ما (%{youtube_link}) را ببینید؛ در آن Webinar (%{webinar_link}) و ویدیوهای «شروع کار» (%{get_started_link}) ارائه می‌کنیم تا نخستین گام‌های شما در OpenProject تا حد ممکن آسان باشد.
+    می‌توانید کانال YouTube ما (%{youtube_link}) را ببینید؛ در آن Webinar (%{webinar_link}) و ویدیوهای «شروع کار» (%{get_started_link}) ارائه می‌کنیم تا نخستین گام‌های شما در PrvisProjects تا حد ممکن آسان باشد.
     <br />
     اگر سؤال دیگری دارید، مستندات ما (%{documentation_link}) را ببینید یا با مدیر خود تماس بگیرید.
   mail_body_register_user: "%{name} عزیز،"
@@ -5018,14 +5018,14 @@ fa:
   mail_subject_account_activation_request: درخواست فعال‌سازی حساب %{value}
   mail_subject_backup_ready: پشتیبان گیری شما آماده است
   mail_subject_backup_token_reset: بازنشانی توکن نسخه پشتیبان
-  mail_subject_incoming_email_error: ایمیلی که به OpenProject ارسال کردید قابل پردازش نبود
+  mail_subject_incoming_email_error: ایمیلی که به PrvisProjects ارسال کردید قابل پردازش نبود
   mail_subject_lost_password: گذرواژه %{value} شما
   mail_subject_register: فعال‌سازی حساب %{value} شما
   mail_subject_wiki_content_added: صفحه Wiki «%{id}» اضافه شده است
   mail_subject_wiki_content_updated: صفحه Wiki «%{id}» به‌روزرسانی شده است
   mail_user_activation_limit_reached:
     message_html: |
-      کاربر جدیدی (%{email}) تلاش کرد در محیط OpenProject تحت مدیریت شما (%{host}) حساب ایجاد کند.
+      کاربر جدیدی (%{email}) تلاش کرد در محیط PrvisProjects تحت مدیریت شما (%{host}) حساب ایجاد کند.
       کاربر نمی‌تواند حساب خود را فعال کند، زیرا سقف کاربران پر شده است.
     steps:
       a: طرح پرداخت خود را ارتقا دهید ([اینجا](upgrade_url))
@@ -5034,7 +5034,7 @@ fa:
     subject: سقف فعال‌سازی کاربر پر شده است
   mcp_configurations:
     server_url_component:
-      caption: نشانی‌ای که OpenProject MCP Server از طریق آن قابل دسترسی خواهد بود. برای راه‌اندازی کلاینت‌های MCP الزامی است.
+      caption: نشانی‌ای که PrvisProjects MCP Server از طریق آن قابل دسترسی خواهد بود. برای راه‌اندازی کلاینت‌های MCP الزامی است.
       label: نشانی سرور
   members:
     columns:
@@ -5161,7 +5161,7 @@ fa:
   my_account:
     access_tokens:
       access_tokens: توکن‌های دسترسی
-      description: توکن‌های Provider توسط OpenProject صادر می‌شوند و به برنامه‌های دیگر اجازه دسترسی به آن را می‌دهند. توکن‌های Client توسط برنامه‌های دیگر صادر می‌شوند و به OpenProject اجازه دسترسی به آن‌ها را می‌دهند.
+      description: توکن‌های Provider توسط PrvisProjects صادر می‌شوند و به برنامه‌های دیگر اجازه دسترسی به آن را می‌دهند. توکن‌های Client توسط برنامه‌های دیگر صادر می‌شوند و به PrvisProjects اجازه دسترسی به آن‌ها را می‌دهند.
       expired_on: منقضی‌شده در %{date}
       headers:
         action: اقدام
@@ -5171,7 +5171,7 @@ fa:
         blank_title: بدون توکن iCalendar
         disabled_text: اشتراک‌های iCalendar توسط مدیر فعال نشده‌اند. برای استفاده از این قابلیت با مدیر خود تماس بگیرید.
         table_title: توکن‌های iCalendar
-        text_hint_link: توکن‌های iCalendar به کاربران اجازه می‌دهند [در تقویم‌های OpenProject مشترک شوند](docs_url) و اطلاعات به‌روز بسته‌های کاری را از کلاینت‌های خارجی ببینند.
+        text_hint_link: توکن‌های iCalendar به کاربران اجازه می‌دهند [در تقویم‌های PrvisProjects مشترک شوند](docs_url) و اطلاعات به‌روز بسته‌های کاری را از کلاینت‌های خارجی ببینند.
         title: iCalendar
       indefinite_expiration: هرگز
       no_results:
@@ -5183,7 +5183,7 @@ fa:
         blank_title: بدون توکن برنامه OAuth
         last_refreshed_at: آخرین Refresh در
         table_title: توکن‌های برنامه OAuth
-        text_hint: توکن‌های برنامه OAuth به برنامه‌های شخص ثالث اجازه می‌دهند به این نمونه OpenProject متصل شوند.
+        text_hint: توکن‌های برنامه OAuth به برنامه‌های شخص ثالث اجازه می‌دهند به این نمونه PrvisProjects متصل شوند.
         title: OAuth
       oauth_client:
         blank_description: هنوز هیچ توکن کلاینت OAuth وجود ندارد.
@@ -5193,7 +5193,7 @@ fa:
         remove_token: آیا واقعاً می‌خواهید این توکن را حذف کنید؟ باید دوباره در %{integration} وارد شوید.
         removed: توکن کلاینت OAuth با موفقیت حذف شد
         table_title: توکن‌های کلاینت OAuth
-        text_hint: توکن‌های کلاینت OAuth به این نمونه OpenProject اجازه می‌دهند به برنامه‌های خارجی مانند فضاهای ذخیره‌سازی فایل متصل شود.
+        text_hint: توکن‌های کلاینت OAuth به این نمونه PrvisProjects اجازه می‌دهند به برنامه‌های خارجی مانند فضاهای ذخیره‌سازی فایل متصل شود.
         title: OAuth
         unknown_integration: نامشخص
       simple_revoke_confirmation: مطمئنید می‌خواهید این توکن را لغو کنید؟
@@ -5211,7 +5211,7 @@ fa:
         disabled_text: توکن‌های API توسط مدیر فعال نشده‌اند. برای استفاده از این قابلیت با مدیر خود تماس بگیرید.
         static_token_name: توکن API
         table_title: توکن‌های API
-        text_hint: توکن‌های API به برنامه‌های شخص ثالث اجازه می‌دهند از طریق REST APIها با این نمونه OpenProject ارتباط برقرار کنند.
+        text_hint: توکن‌های API به برنامه‌های شخص ثالث اجازه می‌دهند از طریق REST APIها با این نمونه PrvisProjects ارتباط برقرار کنند.
         title: API
       token/rss:
         add_button: توکن RSS
@@ -5220,7 +5220,7 @@ fa:
         disabled_text: توکن‌های RSS توسط مدیر فعال نشده‌اند. برای استفاده از این قابلیت با مدیر خود تماس بگیرید.
         static_token_name: توکن RSS
         table_title: توکن‌های RSS
-        text_hint: توکن‌های RSS به کاربران اجازه می‌دهند از طریق یک RSS Reader خارجی از آخرین تغییرات این نمونه OpenProject باخبر شوند.
+        text_hint: توکن‌های RSS به کاربران اجازه می‌دهند از طریق یک RSS Reader خارجی از آخرین تغییرات این نمونه PrvisProjects باخبر شوند.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5303,7 +5303,7 @@ fa:
       no_results_content_text: افزودن خبر
       no_results_title_text: در حال حاضر خبری برای گزارش وجود ندارد.
   no_results_title_text: هم اکنون نوشته برای نمایش وجود ندارد.
-  noscript_description: برای استفاده از OpenProject باید JavaScript را فعال کنید!
+  noscript_description: برای استفاده از PrvisProjects باید JavaScript را فعال کنید!
   noscript_heading: JavaScript غیرفعال است
   noscript_learn_more: اطلاعات بیشتر
   note: یادداشت
@@ -5329,7 +5329,7 @@ fa:
   notice_account_updated: حساب با موفقیت به‌روزرسانی شد.
   notice_account_wrong_password: گذرواژه نادرست
   notice_activation_failed: حساب فعال نشد.
-  notice_attachment_migration_wiki_page: 'این صفحه هنگام به‌روزرسانی OpenProject به‌طور خودکار ایجاد شده است و شامل همه پیوست‌هایی است که قبلاً به %{container_type} «%{container_name}» مرتبط بودند.
+  notice_attachment_migration_wiki_page: 'این صفحه هنگام به‌روزرسانی PrvisProjects به‌طور خودکار ایجاد شده است و شامل همه پیوست‌هایی است که قبلاً به %{container_type} «%{container_name}» مرتبط بودند.
 
     '
   notice_auth_stage_error: اعتبار سنجی مرحله '%{stage}' شکست خورد.
@@ -5442,7 +5442,7 @@ fa:
         confidential: اگر برنامه می‌تواند رمز محرمانه کلاینت را محفوظ نگه دارد، این گزینه را فعال کنید. برنامه‌های بومی موبایل و برنامه‌های تک‌صفحه‌ای معمولاً چنین قابلیتی ندارند، ولی برنامه‌های وب می‌توانند.
         enabled: این برنامه را فعال کنید تا اجازه دریافت توکن دسترسی داشته باشد.
         name: نام برنامه شما که هنگام صدور مجوز به کاربران نشان داده می‌شود.
-        page_description: OAuth به برنامه‌های دیگر اجازه می‌دهد با OpenProject یکپارچه شوند و از طرف کاربران شما توکن دسترسی دریافت کنند.
+        page_description: OAuth به برنامه‌های دیگر اجازه می‌دهد با PrvisProjects یکپارچه شوند و از طرف کاربران شما توکن دسترسی دریافت کنند.
         redirect_uri_html: 'نشانی‌های مجازی که کاربران مجاز می‌توانند به آن‌ها هدایت شوند. در هر خط یک نشانی وارد کنید. اگر برنامه شما به نشانی بازگشت نیاز ندارد، از نشانی زیر استفاده کنید:
 
           '
@@ -5458,18 +5458,18 @@ fa:
       cancel: لغو و رد مجوز.
       prompt_html: به <strong>%{application_name}</strong> اجازه استفاده از حساب <em>%{login}</em> داده شود؟
       title: مجوزدهی %{application_name}
-      wants_to_access_html: 'این برنامه درخواست دسترسی به حساب OpenProject شما را دارد. <br/> <strong>مجوزهای زیر را درخواست کرده است:</strong>
+      wants_to_access_html: 'این برنامه درخواست دسترسی به حساب PrvisProjects شما را دارد. <br/> <strong>مجوزهای زیر را درخواست کرده است:</strong>
 
         '
     authorization_error: خطایی در مجوزدهی رخ داده است.
     client_credentials: کاربر مورد استفاده برای Client Credentials
-    client_credentials_impersonation: 'OpenProject به‌صورت پیش‌فرض مجوزدهی OAuth 2.0 را از طریق [جریان کد مجوز](authorization_code) فراهم می‌کند. می‌توانید [جریان اعتبارنامه‌های کلاینت](client_credentials) را نیز فعال کنید، اما باید کاربری را مشخص کنید که درخواست‌ها از طرف او انجام شوند.
+    client_credentials_impersonation: 'PrvisProjects به‌صورت پیش‌فرض مجوزدهی OAuth 2.0 را از طریق [جریان کد مجوز](authorization_code) فراهم می‌کند. می‌توانید [جریان اعتبارنامه‌های کلاینت](client_credentials) را نیز فعال کنید، اما باید کاربری را مشخص کنید که درخواست‌ها از طرف او انجام شوند.
 
       '
     client_credentials_impersonation_set_to: کاربر Client Credentials تنظیم‌شده روی
     client_credentials_impersonation_warning: 'توجه: کلاینت‌هایی که از جریان «Client Credentials» در این برنامه استفاده می‌کنند، مجوزهای این کاربر را خواهند داشت'
     client_id: شناسه کلاینت
-    client_secret_notice: 'این تنها باری است که می‌توانیم Client Secret را نمایش دهیم؛ لطفاً آن را یادداشت و امن نگه دارید. باید مانند گذرواژه با آن رفتار شود و بعداً توسط OpenProject قابل بازیابی نیست.
+    client_secret_notice: 'این تنها باری است که می‌توانیم Client Secret را نمایش دهیم؛ لطفاً آن را یادداشت و امن نگه دارید. باید مانند گذرواژه با آن رفتار شود و بعداً توسط PrvisProjects قابل بازیابی نیست.
 
       '
     confirm_revoke_my_application:
@@ -5490,17 +5490,17 @@ fa:
     my_registered_applications: برنامه‌های OAuth ثبت‌شده
     scopes:
       api_v3: دسترسی به API نسخه ۳
-      api_v3_text: برنامه برای انجام اقدامات از طرف شما، دسترسی کامل خواندن و نوشتن به OpenProject API v3 دریافت خواهد کرد.
+      api_v3_text: برنامه برای انجام اقدامات از طرف شما، دسترسی کامل خواندن و نوشتن به PrvisProjects API v3 دریافت خواهد کرد.
       explanations_admin:
-        api_v3: برنامه برای انجام عملیات از طرف کاربر، دسترسی کامل خواندن و نوشتن به OpenProject API v3 دریافت می‌کند.
-        mcp: برنامه به نقاط پایانی MCP در OpenProject دسترسی می‌یابد. این نقاط پایانی زیرمجموعه‌ای محدود از APIv3 هستند که برای استفاده عامل‌های هوش مصنوعی طراحی شده‌اند.
+        api_v3: برنامه برای انجام عملیات از طرف کاربر، دسترسی کامل خواندن و نوشتن به PrvisProjects API v3 دریافت می‌کند.
+        mcp: برنامه به نقاط پایانی MCP در PrvisProjects دسترسی می‌یابد. این نقاط پایانی زیرمجموعه‌ای محدود از APIv3 هستند که برای استفاده عامل‌های هوش مصنوعی طراحی شده‌اند.
       mcp: دسترسی به پروتکل زمینه مدل (MCP)
-      mcp_text: برنامه به نقاط پایانی MCP در OpenProject دسترسی خواهد داشت. این‌ها زیرمجموعه محدودی از APIv3 هستند که برای استفاده با Agentهای هوش مصنوعی طراحی شده‌اند.
+      mcp_text: برنامه به نقاط پایانی MCP در PrvisProjects دسترسی خواهد داشت. این‌ها زیرمجموعه محدودی از APIv3 هستند که برای استفاده با Agentهای هوش مصنوعی طراحی شده‌اند.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: Authorization Grant در OAuth2 ناموفق بود
       oauth_client_not_found: کلاینت OAuth2 در نقطه پایانی 'callback' (redirect_uri) یافت نشد.
-      oauth_client_not_found_explanation: 'این خطا زمانی ظاهر می‌شود که client_id و client_secret را در OpenProject به‌روزرسانی کرده‌اید، اما فیلد ''Return URI'' در ارائه‌دهنده OAuth2 را به‌روزرسانی نکرده‌اید.
+      oauth_client_not_found_explanation: 'این خطا زمانی ظاهر می‌شود که client_id و client_secret را در PrvisProjects به‌روزرسانی کرده‌اید، اما فیلد ''Return URI'' در ارائه‌دهنده OAuth2 را به‌روزرسانی نکرده‌اید.
 
         '
       oauth_code_not_present: "'code' مربوط به OAuth2 در نقطه پایانی 'callback' (redirect_uri) یافت نشد."
@@ -5513,12 +5513,12 @@ fa:
       oauth_returned_json_error: OAuth2 خطای JSON برگرداند
       oauth_returned_standard_error: OAuth2 خطای داخلی برگرداند
       oauth_state_not_present: "'state' مربوط به OAuth2 در نقطه پایانی 'callback' (redirect_uri) یافت نشد."
-      oauth_state_not_present_explanation: 'از ''state'' برای مشخص‌کردن محل ادامه OpenProject پس از مجوزدهی موفق OAuth2 استفاده می‌شود. نبود ''state'' یک خطای داخلی است که ممکن است هنگام راه‌اندازی رخ دهد. لطفاً با مدیر سیستم تماس بگیرید.
+      oauth_state_not_present_explanation: 'از ''state'' برای مشخص‌کردن محل ادامه PrvisProjects پس از مجوزدهی موفق OAuth2 استفاده می‌شود. نبود ''state'' یک خطای داخلی است که ممکن است هنگام راه‌اندازی رخ دهد. لطفاً با مدیر سیستم تماس بگیرید.
 
         '
       rack_oauth2:
         client_secret_invalid: Client Secret نامعتبر است (client_secret_invalid)
-        invalid_client: OAuth2 Authorization Server، OpenProject را نمی‌شناسد (invalid_client).
+        invalid_client: OAuth2 Authorization Server، PrvisProjects را نمی‌شناسد (invalid_client).
         invalid_grant: OAuth2 Authorization Server از شما می‌خواهد دوباره مجوزدهی کنید (invalid_grant).
         invalid_request: 'OAuth2 Authorization Server با ''invalid_request'' پاسخ داد. این خطا زمانی رخ می‌دهد که چند بار تلاش به مجوزدهی کنید یا مشکلی فنی وجود داشته باشد.
 
@@ -5545,7 +5545,7 @@ fa:
   onboarding:
     heading_getting_started: مشاهده نمای کلی
     select_language: لطفاً زبان خود را انتخاب کنید
-    text_getting_started_description: یک نمای سریع از مدیریت پروژه و همکاری تیمی با OpenProject دریافت کنید. می‌توانید این ویدیو را از منوی راهنما دوباره اجرا کنید.
+    text_getting_started_description: یک نمای سریع از مدیریت پروژه و همکاری تیمی با PrvisProjects دریافت کنید. می‌توانید این ویدیو را از منوی راهنما دوباره اجرا کنید.
     welcome: به %{app_title} خوش آمدید
   op_dry_validation:
     errors:
@@ -5792,7 +5792,7 @@ fa:
   permission_view_all_principals_explanation: 'به کاربران اجازه می‌دهد همه کاربران و گروه‌های سیستم را ببینند، حتی اگر عضو هیچ پروژه یا گروه مشترکی نباشند.
 
     '
-  permission_view_changesets: مشاهده Revisionهای مخزن در OpenProject
+  permission_view_changesets: مشاهده Revisionهای مخزن در PrvisProjects
   permission_view_commit_author_statistics: مشاهده آمار نویسندگان Commit
   permission_view_dashboards: مشاهده داشبوردها
   permission_view_internal_comments: مشاهده دیدگاه‌های داخلی
@@ -5840,10 +5840,10 @@ fa:
     default: "-"
     templated_hint: تولیدشده خودکار از طریق نوع %{type}
   plugin_openproject_auth_plugins:
-    description: یکپارچه‌سازی ارائه‌دهندگان Strategy در OmniAuth برای احراز هویت در OpenProject.
-    name: Pluginهای احراز هویت OpenProject
+    description: یکپارچه‌سازی ارائه‌دهندگان Strategy در OmniAuth برای احراز هویت در PrvisProjects.
+    name: Pluginهای احراز هویت PrvisProjects
   plugin_openproject_auth_saml:
-    description: ارائه‌دهنده OmniAuth SAML را به OpenProject اضافه می‌کند
+    description: ارائه‌دهنده OmniAuth SAML را به PrvisProjects اضافه می‌کند
     name: OmniAuth SAML / ورود یکپارچه
   portfolio:
     count:
@@ -6251,7 +6251,7 @@ fa:
     delete_sucessful: مخزن حذف شد.
     destroy_dialog:
       description: مخزن %{repository_type} در %{path} و همه محتوای آن برای همیشه حذف خواهند شد.
-      description_not_managed: "%{repository_type} پیوندشده در %{url} از پروژه حذف خواهد شد. چون این مخزن توسط OpenProject مدیریت نمی‌شود، محتوای آن حذف نخواهد شد."
+      description_not_managed: "%{repository_type} پیوندشده در %{url} از پروژه حذف خواهد شد. چون این مخزن توسط PrvisProjects مدیریت نمی‌شود، محتوای آن حذف نخواهد شد."
       heading: این %{repository_type} حذف شود؟
       heading_not_managed: این %{repository_type} پیوندشده حذف شود؟
       title: حذف مخزن
@@ -6266,8 +6266,8 @@ fa:
       filesystem_access_failed: 'هنگام دسترسی به مخزن در فایل‌سیستم خطایی رخ داد: %{message}'
       managed_delete: حذف مخزن مدیریت‌شده ممکن نیست.
       managed_delete_local: 'حذف مخزن محلی روی فایل‌سیستم در ''%{path}'' ممکن نیست: %{error_message}'
-      not_manageable: این ارائه‌دهنده مخزن توسط OpenProject قابل مدیریت نیست.
-      path_permission_failed: 'هنگام ایجاد مسیر زیر خطایی رخ داد: %{path}. لطفاً مطمئن شوید OpenProject مجوز نوشتن در آن پوشه را دارد.'
+      not_manageable: این ارائه‌دهنده مخزن توسط PrvisProjects قابل مدیریت نیست.
+      path_permission_failed: 'هنگام ایجاد مسیر زیر خطایی رخ داد: %{path}. لطفاً مطمئن شوید PrvisProjects مجوز نوشتن در آن پوشه را دارد.'
       remote_call_failed: 'فراخوانی Remote مدیریت‌شده با پیام ''%{message}'' ناموفق بود (کد: %{code})'
       remote_invalid_response: پاسخ نامعتبری از Remote مدیریت‌شده دریافت شد.
       remote_save_failed: ذخیره مخزن با پارامترهای دریافت‌شده از Remote ممکن نبود.
@@ -6278,11 +6278,11 @@ fa:
         managed_url: این URL مخزن Git مدیریت‌شده (محلی) است.
         path: مسیر مخزن Git محلی خود را مشخص کنید (برای مثال %{example_path}). همچنین می‌توانید با مقدار شروع‌شونده با http(s):// یا file:// از مخازن Remote استفاده کنید که به نسخه محلی Clone می‌شوند.
         path_encoding: 'بازنویسی Encoding مسیر Git (پیش‌فرض: UTF-8)'
-      local_introduction: اگر مخزن Git محلی موجود دارید، می‌توانید آن را به OpenProject متصل کنید تا از داخل برنامه به آن دسترسی داشته باشید.
+      local_introduction: اگر مخزن Git محلی موجود دارید، می‌توانید آن را به PrvisProjects متصل کنید تا از داخل برنامه به آن دسترسی داشته باشید.
       local_title: اتصال مخزن Git محلی موجود
       local_url: URL محلی
-      managed_introduction: اجازه دهید OpenProject به‌طور خودکار یک مخزن Git محلی ایجاد و یکپارچه کند.
-      managed_title: مخزن Git یکپارچه‌شده با OpenProject
+      managed_introduction: اجازه دهید PrvisProjects به‌طور خودکار یک مخزن Git محلی ایجاد و یکپارچه کند.
+      managed_title: مخزن Git یکپارچه‌شده با PrvisProjects
       managed_url: URL مدیریت‌شده
       path: مسیر مخزن Git
       path_encoding: Encoding مسیر
@@ -6295,7 +6295,7 @@ fa:
     scm_types:
       existing: اتصال مخزن موجود
       local: اتصال مخزن محلی موجود
-      managed: ایجاد مخزن جدید در OpenProject
+      managed: ایجاد مخزن جدید در PrvisProjects
     scm_vendor: سیستم مدیریت کد منبع
     settings:
       automatic_managed_repos: ایجاد خودکار مخازن مدیریت‌شده
@@ -6303,7 +6303,7 @@ fa:
       automatic_managed_repos_text: با تنظیم یک ارائه‌دهنده در اینجا، پروژه‌های تازه ایجادشده به‌طور خودکار یک مخزن مدیریت‌شده از همان ارائه‌دهنده دریافت می‌کنند.
     storage:
       not_available: میزان مصرف فضای دیسک برای این مخزن در دسترس نیست.
-      oauth_application_details_html: 'پس از بستن این پنجره، مقدار Client Secret دوباره قابل دسترسی نخواهد بود. لطفاً این مقادیر را در تنظیمات OpenProject Integration در Nextcloud کپی کنید:'
+      oauth_application_details_html: 'پس از بستن این پنجره، مقدار Client Secret دوباره قابل دسترسی نخواهد بود. لطفاً این مقادیر را در تنظیمات PrvisProjects Integration در Nextcloud کپی کنید:'
       oauth_application_details_link_text: رفتن به صفحه تنظیمات
       setup_documentation_details: 'اگر برای پیکربندی Storage فایل جدید به کمک نیاز دارید، مستندات را بررسی کنید:'
       setup_documentation_details_link_text: راه‌اندازی Storage فایل
@@ -6312,7 +6312,7 @@ fa:
         اطلاعات آخرین فضای دیسک موردنیاز یک مخزن را برای N دقیقه نگه دارید.
         از آنجا که محاسبه فضای دیسک موردنیاز مخزن ممکن است پرهزینه باشد، برای کاهش اثر عملکردی این مقدار را افزایش دهید.
     subversion:
-      existing_introduction: اگر مخزن Subversion موجود دارید، می‌توانید آن را به OpenProject متصل کنید تا از داخل برنامه به آن دسترسی داشته باشید.
+      existing_introduction: اگر مخزن Subversion موجود دارید، می‌توانید آن را به PrvisProjects متصل کنید تا از داخل برنامه به آن دسترسی داشته باشید.
       existing_title: مخزن Subversion موجود
       existing_url: URL موجود
       instructions:
@@ -6320,8 +6320,8 @@ fa:
         url: |-
           URL مخزن را وارد کنید. می‌تواند به مخزن محلی (شروع‌شونده با %{local_proto}) یا مخزن Remote اشاره کند.
           Schemeهای URL زیر پشتیبانی می‌شوند:
-      managed_introduction: اجازه دهید OpenProject به‌طور خودکار یک مخزن Subversion محلی ایجاد و یکپارچه کند.
-      managed_title: مخزن Subversion یکپارچه‌شده با OpenProject
+      managed_introduction: اجازه دهید PrvisProjects به‌طور خودکار یک مخزن Subversion محلی ایجاد و یکپارچه کند.
+      managed_title: مخزن Subversion یکپارچه‌شده با PrvisProjects
       managed_url: URL مدیریت‌شده
       password: گذرواژه مخزن
       username: نام کاربری مخزن
@@ -6402,12 +6402,12 @@ fa:
   setting_antivirus_scan_action: اقدام برای فایل آلوده
   setting_antivirus_scan_mode: حالت اسکن
   setting_api_tokens_enabled: فعال‌سازی توکن‌های API
-  setting_api_tokens_enabled_caption: 'تعیین کنید آیا کاربران می‌توانند در تنظیمات حساب خود توکن API شخصی ایجاد کنند یا نه. این توکن‌ها برای دسترسی به APIهای مختلف OpenProject مانند APIv3 و MCP قابل استفاده‌اند.
+  setting_api_tokens_enabled_caption: 'تعیین کنید آیا کاربران می‌توانند در تنظیمات حساب خود توکن API شخصی ایجاد کنند یا نه. این توکن‌ها برای دسترسی به APIهای مختلف PrvisProjects مانند APIv3 و MCP قابل استفاده‌اند.
 
     '
   setting_apiv3_cors_enabled: فعال‌سازی CORS
   setting_apiv3_cors_origins: Originهای مجاز Cross-Origin Resource Sharing (CORS) در API V3
-  setting_apiv3_cors_origins_instructions_html: 'اگر CORS فعال باشد، این Originها اجازه دسترسی به OpenProject API را دارند. <br/> برای نحوه تعیین مقادیر مورد انتظار، [مستندات Header مربوط به Origin](docs_url) را ببینید.
+  setting_apiv3_cors_origins_instructions_html: 'اگر CORS فعال باشد، این Originها اجازه دسترسی به PrvisProjects API را دارند. <br/> برای نحوه تعیین مقادیر مورد انتظار، [مستندات Header مربوط به Origin](docs_url) را ببینید.
 
     '
   setting_apiv3_cors_title: اشتراک‌گذاری منابع میان‌مبدأیی (CORS)
@@ -6644,7 +6644,7 @@ fa:
       modes:
         clamav_host_html: Hostname و پورت Daemon مربوط به clamd را با دونقطه جدا کنید؛ برای مثال %{example}
         clamav_socket_html: Socket مربوط به Daemon در clamd را وارد کنید؛ برای مثال %{example}
-        description_html: 'حالت عملکرد یکپارچه‌سازی اسکنر آنتی‌ویروس را انتخاب کنید. <br/> <ul> <li><strong>%{disabled_option}</strong>: فایل‌های بارگذاری‌شده برای ویروس اسکن نمی‌شوند.</li> <li><strong>%{socket_option}</strong>: ClamAV روی همان سرور OpenProject راه‌اندازی شده و Daemon اسکن clamd در پس‌زمینه اجرا می‌شود.</li> <li><strong>%{host_option}</strong>: فایل‌ها برای اسکن به یک Host خارجی ارسال می‌شوند.</li> </ul>
+        description_html: 'حالت عملکرد یکپارچه‌سازی اسکنر آنتی‌ویروس را انتخاب کنید. <br/> <ul> <li><strong>%{disabled_option}</strong>: فایل‌های بارگذاری‌شده برای ویروس اسکن نمی‌شوند.</li> <li><strong>%{socket_option}</strong>: ClamAV روی همان سرور PrvisProjects راه‌اندازی شده و Daemon اسکن clamd در پس‌زمینه اجرا می‌شود.</li> <li><strong>%{host_option}</strong>: فایل‌ها برای اسکن به یک Host خارجی ارسال می‌شوند.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'اسکن ویروس غیرفعال شده است. %{file_count} فایل همچنان در قرنطینه باقی مانده‌اند. برای بررسی فایل‌های قرنطینه‌شده به این پیوند بروید: %{link}
@@ -6680,7 +6680,7 @@ fa:
 
         '
       registration: ثبت‌نام
-      remapping_existing_users_hint: 'در صورت فعال‌بودن، به هر ارائه‌دهنده هویت پیکربندی‌شده اجازه می‌دهد براساس نام کاربری، کاربران موجود را وارد کند حتی اگر کاربر قبلاً از طریق آن ارائه‌دهنده وارد نشده باشد. این گزینه هنگام مهاجرت نمونه OpenProject به ارائه‌دهنده SSO جدید مفید است، اما هنگام استفاده از ارائه‌دهنده‌ای که همه کاربران نمونه به آن اعتماد ندارند توصیه نمی‌شود.
+      remapping_existing_users_hint: 'در صورت فعال‌بودن، به هر ارائه‌دهنده هویت پیکربندی‌شده اجازه می‌دهد براساس نام کاربری، کاربران موجود را وارد کند حتی اگر کاربر قبلاً از طریق آن ارائه‌دهنده وارد نشده باشد. این گزینه هنگام مهاجرت نمونه PrvisProjects به ارائه‌دهنده SSO جدید مفید است، اما هنگام استفاده از ارائه‌دهنده‌ای که همه کاربران نمونه به آن اعتماد ندارند توصیه نمی‌شود.
 
         '
       sso: ورود یکپارچه (SSO)
@@ -6697,8 +6697,8 @@ fa:
       not_writable: این تنظیم قابل نوشتن نیست و فقط توسط Sysadmin قابل تغییر است.
     experimental:
       feature_flags: Feature Flagها
-      save_confirmation: احتیاط! خطر از دست‌رفتن داده! قابلیت‌های آزمایشی را فقط زمانی فعال کنید که خراب‌شدن نصب OpenProject و از دست‌رفتن همه داده‌های آن برایتان قابل قبول باشد.
-      warning_toast: Feature Flagها تنظیماتی هستند که قابلیت‌های در حال توسعه را فعال می‌کنند. فقط برای آزمایش استفاده شوند و هرگز روی نصب OpenProject دارای داده مهم فعال نشوند. احتمال زیادی دارد این قابلیت‌ها داده‌های شما را خراب کنند. با مسئولیت خود استفاده کنید.
+      save_confirmation: احتیاط! خطر از دست‌رفتن داده! قابلیت‌های آزمایشی را فقط زمانی فعال کنید که خراب‌شدن نصب PrvisProjects و از دست‌رفتن همه داده‌های آن برایتان قابل قبول باشد.
+      warning_toast: Feature Flagها تنظیماتی هستند که قابلیت‌های در حال توسعه را فعال می‌کنند. فقط برای آزمایش استفاده شوند و هرگز روی نصب PrvisProjects دارای داده مهم فعال نشوند. احتمال زیادی دارد این قابلیت‌ها داده‌های شما را خراب کنند. با مسئولیت خود استفاده کنید.
     general: عمومی
     highlighting:
       mode_long:
@@ -6708,7 +6708,7 @@ fa:
         status: کل ردیف براساس وضعیت
         type: کل ردیف براساس نوع
     icalendar:
-      enable_subscriptions_text_html: به کاربران دارای مجوزهای لازم اجازه می‌دهد در تقویم‌های OpenProject مشترک شوند و از طریق کلاینت تقویم خارجی به اطلاعات بسته کاری دسترسی داشته باشند. <strong>توجه:</strong> پیش از فعال‌سازی، درباره خطرهای امنیتی احتمالی <a href="%{link}" target="_blank">اشتراک‌های iCalendar</a> مطالعه کنید.
+      enable_subscriptions_text_html: به کاربران دارای مجوزهای لازم اجازه می‌دهد در تقویم‌های PrvisProjects مشترک شوند و از طریق کلاینت تقویم خارجی به اطلاعات بسته کاری دسترسی داشته باشند. <strong>توجه:</strong> پیش از فعال‌سازی، درباره خطرهای امنیتی احتمالی <a href="%{link}" target="_blank">اشتراک‌های iCalendar</a> مطالعه کنید.
     language_name_being_default: "%{language_name} (پیش‌فرض)"
     notifications:
       delay_minutes_explanation: ارسال ایمیل می‌تواند با تأخیر انجام شود تا کاربران دارای اعلان داخل برنامه فرصت داشته باشند اعلان را در برنامه مشاهده کنند پیش از آنکه ایمیل ارسال شود. کاربری که اعلان را داخل برنامه بخواند، برای همان اعلان خوانده‌شده ایمیل دریافت نمی‌کند.
@@ -6743,14 +6743,14 @@ fa:
               label: پنل کناری
     project_initiation_request:
       blankslate:
-        description: OpenProject می‌تواند Wizard گام‌به‌گامی ایجاد کند تا مدیران پروژه درخواست آغاز پروژه را تکمیل کنند. می‌توانید تعیین کنید کدام ویژگی‌های پروژه شامل شوند و با سند خروجی چه کاری انجام شود. برای شروع پیکربندی Wizard آن را اینجا فعال کنید.
+        description: PrvisProjects می‌تواند Wizard گام‌به‌گامی ایجاد کند تا مدیران پروژه درخواست آغاز پروژه را تکمیل کنند. می‌توانید تعیین کنید کدام ویژگی‌های پروژه شامل شوند و با سند خروجی چه کاری انجام شود. برای شروع پیکربندی Wizard آن را اینجا فعال کنید.
         title: درخواست آغاز پروژه فعال نیست
       disable_dialog:
         checkbox_message: می‌دانم که این اقدام قابل بازگشت نیست
         confirmation_message: Wizard درخواست آغاز پروژه دیگر برای پروژه‌های جدید مبتنی بر این الگو در دسترس نخواهد بود. مدیران و مالکان پروژه باید اطلاعات مربوط را در نمای کلی پروژه به‌صورت دستی پیکربندی و تکمیل کنند.
         heading: این درخواست آغاز پروژه غیرفعال شود؟
         title: غیرفعال‌کردن درخواست آغاز پروژه
-      header_description: 'OpenProject می‌تواند یک راهنمای گام‌به‌گام برای تکمیل درخواست آغاز پروژه توسط مدیران پروژه ایجاد کند. می‌توانید ویژگی‌های پروژه را که باید در آن باشند انتخاب کنید و در پایان یک مستند PDF تولید کنید.
+      header_description: 'PrvisProjects می‌تواند یک راهنمای گام‌به‌گام برای تکمیل درخواست آغاز پروژه توسط مدیران پروژه ایجاد کند. می‌توانید ویژگی‌های پروژه را که باید در آن باشند انتخاب کنید و در پایان یک مستند PDF تولید کنید.
 
         '
       name:
@@ -6979,7 +6979,7 @@ fa:
     array:
       sentence_connector: و
       skip_last_comma: 'false'
-  text_access_token_hint: توکن‌های دسترسی به شما اجازه می‌دهند به برنامه‌های خارجی دسترسی به منابع OpenProject بدهید.
+  text_access_token_hint: توکن‌های دسترسی به شما اجازه می‌دهند به برنامه‌های خارجی دسترسی به منابع PrvisProjects بدهید.
   text_analyze: 'تحلیل بیشتر: %{subject}'
   text_are_you_sure: مطمئنید؟
   text_are_you_sure_continue: مطمئنید می‌خواهید ادامه دهید؟
@@ -7072,14 +7072,14 @@ fa:
   text_length_between: طول بین %{min} و %{max} نویسه.
   text_line_separated: چند مقدار مجاز است (برای هر مقدار یک خط).
   text_load_default_configuration: بارگذاری پیکربندی پیش‌فرض
-  text_markdown_login_required: برای خواندن این سند وارد شوید یا هدر X-OpenProject-API-Key را ارسال کنید.
+  text_markdown_login_required: برای خواندن این سند وارد شوید یا هدر X-PrvisProjects-API-Key را ارسال کنید.
   text_no_access_tokens_configurable: توکن دسترسی قابل پیکربندی وجود ندارد.
   text_no_configuration_data: |-
     نقش‌ها، نوع‌ها، وضعیت‌های بسته کاری و گردش‌کار هنوز پیکربندی نشده‌اند.
     اکیداً توصیه می‌شود پیکربندی پیش‌فرض را بارگذاری کنید. پس از بارگذاری می‌توانید آن را تغییر دهید.
   text_no_notes: برای این بسته کاری هیچ دیدگاهی وجود ندارد.
   text_no_roles_defined: هیچ نقشی تعریف نشده است.
-  text_notice_security_badge_displayed_html: 'توجه: در صورت فعال‌بودن، یک Badge با وضعیت نصب شما در پنل مدیریت <a href="%{information_panel_path}">%{information_panel_label}</a> و صفحه خانه نمایش داده می‌شود. این Badge فقط برای مدیران قابل مشاهده است. <br/> Badge نسخه فعلی OpenProject را با پایگاه‌داده رسمی انتشار OpenProject مقایسه می‌کند تا درباره به‌روزرسانی‌ها یا آسیب‌پذیری‌های شناخته‌شده هشدار دهد. برای اطلاعات بیشتر درباره محتوای بررسی، داده‌های لازم برای ارائه به‌روزرسانی‌های موجود و نحوه غیرفعال‌کردن آن، <a href="%{more_info_url}">مستندات پیکربندی</a> را ببینید.
+  text_notice_security_badge_displayed_html: 'توجه: در صورت فعال‌بودن، یک Badge با وضعیت نصب شما در پنل مدیریت <a href="%{information_panel_path}">%{information_panel_label}</a> و صفحه خانه نمایش داده می‌شود. این Badge فقط برای مدیران قابل مشاهده است. <br/> Badge نسخه فعلی PrvisProjects را با پایگاه‌داده رسمی انتشار PrvisProjects مقایسه می‌کند تا درباره به‌روزرسانی‌ها یا آسیب‌پذیری‌های شناخته‌شده هشدار دهد. برای اطلاعات بیشتر درباره محتوای بررسی، داده‌های لازم برای ارائه به‌روزرسانی‌های موجود و نحوه غیرفعال‌کردن آن، <a href="%{more_info_url}">مستندات پیکربندی</a> را ببینید.
 
     '
   text_notice_too_many_values_are_inperformant: 'توجه: نمایش بیش از ۱۰۰ مورد در هر صفحه می‌تواند زمان بارگذاری صفحه را افزایش دهد.'
@@ -7102,8 +7102,8 @@ fa:
   text_regexp_multiline: Regex در حالت چندخطی اعمال می‌شود. برای مثال ^---\s+
   text_rename_wiki_page: تغییرنام صفحه Wiki
   text_repository_usernames_mapping: |-
-    کاربر OpenProject نگاشت‌شده به هر نام کاربری موجود در Log مخزن را انتخاب یا به‌روزرسانی کنید.
-    کاربرانی با نام کاربری یا ایمیل یکسان در OpenProject و مخزن به‌طور خودکار نگاشت می‌شوند.
+    کاربر PrvisProjects نگاشت‌شده به هر نام کاربری موجود در Log مخزن را انتخاب یا به‌روزرسانی کنید.
+    کاربرانی با نام کاربری یا ایمیل یکسان در PrvisProjects و مخزن به‌طور خودکار نگاشت می‌شوند.
   text_setup_mail_configuration: پیکربندی ارائه‌دهنده ایمیل
   text_status_changed_by_changeset: در مجموعه تغییرات %{value} اعمال شد.
   text_table_difference_description: در این جدول ورودی‌های منفرد %{entries} نمایش داده می‌شوند. برای مشاهده تفاوت بین هر دو ورودی، ابتدا Checkboxهای مربوطه را در جدول انتخاب کنید. با کلیک روی دکمه زیر جدول، تفاوت‌ها نمایش داده می‌شوند.
@@ -7615,7 +7615,7 @@ fa:
     all: همه
     assign_random_password: تخصیص گذرواژه تصادفی (ارسال از طریق ایمیل به کاربر)
     authentication_provider: ارائه‌دهنده احراز هویت
-    authentication_settings_disabled_due_to_external_authentication: 'این کاربر از طریق ارائه‌دهنده احراز هویت خارجی احراز هویت می‌شود، بنابراین گذرواژه‌ای در OpenProject برای تغییر وجود ندارد.
+    authentication_settings_disabled_due_to_external_authentication: 'این کاربر از طریق ارائه‌دهنده احراز هویت خارجی احراز هویت می‌شود، بنابراین گذرواژه‌ای در PrvisProjects برای تغییر وجود ندارد.
 
       '
     authorization_rejected: اجازه ورود ندارید.
@@ -7811,7 +7811,7 @@ fa:
 
         '
       title: عدم تطابق تنظیم حالت HTTPS
-  warning_imminent_user_limit_html: 'تعداد کاربرانی که دعوت کرده‌اید بیشتر از ظرفیت طرح فعلی است. ممکن است کاربران دعوت‌شده نتوانند به محیط OpenProject بپیوندند. لطفاً [طرح خود را ارتقا دهید](upgrade_url) یا برخی کاربران موجود را مسدود کنید تا کاربران دعوت‌شده و ثبت‌نام‌شده بتوانند بپیوندند.
+  warning_imminent_user_limit_html: 'تعداد کاربرانی که دعوت کرده‌اید بیشتر از ظرفیت طرح فعلی است. ممکن است کاربران دعوت‌شده نتوانند به محیط PrvisProjects بپیوندند. لطفاً [طرح خود را ارتقا دهید](upgrade_url) یا برخی کاربران موجود را مسدود کنید تا کاربران دعوت‌شده و ثبت‌نام‌شده بتوانند بپیوندند.
 
     '
   warning_protocol_mismatch_html: ''

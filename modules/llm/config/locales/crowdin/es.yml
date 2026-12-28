@@ -44,13 +44,13 @@ es:
         llm_connection:
           attributes:
             api_format:
-              not_supported: necesita credenciales que OpenProject no puede almacenar, como una clave secreta independiente o una región.
+              not_supported: necesita credenciales que PrvisProjects no puede almacenar, como una clave secreta independiente o una región.
             api_key:
               invalid_api_key: fue rechazada por el servidor LLM.
             base:
               singleton: Solo puede haber una conexión LLM activa.
             base_url:
-              cannot_be_connected_to: no se pudo conectar. Asegúrese de que el servidor LLM esté en ejecución y sea accesible desde OpenProject.
+              cannot_be_connected_to: no se pudo conectar. Asegúrese de que el servidor LLM esté en ejecución y sea accesible desde PrvisProjects.
               models_endpoint_missing: no tiene ninguna lista de modelos en esta dirección, por lo que tampoco se pudo verificar la clave de API. Compruebe la URL, en particular que incluya el segmento de versión de la API (por ejemplo, https://example.com/v1).
               not_openai_compatible: no devolvió una lista de modelos válida. Asegúrese de que la URL apunte a un extremo compatible con la API de OpenAI, incluido el segmento de versión de la API (por ejemplo, https://example.com/v1).
               request_timed_out: no respondió a tiempo. Asegúrese de que el servidor LLM sea accesible y no esté sobrecargado.
@@ -146,10 +146,10 @@ es:
         not_indexing: Este índice semántico no se está indexando.
         stopped: Se detuvo la indexación de «%{title}».
     llm_connections:
-      header_description: Conecte OpenProject a un servidor LLM y revise los modelos que ofrece.
+      header_description: Conecte PrvisProjects a un servidor LLM y revise los modelos que ofrece.
       delete_api_key:
         configured_from_env: Esta conexión está configurada mediante el entorno y no se puede cambiar aquí.
-        description: OpenProject dejará de enviar una clave de API con sus solicitudes. Las funciones solo seguirán funcionando si el servidor no requiere autenticación. Puede introducir una nueva clave en cualquier momento.
+        description: PrvisProjects dejará de enviar una clave de API con sus solicitudes. Las funciones solo seguirán funcionando si el servidor no requiere autenticación. Puede introducir una nueva clave en cualquier momento.
         heading: "¿Eliminar la clave de API almacenada?"
         menu_label: Eliminar clave de API
         success: Se ha eliminado la clave de API.
@@ -157,17 +157,17 @@ es:
       disabled_notice: Las funciones de LLM están desactivadas para esta instancia. Actívelas aquí primero.
       disconnect:
         configured_from_env: Esta conexión está configurada mediante el entorno y no se puede cambiar aquí.
-        description: OpenProject dejará de utilizar el servidor LLM. Las funciones de IA no estarán disponibles hasta que vuelva a conectarse.
+        description: PrvisProjects dejará de utilizar el servidor LLM. Las funciones de IA no estarán disponibles hasta que vuelva a conectarse.
         heading: "¿Desconectarse del servidor LLM?"
         keeps_bindings: 'Se conserva el modelo elegido para cada función: %{features}.'
         keeps_models: Se conserva la lista de modelos, incluidos los modelos que haya añadido manualmente.
         keeps_settings: Se conservan el extremo y el formato de API. Solo se elimina la clave de API almacenada.
         menu_label: Desconectar
-        success: OpenProject se ha desconectado del servidor LLM.
+        success: PrvisProjects se ha desconectado del servidor LLM.
         title: Desconectar
       form:
         api_format_caption: Qué API utiliza el servidor. Elija OpenAI para la mayoría de pasarelas y servidores autohospedados.
-        api_key_caption: La clave con la que se autentica OpenProject. Déjela en blanco si el servidor no requiere autenticación.
+        api_key_caption: La clave con la que se autentica PrvisProjects. Déjela en blanco si el servidor no requiere autenticación.
         api_key_caption_discarded: La clave que ha introducido no se ha guardado y no se volverá a mostrar. Introdúzcala de nuevo para guardarla o déjela en blanco para conservar la clave almacenada.
         api_key_caption_env: La clave proviene del entorno.
         api_key_remove: Eliminar clave
@@ -177,7 +177,7 @@ es:
         env_pending: Las variables de entorno configuran esta conexión, pero aún no se han aplicado. La próxima inicialización de la base de datos sustituirá los valores siguientes y bloqueará esta página.
         label_connecting: Contactando con el servidor LLM…
         llm_features_enabled_caption: Cuando está desactivado, todas las funciones de IA basadas en LLM dejan de funcionar. La configuración de la conexión se conserva.
-        server_description: Conecte OpenProject a un servidor que utilice la API %{api_format} para que las funciones de IA puedan usarla. La URL del host a continuación determina de qué servidor se trata.
+        server_description: Conecte PrvisProjects a un servidor que utilice la API %{api_format} para que las funciones de IA puedan usarla. La URL del host a continuación determina de qué servidor se trata.
         server_group: Servidor
       tabs:
         connection: Conexión
@@ -203,7 +203,7 @@ es:
       create_health_status_report:
         success: Se han ejecutado las comprobaciones.
       show:
-        blankslate_description: Ejecute las comprobaciones para averiguar si OpenProject puede conectarse al servidor LLM, si acepta la clave de API y si cada función de IA tiene un modelo utilizable.
+        blankslate_description: Ejecute las comprobaciones para averiguar si PrvisProjects puede conectarse al servidor LLM, si acepta la clave de API y si cada función de IA tiene un modelo utilizable.
         blankslate_heading: Esta conexión aún no se ha comprobado
         download: Descargar informe
         last_check: 'Última comprobación: %{datetime}.'
@@ -230,7 +230,7 @@ es:
         success: Se ha eliminado %{model}.
         title: Eliminar modelo
       edit:
-        description: Editar cómo utiliza OpenProject este modelo.
+        description: Editar cómo utiliza PrvisProjects este modelo.
       form:
         context_window: Ventana de contexto
         context_window_caption: Cuántos tokens acepta este modelo. Déjelo en blanco si no lo sabe.
@@ -325,7 +325,7 @@ es:
         catalogue_stale_settings: La configuración de la conexión cambió después de la última actualización de la lista de modelos. Actualice los modelos en la pestaña Modelos.
         chat_failed: El servidor rechazó una solicitud para %{model} con el estado %{status}.
         connection_disabled: La conexión está configurada pero desactivada, por lo que ninguna función la utilizará.
-        connection_error: No se pudo conectar con el servidor. Asegúrese de que esté en ejecución y sea accesible desde OpenProject.
+        connection_error: No se pudo conectar con el servidor. Asegúrese de que esté en ejecución y sea accesible desde PrvisProjects.
         default_model_missing: El servidor ya no ofrece %{model}.
         default_model_unset: No se ha seleccionado ningún modelo predeterminado en la pestaña Modelos, por lo que las funciones recurren a su propia selección.
         empty_completion: "%{model} respondió con un mensaje vacío."
@@ -345,7 +345,7 @@ es:
         semantic_index_model_missing: El índice semántico activo «%{title}» se creó con %{model}, que el servidor ya no ofrece. Active otro índice semántico para que la búsqueda por significado siga funcionando.
         server_error: El servidor respondió con el estado %{status}.
         ssrf_filtered: El extremo se resuelve en una dirección bloqueada.
-        unsupported_api_format: "%{api_format} necesita credenciales que OpenProject no puede almacenar."
+        unsupported_api_format: "%{api_format} necesita credenciales que PrvisProjects no puede almacenar."
       features:
         active_semantic_index_intact: El índice semántico activo todavía tiene su modelo
         bindings_resolvable: Cada función tiene un modelo utilizable

@@ -87,7 +87,7 @@ zh-CN:
   permission_view_resource_planners_explanation: 允许用户访问资源规划工具。用户可以创建和管理自己的资源规划工具，并查看公开的资源规划工具，但不可以查看其他用户创建的未公开共享的资源规划工具。
   plugin_openproject_resource_management:
     description: 提供资源管理和能力规划。
-    name: OpenProject 资源管理
+    name: PrvisProjects 资源管理
   project_module_resource_management: 资源管理
   resource_management:
     action:

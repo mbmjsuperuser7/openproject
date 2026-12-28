@@ -8,5 +8,5 @@ lt:
   permission_view_calendar: Žiūrėti kalendorius
   plugin_openproject_calendar:
     description: Teikia kalendoriaus vaizdus.
-    name: OpenProject kalendorius
+    name: PrvisProjects kalendorius
   project_module_calendar_view: Kalendoriai

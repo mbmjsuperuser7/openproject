@@ -47,5 +47,5 @@ es:
   permission_show_board_views: Ver tableros
   plugin_openproject_boards:
     description: Proporciona vistas del tablero.
-    name: Tableros de OpenProject
+    name: Tableros de PrvisProjects
   project_module_board_view: Tableros

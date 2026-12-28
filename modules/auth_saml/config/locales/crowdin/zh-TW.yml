@@ -6,7 +6,7 @@ zh-TW:
         allowed_clock_drift: 允許的時鐘偏差
         assertion_consumer_service_url: ACS(認證消費者服務) URL
         authn_requests_signed: 簽署 SAML AuthnRequests
-        certificate: OpenProject 用於 SAML 請求的憑證
+        certificate: PrvisProjects 用於 SAML 請求的憑證
         digest_method: 摘要演算法
         display_name: 名稱
         format: 格式
@@ -20,7 +20,7 @@ zh-TW:
         limit_self_registration: 限制自行註冊
         metadata_url: 身分提供商後設資料 URL
         name_identifier_format: 名稱識別碼格式
-        private_key: OpenProject SAML 請求的對應私密金鑰
+        private_key: PrvisProjects SAML 請求的對應私密金鑰
         scope: 範圍
         secret: 金鑰
         signature_method: 簽章演算法
@@ -41,21 +41,21 @@ zh-TW:
     delete_heading: 要刪除此 SAML 提供者嗎？
     delete_title: 刪除 SAML 提供者
     info:
-      description: '使用這些參數設定您與 OpenProject 的身分提供者連線。
+      description: '使用這些參數設定您與 PrvisProjects 的身分提供者連線。
 
         '
       title: SAML 通訊協定組態參數
     instructions:
-      allowed_clock_drift: '驗證身分提供者回應的時間戳記時所套用的容許誤差（秒），可接受小數。僅在已知 OpenProject 與身分提供者的時鐘不同步時使用，並盡量將值設低（預設值：0）。
+      allowed_clock_drift: '驗證身分提供者回應的時間戳記時所套用的容許誤差（秒），可接受小數。僅在已知 PrvisProjects 與身分提供者的時鐘不同步時使用，並盡量將值設低（預設值：0）。
 
         '
-      authn_requests_signed: '如果啟用，OpenProject 將簽署 SAML AuthnRequest。您必須使用以下欄位提供簽名憑證和私鑰。
+      authn_requests_signed: '如果啟用，PrvisProjects 將簽署 SAML AuthnRequest。您必須使用以下欄位提供簽名憑證和私鑰。
 
         '
-      certificate: '輸入 OpenProject 用於簽署 SAML 請求的 X509 PEM 格式證書。
+      certificate: '輸入 PrvisProjects 用於簽署 SAML 請求的 X509 PEM 格式證書。
 
         '
-      digest_method: '選擇 OpenProject 執行的 SAML 請求簽章要使用的摘要演算法 (預設值: %{default_option})。
+      digest_method: '選擇 PrvisProjects 執行的 SAML 請求簽章要使用的摘要演算法 (預設值: %{default_option})。
 
         '
       display_name: '提供商的名稱。這將會顯示在登入按鈕及提供者清單中。
@@ -80,7 +80,7 @@ zh-TW:
       limit_self_registration: '如果啟用，使用者只能在自我註冊設定允許的情況下使用此提供者註冊。
 
         '
-      mapping: '在 OpenProject 中設定 SAML 回應與使用者屬性之間的對應。您可以設定要尋找的多個屬性名稱。OpenProject 會從 SAML 回應中選擇第一個可用的屬性。
+      mapping: '在 PrvisProjects 中設定 SAML 回應與使用者屬性之間的對應。您可以設定要尋找的多個屬性名稱。PrvisProjects 會從 SAML 回應中選擇第一個可用的屬性。
 
         '
       mapping_firstname: '回應中用於名字的 SAML 屬性。
@@ -119,25 +119,25 @@ zh-TW:
       request_uid: '請求內部使用者 ID 的 SAML 屬性。預設此欄位使用 name_id。
 
         '
-      requested_attributes: '這些屬性會新增至 SAML 請求 XML，以傳達 OpenProject 需要哪些屬性給身分提供者。
+      requested_attributes: '這些屬性會新增至 SAML 請求 XML，以傳達 PrvisProjects 需要哪些屬性給身分提供者。
 
         '
       requested_format: '請求屬性的格式。用來指定 SAML 請求中的屬性格式。詳情請參閱 [設定請求屬性的說明文件](docs_url)。
 
         '
-      signature_method: '選擇 OpenProject 執行的 SAML 請求簽章要使用的簽章演算法 (預設值: %{default_option})。
+      signature_method: '選擇 PrvisProjects 執行的 SAML 請求簽章要使用的簽章演算法 (預設值: %{default_option})。
 
         '
-      sp_entity_id: '服務提供者 (SP) 的實體 ID。有時也稱為 Audience。這是 OpenProject 實例的唯一用戶端識別碼。
+      sp_entity_id: '服務提供者 (SP) 的實體 ID。有時也稱為 Audience。這是 PrvisProjects 實例的唯一用戶端識別碼。
 
         '
-      sp_metadata_endpoint: '這是 OpenProject SAML 元資料可用的 URL。可選擇使用它來設定您的身分提供者：
+      sp_metadata_endpoint: '這是 PrvisProjects SAML 元資料可用的 URL。可選擇使用它來設定您的身分提供者：
 
         '
       want_assertions_encrypted: '如果啟用，會要求身分提供商使用您提供的證書，對斷言回應加密。
 
         '
-      want_assertions_signed: '如果勾選，OpenProject 將要求身分提供者使用自己的憑證金鑰對簽署回應。OpenProject 將根據基本組態部分的憑證驗證簽章。
+      want_assertions_signed: '如果勾選，PrvisProjects 將要求身分提供者使用自己的憑證金鑰對簽署回應。PrvisProjects 將根據基本組態部分的憑證驗證簽章。
 
         '
     menu_title: SAML 提供商
@@ -154,7 +154,7 @@ zh-TW:
         expired: 此後設資料預覽已過期或無效。請重新整理後設資料，以檢視最新設定。
         provider_changed: 自此預覽產生後，提供者設定已變更。請重新整理後設資料，以檢視最新設定。
       attribute_mapping: 屬性對應
-      attribute_mapping_text: '下列欄位控制 SAML 身分提供者所提供的哪些屬性會被用來在 OpenProject 中提供使用者屬性
+      attribute_mapping_text: '下列欄位控制 SAML 身分提供者所提供的哪些屬性會被用來在 PrvisProjects 中提供使用者屬性
 
         '
       label_add_new: 新增 SAML 身分提供商
@@ -166,12 +166,12 @@ zh-TW:
       label_empty_title: 尚未設定 SAML 提供商。
       label_mapping: 對應
       label_metadata: 後設資料
-      label_metadata_endpoint: OpenProject 後設資料端點
-      label_openproject_information: OpenProject 資訊
+      label_metadata_endpoint: PrvisProjects 後設資料端點
+      label_openproject_information: PrvisProjects 資訊
       label_requested_attribute_for: 要求的屬性為： %{attribute}
       label_uid: 內部使用者 id
       metadata:
-        dialog: 這是 OpenProject SAML 元資料可用的 URL。可選擇使用它來設定您的身分提供者：
+        dialog: 這是 PrvisProjects SAML 元資料可用的 URL。可選擇使用它來設定您的身分提供者：
       metadata_changes:
         table_component:
           current_value: 目前值
@@ -187,7 +187,7 @@ zh-TW:
         title: 檢視後設資料變更
       request_attributes:
         format: 屬性格式
-        legend: '這些屬性會新增至 SAML XML 元資料，以向識別供應商表示 OpenProject 需要哪些屬性。您可能仍需明確設定您的身分提供者以傳送這些屬性。請參閱您 IDP 的說明文件。
+        legend: '這些屬性會新增至 SAML XML 元資料，以向識別供應商表示 PrvisProjects 需要哪些屬性。您可能仍需明確設定您的身分提供者以傳送這些屬性。請參閱您 IDP 的說明文件。
 
           '
         name: 要求的屬性名稱
@@ -201,8 +201,8 @@ zh-TW:
         configuration_metadata: 這些資訊已使用提供的元資料預先填入。在大多數情況下，它們不需要編輯。
         display_name: 設定 SAML 提供者的顯示名稱。
         encryption: 設定 SAML 請求與回應的斷言簽章與加密。
-        encryption_form: 您可以選擇要對斷言回應加密，或對 OpenProject 的要求進行簽名。
-        mapping: 在 OpenProject 中手動調整 SAML 回應與使用者屬性之間的對應。
+        encryption_form: 您可以選擇要對斷言回應加密，或對 PrvisProjects 的要求進行簽名。
+        mapping: 在 PrvisProjects 中手動調整 SAML 回應與使用者屬性之間的對應。
         metadata: 使用 metadata URL 或貼上 metadata XML 預先填入組態
         metadata_form: 如果您的身分提供者有元資料端點或 XML 下載，請在下方新增以預先填入設定。
         metadata_form_banner: '編輯元資料可能會覆寫其他區段中的現有值。 '
@@ -214,7 +214,7 @@ zh-TW:
           description: 您可以檢查從身分提供者擷取的設定是否已變更。
       singular: SAML 身分提供商
       upsell:
-        description: 將 OpenProject 連接到 SAML 身分提供者
+        description: 將 PrvisProjects 連接到 SAML 身分提供者
         title: 使用 SAML 的單一登入 (SSO)
     settings:
       metadata_none: 我沒有後設資料

@@ -170,6 +170,6 @@ lv:
   permission_manage_documents: Pārvaldīt dokumentus
   permission_view_documents: Skatīt dokumentus
   plugin_openproject_documents:
-    description: An OpenProject plugin to allow creation of documents in projects.
-    name: OpenProject Documents
+    description: An PrvisProjects plugin to allow creation of documents in projects.
+    name: PrvisProjects Documents
   project_module_documents: Dokumenti

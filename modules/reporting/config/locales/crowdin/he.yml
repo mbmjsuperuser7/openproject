@@ -113,8 +113,8 @@ he:
   permission_save_cost_reports: שמור דוחות עלות צבוריים
   permission_save_private_cost_reports: שמור דוחות עלות פרטיים
   plugin_openproject_reporting:
-    description: This plugin allows creating custom cost reports with filtering and grouping created by the OpenProject Time and costs plugin.
-    name: OpenProject Reporting
+    description: This plugin allows creating custom cost reports with filtering and grouping created by the PrvisProjects Time and costs plugin.
+    name: PrvisProjects Reporting
   reporting:
     group_by:
       selected_columns: Selected columns

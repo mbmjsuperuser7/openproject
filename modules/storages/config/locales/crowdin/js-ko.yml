@@ -39,7 +39,7 @@ ko:
           403: '시스템 제한으로 인해 파일(%{fileName})을 업로드할 수 없습니다. 자세한 내용은 관리자에게 문의하세요.
 
             '
-          413: '파일(%{fileName})이 OpenProject가 %{storageType}에 업로드할 수 있는 크기보다 큽니다. 먼저 %{storageType}에 직접 업로드한 다음 파일을 연결할 수 있습니다.
+          413: '파일(%{fileName})이 PrvisProjects가 %{storageType}에 업로드할 수 있는 크기보다 큽니다. 먼저 %{storageType}에 직접 업로드한 다음 파일을 연결할 수 있습니다.
 
             '
           507: '파일(%{fileName})이 저장소 할당량에서 허용되는 크기보다 큽니다. 이 할당량을 수정하려면 관리자에게 문의하세요.
@@ -49,7 +49,7 @@ ko:
 
             '
           detail:
-            nextcloud: '최신 버전의 Nextcloud 앱 "OpenProject Integration"이 설치되어 있는지 확인하고 자세한 내용은 관리자에게 문의하세요.
+            nextcloud: '최신 버전의 Nextcloud 앱 "PrvisProjects Integration"이 설치되어 있는지 확인하고 자세한 내용은 관리자에게 문의하세요.
 
               '
       files:

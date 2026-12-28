@@ -526,8 +526,8 @@ tr:
   permission_start_complete_sprint: Sprint'i başlatma/tamamlama
   permission_view_sprints: Sprintleri görüntüleme
   plugin_openproject_backlogs:
-    description: Bu modül, çevik ekiplerin Scrum projelerinde OpenProject ile çalışmasını sağlayan özellikler ekler.
-    name: OpenProject Backlog
+    description: Bu modül, çevik ekiplerin Scrum projelerinde PrvisProjects ile çalışmasını sağlayan özellikler ekler.
+    name: PrvisProjects Backlog
   project_module_backlogs: İş listesi
   projects:
     copy:

@@ -147,7 +147,7 @@ es:
       bcf_v2_1: Acceso a la API BCF v2.1
       bcf_v2_1_text: La aplicación recibirá acceso completo de lectura y escritura al proyecto abierto BCF API v2.1 para realizar acciones en su nombre.
       explanations_admin:
-        bcf_v2_1: La aplicación recibirá acceso completo de lectura y escritura a la API BCF v2.1 de OpenProject para realizar acciones en nombre de la persona usuaria.
+        bcf_v2_1: La aplicación recibirá acceso completo de lectura y escritura a la API BCF v2.1 de PrvisProjects para realizar acciones en nombre de la persona usuaria.
   permission_delete_bcf: Eliminar incidencias BCF
   permission_manage_bcf: Importar y administrar incidencias de BCF
   permission_manage_bcf_explanation: |
@@ -158,8 +158,8 @@ es:
   permission_view_ifc_models: Ver modelos IFC
   permission_view_linked_issues: Ver incidencias de BCF
   plugin_openproject_bim:
-    description: Este plugin OpenProject introduce funcionalidades BIM y BCF.
-    name: Función BIM y BCF de OpenProject
+    description: Este plugin PrvisProjects introduce funcionalidades BIM y BCF.
+    name: Función BIM y BCF de PrvisProjects
   project_module_bcf: BCF
   project_module_bim: BCF
   project_module_ifc_models: Modelos IFC

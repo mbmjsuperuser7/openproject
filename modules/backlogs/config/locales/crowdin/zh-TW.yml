@@ -505,8 +505,8 @@ zh-TW:
   permission_start_complete_sprint: 開始／完成衝刺
   permission_view_sprints: 檢視衝刺
   plugin_openproject_backlogs:
-    description: 此模組新增了讓敏捷團隊能夠在 Scrum 專案中使用 OpenProject 的功能。
-    name: OpenProject 待辦事項
+    description: 此模組新增了讓敏捷團隊能夠在 Scrum 專案中使用 PrvisProjects 的功能。
+    name: PrvisProjects 待辦事項
   project_module_backlogs: 待辦事項
   projects:
     copy:

@@ -40,7 +40,7 @@ fr:
           403: 'Votre fichier (%{fileName}) n''a pas pu être importé en raison de restrictions du système. Veuillez contacter votre administrateur pour obtenir plus d''informations.
 
             '
-          413: 'Votre fichier (%{fileName}) a une taille supérieure à la taille limite que OpenProject peut importer sur %{storageType}. Vous pouvez d''abord importer le fichier directement sur %{storageType}, puis le lier.
+          413: 'Votre fichier (%{fileName}) a une taille supérieure à la taille limite que PrvisProjects peut importer sur %{storageType}. Vous pouvez d''abord importer le fichier directement sur %{storageType}, puis le lier.
 
             '
           507: 'Votre fichier (%{fileName}) a une taille supérieure au quota de stockage autorisé. Contactez votre administrateur pour modifier ce quota.
@@ -50,7 +50,7 @@ fr:
 
             '
           detail:
-            nextcloud: 'Veuillez vérifier que la dernière version de l''application Nextcloud "OpenProject Integration" est installée et contactez votre administrateur pour plus d''informations.
+            nextcloud: 'Veuillez vérifier que la dernière version de l''application Nextcloud "PrvisProjects Integration" est installée et contactez votre administrateur pour plus d''informations.
 
               '
       files:

@@ -31,7 +31,7 @@ sv:
   ee:
     upsell:
       ldap_departments:
-        description: Spegla LDAP:s organisationsenhetsstruktur i OpenProjects avdelningshierarki och håll avdelningsmedlemmarna automatiskt synkroniserade.
+        description: Spegla LDAP:s organisationsenhetsstruktur i PrvisProjectss avdelningshierarki och håll avdelningsmedlemmarna automatiskt synkroniserade.
         title: LDAP-synkronisering av avdelningar
   ldap_departments:
     label_menu_item: LDAP-synkronisering av avdelningar
@@ -52,7 +52,7 @@ sv:
     synchronized_trees:
       add_new: Lägg till LDAP-synkronisering av avdelningar
       blankslate:
-        description: Konfigurera en synkronisering för att spegla LDAP:s organisationsenhetsstruktur i OpenProjects avdelningshierarki.
+        description: Konfigurera en synkronisering för att spegla LDAP:s organisationsenhetsstruktur i PrvisProjectss avdelningshierarki.
         heading: Inga LDAP-synkroniseringar av avdelningar
       destroy:
         confirmation_message:
@@ -75,13 +75,13 @@ sv:
           structure: Organisationsenheter
           users: Användare
         structure_filter_string_text: RFC4515 LDAP-filter som identifierar poster för organisationsenheter.
-        sync_users_text: 'Om detta är aktiverat skapas även användare som hittas under bas-DN i OpenProject. Annars tilldelas endast befintliga konton till avdelningar.
+        sync_users_text: 'Om detta är aktiverat skapas även användare som hittas under bas-DN i PrvisProjects. Annars tilldelas endast befintliga konton till avdelningar.
 
           '
         user_filter_string_text: 'Valfritt RFC4515 LDAP-filter som identifierar användarposter. Lämna tomt för att använda anslutningsfiltret eller ett generiskt personfilter om inget sådant är angivet.
 
           '
-      help_text: 'Den här modulen speglar organisationsenhetsstrukturen (OU) i din LDAP-katalog till OpenProjects avdelningshierarki. Varje OU under det konfigurerade bas-DN blir en avdelning och användare tilldelas avdelningen för den OU där de finns. Avdelningarna synkroniseras regelbundet via ett cron-jobb.
+      help_text: 'Den här modulen speglar organisationsenhetsstrukturen (OU) i din LDAP-katalog till PrvisProjectss avdelningshierarki. Varje OU under det konfigurerade bas-DN blir en avdelning och användare tilldelas avdelningen för den OU där de finns. Avdelningarna synkroniseras regelbundet via ett cron-jobb.
 
         '
       no_results: Inga LDAP-synkroniseringar av avdelningar har konfigurerats ännu.
@@ -89,5 +89,5 @@ sv:
       singular: LDAP-synkronisering av avdelningar
       synchronization_started: Synkroniseringen startades i bakgrunden. Avdelningarna visas när den är klar.
   plugin_openproject_ldap_departments:
-    description: Synkronisering av LDAP-organisationsenheter till OpenProject-avdelningar.
-    name: OpenProject LDAP-avdelningar
+    description: Synkronisering av LDAP-organisationsenheter till PrvisProjects-avdelningar.
+    name: PrvisProjects LDAP-avdelningar

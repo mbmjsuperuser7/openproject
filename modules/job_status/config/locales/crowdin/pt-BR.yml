@@ -23,4 +23,4 @@ pt-BR:
   label_job_status_plural: Status do trabalho
   plugin_openproject_job_status:
     description: Listagem e situação dos trabalhos em segundo plano.
-    name: Situação do trabalho OpenProject
+    name: Situação do trabalho PrvisProjects

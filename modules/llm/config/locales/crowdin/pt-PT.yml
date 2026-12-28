@@ -44,13 +44,13 @@ pt-PT:
         llm_connection:
           attributes:
             api_format:
-              not_supported: precisa de credenciais que o OpenProject não consegue guardar, como uma chave secreta ou uma região separadas.
+              not_supported: precisa de credenciais que o PrvisProjects não consegue guardar, como uma chave secreta ou uma região separadas.
             api_key:
               invalid_api_key: foi rejeitada pelo servidor LLM.
             base:
               singleton: Só uma ligação LLM pode estar ativa.
             base_url:
-              cannot_be_connected_to: não foi possível contactar. Confirme se que o servidor LLM está em execução e acessível a partir do OpenProject.
+              cannot_be_connected_to: não foi possível contactar. Confirme se que o servidor LLM está em execução e acessível a partir do PrvisProjects.
               models_endpoint_missing: não tem lista de modelos neste endereço, pelo que também não foi possível verificar a chave da API. Verifique o URL, em particular se inclui o segmento da versão da API (por exemplo, https://exemplo.com/v1).
               not_openai_compatible: não devolveu uma lista de modelos válida. Confirme se o URL aponta para um endpoint compatível com a API OpenAI, incluindo o segmento da versão da API (por exemplo, https://example.com/v1).
               request_timed_out: não respondeu a tempo. Confirme se o servidor LLM está acessível e não sobrecarregado.
@@ -146,10 +146,10 @@ pt-PT:
         not_indexing: Este índice semântico não está a ser indexado.
         stopped: A indexação de "%{title}" foi interrompida.
     llm_connections:
-      header_description: Ligue o OpenProject a um servidor LLM e reveja os modelos que este oferece.
+      header_description: Ligue o PrvisProjects a um servidor LLM e reveja os modelos que este oferece.
       delete_api_key:
         configured_from_env: Esta ligação é configurada através do ambiente e não pode ser alterada aqui.
-        description: O OpenProject deixará de enviar uma chave da API com os seus pedidos. As funcionalidades só continuarão a funcionar se o servidor não exigir autenticação. Pode introduzir uma nova chave em qualquer altura.
+        description: O PrvisProjects deixará de enviar uma chave da API com os seus pedidos. As funcionalidades só continuarão a funcionar se o servidor não exigir autenticação. Pode introduzir uma nova chave em qualquer altura.
         heading: Remover a chave da API guardada?
         menu_label: Remover chave da API
         success: A chave da API foi removida.
@@ -157,17 +157,17 @@ pt-PT:
       disabled_notice: As funcionalidades LLM estão desativadas para esta instância. Ative-as primeiro aqui.
       disconnect:
         configured_from_env: Esta ligação é configurada através do ambiente e não pode ser alterada aqui.
-        description: O OpenProject deixará de utilizar o servidor LLM. As funcionalidades de IA ficarão indisponíveis até voltar a estabelecer ligação.
+        description: O PrvisProjects deixará de utilizar o servidor LLM. As funcionalidades de IA ficarão indisponíveis até voltar a estabelecer ligação.
         heading: Desligar do servidor LLM?
         keeps_bindings: 'O modelo escolhido para cada funcionalidade é mantido: %{features}.'
         keeps_models: A lista de modelos, incluindo os modelos que adicionou manualmente, é mantida.
         keeps_settings: O endpoint e o formato da API são mantidos. Apenas a chave da API guardada é removida.
         menu_label: Desligar
-        success: O OpenProject desligou-se do servidor LLM.
+        success: O PrvisProjects desligou-se do servidor LLM.
         title: Desligar
       form:
         api_format_caption: Qual a API que o servidor fala. Escolha OpenAI para a maioria dos gateways e servidores auto-hospedados.
-        api_key_caption: A chave com que o OpenProject se autentica. Deixe em branco se o servidor não exigir autenticação.
+        api_key_caption: A chave com que o PrvisProjects se autentica. Deixe em branco se o servidor não exigir autenticação.
         api_key_caption_discarded: A chave que introduziu não foi guardada e não é mostrada novamente. Introduza-a mais uma vez para a guardar ou deixe em branco para manter a chave guardada.
         api_key_caption_env: A chave provém do ambiente.
         api_key_remove: Remover chave
@@ -177,7 +177,7 @@ pt-PT:
         env_pending: As variáveis de ambiente configuram esta ligação, mas ainda não foram aplicadas. A próxima povoação da base de dados substitui os valores abaixo e bloqueia esta página.
         label_connecting: A contactar o servidor LLM…
         llm_features_enabled_caption: Quando desativado, todas as funcionalidades de IA baseadas em LLM deixam de funcionar. As definições da ligação são mantidas.
-        server_description: Ligue o OpenProject a um servidor que utilize a API %{api_format}, para que as funcionalidades de IA o possam usar. O URL do anfitrião abaixo determina de que servidor se trata.
+        server_description: Ligue o PrvisProjects a um servidor que utilize a API %{api_format}, para que as funcionalidades de IA o possam usar. O URL do anfitrião abaixo determina de que servidor se trata.
         server_group: Servidor
       tabs:
         connection: Ligação
@@ -203,7 +203,7 @@ pt-PT:
       create_health_status_report:
         success: As verificações foram executadas.
       show:
-        blankslate_description: Execute as verificações para saber se o OpenProject consegue aceder ao servidor LLM, se este aceita a chave da API e se todas as funcionalidades de IA têm um modelo utilizável.
+        blankslate_description: Execute as verificações para saber se o PrvisProjects consegue aceder ao servidor LLM, se este aceita a chave da API e se todas as funcionalidades de IA têm um modelo utilizável.
         blankslate_heading: Esta ligação ainda não foi verificada
         download: Transferir relatório
         last_check: 'Última verificação: %{datetime}.'
@@ -230,7 +230,7 @@ pt-PT:
         success: "%{model} foi removido."
         title: Remover modelo
       edit:
-        description: Edite a forma como o OpenProject utiliza este modelo.
+        description: Edite a forma como o PrvisProjects utiliza este modelo.
       form:
         context_window: Janela de contexto
         context_window_caption: Número de tokens aceites por este modelo. Deixe em branco se não souber.
@@ -325,7 +325,7 @@ pt-PT:
         catalogue_stale_settings: As definições da ligação foram alteradas após a lista de modelos ter sido atualizada pela última vez. Atualize os modelos no separador Modelos.
         chat_failed: O servidor recusou um pedido para %{model} com o estado %{status}.
         connection_disabled: A ligação está configurada mas desativada, pelo que nenhuma funcionalidade a utilizará.
-        connection_error: Não foi possível contactar o servidor. Confirme se está em execução e acessível a partir do OpenProject.
+        connection_error: Não foi possível contactar o servidor. Confirme se está em execução e acessível a partir do PrvisProjects.
         default_model_missing: "%{model} já não é oferecido pelo servidor."
         default_model_unset: Não foi escolhido nenhum modelo predefinido no separador Modelos, pelo que as funcionalidades recorrem à sua própria seleção.
         empty_completion: "%{model} respondeu com uma mensagem em branco."
@@ -345,7 +345,7 @@ pt-PT:
         semantic_index_model_missing: O índice semântico ativo "%{title}" foi criado com %{model}, que o servidor já não oferece. Ative outro índice semântico para manter a pesquisa por significado a funcionar.
         server_error: O servidor respondeu com o estado %{status}.
         ssrf_filtered: O endpoint resolve para um endereço bloqueado.
-        unsupported_api_format: "%{api_format} precisa de credenciais que o OpenProject não consegue guardar."
+        unsupported_api_format: "%{api_format} precisa de credenciais que o PrvisProjects não consegue guardar."
       features:
         active_semantic_index_intact: O índice semântico ativo ainda tem o seu modelo
         bindings_resolvable: Todas as funcionalidades têm um modelo utilizável

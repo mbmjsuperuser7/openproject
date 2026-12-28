@@ -9,7 +9,7 @@ eo:
   export_to_excel: Eksporti XLS
   plugin_openproject_xls_export:
     description: Export issue lists as Excel spreadsheets (.xls).
-    name: OpenProject XLS Export
+    name: PrvisProjects XLS Export
   print_with_description: Aspekto de la printotaĵo kun priskribo
   sentence_separator_or: aŭ
   xls_export:

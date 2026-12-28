@@ -8,5 +8,5 @@ eo:
   permission_view_calendar: Vidi kalendarojn
   plugin_openproject_calendar:
     description: Provizas kalendarajn vidojn.
-    name: OpenProject-Kalendaro
+    name: PrvisProjects-Kalendaro
   project_module_calendar_view: Kalendaroj

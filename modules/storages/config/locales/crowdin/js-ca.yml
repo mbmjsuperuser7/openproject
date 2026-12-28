@@ -40,7 +40,7 @@ ca:
           403: 'El fitxer (%{fileName}) no s''ha pogut carregar a causa de les restriccions del sistema. Si us plau, contacta el teu administrador per a més informació.
 
             '
-          413: 'El fitxer (%{fileName}) és més gran del que OpenProject pot carregar a %{storageType}. Pots carregar-lo directament a %{storageType} i després vincular-lo.
+          413: 'El fitxer (%{fileName}) és més gran del que PrvisProjects pot carregar a %{storageType}. Pots carregar-lo directament a %{storageType} i després vincular-lo.
 
             '
           507: 'El fitxer (%{fileName}) és més gran que la quota d''emmagatzematge permesa. Si us plau, contacta el teu administrador per a modificar aquesta quota.
@@ -50,7 +50,7 @@ ca:
 
             '
           detail:
-            nextcloud: 'Si us plau, comprova l''última versió de l''aplicació Nextcloud "OpenProject Integration" estigui instal·lada i contacta el teu administrador per més informació.
+            nextcloud: 'Si us plau, comprova l''última versió de l''aplicació Nextcloud "PrvisProjects Integration" estigui instal·lada i contacta el teu administrador per més informació.
 
               '
       files:

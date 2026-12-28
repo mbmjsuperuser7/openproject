@@ -45,7 +45,7 @@ eu:
   label_current_avatar: Egungo Abatarra
   message_avatar_uploaded: Abatarra ongi aldatu da.
   plugin_openproject_avatars:
-    description: This plugin allows OpenProject users to upload a picture to be used as an avatar or use registered images from Gravatar.
+    description: This plugin allows PrvisProjects users to upload a picture to be used as an avatar or use registered images from Gravatar.
     name: 'Abatarrak
 
       '

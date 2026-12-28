@@ -526,8 +526,8 @@ eo:
   permission_start_complete_sprint: Komencu/finu sprinton
   permission_view_sprints: Vidi sprintojn
   plugin_openproject_backlogs:
-    description: Ĉi tiu modulo aldonas funkciojn, kiuj ebligas al agilaj teamoj labori kun OpenProject en Scrum-projektoj.
-    name: Farontaj taskoj de OpenProject
+    description: Ĉi tiu modulo aldonas funkciojn, kiuj ebligas al agilaj teamoj labori kun PrvisProjects en Scrum-projektoj.
+    name: Farontaj taskoj de PrvisProjects
   project_module_backlogs: Listoj de farotaj taskoj
   projects:
     copy:

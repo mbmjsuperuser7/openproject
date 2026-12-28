@@ -576,8 +576,8 @@ id:
   placeholder_meeting_template_select_project_first: Select a project first
   placeholder_section_select_meeting_first: Diperlukan pemilihan rapat terlebih dahulu
   plugin_openproject_meeting:
-    description: Modul ini menambahkan fungsi untuk mendukung rapat proyek di OpenProject. Rapat dapat dijadwalkan dengan memilih peserta undangan dari proyek yang sama untuk ikut serta dalam rapat. Agenda dapat dibuat dan dikirimkan kepada peserta undangan. Setelah rapat, peserta dapat dipilih dan notulen dapat dibuat berdasarkan agenda. Akhirnya, notulen dapat dikirimkan kepada semua peserta dan peserta undangan.
-    name: Rapat OpenProject
+    description: Modul ini menambahkan fungsi untuk mendukung rapat proyek di PrvisProjects. Rapat dapat dijadwalkan dengan memilih peserta undangan dari proyek yang sama untuk ikut serta dalam rapat. Agenda dapat dibuat dan dikirimkan kepada peserta undangan. Setelah rapat, peserta dapat dipilih dan notulen dapat dibuat berdasarkan agenda. Akhirnya, notulen dapat dikirimkan kepada semua peserta dan peserta undangan.
+    name: Rapat PrvisProjects
   project_module_meetings: Rapat
   recurring_meeting:
     actual_first_occurrence_mismatch_html: The first occurrence of this series will be %{first_occurrence}

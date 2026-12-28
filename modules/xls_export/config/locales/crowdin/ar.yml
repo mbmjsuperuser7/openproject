@@ -9,7 +9,7 @@ ar:
   export_to_excel: تصدير XLS
   plugin_openproject_xls_export:
     description: تصدير قوائم التذاكر كجداول Excel (.xls).
-    name: تصدير OpenProject إلى ملف XLS
+    name: تصدير PrvisProjects إلى ملف XLS
   print_with_description: معاينة الطباعة مع الوصف
   sentence_separator_or: أو
   xls_export:

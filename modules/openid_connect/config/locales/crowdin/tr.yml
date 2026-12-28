@@ -107,7 +107,7 @@ tr:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: OpenID sağlayıcıları
     providers:
-      client_details_description: OpenProject'in bir OIDC istemcisi olarak yapılandırma ayrıntıları
+      client_details_description: PrvisProjects'in bir OIDC istemcisi olarak yapılandırma ayrıntıları
       custom:
         name: Özel
       google:
@@ -131,12 +131,12 @@ tr:
       notice_created: Yeni bir OpenID sağlayıcısı başarıyla oluşturuldu.
       plural: OpenID sağlayıcıları
       section_texts:
-        attribute_mapping: OpenProject ve OpenID Connect sağlayıcısı arasındaki özniteliklerin eşlemesini yapılandırın.
+        attribute_mapping: PrvisProjects ve OpenID Connect sağlayıcısı arasındaki özniteliklerin eşlemesini yapılandırın.
         claims: ID token veya userinfo yanıtı için ek talepler isteyin.
         configuration: OpenID Connect sağlayıcısının yapılandırma ayrıntıları
         configuration_metadata: Bu bilgiler, girilen meta verilerden otomatik olarak alınarak doldurulmuştur ve genellikle manuel düzenleme gerektirmez.
         display_name: Görünen isim kullanıcılara görünür.
-        group_mapping: Kimlik sağlayıcı tarafından sağlanan grup adlarını OpenProject'teki gruplarla eşleştirin.
+        group_mapping: Kimlik sağlayıcı tarafından sağlanan grup adlarını PrvisProjects'teki gruplarla eşleştirin.
         metadata: OpenID Connect keşif uç noktası URL'si kullanarak yapılandırmayı önceden doldurma
         metadata_form_banner: Keşif uç noktasının düzenlenmesi, önceden doldurulmuş mevcut meta veri değerlerini geçersiz kılabilir.
         metadata_form_description: Kimlik sağlayıcınızın bir keşif uç noktası URL'si varsa. Yapılandırmayı önceden doldurmak için aşağıda kullanın.
@@ -146,7 +146,7 @@ tr:
           backchannel_logout_url: Arka kanal oturum kapatma URL'si
       singular: OpenID sağlayıcı
       upsell:
-        description: OpenProject'i bir SAML kimlik sağlayıcısına bağlama
+        description: PrvisProjects'i bir SAML kimlik sağlayıcısına bağlama
         title: OpenID connect ile Çoklu Oturum Açma (SSO)
     setting_instructions:
       limit_self_registration: 'Etkinleştirilirse, kullanıcılar bu sağlayıcıyı kullanarak yalnızca kendi kendine kayıt ayarı buna izin veriyorsa kaydolabilir.
@@ -157,8 +157,8 @@ tr:
       metadata_none: Bu bilgiye sahip değilim
       metadata_url: Bir keşif uç noktası URL'im var
   plugin_openproject_openid_connect:
-    description: OmniAuth OpenID Bağlantı strateji sağlayıcılarını OpenProject'e ekler.
-    name: OpenProject OpenID Connect
+    description: OmniAuth OpenID Bağlantı strateji sağlayıcılarını PrvisProjects'e ekler.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: Sağlayıcının adını mevcut sağlayıcılardan kaldır.

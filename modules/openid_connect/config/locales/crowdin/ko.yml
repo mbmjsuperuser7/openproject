@@ -105,7 +105,7 @@ ko:
       tenant_html: 해당되는 경우 기본 테넌트를 고유한 테넌트로 교체하세요. <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">여기</a>를 참조하세요.
     menu_title: OpenID 공급자
     providers:
-      client_details_description: OIDC 클라이언트인 OpenProject의 구성 세부 정보
+      client_details_description: OIDC 클라이언트인 PrvisProjects의 구성 세부 정보
       custom:
         name: 사용자 지정
       google:
@@ -129,12 +129,12 @@ ko:
       notice_created: 새로운 OpenID 공급자가 생성되었습니다.
       plural: OpenID 공급자
       section_texts:
-        attribute_mapping: OpenProject와 OpenID Connect 공급자 간의 특성 매핑을 구성합니다.
+        attribute_mapping: PrvisProjects와 OpenID Connect 공급자 간의 특성 매핑을 구성합니다.
         claims: ID 토큰 또는 사용자 정보 응답에 대한 추가 클레임을 요청합니다.
         configuration: OpenID Connect 공급자의 구성 세부 정보
         configuration_metadata: 이 정보는 제공된 검색 엔드포인트를 사용하여 미리 채워졌습니다. 대부분의 경우 편집할 필요가 없습니다.
         display_name: 사용자에게 표시되는 표시 이름입니다.
-        group_mapping: ID 공급자에 의해 제공된 그룹 이름을 OpenProject의 그룹에 매핑합니다.
+        group_mapping: ID 공급자에 의해 제공된 그룹 이름을 PrvisProjects의 그룹에 매핑합니다.
         metadata: OpenID Connect 검색 엔드포인트 URL을 사용하여 구성 미리 채우기
         metadata_form_banner: 검색 엔드포인트를 편집하면 미리 채워진 기존 메타데이터 값이 재정의될 수 있습니다.
         metadata_form_description: ID 공급자에게 검색 엔드포인트 URL이 있는 경우. 구성을 미리 채우려면 아래 항목을 사용하세요.
@@ -144,7 +144,7 @@ ko:
           backchannel_logout_url: 백채널 로그아웃 URL
       singular: OpenID 공급자
       upsell:
-        description: OpenID Connect ID 공급자에 OpenProject 연결
+        description: OpenID Connect ID 공급자에 PrvisProjects 연결
         title: SSO(Single Sign-On)와 OpenID Connect
     setting_instructions:
       limit_self_registration: '활성화되면, 사용자는 자체 등록 설정에서 허용하는 경우에만 이 공급자를 사용하여 등록할 수 있습니다.
@@ -155,8 +155,8 @@ ko:
       metadata_none: 이 정보가 없습니다
       metadata_url: 검색 엔드포인트 URL이 있습니다
   plugin_openproject_openid_connect:
-    description: OpenProject에 OmniAuth OpenID Connect 전략 공급자를 추가합니다.
-    name: OpenProject OpenID Connect
+    description: PrvisProjects에 OmniAuth OpenID Connect 전략 공급자를 추가합니다.
+    name: PrvisProjects OpenID Connect
   provider:
     delete_warning:
       delete_result_1: 사용 가능한 공급자 목록에서 공급자를 제거합니다.

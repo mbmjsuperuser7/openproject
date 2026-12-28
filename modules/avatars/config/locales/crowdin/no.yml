@@ -43,7 +43,7 @@
   label_current_avatar: Nåværende Profilbilde
   message_avatar_uploaded: Profilbildet har blitt endret.
   plugin_openproject_avatars:
-    description: Dette programtillegget tillater OpenProject brukere å laste opp et bilde som skal brukes som avatar eller som bruker registrerte bilder fra Gravatar.
+    description: Dette programtillegget tillater PrvisProjects brukere å laste opp et bilde som skal brukes som avatar eller som bruker registrerte bilder fra Gravatar.
     name: Profilbilder
   unable_to_delete_avatar: Profilbildet kunne ikke slettes.
   wrong_file_format: Tillatte formater er jpg, png, gif

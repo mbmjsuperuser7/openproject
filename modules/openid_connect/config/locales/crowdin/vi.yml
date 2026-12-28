@@ -105,7 +105,7 @@ vi:
       tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
     menu_title: Nhà cung cấp OpenID
     providers:
-      client_details_description: Chi tiết cấu hình của OpenProject với tư cách là máy khách OIDC
+      client_details_description: Chi tiết cấu hình của PrvisProjects với tư cách là máy khách OIDC
       custom:
         name: tùy chỉnh
       google:
@@ -129,12 +129,12 @@ vi:
       notice_created: Nhà cung cấp OpenID mới đã được tạo thành công.
       plural: Nhà cung cấp OpenID
       section_texts:
-        attribute_mapping: Định cấu hình ánh xạ các thuộc tính giữa OpenProject và nhà cung cấp OpenID Connect.
+        attribute_mapping: Định cấu hình ánh xạ các thuộc tính giữa PrvisProjects và nhà cung cấp OpenID Connect.
         claims: Yêu cầu xác nhận quyền sở hữu bổ sung cho mã thông báo ID hoặc phản hồi thông tin người dùng.
         configuration: Chi tiết cấu hình của nhà cung cấp OpenID Connect
         configuration_metadata: Thông tin đã được điền trước bằng cách sử dụng điểm cuối khám phá được cung cấp. Trong hầu hết các trường hợp, chúng không yêu cầu chỉnh sửa.
         display_name: Tên hiển thị hiển thị cho người dùng.
-        group_mapping: Ánh xạ tên nhóm do nhà cung cấp danh tính cung cấp cho các nhóm trong OpenProject.
+        group_mapping: Ánh xạ tên nhóm do nhà cung cấp danh tính cung cấp cho các nhóm trong PrvisProjects.
         metadata: Điền trước cấu hình bằng URL điểm cuối khám phá OpenID Connect
         metadata_form_banner: Việc chỉnh sửa điểm cuối khám phá có thể ghi đè các giá trị siêu dữ liệu được điền sẵn hiện có.
         metadata_form_description: Nếu nhà cung cấp danh tính của bạn có URL điểm cuối khám phá. Sử dụng nó bên dưới để điền trước cấu hình.
@@ -144,7 +144,7 @@ vi:
           backchannel_logout_url: URL đăng xuất kênh sau
       singular: Nhà cung cấp OpenID
       upsell:
-        description: Kết nối OpenProject với nhà cung cấp nhận dạng kết nối OpenID
+        description: Kết nối PrvisProjects với nhà cung cấp nhận dạng kết nối OpenID
         title: Đăng nhập một lần (SSO) với kết nối OpenID
     setting_instructions:
       limit_self_registration: 'Nếu được bật, người dùng chỉ có thể đăng ký bằng nhà cung cấp này nếu cài đặt tự đăng ký cho phép.
@@ -155,8 +155,8 @@ vi:
       metadata_none: Tôi không có thông tin này
       metadata_url: Tôi có URL điểm cuối khám phá
   plugin_openproject_openid_connect:
-    description: Thêm nhà cung cấp chiến lược OmniAuth OpenID Connect vào OpenProject.
-    name: OpenProject OpenID Kết nối
+    description: Thêm nhà cung cấp chiến lược OmniAuth OpenID Connect vào PrvisProjects.
+    name: PrvisProjects OpenID Kết nối
   provider:
     delete_warning:
       delete_result_1: Xóa nhà cung cấp khỏi danh sách các nhà cung cấp có sẵn.

@@ -47,5 +47,5 @@ mn:
   permission_show_board_views: Самбаруудыг үзэх
   plugin_openproject_boards:
     description: Provides board views.
-    name: OpenProject Boards
+    name: PrvisProjects Boards
   project_module_board_view: Самбарууд

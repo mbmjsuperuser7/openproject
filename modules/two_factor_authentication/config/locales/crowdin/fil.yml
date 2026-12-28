@@ -51,8 +51,8 @@ fil:
   notice_developer_strategy_otp: 'Ang taga-develop ng diskarte sa nabuo na sumusunod na isang beses na password: %{token} (Channel: %{channel}'
   notice_phone_number_format: 'Pakiusap na ipasok ang numero sa sumusunod na pormat: +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: This OpenProject plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
-    name: OpenProject Two-factor authentication
+    description: This PrvisProjects plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
+    name: PrvisProjects Two-factor authentication
   text_otp_not_receive: Iba pang mga pamamaraan sa pagpapatunay
   text_send_otp_again: 'Ipadala muli ang isang beses na password sa:'
   two_factor_authentication:

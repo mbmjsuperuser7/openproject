@@ -46,8 +46,8 @@ id:
   notice_developer_strategy_otp: 'Pengembang strategi dihasilkan one-time password berikut: %{token} (saluran: %{channel})'
   notice_phone_number_format: 'Masukkan nomor dalam format berikut: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Plugin OpenProject ini mengautentikasi pengguna Anda menggunakan otentikasi dua faktor melalui kata sandi sekali pakai (one-time password) berdasarkan standar TOTP (Google Authenticator) atau dikirim ke ponsel pengguna melalui SMS atau panggilan suara.
-    name: Otentikasi dua faktor OpenProject
+    description: Plugin PrvisProjects ini mengautentikasi pengguna Anda menggunakan otentikasi dua faktor melalui kata sandi sekali pakai (one-time password) berdasarkan standar TOTP (Google Authenticator) atau dikirim ke ponsel pengguna melalui SMS atau panggilan suara.
+    name: Otentikasi dua faktor PrvisProjects
   text_otp_not_receive: Verifikasi metode lain
   text_send_otp_again: 'Kirim kembali kata sandi satu-kali oleh:'
   two_factor_authentication:

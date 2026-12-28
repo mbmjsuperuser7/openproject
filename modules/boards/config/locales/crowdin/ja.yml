@@ -46,5 +46,5 @@ ja:
   permission_show_board_views: ボードの表示
   plugin_openproject_boards:
     description: カンバンを提供します
-    name: OpenProjectのカンバン
+    name: PrvisProjectsのカンバン
   project_module_board_view: ボード

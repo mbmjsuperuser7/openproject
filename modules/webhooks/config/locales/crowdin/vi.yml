@@ -19,8 +19,8 @@ vi:
       webhooks/webhook:
         other: Webhooks
   plugin_openproject_webhooks:
-    description: Cung cấp API plug-in để hỗ trợ webhooks OpenProject để tích hợp bên thứ 3 tốt hơn.
-    name: Webhooks OpenProject
+    description: Cung cấp API plug-in để hỗ trợ webhooks PrvisProjects để tích hợp bên thứ 3 tốt hơn.
+    name: Webhooks PrvisProjects
   webhooks:
     outgoing:
       deliveries:
@@ -32,7 +32,7 @@ vi:
         created: đã tạo
         internal_comment: Bình luận nội bộ
         updated: đã cập nhật
-      explanation_html: 'Upon the occurrence of an event like the creation of a gói công việc (work package) or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
+      explanation_html: 'Upon the occurrence of an event like the creation of a gói công việc (work package) or an update on a project, PrvisProjects will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
 
         '
       form:
@@ -54,7 +54,7 @@ vi:
           selected: Chỉ các dự án được chọn
           title: Dự án đã kích hoạt
         secret:
-          description: 'Nếu được đặt, giá trị bí mật này sẽ được OpenProject sử dụng để ký tải trọng webhook.
+          description: 'Nếu được đặt, giá trị bí mật này sẽ được PrvisProjects sử dụng để ký tải trọng webhook.
 
             '
         selected_project_ids:

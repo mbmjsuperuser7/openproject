@@ -166,6 +166,6 @@ mn:
   permission_manage_documents: Баримт бичгүүдийг удирдах
   permission_view_documents: Баримт бичгүүдийг харах
   plugin_openproject_documents:
-    description: An OpenProject plugin to allow creation of documents in projects.
-    name: OpenProject баримт бичиг
+    description: An PrvisProjects plugin to allow creation of documents in projects.
+    name: PrvisProjects баримт бичиг
   project_module_documents: Баримт бичгүүд

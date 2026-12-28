@@ -8,5 +8,5 @@ el:
   permission_view_calendar: Προβολή ημερολογίων
   plugin_openproject_calendar:
     description: Provides calendar views.
-    name: OpenProject Calendar
+    name: PrvisProjects Calendar
   project_module_calendar_view: Ημερολόγια

@@ -9,7 +9,7 @@ ca:
   export_to_excel: Exporta a XLS
   plugin_openproject_xls_export:
     description: Exporta llistes de problemes com a fulls de càlcul d'Excel (.xls).
-    name: Exportació XLS d'OpenProject
+    name: Exportació XLS d'PrvisProjects
   print_with_description: Previsualització d'impressió amb descripció
   sentence_separator_or: o
   xls_export:

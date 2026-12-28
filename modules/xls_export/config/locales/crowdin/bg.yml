@@ -9,7 +9,7 @@ bg:
   export_to_excel: Експорт XLS
   plugin_openproject_xls_export:
     description: Експортирайте списъци с проблеми като електронни таблици на Excel (.xls).
-    name: Експортиране на OpenProject XLS
+    name: Експортиране на PrvisProjects XLS
   print_with_description: Преглед преди печат с описание
   sentence_separator_or: или
   xls_export:

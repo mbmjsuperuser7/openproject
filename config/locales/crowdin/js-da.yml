@@ -83,7 +83,7 @@ da:
         '
       options: Muligheder
       request_backup: Bestil sikkerhedskopi
-      title: Sikkerhedskopiér OpenProject
+      title: Sikkerhedskopiér PrvisProjects
     baseline:
       apply: Anvend
       clear: Ryd
@@ -704,7 +704,7 @@ da:
           lists_basic: Her kan du oprette flere lister (kolonner) på din agile tavle.
           lists_kanban: Her kan du oprette flere lister (kolonner) på din tavle. Med funktionen kan du fx oprette en <b>Kanban-tavle</b>.
           overview: Vælg <b>tavler</b> for at skifte visning og styre dit projekt i visningen med agile tavler.
-        help_menu: Menuen Hjælp (?) giver adgang til <b>flere hjælperessourcer</b>. Her finder du en brugervejledning, nyttige instruktionsvideoer og meget mere. <br> God fornøjelse med OpenProject!
+        help_menu: Menuen Hjælp (?) giver adgang til <b>flere hjælperessourcer</b>. Her finder du en brugervejledning, nyttige instruktionsvideoer og meget mere. <br> God fornøjelse med PrvisProjects!
         members: Inviter nye <b>medlemmer</b> til dit projekt.
         quick_add_button: Klik på plusikonet (+) i navigationen øverst for at <b>oprette et nyt projekt</b> eller <b>invitere kolleger</b>.
         sidebar_arrow: Brug tilbagepilen øverst til venstre for at vende tilbage til projektets <b>hovedmenu</b>.

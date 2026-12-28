@@ -83,7 +83,7 @@ tr:
         '
       options: Ayarlar
       request_backup: Yedek talep et
-      title: OpenProject Yedekleme
+      title: PrvisProjects Yedekleme
     baseline:
       apply: Uygula
       clear: Temizle
@@ -704,7 +704,7 @@ tr:
           lists_basic: Burada, çevik panonuz içinde birden fazla liste (sütun) oluşturabilirsiniz.
           lists_kanban: Burada panonuzda birden çok liste (sütun) oluşturabilirsiniz. Bu özellik, örneğin bir <b>Kanban panosu</b> oluşturmanıza olanak tanır.
           overview: Görünümü değiştirmek ve çevik panolar görünümünü kullanarak projenizi yönetmek için <b>panolar</b>'ı seçin.
-        help_menu: Yardım (?) menüsü <b>ek yardım kaynakları</b> sağlar. Burada bir kullanım kılavuzu, yararlı nasıl yapılır videoları ve daha fazlasını bulabilirsiniz. <br> OpenProject ile işinizin tadını çıkarın!
+        help_menu: Yardım (?) menüsü <b>ek yardım kaynakları</b> sağlar. Burada bir kullanım kılavuzu, yararlı nasıl yapılır videoları ve daha fazlasını bulabilirsiniz. <br> PrvisProjects ile işinizin tadını çıkarın!
         members: Projenize katılmak için yeni <b>üyeler</b> davet edin.
         quick_add_button: "<b>Yeni bir proje oluşturmak</b> veya <b>iş arkadaşlarınızı davet etmek</b> için başlık bölümündeki artı (+) simgesini tıklayın."
         sidebar_arrow: Projenin <b>ana menüsüne</b> dönmek için sol üst köşedeki dönüş okunu kullanın.

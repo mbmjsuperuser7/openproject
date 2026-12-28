@@ -51,8 +51,8 @@ fr:
   notice_developer_strategy_otp: 'La stratégie de développement à généré le mot de passe à usage unique suivant : %{token} (Channel: %{channel})'
   notice_phone_number_format: 'Veuillez entrer le nombre dans le format suivant : +XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Ce plugin OpenProject authentifie les utilisateurs à l'aide de l'authentification à deux facteurs, au moyen d'un mot de passe à usage unique généré selon la norme TOTP (Google Authenticator) ou envoyé sur le téléphone portable de l'utilisateur par SMS ou appel vocal.
-    name: Authentification à deux facteurs OpenProject
+    description: Ce plugin PrvisProjects authentifie les utilisateurs à l'aide de l'authentification à deux facteurs, au moyen d'un mot de passe à usage unique généré selon la norme TOTP (Google Authenticator) ou envoyé sur le téléphone portable de l'utilisateur par SMS ou appel vocal.
+    name: Authentification à deux facteurs PrvisProjects
   text_otp_not_receive: Autres méthodes de vérification
   text_send_otp_again: 'Réenvoyer le mot de passe à usage unique par :'
   two_factor_authentication:

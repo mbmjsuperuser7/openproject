@@ -25,4 +25,4 @@ lt:
   label_job_status_plural: Job statuses
   plugin_openproject_job_status:
     description: Foninių darbų sąrašas ir būsena.
-    name: OpenProject darbo būsena
+    name: PrvisProjects darbo būsena

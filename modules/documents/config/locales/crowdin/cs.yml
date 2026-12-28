@@ -172,6 +172,6 @@ cs:
   permission_manage_documents: Spravovat dokumenty
   permission_view_documents: Zobrazit dokumenty
   plugin_openproject_documents:
-    description: OpenProject plugin umožňující vytváření dokumentů v projektech.
-    name: Dokumenty OpenProject
+    description: PrvisProjects plugin umožňující vytváření dokumentů v projektech.
+    name: Dokumenty PrvisProjects
   project_module_documents: Dokumenty

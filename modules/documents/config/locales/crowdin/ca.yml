@@ -166,6 +166,6 @@ ca:
   permission_manage_documents: Administrar documents
   permission_view_documents: Visualitzar documents
   plugin_openproject_documents:
-    description: Un connector d'OpenProject que permet crear documents als projectes.
-    name: Documents d'OpenProject
+    description: Un connector d'PrvisProjects que permet crear documents als projectes.
+    name: Documents d'PrvisProjects
   project_module_documents: Documents

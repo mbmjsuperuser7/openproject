@@ -25,4 +25,4 @@ pl:
   label_job_status_plural: Statusy pracy
   plugin_openproject_job_status:
     description: Lista i status zadań w tle.
-    name: Status zadania OpenProject
+    name: Status zadania PrvisProjects

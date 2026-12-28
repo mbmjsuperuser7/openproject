@@ -8,5 +8,5 @@ zh-CN:
   permission_view_calendar: 查看日历
   plugin_openproject_calendar:
     description: 提供日历视图。
-    name: OpenProject 日历
+    name: PrvisProjects 日历
   project_module_calendar_view: 日历

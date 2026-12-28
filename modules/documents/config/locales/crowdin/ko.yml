@@ -159,6 +159,6 @@ ko:
   permission_manage_documents: 문서 관리
   permission_view_documents: 문서 보기
   plugin_openproject_documents:
-    description: 프로젝트에서 문서 생성을 허용하는 OpenProject 플러그인입니다.
-    name: OpenProject 문서
+    description: 프로젝트에서 문서 생성을 허용하는 PrvisProjects 플러그인입니다.
+    name: PrvisProjects 문서
   project_module_documents: 문서

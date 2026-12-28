@@ -609,7 +609,7 @@ lt:
         empty: negali būti tuščia.
         enterprise_plan_required: requires at least the %{plan_name}.
         error_conflict: Tuo metu informaciją pakeitė bent vienas kitas naudotojas.
-        error_enterprise_only: "%{action} is only available in the OpenProject Enterprise edition."
+        error_enterprise_only: "%{action} is only available in the PrvisProjects Enterprise edition."
         error_not_found: not found.
         error_readonly: bandytas įrašyti, bet įrašyti nebuvo galima.
         error_unauthorized: negali būti pasiektas.
@@ -661,7 +661,7 @@ lt:
         replacement_workflow_required: A replacement workflow must be selected before this workflow can be deleted.
         smaller_than_or_equal_to_max_length: turi būti mažesnis arba lygus didžiausiam ilgiui.
         smaller_than_or_equal_to_max_value: must be smaller than or equal to maximum value.
-        ssrf_filtered: violates the SSRF policy of this OpenProject instance.
+        ssrf_filtered: violates the SSRF policy of this PrvisProjects instance.
         status_transition_invalid: is invalid because no valid transition exists from old to new status for the current user's roles.
         system_wide_non_working_day_exists: conflicts with an existing system-wide non-working day for this date.
         taken: jau užimtas.
@@ -920,7 +920,7 @@ lt:
         repository:
           invalid_url: nėra tinkamas repozitorijos URL ar kelias.
           must_not_be_ssh: neturi būti SSH URL.
-          must_not_point_to_openproject_directory: must not point to an OpenProject-managed repository directory.
+          must_not_point_to_openproject_directory: must not point to an PrvisProjects-managed repository directory.
           no_directory: nėra aplankas.
           not_available: SCM tiekėjas neprieinamas
           not_whitelisted: neleidžiama pagal konfigūraciją.
@@ -1716,15 +1716,15 @@ lt:
     custom_styles:
       branding:
         desktop:
-          description: By default the OpenProject logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used, but if you upload new logos the theme will automatically be changed to Custom theme. For better results, we recommend a transparent logo.
           title: Custom desktop logos
         favicon:
           field: Favicon
           field_description: The image should be 32x32px in PNG format on transparent background.
           title: Custom favicon
-          title_description: This is the tiny icon that appears next to the page title in the browser. By default the OpenProject favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
+          title_description: This is the tiny icon that appears next to the page title in the browser. By default the PrvisProjects favicon is used, but if you upload a new favicon the theme will automatically be changed to Custom theme.
         mobile:
-          description: By default the OpenProject logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
+          description: By default the PrvisProjects logos are used for the mobile browser version, the native mobile app will not be updated by this change. For better results, we recommend a transparent logo.
           title: Custom mobile logos
         modes:
           dark:
@@ -1740,13 +1740,13 @@ lt:
           field: Touch icon
           field_description: The image should be 180x180px in PNG format and color background to avoid contrast problems.
           title: Custom touch icon
-          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the OpenProject touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
+          title_description: This is the icon that appears when bookmark in the tablets or mobiles home. By default the PrvisProjects touch icon is used, but if you upload a new touch icon the theme will automatically be changed to Custom theme.
       color_groups:
         base_colors: Base colors
         main_menu: Main lateral menu
         top_header_colors: Top header colors
       color_theme: Spalvų tema
-      color_theme_caption: Use one of the default OpenProject themes or create your own theme with your colors by selecting Custom theme.
+      color_theme_caption: Use one of the default PrvisProjects themes or create your own theme with your colors by selecting Custom theme.
       color_theme_custom: "(Pasirinktinis)"
       colors:
         accent-color: Akcentas
@@ -1813,7 +1813,7 @@ lt:
     import:
       title: Import
     info:
-      database_deprecation_html: 'Starting with OpenProject 16.0, PostgreSQL 16 is required to use OpenProject. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
+      database_deprecation_html: 'Starting with PrvisProjects 16.0, PostgreSQL 16 is required to use PrvisProjects. Your installation will remain functional with your current database, but anticipate incompatibility in future releases. <br/> We have prepared [upgrade guides for all installation methods](upgrade_guide). You can perform the upgrade ahead of the next release at any time by following the guides.
 
         '
     jemalloc_allocator: Jemalloc memory allocator
@@ -1831,7 +1831,7 @@ lt:
         title: Beta - Try it out!
       basic_auth_password_deleted: Basic auth password was successfully deleted.
       blank:
-        description: Configure a Jira host to start importing items from Jira to this OpenProject instance.
+        description: Configure a Jira host to start importing items from Jira to this PrvisProjects instance.
         title: No Jira hosts configured yet
       client:
         401_error: Jira API returned a 401 error. Your authentication token may have expired or lack the required permissions. Please ensure the token belongs to a Jira administrator.
@@ -1859,7 +1859,7 @@ lt:
         cannot_delete_with_imports: Cannot delete Jira host with existing imports
         custom_field_creation_failed: 'Failed to create custom field ''%{name}'': %{message}'
         semantic_identifiers_must_be_enabled:
-          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). OpenProject also supports it, but it needs to be enabled [here](link).
+          description: Jira uses issue identifiers consisting of a project key and a sequence number (PRJ-123). PrvisProjects also supports it, but it needs to be enabled [here](link).
           title: Project-based semantic identifiers must be enabled.
       form:
         auth_method:
@@ -2009,7 +2009,7 @@ lt:
           import_dialog:
             confirm: I understand and have a backup
             confirm_button: Start import
-            description: 'Imports change your OpenProject configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your OpenProject instance](link) before proceeding.
+            description: 'Imports change your PrvisProjects configuration. After the import you will have the opportunity to review the changes. While in review, you have an option to revert or approve the import. After approving the import reverting will no longer be possible. Therefore, please, make sure that you have [a backup of your PrvisProjects instance](link) before proceeding.
 
               '
             title: Please make sure you have a backup!
@@ -2123,7 +2123,7 @@ lt:
               button_continue: Continue
               button_select: Select projects
               button_select_projects: Select projects to import
-              caption: Choose what you want to import into OpenProject
+              caption: Choose what you want to import into PrvisProjects
               caption_done: Completed
               caption_done_description:
                 one: "%{count} project selected as scope"
@@ -2263,11 +2263,11 @@ lt:
           title: No labels match your search
     mcp_configurations:
       index:
-        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this OpenProject instance. This feature is still in beta.
-        resources_description: OpenProject implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
+        description: The model context protocol allows AI agents to provide its users with tools and resources exposed by this PrvisProjects instance. This feature is still in beta.
+        resources_description: PrvisProjects implements the following resources. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP resources](docs_url).
         resources_heading: Resources
         resources_submit: Update resources
-        tools_description: OpenProject implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
+        tools_description: PrvisProjects implements the following tools. Each can be enabled, renamed and described as you want. For more information, please refer to the [documentation on MCP tools](docs_url).
         tools_heading: Tools
         tools_submit: Update tools
       multi_update:
@@ -2351,19 +2351,19 @@ lt:
       edit:
         label_delete_scim_client: Delete SCIM client
       form:
-        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in OpenProject.
-        authentication_method_description_html: This is how the SCIM client authenticates at OpenProject. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
+        auth_provider_description: This is the service that users added by the SCIM provider will use to authenticate in PrvisProjects.
+        authentication_method_description_html: This is how the SCIM client authenticates at PrvisProjects. Please ensure that OAuth tokens include the <code>scim_v2</code> scope.
         description: Please refer to our [documentation on configuring SCIM clients](docs_url) for more information on these configuration options.
         jwt_sub_description: For example, for Keycloak, this is the UUID of the service account  associated with the SCIM client. Consult [our documentation](docs_url) to learn how to find  the subject claim for your use case.
         name_description: Choose a name that will help other admins better understand why this client was configured.
       index:
-        description: SCIM clients configured here are able to interact with OpenProject SCIM server API to provision, update, and deprovision user accounts and groups.
+        description: SCIM clients configured here are able to interact with PrvisProjects SCIM server API to provision, update, and deprovision user accounts and groups.
         label_create_button: Add SCIM client
       new:
         title: New SCIM client
       revoke_static_token_dialog_component:
         confirm_button: Atšaukti
-        description: The SCIM client that uses this token will no longer be able to access OpenProject's SCIM server API.
+        description: The SCIM client that uses this token will no longer be able to access PrvisProjects's SCIM server API.
         heading: Ar tikrai norite atšaukti šį raktą?
         title: Revoke static token
       table_component:
@@ -2372,7 +2372,7 @@ lt:
           title: No SCIM clients configured yet
         user_count: Naudotojai
       token_list_component:
-        description: The tokens you generate here can be passed by a SCIM client to access the OpenProject SCIM API.
+        description: The tokens you generate here can be passed by a SCIM client to access the PrvisProjects SCIM API.
         heading: Tokens
         label_add_token: Token
         label_aria_add_token: Add token
@@ -2448,7 +2448,7 @@ lt:
             many: "... %{count} more projects"
             other: "... %{count} more projects"
         banner:
-          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. OpenProject can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
+          existing_identifiers_notice: 'Existing identifiers for %{project_count} projects don''t meet requirements for project-based semantic identifiers. PrvisProjects can automatically update these so that they are valid as in the examples below. Click on ''Convert identifiers'' to update identifiers for all projects in this manner and enable project-based semantic identifiers.
 
             '
         box_header:
@@ -2790,7 +2790,7 @@ lt:
     work_package_id: Darbų paketas
   authentication:
     instructions:
-      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, OpenProject allows redirects to the hosts of these URLs.
+      additional_form_action_urls: 'Use this only if the login fails because the identity provider redirects the browser to other servers. Enter one URL per line, for example the address that the browser console shows as blocked. During the login, PrvisProjects allows redirects to the hosts of these URLs.
 
         '
     login_and_registration: Login and registration
@@ -2815,7 +2815,7 @@ lt:
       button:
         button_label: Button label
         label: Button press
-      more_coming: OpenProject will add more trigger types soon.
+      more_coming: PrvisProjects will add more trigger types soon.
       name: Triggers
   background_jobs:
     status:
@@ -2843,7 +2843,7 @@ lt:
       checkbox_confirmation_reset: I understand that the existing backup token will be invalidated
       heading_create: Sukurti atsarginės kopijos žetoną
       heading_reset: Atstatyti atsarginės kopijos žetoną
-      implications: 'Atsarginių kopijų įgalinimas leis bet kuriam naudotojui su priskirtomis teisėmis ir šiuo atsarginės kopijos žetonu parsisiųsti atsarginę kopiją, turinčią visus šio OpenProject egzemplioriaus duomenis. Juose bus ir visų kitų naudotojų duomenys.
+      implications: 'Atsarginių kopijų įgalinimas leis bet kuriam naudotojui su priskirtomis teisėmis ir šiuo atsarginės kopijos žetonu parsisiųsti atsarginę kopiją, turinčią visus šio PrvisProjects egzemplioriaus duomenis. Juose bus ir visų kitų naudotojų duomenys.
 
         '
       info: 'Norint sukurti atsarginę kopiją jums reikės sugeneruoti atsarginės kopijos žetoną. Kaskart, kai jūs norėsite sukurti atsarginę kopiją, turėsite pateikti šį žetoną. Jūs galite ištrinti žetoną ir taip atimsite iš naudotojo teisę daryti atsargines kopijas.
@@ -3187,7 +3187,7 @@ lt:
     no_results_title_text: There are currently no custom fields.
     no_role_assigment: No role assignment
     overview:
-      description: 'In OpenProject, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
+      description: 'In PrvisProjects, you can add custom fields to work packages, user profiles and even time log entries. These settings have been moved to their respective sections:'
       heading: Settings moved
     placeholder_version_select: Work package or project selection is required first
     project_specific_values:
@@ -3547,7 +3547,7 @@ lt:
       already_retrieved: 'Your trial enterprise token was already retrieved. Please check your emails for the token being attached. Please reach out to our support team if you need a new one.
 
         '
-      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of OpenProject Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
+      confirmation_info: 'We sent you an email on %{date} to %{email} with all the information to start the free trial of PrvisProjects Enterprise. Please check your inbox and click the confirmation link provided to start your 14-day free trial.
 
         '
       confirmation_subline: 'Please, check your inbox and follow the steps to start your 14-day free trial.
@@ -3556,13 +3556,13 @@ lt:
       consent: I agree with the [terms of service](tos_url) and the [privacy policy](privacy_url).
       domain_caption: The token will be valid for your currently configured host name.
       not_found: You have requested a trial token, but that request is no longer available. Please try again.
-      receive_newsletter: I want to receive the OpenProject [newsletter](newsletter_url).
+      receive_newsletter: I want to receive the PrvisProjects [newsletter](newsletter_url).
       request_again: Request again
       resend_action: Resend confirmation email
       successfully_saved: Your trial enterprise token has been successfully retrieved.
       token_sent: Trial token requested
       wait_for_confirmation: We sent you an email to confirm your address in order to retrieve a trial token.
-      welcome_description: Gaukite greitą apžvalgą apie projektų valdymą ir komandos bendradarbiavimą naudojant OpenProject Enterprise versiją.
+      welcome_description: Gaukite greitą apžvalgą apie projektų valdymą ir komandos bendradarbiavimą naudojant PrvisProjects Enterprise versiją.
       welcome_title: Quick feature overview
     upsell:
       already_have_token: 'Already have a token? Add it using the button below to upgrade to the booked Enterprise plan.
@@ -3579,7 +3579,7 @@ lt:
         premium_features: Enterprise priedai
         premium_features_text: Agile lentos, savo tema ir logotipas, grafai, protingi darbo scenarijai su apibrėžtais veiksmais, pilna teksto paieška darbo paketų prieduose ir galimybė pasirinkti daugiau nei vieną reikšmę pritaikytuose laukuose.
         professional_support: Profesionali pagalba
-        professional_support_text: Gaukite patikimą, artimą pagalbą iš patyrusių pagalbos inžinierių su ekspertinėmis žiniomis apie OpenProject naudojimą verslui kritinėse aplinkose.
+        professional_support_text: Gaukite patikimą, artimą pagalbą iš patyrusių pagalbos inžinierių su ekspertinėmis žiniomis apie PrvisProjects naudojimą verslui kritinėse aplinkose.
       buy_now_button: Pirkti dabar
       calculated_values:
         description: Calculated values allow you to create a mathematical formula based attribute using numeric values and other project attributes and custom fields.
@@ -3593,7 +3593,7 @@ lt:
       customize_life_cycle:
         description: Create and organize different project phases than the ones provided by PM2 project cycle planning.
       define_custom_style:
-        description: Tinkinkite jūsų OpenProject naudodami savo logotipą ir spalvas.
+        description: Tinkinkite jūsų PrvisProjects naudodami savo logotipą ir spalvas.
         more_info: 'Pastaba: panaudotas logotipas bus viešai prieinamas.'
         title: Custom color theme and logo
       edit_attribute_groups:
@@ -3603,7 +3603,7 @@ lt:
           related: Add a table of related work packages
           rename: Rename attribute sections
       hide_banner: Hide this banner
-      homescreen_description: 'Enterprise plans extend the Community edition of OpenProject with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running OpenProject in a mission-critical environment.
+      homescreen_description: 'Enterprise plans extend the Community edition of PrvisProjects with additional [Enterprise add-ons](enterprise_url) and professional support, ideal for organizations running PrvisProjects in a mission-critical environment.
 
         '
       homescreen_subline: By upgrading, you will also be supporting an open source project.
@@ -3619,7 +3619,7 @@ lt:
         description: Enable seamless and secure authentication for your Nextcloud storage with Single Sign-On. Simplify access management and enhance user convenience.
         title: Single Sign-On for Nextcloud Storage
       placeholder_users:
-        description: 'Statytiniai naudotojai leidžia paskirti darbo paketus naudotojams, kurių nėra jūsų projekte. Jie gali būti naudingi įvairiose situacijose. Pavyzdžiui jums reikia sekti užduotis resursų, kurie dar neįvardinti ar negalimi arba jūs nenorite duoti konkrečiam asmeniui prieigos prie OpenProject, bet vis tiek norite sekti jiems paskirtas užduotis.
+        description: 'Statytiniai naudotojai leidžia paskirti darbo paketus naudotojams, kurių nėra jūsų projekte. Jie gali būti naudingi įvairiose situacijose. Pavyzdžiui jums reikia sekti užduotis resursų, kurie dar neįvardinti ar negalimi arba jūs nenorite duoti konkrečiam asmeniui prieigos prie PrvisProjects, bet vis tiek norite sekti jiems paskirtas užduotis.
 
           '
         title: Statytiniai naudotojai
@@ -3638,7 +3638,7 @@ lt:
       readonly_work_packages:
         description: Mark work packages as read-only for specific statuses.
       scim_api:
-        description: Automate user management in OpenProject by seamlessly integrating external identity services like Microsoft Entra or Keycloak through our SCIM Server API. Available starting with the Enterprise corporate plan.
+        description: Automate user management in PrvisProjects by seamlessly integrating external identity services like Microsoft Entra or Keycloak through our SCIM Server API. Available starting with the Enterprise corporate plan.
         title: SCIM clients
       sso_auth_providers:
         description: Enable users to log in via external SSO providers using SAML or OpenID Connect for seamless access and integration with existing identity systems.
@@ -3650,7 +3650,7 @@ lt:
       trial_text: This feature is included in your active Enterprise trial.
       unlimited: Neribota
       virus_scanning:
-        description: Užtikrinkite, kad į OpenProject įkelti failai būtų patikrinti nuo virusų prieš padarant juos prieinamus kitiems naudotojams.
+        description: Užtikrinkite, kad į PrvisProjects įkelti failai būtų patikrinti nuo virusų prieš padarant juos prieinamus kitiems naudotojams.
       weighted_item_lists:
         description: Weighted item lists allow you to create a list with underlying numeric values associated.
       work_package_sharing:
@@ -3694,7 +3694,7 @@ lt:
   error_check_user_and_role: Prašome pasirinkti naudotoją ir vaidmenį.
   error_code: Klaida %{code}
   error_color_could_not_be_saved: Nepavyko įrašyti spalvos
-  error_cookie_missing: OpenProject sausainėlis nerastas. Prašome patikrinti, ar sausainėliai yra įgalinti, nes kitaip aplikacija tinkamai neveiks.
+  error_cookie_missing: PrvisProjects sausainėlis nerastas. Prašome patikrinti, ar sausainėliai yra įgalinti, nes kitaip aplikacija tinkamai neveiks.
   error_custom_option_not_found: Galimybė neegzistuoja.
   error_enterprise_activation_user_limit: Jūsų paskyra negali būti aktyvuota (pasiektas vartotojų limitas). Prašome kreiptis į savo sistemos administratorių.
   error_enterprise_plan_needed: You need the %{plan} enterprise plan to perform this action.
@@ -3708,7 +3708,7 @@ lt:
   error_journal_attribute_not_present: Žurnale nėra atributo %{attribute}.
   error_menu_item_not_created: Meniu punktas negali būti pridėtas
   error_menu_item_not_saved: Meniu punktas negali būti išsaugotas
-  error_migrations_are_pending: Jūsų OpenProject instaliacijai trūksta duomenų bazės migracijos. Greičiausiai atnaujinimo metu buvo nepaleistas migravimas. Atnaujinimo gide aprašyta kaip tinkamai atnaujinti jūsų instaliaciją.
+  error_migrations_are_pending: Jūsų PrvisProjects instaliacijai trūksta duomenų bazės migracijos. Greičiausiai atnaujinimo metu buvo nepaleistas migravimas. Atnaujinimo gide aprašyta kaip tinkamai atnaujinti jūsų instaliaciją.
   error_migrations_visit_upgrade_guides: Prašome perskaityti dokumentaciją atnaujinimo vadove
   error_must_be_project_member: turi būti projekto narys
   error_no_default_work_package_status: Numatytoji darbų paketo būsena nenustatyta. Prašome patikrinti nustatymus (Eiti į „Administravimas“->„Darbų paketų būsenos“).
@@ -3776,7 +3776,7 @@ lt:
   export:
     demo:
       button_text: Generate Demo PDF
-      footer: Generated by OpenProject
+      footer: Generated by PrvisProjects
       heading: Demo PDF
     dialog:
       columns:
@@ -3871,8 +3871,8 @@ lt:
   external_link_warning:
     continue_button: Continue to external website
     continue_message: Are you sure you want to proceed to the following external link?
-    title: Leaving OpenProject
-    warning_message: You are about to leave OpenProject and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
+    title: Leaving PrvisProjects
+    warning_message: You are about to leave PrvisProjects and visit an external website. Please be aware that external websites are not under our control and may have different privacy and security policies.
   extraction:
     available:
       catdoc: Catdoc pasiekiamas (pasirinktinai)
@@ -4144,7 +4144,7 @@ lt:
       projects: Naujausi matomi projektai.
       users: Naujausi registruoti naudotojai.
     blocks:
-      community: OpenProject community
+      community: PrvisProjects community
       new_features:
         '18_0':
           new_features_list:
@@ -4157,7 +4157,7 @@ lt:
               title: Agile reporting
               url: https://www.openproject.org/docs/release-notes/18-0-0/#agile-planning-and-reporting
             line_2:
-              description: Proofread, rewrite, and structure text directly in OpenProject (Professional plan).
+              description: Proofread, rewrite, and structure text directly in PrvisProjects (Professional plan).
               title: AI Text Assistant
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
             line_3:
@@ -4173,7 +4173,7 @@ lt:
               title: Enhanced accessibility
               url: https://www.openproject.org/docs/release-notes/18-0-0/#accessibility
             line_6:
-              description: Connect external AI assistants to OpenProject.
+              description: Connect external AI assistants to PrvisProjects.
               title: MCP Server released to Community
               url: https://www.openproject.org/docs/release-notes/18-0-0/#ai-text-assistant-and-mcp-server
           new_features_title: 'The release contains various new features and improvements, such as:
@@ -4185,7 +4185,7 @@ lt:
       upsell:
         title: Pagerinti į Enterprise versiją
     links:
-      blog: OpenProject blogas
+      blog: PrvisProjects blogas
       faq: D.U.K
       forums: Bendruomenės forumas
       glossary: Aiškinamasis terminų žodynas
@@ -4289,7 +4289,7 @@ lt:
       meeting_outcome_recorded_html: "<strong>Added as outcome in meeting</strong> %{meeting_title_information}"
       progress_mode_changed_to_status_based: Eigos skaičiavimas atnaujintas
       status_changed: Status '%{status_name}'
-      system_update: OpenProject sistemos atnaujinimas
+      system_update: PrvisProjects sistemos atnaujinimas
       total_percent_complete_mode_changed_to_simple_average: Calculation of % Complete totals now based on a simple average of only % Complete values.
       total_percent_complete_mode_changed_to_work_weighted_average: Calculation of % Complete totals now weighted by Work.
       type_changed: Status updated
@@ -4457,7 +4457,7 @@ lt:
   label_custom_field_plural: Pritaikyti laukai
   label_custom_pdf_export_settings: Savi PDF eksporto nustatymai
   label_custom_style: Išvaizda
-  label_custom_style_description: Choose how OpenProject looks to you with themes, select your default colors to use in the app and how exports look like.
+  label_custom_style_description: Choose how PrvisProjects looks to you with themes, select your default colors to use in the app and how exports look like.
   label_custom_touch_icon: Pasirinktinė prisilietimo piktograma
   label_custom_value_no_longer_available: "(Value no longer available)"
   label_dashboard: Skydelis
@@ -4484,7 +4484,7 @@ lt:
   label_deleted_type: "(deleted type)"
   label_deleted_version: "(deleted version)"
   label_departments: Organization
-  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within OpenProject. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
+  label_departments_description_html: 'Define your company’s structure by creating departments and sub-departments in a hierarchical way. This allows you to reflect reporting lines and maintain a clear, structured overview of your organization within PrvisProjects. You can also import an existing organization structure through [LDAP department synchronization](ldap_docs_article).
 
     '
   label_descending: Mažėjančiai
@@ -4751,7 +4751,7 @@ lt:
   label_open_menu: Atidaryti meniu
   label_open_work_packages: open (to-do + in progress)
   label_open_work_packages_plural: atidarytas
-  label_openproject_website: OpenProject svetainė
+  label_openproject_website: PrvisProjects svetainė
   label_operator_all: nėra tuščias
   label_operator_equals_all: yra (IR)
   label_operator_equals_or: yra (ARBA)
@@ -5120,23 +5120,23 @@ lt:
   label_zen_mode: "„Zen“ režimas"
   ldap_auth_sources:
     attribute_texts:
-      admin_map_html: 'Pasirinktinis: LDAP atributas, kuris <strong>jei bus nustatytas</strong> pažymi, kad naudotojas yra OpenProject administratorius. Jei abejojate, palikite tuščią.'
+      admin_map_html: 'Pasirinktinis: LDAP atributas, kuris <strong>jei bus nustatytas</strong> pažymi, kad naudotojas yra PrvisProjects administratorius. Jei abejojate, palikite tuščią.'
       base_dn: |
-        Įveskite submedžio, kuriame OpenProject ieškos naudotojų ir grupių šaknies DN (Base DN).
-        OpenProject ieškos naudotojų tik šio submedžio ribose.
+        Įveskite submedžio, kuriame PrvisProjects ieškos naudotojų ir grupių šaknies DN (Base DN).
+        PrvisProjects ieškos naudotojų tik šio submedžio ribose.
         Pavyzdys: ou=users,dc=example,dc=com
       filter_string: |
         Pridėkite nebūtiną RFC4515 filtrą, kuris bus naudojamas riboti perduodamų iš LDAP naudotojų sąrašą.
-        Jis gali būti naudojamas norint sumažinti aibę naudotojų, kuriuos OpenProject ras ir galės naudoti autentifikavimui ir grupių sinchronizavimui.
-      filter_string_concat: 'OpenProject įrašų identifikavimui visada naudos login atributą su naudotojo pateiktais duomenimis. Jei jūs čia nurodysite filtrą, jis prie kitų filtrų bus prijungtas naudojant AND. Nenurodžius, bus naudojamas viską apimantis filtras (objectClass=*).
+        Jis gali būti naudojamas norint sumažinti aibę naudotojų, kuriuos PrvisProjects ras ir galės naudoti autentifikavimui ir grupių sinchronizavimui.
+      filter_string_concat: 'PrvisProjects įrašų identifikavimui visada naudos login atributą su naudotojo pateiktais duomenimis. Jei jūs čia nurodysite filtrą, jis prie kitų filtrų bus prijungtas naudojant AND. Nenurodžius, bus naudojamas viską apimantis filtras (objectClass=*).
 
         '
-      generic_map: LDAP atributo pavadinimas, kuris bus susietas su OpenProject atributu `%{attribute}`
+      generic_map: LDAP atributo pavadinimas, kuris bus susietas su PrvisProjects atributu `%{attribute}`
       host: LDAP serverio vardas arba IP adresas
       login_map: LDAP atributo, kuris naudojamas vienareikšmiškai nustatyti besijungiantį asmenį, pavadinimas. Dažniausiai tai būna `uid` arba `samAccountName`.
       name: LDAP prisijungimui suteiktas pavadinimas
       onthefly_register: |
-        Jei pažymėsite šį lauką, OpenProject automatiškai sukurs naujus naudotojus pagal LDAP informaciją, kai tik šie naudotojai pirmą kartą prisijungs prie OpenProject.
+        Jei pažymėsite šį lauką, PrvisProjects automatiškai sukurs naujus naudotojus pagal LDAP informaciją, kai tik šie naudotojai pirmą kartą prisijungs prie PrvisProjects.
         Nežymėkite šio lauko, jei norite, kad tik jau sukurti naudotojai galėtų prisijungti pasinaudodami LDAP!
       system_user_dn_html: |
         Enter the DN of the system user used for read-only access.
@@ -5152,7 +5152,7 @@ lt:
     sync_failed: 'Nepavyko sinchronizuoti su LDAP: %{message}.'
     system_account: Sistemos paskyra
     system_account_legend: |
-      OpenProject reikia tik-skaitymui skirto sisteminio naudotojo kitų naudotojų ir grupių patikrinimui jūsų LDAP medyje.
+      PrvisProjects reikia tik-skaitymui skirto sisteminio naudotojo kitų naudotojų ir grupių patikrinimui jūsų LDAP medyje.
       Šioje skiltyje prašome pateikti tokio naudotojo prisijungimo duomenis.
     technical_warning: |
       This LDAP form requires technical knowledge of your LDAP / Active Directory setup.
@@ -5174,7 +5174,7 @@ lt:
 
         '
     user_settings: Atributų surišimas
-    user_settings_legend: 'Žemiau esantys laukai yra naudojami nurodant, kaip OpenProject naudotojai yra kuriami pagal LDAP įrašus ir kokie LDAP atributai yra naudojami nurodant kuriuos OpenProject naudotojo atributus (atributų surišimas).
+    user_settings_legend: 'Žemiau esantys laukai yra naudojami nurodant, kaip PrvisProjects naudotojai yra kuriami pagal LDAP įrašus ir kokie LDAP atributai yra naudojami nurodant kuriuos PrvisProjects naudotojo atributus (atributų surišimas).
 
       '
   link: nuoroda
@@ -5311,20 +5311,20 @@ lt:
   mail_body_backup_token_info: Ankstesnis žetonas nebegalioja.
   mail_body_backup_token_reset_admin_info: Atsarginės kopijos žetonas naudotojui „%{user}“ buvo atstatytas.
   mail_body_backup_token_reset_user_info: Jūsų atsarginės kopijos žetonas buvo atstatytas.
-  mail_body_backup_token_warning: Jei tai buvote ne jūs, nedelsiant prisijunkite prie OpenProject ir atšaukite jį dar kartą.
+  mail_body_backup_token_warning: Jei tai buvote ne jūs, nedelsiant prisijunkite prie PrvisProjects ir atšaukite jį dar kartą.
   mail_body_backup_waiting_period: Naujas atsarginės kopijos žetonas bus tinkamas po %{hours} valandų.
   mail_body_group_reminder: "%{count} darbo paketas(ai), kurie priskirti grupei „%{group}“ turi būti baigti per kitas %{days} dienas:"
-  mail_body_incoming_email_error: Nepavyksta apdoroti laiško, kurį jūs nusiuntėte OpenProject.
+  mail_body_incoming_email_error: Nepavyksta apdoroti laiško, kurį jūs nusiuntėte PrvisProjects.
   mail_body_incoming_email_error_in_reply_to: "%{received_at} %{from_email} rašė"
   mail_body_incoming_email_error_logs: Žurnalai
   mail_body_lost_password: 'Norėdami pakeisti slaptažodį, spauskite nuorodą:'
   mail_body_register: 'Jus sveikina %{app_title}. Prašome aktyvuoti jūsų paskyrą spaudžiant šią nuorodą:'
-  mail_body_register_closing: Jūsų OpenProject komanda
+  mail_body_register_closing: Jūsų PrvisProjects komanda
   mail_body_register_ending: Likite prisijungę! Su geriausiais linkėjimais,
   mail_body_register_header_title: Projekto nario kvietimo el. laiškas
   mail_body_register_links_html: |
     Galite panaršyti mūsų youtube kanale (%{youtube_link}), kur mes pateikiame  (%{webinar_link})
-    ir „Pradėkime“ video (%{get_started_link}) tam, kad jūsų pirmieji OpenProject žingsniai būtų kaip įmanoma lengvesni.
+    ir „Pradėkime“ video (%{get_started_link}) tam, kad jūsų pirmieji PrvisProjects žingsniai būtų kaip įmanoma lengvesni.
     <br />
     Jei turėsite papildomų klausimų, pažiūrėkite mūsų dokumentaciją (%{documentation_link}) arba susisiekite su jūsų administratoriumi.
   mail_body_register_user: 'Brangus %{name}, '
@@ -5359,14 +5359,14 @@ lt:
   mail_subject_account_activation_request: "%{value} paskyros aktyvavimo prašymas"
   mail_subject_backup_ready: Jūsų atsarginė kopija paruošta
   mail_subject_backup_token_reset: Rezervinės kopijos žetonas atstatytas
-  mail_subject_incoming_email_error: Nepavyksta apdoroti laiško, kurį jūs nusiuntėte OpenProject.
+  mail_subject_incoming_email_error: Nepavyksta apdoroti laiško, kurį jūs nusiuntėte PrvisProjects.
   mail_subject_lost_password: Jūsų slaptažodis %{value}
   mail_subject_register: Jūsų %{value} paskyros aktyvavimas
   mail_subject_wiki_content_added: Wiki puslapis '%{id}' buvo pridėtas
   mail_subject_wiki_content_updated: Wiki puslapis '%{id}' buvo atnaujintas
   mail_user_activation_limit_reached:
     message_html: |
-      A new user (%{email}) tried to create an account on an OpenProject environment that you manage (%{host}).
+      A new user (%{email}) tried to create an account on an PrvisProjects environment that you manage (%{host}).
       The user cannot activate their account since the user limit has been reached.
     steps:
       a: Atnaujinti savo mokėjimo planą ([here](upgrade_url))
@@ -5375,7 +5375,7 @@ lt:
     subject: Pasiekta vartotojų aktyvinimo riba
   mcp_configurations:
     server_url_component:
-      caption: The URL at which the OpenProject MCP server will be reachable. Required for setting up MCP clients.
+      caption: The URL at which the PrvisProjects MCP server will be reachable. Required for setting up MCP clients.
       label: Server URL
   members:
     columns:
@@ -5516,7 +5516,7 @@ lt:
   my_account:
     access_tokens:
       access_tokens: Prieigos žetonai
-      description: Provider tokens are issued by OpenProject, allowing other applications to access it. Client tokens are issued by other applications, allowing OpenProject to access them.
+      description: Provider tokens are issued by PrvisProjects, allowing other applications to access it. Client tokens are issued by other applications, allowing PrvisProjects to access them.
       expired_on: Expired on %{date}
       headers:
         action: Veiksmas
@@ -5526,7 +5526,7 @@ lt:
         blank_title: No iCalendar token
         disabled_text: Administratorius neįjungė iCalendar prenumeratų. Prašome susisiekti su administratoriumi, kad galėtumėte naudoti šią savybę.
         table_title: iCalendar tokens
-        text_hint_link: iCalendar tokens allow users to [subscribe to OpenProject calendars](docs_url) and view up-to-date work package information from external clients.
+        text_hint_link: iCalendar tokens allow users to [subscribe to PrvisProjects calendars](docs_url) and view up-to-date work package information from external clients.
         title: iCalendar
       indefinite_expiration: Niekada
       no_results:
@@ -5538,7 +5538,7 @@ lt:
         blank_title: No OAuth application token
         last_refreshed_at: Last refreshed at
         table_title: OAuth application tokens
-        text_hint: OAuth application tokens allow third-party applications to connect with this OpenProject instance.
+        text_hint: OAuth application tokens allow third-party applications to connect with this PrvisProjects instance.
         title: OAuth
       oauth_client:
         blank_description: There are no OAuth client tokens yet.
@@ -5548,7 +5548,7 @@ lt:
         remove_token: Do you really want to remove this token? You will need to login again on %{integration}.
         removed: OAuth client token successfully removed
         table_title: OAuth client tokens
-        text_hint: OAuth client tokens allow this OpenProject instance to connect with external applications, such as file storages.
+        text_hint: OAuth client tokens allow this PrvisProjects instance to connect with external applications, such as file storages.
         title: OAuth
         unknown_integration: Unknown
       simple_revoke_confirmation: Ar tikrai norite atšaukti šį raktą?
@@ -5566,7 +5566,7 @@ lt:
         disabled_text: Administratorius neįjungė API žetonų. Prašome susisiekti su administratoriumi, kad galėtumėte naudoti šią savybę.
         static_token_name: API token
         table_title: API tokens
-        text_hint: API žetonai leidžia trečiųjų šalių aplikacijoms komunikuoti su šiuo OpenProject per REST
+        text_hint: API žetonai leidžia trečiųjų šalių aplikacijoms komunikuoti su šiuo PrvisProjects per REST
         title: API
       token/rss:
         add_button: RSS token
@@ -5575,7 +5575,7 @@ lt:
         disabled_text: RSS tokens are not enabled by the administrator. Please contact your administrator to use this feature.
         static_token_name: RSS token
         table_title: RSS tokens
-        text_hint: RSS tokens allow users to keep up with the latest changes in this OpenProject instance via an external RSS reader.
+        text_hint: RSS tokens allow users to keep up with the latest changes in this PrvisProjects instance via an external RSS reader.
         title: RSS
     email_reminders:
       daily_reminders:
@@ -5658,7 +5658,7 @@ lt:
       no_results_content_text: Pridėti kaip naujieną
       no_results_title_text: Nėra jokių naujienų.
   no_results_title_text: Nėra nieko rodytino.
-  noscript_description: Jums reikia įjungti JavaScript, kad galėtumėte naudoti OpenProject!
+  noscript_description: Jums reikia įjungti JavaScript, kad galėtumėte naudoti PrvisProjects!
   noscript_heading: JavaScript išjungta
   noscript_learn_more: Sužinoti daugiau
   note: Pastaba
@@ -5684,7 +5684,7 @@ lt:
   notice_account_updated: Paskyra buvo sėkmingai atnaujinta.
   notice_account_wrong_password: Neteisingas slaptažodis
   notice_activation_failed: Paskyra negalėjo būti aktyvuota.
-  notice_attachment_migration_wiki_page: 'Šis puslapis buvo sugeneruotas automatiškai, kai buvo naujinama OpenProject. Jame yra visi prisegti failai, kurie buvo susieti su %{container_type} „%{container_name}“.
+  notice_attachment_migration_wiki_page: 'Šis puslapis buvo sugeneruotas automatiškai, kai buvo naujinama PrvisProjects. Jame yra visi prisegti failai, kurie buvo susieti su %{container_type} „%{container_name}“.
 
     '
   notice_auth_stage_error: Autentifikavimo etapas „%{stage}“ nepavyko.
@@ -5801,7 +5801,7 @@ lt:
         confidential: Check if the application is able to keep a client secret confidential. Native mobile apps and Single Page Apps are usually not able to do this, but web applications can.
         enabled: Enable this application, allowing it to obtain access tokens.
         name: The name of your application. This will be displayed to users upon authorization.
-        page_description: OAuth allows other applications to integrate with OpenProject and obtain access tokens on behalf of your users.
+        page_description: OAuth allows other applications to integrate with PrvisProjects and obtain access tokens on behalf of your users.
         redirect_uri_html: 'The allowed URLs authorized users can be redirected to. One entry per line. If your application does not need a redirect URL, use the following URL:
 
           '
@@ -5817,18 +5817,18 @@ lt:
       cancel: Nutraukti arba neleisti autorizacijos.
       prompt_html: Autorizuokite <strong>%{application_name}</strong>, kad naudotumėte jūsų paskyrą <em>%{login}</em>?
       title: Autorizuoti %{application_name}
-      wants_to_access_html: 'Šiai aplikacijai reikia prieigos prie jūsų OpenProject paskyros. <br/> <strong>Ji paprašė tokių teisių:</strong>
+      wants_to_access_html: 'Šiai aplikacijai reikia prieigos prie jūsų PrvisProjects paskyros. <br/> <strong>Ji paprašė tokių teisių:</strong>
 
         '
     authorization_error: Įvyko autorizacijos klaida.
     client_credentials: Kliento įgaliojimams naudotas naudotojas
-    client_credentials_impersonation: 'By default, OpenProject provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
+    client_credentials_impersonation: 'By default, PrvisProjects provides OAuth 2.0 authorization via [authorization code flow](authorization_code). You can optionally enable [client credentials flow](client_credentials), but you must provide a user on whose behalf requests will be performed.
 
       '
     client_credentials_impersonation_set_to: Kliento įgaliojimų naudotojas nustatytas į
     client_credentials_impersonation_warning: 'Pastaba: klientai, naudojantys „kliento įgaliojimų“ eigą šioje aplikacijoje turės šio naudotojo teises'
     client_id: Kliento ID
-    client_secret_notice: 'Tai vienintelis kartas, kai mes galime atspausdinti kliento paslaptį, prašome ją užsirašyti ir laikyti saugiai. Ji turi būti saugoma kaip slaptažodis ir jos vėliau nebebus galima ištraukti iš OpenProject.
+    client_secret_notice: 'Tai vienintelis kartas, kai mes galime atspausdinti kliento paslaptį, prašome ją užsirašyti ir laikyti saugiai. Ji turi būti saugoma kaip slaptažodis ir jos vėliau nebebus galima ištraukti iš PrvisProjects.
 
       '
     confirm_revoke_my_application:
@@ -5851,17 +5851,17 @@ lt:
     my_registered_applications: Registruotos OAuth aplikacijos
     scopes:
       api_v3: Access to APIv3
-      api_v3_text: Aplikacija gaus pilną skaitymo ir rašymo prieigą prie OpenProject API v3 vykdyti veiksmus jūsų vardu.
+      api_v3_text: Aplikacija gaus pilną skaitymo ir rašymo prieigą prie PrvisProjects API v3 vykdyti veiksmus jūsų vardu.
       explanations_admin:
-        api_v3: Application will receive full read & write access to the OpenProject API v3 to perform actions on the user's behalf.
-        mcp: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+        api_v3: Application will receive full read & write access to the PrvisProjects API v3 to perform actions on the user's behalf.
+        mcp: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
       mcp: Access to Model Context Protocol
-      mcp_text: Application will receive access to the OpenProject MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
+      mcp_text: Application will receive access to the PrvisProjects MCP endpoints. They are a limited subset of APIv3, that's tailored for usage with AI agents.
   oauth_client:
     errors:
       oauth_authorization_code_grant_had_errors: OAuth2 Autorizacijos teisių suteikimas nesėkmingas
       oauth_client_not_found: OAuth2 klientas nerastas „callback“ taške (redirect_uri).
-      oauth_client_not_found_explanation: 'Ši klaida pasirodo po to, kai jūs pakeičiate OpenProject client_id ir client_secret, bet nepakeičiate „Grąžinamo URI“ lauko OAuth2 tiekėjo pusėje.
+      oauth_client_not_found_explanation: 'Ši klaida pasirodo po to, kai jūs pakeičiate PrvisProjects client_id ir client_secret, bet nepakeičiate „Grąžinamo URI“ lauko OAuth2 tiekėjo pusėje.
 
         '
       oauth_code_not_present: OAuth2 „code“ nerastas „callback“ taške (redirect_uri).
@@ -5874,10 +5874,10 @@ lt:
       oauth_returned_json_error: OAuth2 grąžino JSON klaidą
       oauth_returned_standard_error: OAuth2 grąžino vidinę klaidą
       oauth_state_not_present: OAuth2 „state“ nerastas „callback“ taške (redirect_uri).
-      oauth_state_not_present_explanation: "„State“ naudojama nurodyti OpenProject, kur tęsti po sėkmingos OAuth2 autorizacijos. Trūkstamas „state“ yra vidinė klaida, kuri gali atsitikti nustatymo metu. Prašome susisiekti su jūsų sistemos administratoriumi.\n"
+      oauth_state_not_present_explanation: "„State“ naudojama nurodyti PrvisProjects, kur tęsti po sėkmingos OAuth2 autorizacijos. Trūkstamas „state“ yra vidinė klaida, kuri gali atsitikti nustatymo metu. Prašome susisiekti su jūsų sistemos administratoriumi.\n"
       rack_oauth2:
         client_secret_invalid: Kliento paslaptis netinkama (client_secret_invalid)
-        invalid_client: OAuth2 autorizacijos serveris neatpažįsta OpenProject (invalid_client).
+        invalid_client: OAuth2 autorizacijos serveris neatpažįsta PrvisProjects (invalid_client).
         invalid_grant: OAuth2 autorizacijos serveris prašo jūsų autorizuotis iš naujo (invalid_grant).
         invalid_request: 'OAuth2 autorizacijos serveris atsakė „netinkama užklausa“. Ši klaida įvyksta, kai jūs bandote autorizuoti kelis kartus arba dėl techninių problemų.
 
@@ -5904,7 +5904,7 @@ lt:
   onboarding:
     heading_getting_started: Gauti aprašymą
     select_language: Pasirinkite kalbą
-    text_getting_started_description: Gaukite greitą apžvalgą apie projektų valdymą ir komandos bendradarbiavimą naudojant OpenProject. Šį video galite paleisti iš naujo per pagalbos meniu.
+    text_getting_started_description: Gaukite greitą apžvalgą apie projektų valdymą ir komandos bendradarbiavimą naudojant PrvisProjects. Šį video galite paleisti iš naujo per pagalbos meniu.
     welcome: Jus sveikina %{app_title}
   op_dry_validation:
     errors:
@@ -6151,7 +6151,7 @@ lt:
   permission_view_all_principals_explanation: 'Allows users to see all users and groups in the system, even if they are not members of any joined projects or groups.
 
     '
-  permission_view_changesets: Rodyti repozitorijos pakeitimus OpenProject
+  permission_view_changesets: Rodyti repozitorijos pakeitimus PrvisProjects
   permission_view_commit_author_statistics: Peržiūrėti autorių pakeitimų pateikimo statistiką
   permission_view_dashboards: Peržiūrėti švieslentes
   permission_view_internal_comments: View internal comments
@@ -6199,10 +6199,10 @@ lt:
     default: "-"
     templated_hint: Automatically generated through type %{type}
   plugin_openproject_auth_plugins:
-    description: OmniAuth stretegijos tiekėjų OpenProject autentifikacijos integracija.
-    name: OpenProject Auth Priedai
+    description: OmniAuth stretegijos tiekėjų PrvisProjects autentifikacijos integracija.
+    name: PrvisProjects Auth Priedai
   plugin_openproject_auth_saml:
-    description: Prideda OmniAuth SAML tiekėja į OpenProject
+    description: Prideda OmniAuth SAML tiekėja į PrvisProjects
     name: OmniAuth SAML / Vienas prisijungimas
   portfolio:
     count:
@@ -6616,7 +6616,7 @@ lt:
     delete_sucessful: Repozitorija buvo ištrinta.
     destroy_dialog:
       description: The %{repository_type} repository at %{path} and all its contents will be permanently deleted.
-      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by OpenProject.
+      description_not_managed: The linked %{repository_type} at %{url} will be removed from the project. This will not delete the contents of this repository, as it is not managed by PrvisProjects.
       heading: Delete this %{repository_type}?
       heading_not_managed: Remove this linked %{repository_type}?
       title: Delete repository
@@ -6631,8 +6631,8 @@ lt:
       filesystem_access_failed: 'Įvyko klaida bandant pasiekti repozitoriją failų sistemoje: %{message}'
       managed_delete: Nepavyko ištrinti valdomos repozitorijos.
       managed_delete_local: 'Nepavyko ištrinti lokalios repozitorijos, kuri yra ''%{path}'': %{error_message}'
-      not_manageable: Repozitorijos paslaugų teikėjas negali būti valdomas OpenProject sistemos.
-      path_permission_failed: 'Įvyko klaida bandant sukurti šį kelią: %{path}. Prašome įsitikinti, kad OpenProject turi rašymo teises šiame kataloge.'
+      not_manageable: Repozitorijos paslaugų teikėjas negali būti valdomas PrvisProjects sistemos.
+      path_permission_failed: 'Įvyko klaida bandant sukurti šį kelią: %{path}. Prašome įsitikinti, kad PrvisProjects turi rašymo teises šiame kataloge.'
       remote_call_failed: 'Kviečiant nuotolinę paslaugą gautas klaidos pranešimas ''%{message}'' (Kodas: %{code})'
       remote_invalid_response: Kreipiantis dėl nuotolinės paslaugos gautas neleistinas atsakymas.
       remote_save_failed: Nepavyko išsaugoti repozitorijos su parametrais, gautais iš nuotolinės paslaugos.
@@ -6643,11 +6643,11 @@ lt:
         managed_url: Tai yra valdomos (vietinės) Git repozitorijos URL adresas.
         path: Nurodykite kelią į savo vietinę Git repozitoriją (pvz., %{example_path}). Jūs taip pat galite naudoti nuotolines repozitorijas, kurios yra klonuotos į vietinę kopiją , naudodami kelią, prasidedantį http(s):// ar file://.
         path_encoding: 'Perrašyti Git kelio koduotę (numatytoji: UTF-8)'
-      local_introduction: Jei turite jau egzistuojančią vietinę Git repozitoriją, Jūs galite susieti ją su OpenProject, kad galėtumėte repozitoriją pasiekti sistemos viduje.
+      local_introduction: Jei turite jau egzistuojančią vietinę Git repozitoriją, Jūs galite susieti ją su PrvisProjects, kad galėtumėte repozitoriją pasiekti sistemos viduje.
       local_title: Susieti esamą vietinę Git repozitoriją
       local_url: Vietinis URL
-      managed_introduction: Leisti OpenProject automatiškai sukurti ir integruoti vietinę Git repozitoriją.
-      managed_title: Git repozitorija integruota į OpenProject
+      managed_introduction: Leisti PrvisProjects automatiškai sukurti ir integruoti vietinę Git repozitoriją.
+      managed_title: Git repozitorija integruota į PrvisProjects
       managed_url: Valdomas URL
       path: Kelias į Git repozitoriją
       path_encoding: Kelio koduotė
@@ -6660,7 +6660,7 @@ lt:
     scm_types:
       existing: Susieti esamą repozitoriją
       local: Susieti esamą vietinę repozitoriją
-      managed: Sukurti naują repozitoriją OpenProject
+      managed: Sukurti naują repozitoriją PrvisProjects
     scm_vendor: Šaltinio kontrolės valdymo sistema
     settings:
       automatic_managed_repos: Valdomų saugyklų automatinis kūrimas
@@ -6668,14 +6668,14 @@ lt:
       automatic_managed_repos_text: Nustatant čia paslaugų tiekėją, nauji sukurti projektai automatiškai įgis savo valdomą nuotolinę repozitoriją.
     storage:
       not_available: Disko vietos naudojimas nėra prieinamas šiai repozitorijai.
-      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud OpenProject Integration settings:'
+      oauth_application_details_html: 'The client secret value will not be accessible again after you close this window. Please copy these values into the Nextcloud PrvisProjects Integration settings:'
       oauth_application_details_link_text: Eiti į nustatymų puslapį
       setup_documentation_details: 'Jei jums reikia pagalbos konfigūruojant naują failų saugyklą, prašome skaityti dokumentaciją: '
       setup_documentation_details_link_text: File storages setup
       show_warning_details: Norėdami naudoti šią failų talpyklą, nepamirškite aktyvuoti modulį ir konkrečią saugyklą projekto nustatymuose kiekvienam reikiamam projektui.
       update_timeout: Laikyti paskiausią reikalingą disko vietos informaciją repozitorijai N minutes (-ių). Kadangi reikalingos vietos repozitorijai skaičiavimas gali būti reiklus resursams, minučių reikšmės didinimas gali stipriai sumažinti sistemos našumą.
     subversion:
-      existing_introduction: Jei jau turite esamą Subversion repozitoriją, Jūs galite ją susieti su OpenProject, kad galėtumėte informaciją pasiekti iš sistemos vidaus.
+      existing_introduction: Jei jau turite esamą Subversion repozitoriją, Jūs galite ją susieti su PrvisProjects, kad galėtumėte informaciją pasiekti iš sistemos vidaus.
       existing_title: Esama Subversion repozitorija
       existing_url: Esamas URL
       instructions:
@@ -6683,8 +6683,8 @@ lt:
         url: |-
           Įveskite repozitorijos URL kelią. Jis gali rodyti tiek į vietinę (pasidedančią %{local_proto}), tiek į nuotolinę repozitoriją.
           Šios URL kelio schemos yra palaikomos:
-      managed_introduction: Leisti OpenProject automatiškai sukurti ir integruoti vietinę Subversion repozitoriją.
-      managed_title: Subversion repozitorija integruota į OpenProject
+      managed_introduction: Leisti PrvisProjects automatiškai sukurti ir integruoti vietinę Subversion repozitoriją.
+      managed_title: Subversion repozitorija integruota į PrvisProjects
       managed_url: Valdomas URL
       password: Repozitorijos slaptažodis
       username: Repozitorijos vartotojo vardas
@@ -6777,12 +6777,12 @@ lt:
   setting_antivirus_scan_action: Užkrėsto failo veiksmas
   setting_antivirus_scan_mode: Skenavimo režimas
   setting_api_tokens_enabled: Enable API tokens
-  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of OpenProject, such as APIv3 and MCP.
+  setting_api_tokens_enabled_caption: 'Decide whether users can create personal API tokens in their account settings. These tokens can be used to access the different APIs of PrvisProjects, such as APIv3 and MCP.
 
     '
   setting_apiv3_cors_enabled: Įgalinti CORS
   setting_apiv3_cors_origins: API V3 Cross-Origin Resource Sharing (CORS) leidžiami kilmės domenai
-  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access OpenProject API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
+  setting_apiv3_cors_origins_instructions_html: 'If CORS is enabled, these are the origins that are allowed to access PrvisProjects API. <br/> Please check the [Documentation on the Origin header](docs_url) on how to specify the expected values.
 
     '
   setting_apiv3_cors_title: Cross-Origin Resource Sharing (CORS)
@@ -7019,7 +7019,7 @@ lt:
       modes:
         clamav_host_html: Įveskite kompiuterio pavadinimą ir prievadą clamd demonui, atskirti dvitaškiu. pvz., %{example}
         clamav_socket_html: Įveskite clamd demono lizdą, pvz., %{example}
-        description_html: 'Pasirinkite režimą, kuriuo turėtų veikti virusų tikrinimo integracija. <br/> <ul> <li><strong>%{disabled_option}</strong>: Įkelti failai nėra tikrinami dėl virusų.</li> <li><strong>%{socket_option}</strong>: Tame pačiame serveryje, kuriame yra „OpenProject“, įdiegėte "ClamAV" ir fone veikia skenavimo demonas clamd.</li> <li><strong>%{host_option}</strong>: Siunčiate failus į išorinį virusų skenavimo kompiuterį.</li> </ul>
+        description_html: 'Pasirinkite režimą, kuriuo turėtų veikti virusų tikrinimo integracija. <br/> <ul> <li><strong>%{disabled_option}</strong>: Įkelti failai nėra tikrinami dėl virusų.</li> <li><strong>%{socket_option}</strong>: Tame pačiame serveryje, kuriame yra „PrvisProjects“, įdiegėte "ClamAV" ir fone veikia skenavimo demonas clamd.</li> <li><strong>%{host_option}</strong>: Siunčiate failus į išorinį virusų skenavimo kompiuterį.</li> </ul>
 
           '
       remaining_quarantined_files_html: 'Virus scanning has been disabled. %{file_count} remain in quarantine. To review quarantined files, please visit this link: %{link}
@@ -7055,7 +7055,7 @@ lt:
 
         '
       registration: Registration
-      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the OpenProject instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
+      remapping_existing_users_hint: 'If enabled, allows any configured identity provider to login existing users based on their username, even if the user never signed in through that provider before. This can be useful when migrating the PrvisProjects instance to a new SSO provider, but is not recommended when using a provider that is not trusted by all users of your instance.
 
         '
       sso: Single Sign-On (SSO)
@@ -7072,8 +7072,8 @@ lt:
       not_writable: The setting is not writable and can only be changed by a sysadmin.
     experimental:
       feature_flags: Savybių vėliavėlės
-      save_confirmation: Atsargiai! Duomenų praradimo rizika! Eksperimentines savybes įjunkite tik tada, jei nebijote sugadinti savo OpenProject ir prarasti visus duomenis.
-      warning_toast: Savybių vėliavėlės yra nustatymai, kurie aktyvuoja vis dar kuriamas savybes. Jos turėtų būti naudojamos tik testavimo tikslais. Jų niekada nereikia įjungti OpenProject serveriuose, kuriuose yra svarbūs duomenys. Šios savybės labai gali sugadinti jūsų duomenis. Naudokite savo rizika.
+      save_confirmation: Atsargiai! Duomenų praradimo rizika! Eksperimentines savybes įjunkite tik tada, jei nebijote sugadinti savo PrvisProjects ir prarasti visus duomenis.
+      warning_toast: Savybių vėliavėlės yra nustatymai, kurie aktyvuoja vis dar kuriamas savybes. Jos turėtų būti naudojamos tik testavimo tikslais. Jų niekada nereikia įjungti PrvisProjects serveriuose, kuriuose yra svarbūs duomenys. Šios savybės labai gali sugadinti jūsų duomenis. Naudokite savo rizika.
     general: Bendra
     highlighting:
       mode_long:
@@ -7083,7 +7083,7 @@ lt:
         status: Visa eilutė pagal būseną
         type: Visa eilutė pagal tipą
     icalendar:
-      enable_subscriptions_text_html: Leidžia naudotojams su reikiamomis teisėmis prenumeruoti OpenProject kalendorius ir turėti prieigą prie darbo paketo informacijos per išorinį kalendoriaus klientą. <strong>Pastaba:</strong> Prašome prieš įjungiant šį funkcionalumą paskaityti apie <a href="%{link}" target="_blank">iCalendar prenumeratas</a>, kad suprastiumėte potencialias rizikas.
+      enable_subscriptions_text_html: Leidžia naudotojams su reikiamomis teisėmis prenumeruoti PrvisProjects kalendorius ir turėti prieigą prie darbo paketo informacijos per išorinį kalendoriaus klientą. <strong>Pastaba:</strong> Prašome prieš įjungiant šį funkcionalumą paskaityti apie <a href="%{link}" target="_blank">iCalendar prenumeratas</a>, kad suprastiumėte potencialias rizikas.
     language_name_being_default: "%{language_name} (numatytoji)"
     notifications:
       delay_minutes_explanation: El.laiškų siuntimas gali būti užlaikytas, kad būtų leista naudotojams, kurie yra susikonfigūravę gauti pranešimus tiesiai programoje, patvirtinti iki to, kol bus išsiųstas laiškas. Naudotojai, kurie perskaitė pranešimus programoje, negaus tų laiškų, kurių pranešimus jau bus perskaitę.
@@ -7118,14 +7118,14 @@ lt:
               label: Side panel
     project_initiation_request:
       blankslate:
-        description: OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
+        description: PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and what to do with the output document. Enable it here to start configuring the wizard.
         title: Initiation request not enabled
       disable_dialog:
         checkbox_message: I understand that this action is not reversible
         confirmation_message: The initiation request wizard will no longer be available to new projects based on this template. Project managers and project owners will need to manually configure and fill out the relevant information in the Project overview.
         heading: Disable this project initiation request?
         title: Disable project initiation request
-      header_description: 'OpenProject can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
+      header_description: 'PrvisProjects can generate a step-by-step wizard to help project managers fill out a project initiation request. You can choose which project attributes should be included and create a PDF artefact as a result.
 
         '
       name:
@@ -7358,7 +7358,7 @@ lt:
     array:
       sentence_connector: ir
       skip_last_comma: netiesa
-  text_access_token_hint: Prieigos raktai leidžia išorinėms aplikacijoms pasiekti OpenProject resursus.
+  text_access_token_hint: Prieigos raktai leidžia išorinėms aplikacijoms pasiekti PrvisProjects resursus.
   text_analyze: 'Toliau analizuoti: %{subject}'
   text_are_you_sure: Ar esate įsitikinę?
   text_are_you_sure_continue: Ar tikrai norite tęsti?
@@ -7451,12 +7451,12 @@ lt:
   text_length_between: Ilgis tarp %{min} ir %{max} simbolių.
   text_line_separated: Galimos kelios reikšmės (viena eilutė vienai reikšmei).
   text_load_default_configuration: Įkelti numatytąją konfigūraciją
-  text_markdown_login_required: Log in or send an X-OpenProject-API-Key header to read this document.
+  text_markdown_login_required: Log in or send an X-PrvisProjects-API-Key header to read this document.
   text_no_access_tokens_configurable: Nėra prieigos raktų, kurie gali būti konfigūruojami.
   text_no_configuration_data: Vaidmenys, tipai, darbų paketo būsenos ir darbų eiga dar nesukonfigūruoti. Stipriai rekomenduojama įkelti numatytąją konfigūraciją. Jūs ją galėsite redaguoti iškart po įkėlimo.
   text_no_notes: Šis darbų paketas neturi komentarų.
   text_no_roles_defined: Nėra nustatytų vaidmenų.
-  text_notice_security_badge_displayed_html: 'Pastaba: įjungus bus rodomas ženkliukas su jūsų diegimo būsena <a href="%{information_panel_path}">%{information_panel_label}</a> administravimo skydelyje. Rodoma tik administratoriams. <br/> Ženkliukas palygins jūsų OpenProject versiją su oficialia OpenProject laidų duomenų baze ir praneš, jei yra atnaujinimų dėl žinomų saugumo problemų. Daugiau informacijos, ką daro šis tikrinimas, kokią reikia pateikti informaciją ir kaip šį tikrinimą išjungti, rasite <a href="%{more_info_url}">konfigūravimo dokumentacijoje</a>.
+  text_notice_security_badge_displayed_html: 'Pastaba: įjungus bus rodomas ženkliukas su jūsų diegimo būsena <a href="%{information_panel_path}">%{information_panel_label}</a> administravimo skydelyje. Rodoma tik administratoriams. <br/> Ženkliukas palygins jūsų PrvisProjects versiją su oficialia PrvisProjects laidų duomenų baze ir praneš, jei yra atnaujinimų dėl žinomų saugumo problemų. Daugiau informacijos, ką daro šis tikrinimas, kokią reikia pateikti informaciją ir kaip šį tikrinimą išjungti, rasite <a href="%{more_info_url}">konfigūravimo dokumentacijoje</a>.
 
     '
   text_notice_too_many_values_are_inperformant: 'Pastaba: Rodant daugiau nei 100 įrašų puslapyje gali prailginti puslapio įkėlimo laiką.'
@@ -7479,8 +7479,8 @@ lt:
   text_regexp_multiline: Reguliarioji išraiška yra pritaikoma daug eilučių režime, pvz., ^---\s+
   text_rename_wiki_page: Rename wiki page
   text_repository_usernames_mapping: |-
-    Parinkite ar atnaujinkite OpenProject naudotoją, kuris paminėtas repozitorijos žurnale.
-    Naudotojai, turintys tą patį OpenProject ir repozitorijos vardą ar el. paštą yra automatiškai surišti.
+    Parinkite ar atnaujinkite PrvisProjects naudotoją, kuris paminėtas repozitorijos žurnale.
+    Naudotojai, turintys tą patį PrvisProjects ir repozitorijos vardą ar el. paštą yra automatiškai surišti.
   text_setup_mail_configuration: Sukonfigūruoti Jūsų el. pašto paslaugų teikėją
   text_status_changed_by_changeset: Atlikta pakeitimų pakete %{value}.
   text_table_difference_description: Šioje lentelėje pavieniai %{entries} yra rodomi. Jūs galite palyginti skirtumus tarp bet kutių dviejų įrašų pasirinkdami atitinkamus žymėtinus laukelius lentelėje. Vėliau paspaudus ant mygtuko apačioje parodomi skirtumai.
@@ -8000,7 +8000,7 @@ lt:
     all: visi
     assign_random_password: Priskirti atsitiktinį slaptažodį (siunčiamas vartotojui el. paštu)
     authentication_provider: Autentifikacijos paslaugos teikėjas
-    authentication_settings_disabled_due_to_external_authentication: 'Šis vartotojas naudoja išorinį autentifikacijos paslaugų teikėją, todėl nėra galimo pakeisti slaptažodžio OpenProject aplinkoje.
+    authentication_settings_disabled_due_to_external_authentication: 'Šis vartotojas naudoja išorinį autentifikacijos paslaugų teikėją, todėl nėra galimo pakeisti slaptažodžio PrvisProjects aplinkoje.
 
       '
     authorization_rejected: Jums neleidžiama prisijungti.
@@ -8200,7 +8200,7 @@ lt:
 
         '
       title: HTTPS režimo nustatymo nesutapimas
-  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your OpenProject environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
+  warning_imminent_user_limit_html: 'You invited more users than are supported by your current plan. Invited users may not be able to join your PrvisProjects environment. Please [upgrade your plan](upgrade_url) or block existing users in order to allow invited and registered users to join.
 
     '
   warning_protocol_mismatch_html: ''

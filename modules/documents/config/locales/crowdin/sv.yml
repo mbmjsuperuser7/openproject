@@ -164,6 +164,6 @@ sv:
   permission_manage_documents: Hantera dokument
   permission_view_documents: Visa dokument
   plugin_openproject_documents:
-    description: Ett OpenProject-plugin som gör det möjligt att skapa dokument i projekt.
-    name: OpenProject-dokument
+    description: Ett PrvisProjects-plugin som gör det möjligt att skapa dokument i projekt.
+    name: PrvisProjects-dokument
   project_module_documents: Dokument

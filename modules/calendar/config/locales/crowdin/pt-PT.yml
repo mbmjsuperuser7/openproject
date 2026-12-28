@@ -8,5 +8,5 @@ pt-PT:
   permission_view_calendar: Ver calendários
   plugin_openproject_calendar:
     description: Fornece vistas de calendários.
-    name: Calendário OpenProject
+    name: Calendário PrvisProjects
   project_module_calendar_view: Calendários

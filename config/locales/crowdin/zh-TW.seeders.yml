@@ -190,7 +190,7 @@ zh-TW:
                 options:
                   name: 開始
                   text: |
-                    很高興您的加入！建議您先嘗試以下幾件事，開始使用 OpenProject。
+                    很高興您的加入！建議您先嘗試以下幾件事，開始使用 PrvisProjects。
 
                     透過我們的[導覽]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true)探索最重要的功能。
 
@@ -327,7 +327,7 @@ zh-TW:
                 options:
                   name: 開始
                   text: |
-                    很高興您的加入！建議您先嘗試以下幾件事，開始使用 OpenProject。
+                    很高興您的加入！建議您先嘗試以下幾件事，開始使用 PrvisProjects。
 
                     _請嘗試以下步驟：_
 
@@ -517,9 +517,9 @@ zh-TW:
             item_0:
               group_name: 任務
       welcome:
-        title: 歡迎使用 OpenProject
+        title: 歡迎使用 PrvisProjects
         text: |
-          OpenProject 是領先的開放原始碼專案管理軟體。它支援傳統、敏捷以及混合式專案管理，並讓您完全掌控自己的資料。
+          PrvisProjects 是領先的開放原始碼專案管理軟體。它支援傳統、敏捷以及混合式專案管理，並讓您完全掌控自己的資料。
 
           核心功能與使用情境：
 

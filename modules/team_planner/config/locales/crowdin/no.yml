@@ -11,7 +11,7 @@
   permission_view_team_planner: Vis teamplanlegger
   plugin_openproject_team_planner:
     description: Tilbyr teamplanlegger visninger.
-    name: OpenProject Team Planlegger
+    name: PrvisProjects Team Planlegger
   project_module_team_planner_view: Teamplanleggere
   team_planner:
     label_assignees: Tildelt

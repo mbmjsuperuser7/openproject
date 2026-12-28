@@ -164,6 +164,6 @@ pt-PT:
   permission_manage_documents: Gerir documentos
   permission_view_documents: Ver documentos
   plugin_openproject_documents:
-    description: Um plugin OpenProject para permitir a criação de documentos em projetos.
-    name: Documentos do OpenProject
+    description: Um plugin PrvisProjects para permitir a criação de documentos em projetos.
+    name: Documentos do PrvisProjects
   project_module_documents: Documentos

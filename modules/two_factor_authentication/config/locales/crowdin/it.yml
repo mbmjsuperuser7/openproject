@@ -51,8 +51,8 @@ it:
   notice_developer_strategy_otp: 'La strategia dello sviluppatore ha generato la seguente password monouso: %{token} (Canale: %{channel})'
   notice_phone_number_format: 'Inserisci il numero nel formato seguente: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Questo plug-in OpenProject autentica i tuoi utenti utilizzando l'autenticazione a due fattori tramite password monouso tramite lo standard TOTP (Google Authenticator) o inviata al cellulare dell'utente tramite SMS o chiamata vocale.
-    name: Autenticazione a due fattori OpenProject
+    description: Questo plug-in PrvisProjects autentica i tuoi utenti utilizzando l'autenticazione a due fattori tramite password monouso tramite lo standard TOTP (Google Authenticator) o inviata al cellulare dell'utente tramite SMS o chiamata vocale.
+    name: Autenticazione a due fattori PrvisProjects
   text_otp_not_receive: Altri metodi di verifica
   text_send_otp_again: 'Reinvia la password monouso per:'
   two_factor_authentication:

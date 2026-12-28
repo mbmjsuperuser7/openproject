@@ -49,5 +49,5 @@ uk:
   permission_show_board_views: Дивитись дошки
   plugin_openproject_boards:
     description: Дає змогу переглядати дошки.
-    name: Дошки OpenProject
+    name: Дошки PrvisProjects
   project_module_board_view: Дошки

@@ -33,7 +33,7 @@ lt:
   ee:
     upsell:
       ldap_groups:
-        description: Synchronize LDAP groups with OpenProject groups to manage users, change their permissions and facilitate user management across groups.
+        description: Synchronize LDAP groups with PrvisProjects groups to manage users, change their permissions and facilitate user management across groups.
         title: LDAP grupės sinchronizacija
   ldap_groups:
     label_group_key: LDAP grupės filtro raktas
@@ -41,22 +41,22 @@ lt:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: LDAP grupės pavadinimo atributas
-      name_attribute_text: LDAP atributas, kuris bus naudojamas OpenProject grupės, sukurtos pagal filtrą, pavadinimui
+      name_attribute_text: LDAP atributas, kuris bus naudojamas PrvisProjects grupės, sukurtos pagal filtrą, pavadinimui
     synchronized_filters:
       add_new: Pridėti sinchronizuotą LDAP filtrą
       destroy:
         confirmation: Jei tęsite, sinchronizavimo filtras %{name} ir visos grupės (%{groups_count}), kurias jis sukūrė, bus panaikintos.
         heading: Remove synchronized filter %{name}?
-        removed_groups: 'Dėmesio: Tai OpenProjecte panaikins tokias grupes ir ištrins jas iš visų projektų!'
+        removed_groups: 'Dėmesio: Tai PrvisProjectse panaikins tokias grupes ir ištrins jas iš visų projektų!'
         title: Panaikinti sinchronizavimo filtrą %{name}
         verification_html: Enter the filter name %{name} to verify the deletion.
       form:
         base_dn_text: 'Įveskite paieškos pagrindo DN norėdami naudoti šį filtrą. Jis turi būti pasirinktos LDAP jungties pagrindo DN viduje. Palikite šį nustatymą tuščia, jei norite naudoti LDAP jungties pagrindo DN.
 
           '
-        filter_string_text: Įveskite RFC4515 LDAP filtrą, kuris iš jūsų LDAP grąžina sinchronizavimui su OpenProjectu reikalingas grupes.
-        group_name_attribute_text: Įveskite LDAP grupės atributą, kuris bus naudojamas nustatant OpenProject grupės pavadinimą.
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        filter_string_text: Įveskite RFC4515 LDAP filtrą, kuris iš jūsų LDAP grąžina sinchronizavimui su PrvisProjectsu reikalingas grupes.
+        group_name_attribute_text: Įveskite LDAP grupės atributą, kuris bus naudojamas nustatant PrvisProjects grupės pavadinimą.
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -70,19 +70,19 @@ lt:
       destroy:
         confirmation: Jei tęsite, sinchronizuota grupė %{name} ir visi %{users_count} per ją sinchronizuotų naudotojų bus pašalinti.
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: Išimti sinchronizuotą grupę %{name}
       form:
         auth_source_text: Pasirinkite kuri LDAP jungtis turėtų būti naudojama.
         dn_text: Įveskite LDAP grupės pilną DN.
-        group_text: Parinkite esamą OpenProject grupę, su kuria būtų sinchronizuojami LDAP grupės nariai
-        sync_users_text: 'Jei jūs įjungsite šį nustatymą, visiems rastiems naudotojams bus automatiškai sukurti OpenProject naudotojai. Neįjungus, tik dabar esantys OpenProject naudotojai bus pridėti į grupes.
+        group_text: Parinkite esamą PrvisProjects grupę, su kuria būtų sinchronizuojami LDAP grupės nariai
+        sync_users_text: 'Jei jūs įjungsite šį nustatymą, visiems rastiems naudotojams bus automatiškai sukurti PrvisProjects naudotojai. Neįjungus, tik dabar esantys PrvisProjects naudotojai bus pridėti į grupes.
 
           '
       help_text_html: |
-        This module allows you to set up a synchronization between LDAP and OpenProject groups.
+        This module allows you to set up a synchronization between LDAP and PrvisProjects groups.
         <br/>
-        By default, OpenProject uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
+        By default, PrvisProjects uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
         This requires the <em>memberOf</em> attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
         <br/>
         If your LDAP server does not maintain <em>memberOf</em> on user entries (e.g. it uses <em>groupOfUniqueNames</em> with <em>uniqueMember</em>),
@@ -98,4 +98,4 @@ lt:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: LDAP grupių narysčių sinchronizavimas.
-    name: OpenProject LDAP grupės
+    name: PrvisProjects LDAP grupės

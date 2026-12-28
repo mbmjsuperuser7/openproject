@@ -51,8 +51,8 @@ el:
   notice_developer_strategy_otp: 'Η στρατηγική προγραμματιστή δημιούργησε τον ακόλουθο κωδικό μιας χρήστης: %{token} (Κανάλι: %{channel})'
   notice_phone_number_format: 'Καταχωρίστε τον αριθμό με την ακόλουθη μορφή: + XX XXXXXXXX.'
   plugin_openproject_two_factor_authentication:
-    description: Αυτό το πρόσθετο του OpenProject πιστοποιεί τους χρήστες σας χρησιμοποιώντας έλεγχο ταυτότητας δύο παραγόντων μέσω κωδικού πρόσβασης μίας χρήσης μέσω του προτύπου TOTP (Google Authenticator) ή αποστέλλεται στο κινητό τηλέφωνο του χρήστη μέσω SMS ή φωνητικής κλήσης.
-    name: Έλεγχος ταυτότητας δύο παραγόντων OpenProject
+    description: Αυτό το πρόσθετο του PrvisProjects πιστοποιεί τους χρήστες σας χρησιμοποιώντας έλεγχο ταυτότητας δύο παραγόντων μέσω κωδικού πρόσβασης μίας χρήσης μέσω του προτύπου TOTP (Google Authenticator) ή αποστέλλεται στο κινητό τηλέφωνο του χρήστη μέσω SMS ή φωνητικής κλήσης.
+    name: Έλεγχος ταυτότητας δύο παραγόντων PrvisProjects
   text_otp_not_receive: Άλλες μέθοδοι επαλήθευσης
   text_send_otp_again: 'Αποστολή ξανά του κωδικού πρόσβασης μιας χρήσης μέσω:'
   two_factor_authentication:

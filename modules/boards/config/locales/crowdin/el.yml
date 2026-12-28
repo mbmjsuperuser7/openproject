@@ -47,5 +47,5 @@ el:
   permission_show_board_views: Προβολή πινάκων
   plugin_openproject_boards:
     description: Provides board views.
-    name: OpenProject Boards
+    name: PrvisProjects Boards
   project_module_board_view: Πίνακες

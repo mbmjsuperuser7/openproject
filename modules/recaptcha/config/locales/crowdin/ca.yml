@@ -2,13 +2,13 @@
 ca:
   plugin_openproject_recaptcha:
     description: Aquest mòdul proporciona comprovacions recaptcha durant l'inici de sessió.
-    name: ReCaptcha d'OpenProject
+    name: ReCaptcha d'PrvisProjects
   recaptcha:
     button_please_wait: Si us plau espera...
     error_captcha: No s'ha pogut verificar el teu compte. Si us plau, contacta l'administrador.
     label_recaptcha: reCAPTCHA
     settings:
-      captcha_description_html: 'reCAPTCHA és un servei gratuït de Google que es pot activar a la vostra instància d''OpenProject. Si està activat, es mostrarà un formulari captcha en iniciar la sessió a tots els usuaris que encara no hagin verificat cap captcha. <br/> Consulteu l''enllaç següent per obtenir més informació sobre reCAPTCHA i les seves versions, i sobre com crear les claus del lloc web i secretes: %{recaptcha_link} <br/> HCaptcha és una alternativa sense Google que podeu fer servir si no voleu utilitzar reCAPTCHA. Consulteu aquest enllaç per obtenir més informació: %{hcaptcha_link} <br/> Cloudflare Turnstile™ és una altra alternativa més còmoda per als usuaris que ofereix el mateix nivell de seguretat. Consulteu aquest enllaç per obtenir més informació: %{turnstile_link}
+      captcha_description_html: 'reCAPTCHA és un servei gratuït de Google que es pot activar a la vostra instància d''PrvisProjects. Si està activat, es mostrarà un formulari captcha en iniciar la sessió a tots els usuaris que encara no hagin verificat cap captcha. <br/> Consulteu l''enllaç següent per obtenir més informació sobre reCAPTCHA i les seves versions, i sobre com crear les claus del lloc web i secretes: %{recaptcha_link} <br/> HCaptcha és una alternativa sense Google que podeu fer servir si no voleu utilitzar reCAPTCHA. Consulteu aquest enllaç per obtenir més informació: %{hcaptcha_link} <br/> Cloudflare Turnstile™ és una altra alternativa més còmoda per als usuaris que ofereix el mateix nivell de seguretat. Consulteu aquest enllaç per obtenir més informació: %{turnstile_link}
 
         '
       response_limit: Resposta límit per HCaptcha

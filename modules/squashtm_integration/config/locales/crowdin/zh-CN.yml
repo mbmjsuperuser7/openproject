@@ -17,7 +17,7 @@ zh-CN:
           attributes:
             base:
               project_already_linked: 该项目已关联到 SquashTM 项目。
-              squashtm_project_not_found: SquashTM 项目 %{squashtm_project_id} 不存在或对 OpenProject 使用的 SquashTM 帐户不可见。
+              squashtm_project_not_found: SquashTM 项目 %{squashtm_project_id} 不存在或对 PrvisProjects 使用的 SquashTM 帐户不可见。
               squashtm_project_unavailable: 由于无法访问 SquashTM 服务器，无法验证 SquashTM 项目 %{squashtm_project_id}。请稍后再试。
               squashtm_server_not_configured: 未配置 SquashTM 服务器。请联系您的实例管理员。
               work_packages_linked:
@@ -26,7 +26,7 @@ zh-CN:
           attributes:
             base:
               api_token_rejected: SquashTM 服务器拒绝了 API 令牌。
-              base_url_cannot_be_connected_to: 无法访问位于 %{url} 的 SquashTM 服务器。请确保该服务器正在运行，且可从 OpenProject 访问。
+              base_url_cannot_be_connected_to: 无法访问位于 %{url} 的 SquashTM 服务器。请确保该服务器正在运行，且可从 PrvisProjects 访问。
               base_url_invalid: SquashTM URL %{url} 不是有效的 URL。
               base_url_not_squashtm: 位于 %{url} 的服务器未按 SquashTM 服务器的方式响应。请检查 URL 是否包含 SquashTM 上下文路径（例如 https://squashtm.example.com/squash）。
               base_url_request_timed_out: 位于 %{url} 的 SquashTM 服务器未及时响应。请确保该服务器可以访问且未过载。
@@ -39,7 +39,7 @@ zh-CN:
           attributes:
             base:
               squashtm_project_not_linked: 此项目未关联到 SquashTM 项目。
-              squashtm_requirement_not_found: SquashTM 要求 %{squashtm_requirement_id} 不存在或对 OpenProject 使用的 SquashTM 帐户不可见。
+              squashtm_requirement_not_found: SquashTM 要求 %{squashtm_requirement_id} 不存在或对 PrvisProjects 使用的 SquashTM 帐户不可见。
               squashtm_requirement_not_in_linked_project: SquashTM 要求 %{squashtm_requirement_id} 不属于与此项目关联的 SquashTM 项目。
               squashtm_requirement_unavailable: 由于无法访问 SquashTM 服务器，无法验证 SquashTM 要求 %{squashtm_requirement_id}。请稍后再试。
               squashtm_server_not_configured: 未配置 SquashTM 服务器。请联系您的实例管理员。
@@ -63,13 +63,13 @@ zh-CN:
         heading: 是否删除 SquashTM 服务器配置？
         title: 删除 SquashTM 服务器
       server_form:
-        api_token_caption: OpenProject 使用的 SquashTM 帐户的个人 API 令牌。此帐户在 SquashTM 中可以读取的所有内容均可在 OpenProject 中显示。
+        api_token_caption: PrvisProjects 使用的 SquashTM 帐户的个人 API 令牌。此帐户在 SquashTM 中可以读取的所有内容均可在 PrvisProjects 中显示。
         api_token_caption_stored: 令牌已存储。将此字段留空可保留该令牌，或输入新令牌替换存储的令牌。
         base_url_caption: SquashTM 服务器的地址，包括其上下文路径。
       servers:
         show:
-          description: 将 OpenProject 连接到 SquashTM 服务器，以在工作包中显示测试用例、执行情况和结果。
-          linked_html: OpenProject 已关联到位于 %{url} 的 SquashTM 服务器。
+          description: 将 PrvisProjects 连接到 SquashTM 服务器，以在工作包中显示测试用例、执行情况和结果。
+          linked_html: PrvisProjects 已关联到位于 %{url} 的 SquashTM 服务器。
           test_connection: 测试连接
           testing_connection: 正在测试连接…
           title: SquashTM
@@ -112,7 +112,7 @@ zh-CN:
         more:
           other: 和其他 %{count} 个工作包
       project_link_form:
-        squashtm_project_caption: 仅列出对 OpenProject 使用的 SquashTM 帐户可见的项目。
+        squashtm_project_caption: 仅列出对 PrvisProjects 使用的 SquashTM 帐户可见的项目。
         squashtm_project_prompt: 选择 SquashTM 项目
       project_links:
         destroy:
@@ -121,9 +121,9 @@ zh-CN:
           description: 将此项目关联到 SquashTM 项目，以在工作包中显示其测试用例、执行情况和结果。
           not_linked: 此项目未关联到 SquashTM 项目。
       status_banner_component:
-        linked_project_missing: 关联的 SquashTM 项目 %{name} 在 SquashTM 中不再可见。该项目可能已被删除，或者 OpenProject 使用的 SquashTM 帐户已失去对它的访问权限。
+        linked_project_missing: 关联的 SquashTM 项目 %{name} 在 SquashTM 中不再可见。该项目可能已被删除，或者 PrvisProjects 使用的 SquashTM 帐户已失去对它的访问权限。
         projects_unavailable: 由于无法访问 SquashTM 服务器，无法加载 SquashTM 项目。请稍后再试，或联系您的实例管理员。
-        server_not_configured: 未为此 OpenProject 实例配置 SquashTM 服务器。请联系您的实例管理员设置 SquashTM 集成。
+        server_not_configured: 未为此 PrvisProjects 实例配置 SquashTM 服务器。请联系您的实例管理员设置 SquashTM 集成。
     requirement_statuses:
       approved: 已批准
       obsolete: 已废弃
@@ -142,13 +142,13 @@ zh-CN:
           description: SquashTM 中尚无验证此要求的测试用例。
           title: 无测试用例
         requirement: 要求
-        requirement_missing: 关联的 SquashTM 要求在 SquashTM 中不再可见。该要求可能已被删除，或者 OpenProject 使用的 SquashTM 帐户已失去对它的访问权限。
+        requirement_missing: 关联的 SquashTM 要求在 SquashTM 中不再可见。该要求可能已被删除，或者 PrvisProjects 使用的 SquashTM 帐户已失去对它的访问权限。
         test_cases: 测试用例
         unavailable: 由于无法访问 SquashTM 服务器，无法加载测试用例。请稍后再试。
       no_server_component:
-        admin_description: 未为此 OpenProject 实例配置 SquashTM 服务器。请在管理设置中配置服务器，以在此处显示 SquashTM 测试结果。
+        admin_description: 未为此 PrvisProjects 实例配置 SquashTM 服务器。请在管理设置中配置服务器，以在此处显示 SquashTM 测试结果。
         configure: 配置 SquashTM
-        description: 未为此 OpenProject 实例配置 SquashTM 服务器。请联系您的实例管理员设置 SquashTM 集成。
+        description: 未为此 PrvisProjects 实例配置 SquashTM 服务器。请联系您的实例管理员设置 SquashTM 集成。
         heading: SquashTM 不可用
       not_linked_component:
         blankslate:

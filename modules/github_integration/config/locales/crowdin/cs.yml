@@ -72,22 +72,22 @@ cs:
   label_github_webhook_secret: Webhook secret
   notice_deploy_target_created: Cíl nasazení byl vytvořen
   notice_deploy_target_destroyed: Cíl nasazení odstraněn
-  permission_introspection: Přečíst verzi jádra OpenProject a build SHA
+  permission_introspection: Přečíst verzi jádra PrvisProjects a build SHA
   permission_show_github_content: Zobrazit GitHub obsah
   plugin_openproject_github_integration:
-    description: Integruje OpenProject a GitHub pro lepší workflow
-    name: OpenProject GitHub integrace
+    description: Integruje PrvisProjects a GitHub pro lepší workflow
+    name: PrvisProjects GitHub integrace
   project_module_github: GitHub
-  text_deploy_target_api_key_info: 'OpenProject [klíč API](docs_url) patřící uživateli, který má globální oprávnění k introspekci obsahu.
+  text_deploy_target_api_key_info: 'PrvisProjects [klíč API](docs_url) patřící uživateli, který má globální oprávnění k introspekci obsahu.
 
     '
-  text_deploy_target_type_info: 'Zatím podporujeme pouze samotný OpenProject
+  text_deploy_target_type_info: 'Zatím podporujeme pouze samotný PrvisProjects
 
     '
-  text_github_comment_user_info: 'The OpenProject user whose API key must be used to authenticate incoming webhook requests. When set, requests authenticated with any other user''s credentials are rejected. This user also posts automated deploy-status comments on work packages. Defaults to the system user when not set.
+  text_github_comment_user_info: 'The PrvisProjects user whose API key must be used to authenticate incoming webhook requests. When set, requests authenticated with any other user''s credentials are rejected. This user also posts automated deploy-status comments on work packages. Defaults to the system user when not set.
 
     '
-  text_github_webhook_secret_info: 'A secret token shared with GitHub when configuring the webhook. When set, OpenProject verifies the X-Hub-Signature-256 header on every incoming request, rejecting payloads that do not match. Leave blank to skip verification (not recommended).
+  text_github_webhook_secret_info: 'A secret token shared with GitHub when configuring the webhook. When set, PrvisProjects verifies the X-Hub-Signature-256 header on every incoming request, rejecting payloads that do not match. Leave blank to skip verification (not recommended).
 
     '
   text_github_webhook_secret_missing_warning: 'No webhook secret is configured. Any request to the GitHub webhook endpoint will be accepted without verification, which may allow unauthorized actors to forge events. It is strongly recommended to set a secret.

@@ -71,7 +71,7 @@ cs:
         item_7:
           name: Strukturální inženýři
       welcome:
-        title: Vítejte ve verzi BIM OpenProject !
+        title: Vítejte ve verzi BIM PrvisProjects !
         text: |
           Podívejte se na ukázkové projekty a začněte s nějakými příklady.
 
@@ -120,7 +120,7 @@ cs:
                 options:
                   name: Začínáme
                   text: |
-                    Jsme rádi, že jste se k nám přidali! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s OpenProjectem.
+                    Jsme rádi, že jste se k nám přidali! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s PrvisProjectsem.
 
                     Než se do nich vrhnete, měli byste vědět, že tento ukázkový projekt je rozdělen do dvou projektů:
 
@@ -179,7 +179,7 @@ cs:
                 options:
                   name: Začínáme
                   text: |
-                    Jsme rádi, že jste se k nám přidali! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s OpenProjectem.
+                    Jsme rádi, že jste se k nám přidali! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s PrvisProjectsem.
 
                     Tento projekt obsahuje role, některé pracovní postupy a pracovní balíčky pro stavební projekt.
 
@@ -423,7 +423,7 @@ cs:
                 options:
                   name: Začínáme
                   text: |
-                    Jsme rádi, že jste se k nám připojili! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s OpenProjectem.
+                    Jsme rádi, že jste se k nám připojili! Doporučujeme vyzkoušet několik věcí, které vám pomohou začít s PrvisProjectsem.
 
                     Tento ukázkový projekt nabízí role, pracovní postupy a pracovní balíčky, které jsou specializované na BIM.
 
@@ -699,7 +699,7 @@ cs:
                 options:
                   name: Začínáme
                   text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
+                    We are glad you joined! We suggest to try a few things to get started in PrvisProjects.
 
                     This demo project shows BCF management functionalities.
 

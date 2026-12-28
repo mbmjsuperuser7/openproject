@@ -576,8 +576,8 @@ zh-CN:
   placeholder_meeting_template_select_project_first: 先选择项目
   placeholder_section_select_meeting_first: 首先需要选择会议
   plugin_openproject_meeting:
-    description: 该模块为 OpenProject 添加了发起项目会议的功能。可以从同一项目中选择受邀者参加会议并进行安排。可以创建议程并发送给受邀者。会议结束后，可以选择与会者并根据议程创建会议纪要。最后，可以将会议纪要发送给所有与会者和受邀者。
-    name: OpenProject 会议
+    description: 该模块为 PrvisProjects 添加了发起项目会议的功能。可以从同一项目中选择受邀者参加会议并进行安排。可以创建议程并发送给受邀者。会议结束后，可以选择与会者并根据议程创建会议纪要。最后，可以将会议纪要发送给所有与会者和受邀者。
+    name: PrvisProjects 会议
   project_module_meetings: 会议
   recurring_meeting:
     actual_first_occurrence_mismatch_html: 此系列的第一个事件将是%{first_occurrence}

@@ -8,5 +8,5 @@ es:
   permission_view_calendar: Ver calendarios
   plugin_openproject_calendar:
     description: Proporciona vistas de calendario.
-    name: Calendario de OpenProject
+    name: Calendario de PrvisProjects
   project_module_calendar_view: Calendarios

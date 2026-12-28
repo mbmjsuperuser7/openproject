@@ -564,8 +564,8 @@ pl:
   permission_start_complete_sprint: Rozpocznij/ukończ sprint
   permission_view_sprints: Wyświetl sprinty
   plugin_openproject_backlogs:
-    description: Moduł ten dodaje funkcje umożliwiające zwinnym zespołom pracę z OpenProject w projektach Scrum.
-    name: Backlogi OpenProject
+    description: Moduł ten dodaje funkcje umożliwiające zwinnym zespołom pracę z PrvisProjects w projektach Scrum.
+    name: Backlogi PrvisProjects
   project_module_backlogs: Backlogi
   projects:
     copy:

@@ -11,7 +11,7 @@ el:
   permission_view_team_planner: View team planner
   plugin_openproject_team_planner:
     description: Παρέχει οθόνες προγραμματισμού ομάδων.
-    name: 'OpenProject Προγραμματισμός Ομάδας '
+    name: 'PrvisProjects Προγραμματισμός Ομάδας '
   project_module_team_planner_view: Προγράμματα ομάδων
   team_planner:
     label_assignees: Ανάθεση σε

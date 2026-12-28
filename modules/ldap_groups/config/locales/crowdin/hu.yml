@@ -31,7 +31,7 @@ hu:
   ee:
     upsell:
       ldap_groups:
-        description: Synchronize LDAP groups with OpenProject groups to manage users, change their permissions and facilitate user management across groups.
+        description: Synchronize LDAP groups with PrvisProjects groups to manage users, change their permissions and facilitate user management across groups.
         title: LDAP csoport szinkronizálása
   ldap_groups:
     label_group_key: LDAP csoport szűrési feltétel
@@ -39,7 +39,7 @@ hu:
     label_synchronize: Discover LDAP groups
     settings:
       name_attribute: LDAP csoport érték
-      name_attribute_text: 'Az OpenProject csoport elnevezésére használt LDAP attribútum szűrő létrehozásakor
+      name_attribute_text: 'Az PrvisProjects csoport elnevezésére használt LDAP attribútum szűrő létrehozásakor
 
         '
     synchronized_filters:
@@ -47,7 +47,7 @@ hu:
       destroy:
         confirmation: Az összes szinkronizált szűrő%{name} és az összes csoport %{groups_count} amit létrehozott törölve lesz, ha folytatja.
         heading: Remove synchronized filter %{name}?
-        removed_groups: 'Figyelmeztetés: Ez eltávolítja a következő csoportokat az OpenProject -ből, és eltávolítja az összes projektből!
+        removed_groups: 'Figyelmeztetés: Ez eltávolítja a következő csoportokat az PrvisProjects -ből, és eltávolítja az összes projektből!
 
           '
         title: Szinkronizált szűrő eltávolítása %{name}
@@ -56,13 +56,13 @@ hu:
         base_dn_text: 'Írja be a keresési alap DN -jét a szűrőhöz. A kiválasztott LDAP -kapcsolat alap DN -je alatt kell lennie. Hagyja üresen ezt az opciót a kapcsolat alap DN -jének újbóli használatához
 
           '
-        filter_string_text: 'Adja meg az RFC4515 LDAP szűrőt, amely visszaadja az LDAP csoportjait, hogy szinkronizálja őket az OpenProject szolgáltatással.
+        filter_string_text: 'Adja meg az RFC4515 LDAP szűrőt, amely visszaadja az LDAP csoportjait, hogy szinkronizálja őket az PrvisProjects szolgáltatással.
 
           '
-        group_name_attribute_text: 'Adja meg az OpenProject csoportnév beállításához használt LDAP csoport attribútumát.
+        group_name_attribute_text: 'Adja meg az PrvisProjects csoportnév beállításához használt LDAP csoport attribútumát.
 
           '
-        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: OpenProject searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
+        member_lookup_attribute_text: 'Leave empty to use the default reverse lookup: PrvisProjects searches for users whose memberOf attribute matches the group DN. This requires the memberOf attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay). Set this to the attribute name on group entries that lists member DNs to use forward lookup instead. Examples: "uniqueMember" (groupOfUniqueNames), "member" (groupOfNames). Use this for LDAP servers that do not maintain the memberOf attribute on user entries.
 
           '
       label_n_groups_found:
@@ -76,21 +76,21 @@ hu:
       destroy:
         confirmation: Az összes szinkronizált csoport%{name} és az összes %{users_count} amit létrehozott törölve lesz, ha folytatja.
         heading: Remove synchronized group %{name}?
-        info: The OpenProject group itself and members added outside this LDAP synchronization will not be removed.
+        info: The PrvisProjects group itself and members added outside this LDAP synchronization will not be removed.
         title: Szinkronizált csoport %{name} visszavonása
       form:
         auth_source_text: LDAP csatlakozás kiválasztása
         dn_text: 'Adja meg a csoport teljes DN -jét az LDAP -ban
 
           '
-        group_text: Válasszon egy meglévő OpenProject csoportot, amellyel az LDAP csoport tagjait szinkronizálni kell
-        sync_users_text: 'Ha engedélyezi ezt az opciót, a talált felhasználók automatikusan létrejönnek az OpenProject alkalmazásban. Enélkül csak az OpenProject meglévő fiókjai kerülnek hozzáadásra a csoportokhoz.
+        group_text: Válasszon egy meglévő PrvisProjects csoportot, amellyel az LDAP csoport tagjait szinkronizálni kell
+        sync_users_text: 'Ha engedélyezi ezt az opciót, a talált felhasználók automatikusan létrejönnek az PrvisProjects alkalmazásban. Enélkül csak az PrvisProjects meglévő fiókjai kerülnek hozzáadásra a csoportokhoz.
 
           '
       help_text_html: |
-        This module allows you to set up a synchronization between LDAP and OpenProject groups.
+        This module allows you to set up a synchronization between LDAP and PrvisProjects groups.
         <br/>
-        By default, OpenProject uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
+        By default, PrvisProjects uses <strong>reverse lookup</strong>: it searches for users whose <em>memberOf</em> attribute matches the group DN.
         This requires the <em>memberOf</em> attribute to be present on user entries (Active Directory, OpenLDAP with memberof overlay).
         <br/>
         If your LDAP server does not maintain <em>memberOf</em> on user entries (e.g. it uses <em>groupOfUniqueNames</em> with <em>uniqueMember</em>),
@@ -106,4 +106,4 @@ hu:
         description: Take advantage of synchronized LDAP groups to manage users, change their permissions and facilitate user management across groups.
   plugin_openproject_ldap_groups:
     description: Az LDAP-csoporttagságok szinkronizálása.
-    name: OpenProject LDAP-csoportok
+    name: PrvisProjects LDAP-csoportok

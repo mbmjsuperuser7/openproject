@@ -105,7 +105,7 @@ pl:
   permission_view_resource_planners_explanation: Umożliwia użytkownikom dostęp do planistów zasobów. Pozwala im tworzyć własnych planistów zasobów i zarządzać nimi oraz wyświetlać publicznych planistów zasobów. Nie pozwala użytkownikom na przeglądanie nieudostępnionych publicznie planistów zasobów utworzonych przez innych użytkowników.
   plugin_openproject_resource_management:
     description: Zapewnia zarządzanie zasobami i planowanie obciążeń.
-    name: Zarządzanie zasobami OpenProject
+    name: Zarządzanie zasobami PrvisProjects
   project_module_resource_management: Zarządzanie zasobami
   resource_management:
     action:

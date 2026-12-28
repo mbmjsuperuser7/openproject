@@ -29,7 +29,7 @@ da:
           branches_and_commits: Alle branches og commits, der er modtaget fra udbyderen, og deres links til arbejdspakker.
           issues: Alle issues, der er modtaget fra udbyderen, og deres links til arbejdspakker.
           merge_requests: Alle merge requests og pipelines, der er modtaget fra udbyderen, og deres links til arbejdspakker.
-        description_html: 'Repository-udbyderen %{provider} slettes sammen med alle data, som OpenProject har modtaget fra den. Det gælder:'
+        description_html: 'Repository-udbyderen %{provider} slettes sammen med alle data, som PrvisProjects har modtaget fra den. Det gælder:'
         heading: Vil du slette repository-udbyderen permanent?
         title: Slet repository-udbyder
       gitlab_integration:
@@ -72,7 +72,7 @@ da:
           description_pending: Der er endnu ikke valgt nogen webhook-bruger.
           description_user: Webhooks skal sendes med en API-nøgle tilhørende %{name}.
           edit: Rediger webhook-bruger
-          form_description: Den OpenProject-bruger, hvis API-nøgle godkender webhook-anmodninger. Brugeren skriver også automatiske kommentarer på arbejdspakker og skal have tilladelse til at se og kommentere dem.
+          form_description: Den PrvisProjects-bruger, hvis API-nøgle godkender webhook-anmodninger. Brugeren skriver også automatiske kommentarer på arbejdspakker og skal have tilladelse til at se og kommentere dem.
           title: Webhook-bruger
       table:
         blank_description: Tilføj en repository-udbyder for at se dens aktivitet i arbejdspakker.
